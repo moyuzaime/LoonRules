@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cdn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6824
+# 规则数: 6828
 # 目标: cdn
 DOMAIN,0x0.st
 # 目标: cdn
@@ -270,6 +270,8 @@ DOMAIN,apps.sophi.io
 DOMAIN,apps.voxmedia.com
 # 目标: cdn
 DOMAIN,appstatico.electronic.us
+# 目标: cdn
+DOMAIN,apt.armbian.com
 # 目标: cdn
 DOMAIN,apt.izzysoft.de
 # 目标: cdn
@@ -910,6 +912,8 @@ DOMAIN,bcdn.starapps.studio
 DOMAIN,bcmedia.bitchute.com
 # 目标: cdn
 DOMAIN,before.good-apps.co
+# 目标: cdn
+DOMAIN,beta.armbian.com
 # 目标: cdn
 DOMAIN,beta.eslint-react.xyz
 # 目标: cdn
@@ -4192,6 +4196,8 @@ DOMAIN,gimp.ip-connect.info
 DOMAIN,gimp.ip-connect.vn.ua
 # 目标: cdn
 DOMAIN,gis.pinkbike.org
+# 目标: cdn
+DOMAIN,github.armbian.com
 # 目标: cdn
 DOMAIN,gitpkg-fork.vercel.sh
 # 目标: cdn
@@ -12804,6 +12810,8 @@ DOMAIN-SUFFIX,sascdn.com
 DOMAIN-SUFFIX,sb-cd.com
 # 目标: cdn
 DOMAIN-SUFFIX,sbcdnvideo.com
+# 目标: cdn
+DOMAIN-SUFFIX,sbcmirror.org
 # 目标: cdn
 DOMAIN-SUFFIX,sc-cdn.com
 # 目标: cdn

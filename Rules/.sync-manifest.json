@@ -12,13 +12,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/abema.list"
     },
     {
-      "bytes": 11489519,
+      "bytes": 11508532,
       "filename": "",
       "kind": "rules",
       "name": "adrules",
       "path": "Rules/QuixoticHeart/adrules.list",
-      "rules": 216797,
-      "sha256": "4bf4d8867c185445f2f6c19bfe93704402f8745ff929e21cd0c334444e2ee1cd",
+      "rules": 217167,
+      "sha256": "df0eca674bc8b069f3121ebe75d7939c6f153ef64dc9cb52a9135ed802eb025e",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/adrules.list"
     },
@@ -111,13 +111,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/bilibili.list"
     },
     {
-      "bytes": 292863,
+      "bytes": 293020,
       "filename": "",
       "kind": "rules",
       "name": "cdn",
       "path": "Rules/QuixoticHeart/cdn.list",
-      "rules": 6824,
-      "sha256": "4ad7e27eb98d9acf1dab482a47c56b519f216e680f98f027f4385e8d49b57da2",
+      "rules": 6828,
+      "sha256": "f3a9949df4b4520d3106af26fce0616ffc4f0f758561eb089840c4bf12e5e06a",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list"
     },
@@ -188,13 +188,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/disney.list"
     },
     {
-      "bytes": 69348,
+      "bytes": 64678,
       "filename": "",
       "kind": "rules",
       "name": "dmca",
       "path": "Rules/QuixoticHeart/dmca.list",
-      "rules": 1510,
-      "sha256": "27c3af059f3f3d0860e649359530291761088ea205b30dcaf1eb47758bb4ac05",
+      "rules": 1401,
+      "sha256": "7ef2f1a8fcc47e4d9d8525eb8ed20cd271bfa654ab497203e4a63abceffba8e2",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list"
     },
@@ -254,13 +254,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/games-cn.list"
     },
     {
-      "bytes": 49556,
+      "bytes": 49601,
       "filename": "",
       "kind": "rules",
       "name": "games",
       "path": "Rules/QuixoticHeart/games.list",
-      "rules": 1052,
-      "sha256": "9cac2be167dd0a73350502bc7f08a763639262d8963554d84bf0971f91caadf4",
+      "rules": 1053,
+      "sha256": "78859bdb4bc9e999874fc68b24b3cbe612a5a51900ace7df30c317f374661e76",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/games.list"
     },
@@ -15414,8 +15414,8 @@
         "QuixoticHeart/rule-set adrules"
       ],
       "path": "Rules/Unified/adrules.list",
-      "rules": 216797,
-      "sha256": "b8280e6aef9c395c09d5841aae8c1e75cd9601dba94c8bad689e134a04bdae2c"
+      "rules": 217167,
+      "sha256": "5249123373d8ec6ccd8ca60005b5695032ab0c74c3588477df4cd6ee7f5e965f"
     },
     {
       "name": "ai",
@@ -15509,8 +15509,8 @@
         "QuixoticHeart/rule-set cdn"
       ],
       "path": "Rules/Unified/cdn.list",
-      "rules": 6824,
-      "sha256": "649296977eff2c2e81752541dd968fdac8932a98d73eb30b8b1c0ed15c4c4bb0"
+      "rules": 6828,
+      "sha256": "3c3b3ef23d0bcc83b0bd9320ffe06df9f34837d70b2950e789cbf8073b29879d"
     },
     {
       "name": "cn",
@@ -15575,8 +15575,8 @@
         "QuixoticHeart/rule-set dmca"
       ],
       "path": "Rules/Unified/dmca.list",
-      "rules": 1510,
-      "sha256": "483928edaf8ec955060ec92e62970f01558b0656aa53aef6ff1a49be4b81f528"
+      "rules": 1401,
+      "sha256": "7f828c198607167f8130691c001d71f8131ee03e9b5727e46ef55c92b241472c"
     },
     {
       "name": "dmm",
@@ -15649,8 +15649,8 @@
         "QuixoticHeart/rule-set games"
       ],
       "path": "Rules/Unified/games.list",
-      "rules": 1052,
-      "sha256": "ea7e567915bafb91734dde091257b5bd93a75f0f3bd299f40eb177b15b46959a"
+      "rules": 1053,
+      "sha256": "262b6c1e07c6792b92e8e8edea7dbfabcd64a96a395ff2c0e7beac000d7703e2"
     },
     {
       "name": "gfw",
