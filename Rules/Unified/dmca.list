@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1401
+# 规则数: 1402
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -32,6 +32,8 @@ DOMAIN,home.yxgz.club
 DOMAIN,irrenhaus.dyndns.dk
 # 目标: dmca
 DOMAIN,isk.richardsw.club
+# 目标: dmca
+DOMAIN,kolankoalastree.newtrackon.co.nz
 # 目标: dmca
 DOMAIN,open.demonoid.ch
 # 目标: dmca
@@ -92,8 +94,6 @@ DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 # 目标: dmca
 DOMAIN,tr.zukizuki.org
-# 目标: dmca
-DOMAIN,tr3.ysagin.top
 # 目标: dmca
 DOMAIN,tracker.1h.is
 # 目标: dmca
@@ -184,8 +184,6 @@ DOMAIN,tracker.torrentbytes.net
 DOMAIN,tracker.trancetraffic.com
 # 目标: dmca
 DOMAIN,tracker.tritan.gg
-# 目标: dmca
-DOMAIN,tracker.tryhackx.org
 # 目标: dmca
 DOMAIN,tracker.tvgc.win
 # 目标: dmca
@@ -863,8 +861,6 @@ DOMAIN-SUFFIX,keepfrds.com
 # 目标: dmca
 DOMAIN-SUFFIX,kinorun.com
 # 目标: dmca
-DOMAIN-SUFFIX,kolankoalastree.newtrackon.co.nz
-# 目标: dmca
 DOMAIN-SUFFIX,koli.services
 # 目标: dmca
 DOMAIN-SUFFIX,kuaipan.cn
@@ -1465,6 +1461,8 @@ DOMAIN-SUFFIX,tr.zhina.org
 # 目标: dmca
 DOMAIN-SUFFIX,tr2.ysagin.top
 # 目标: dmca
+DOMAIN-SUFFIX,tr3.ysagin.top
+# 目标: dmca
 DOMAIN-SUFFIX,tr4ck3r.duckdns.org
 # 目标: dmca
 DOMAIN-SUFFIX,track3r.site
@@ -1691,6 +1689,8 @@ DOMAIN-SUFFIX,tracker.istole.it
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.ixuexi.click
 # 目标: dmca
+DOMAIN-SUFFIX,tracker.jdx3.org
+# 目标: dmca
 DOMAIN-SUFFIX,tracker.jordan.im
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.justseed.it
@@ -1896,6 +1896,8 @@ DOMAIN-SUFFIX,tracker.trackton.ga
 DOMAIN-SUFFIX,tracker.transfur.org
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.tricitytorrents.com
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.tryhackx.org
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.tvunderground.org.ru
 # 目标: dmca
