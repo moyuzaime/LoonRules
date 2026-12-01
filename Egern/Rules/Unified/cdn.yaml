@@ -1,14 +1,14 @@
 # 统一规则库 | 分类: cdn
 # 合并来源: QuixoticHeart/rule-set cdn
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6828
+# 规则数: 6829
 # 目标: cdn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/cdn.list
 domain_set:
 - 0x0.st
 - 3dna.nationbuilder.com
 - 4gtvimg2.4gtv.tv
-- 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+- 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 - a-cdn.anthropic.com
 - a-tiles.locationiq.com
 - a.deviantart.net
@@ -3654,6 +3654,7 @@ domain_set:
 - release.arcboxcdn.com
 - release.runcloud.io
 - releases.arc.net
+- releases.astral.sh
 - releases.claude.com
 - releases.grapheneos.org
 - releases.landrop.app

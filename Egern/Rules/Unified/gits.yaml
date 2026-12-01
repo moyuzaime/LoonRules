@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: gits
 # 合并来源: QuixoticHeart/rule-set gits
 # 说明: Git仓库规则集合
-# 规则数: 77
+# 规则数: 78
 # 目标: gits
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/gits.list
 domain_set:
@@ -45,6 +45,7 @@ domain_suffix_set:
 - gitbook.zendesk.com
 - gitee.com
 - gitee.io
+- giteeusercontent.com
 - github-atom-io-herokuapp-com.freetls.fastly.net
 - github-avatars.oss-cn-hongkong.aliyuncs.com
 - github-cloud.s3.amazonaws.com

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9647
+# 规则数: 9648
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/speedtest.list
 domain_set:
@@ -58,6 +58,7 @@ domain_set:
 - 75b506abd3fa.sn.mynetname.net
 - 7facile.brsserver.com.br
 - 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+- 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 - 7starinternet.com
 - 88-f.net
 - 8bit.net.br

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30461
+# 规则数: 30462
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -42610,6 +42610,8 @@ DOMAIN-SUFFIX,promonsterbeatsbydre.com
 DOMAIN-SUFFIX,prompthero.com
 # 目标: proxy
 DOMAIN-SUFFIX,property.com.au
+# 目标: proxy
+DOMAIN-SUFFIX,propertyguru.com
 # 目标: proxy
 DOMAIN-SUFFIX,propertysex.com
 # 目标: proxy

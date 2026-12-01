@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/gits.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/gits.list
 # 说明: Git仓库规则集合
-# 规则数: 77
+# 规则数: 78
 # 目标: gits
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/gits.list
 domain_set:
@@ -45,6 +45,7 @@ domain_suffix_set:
 - gitbook.zendesk.com
 - gitee.com
 - gitee.io
+- giteeusercontent.com
 - github-atom-io-herokuapp-com.freetls.fastly.net
 - github-avatars.oss-cn-hongkong.aliyuncs.com
 - github-cloud.s3.amazonaws.com

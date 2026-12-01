@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: apple
 # 合并来源: QuixoticHeart/rule-set apple; blackmatrix7/ios_rule_script Apple
 # 说明: Apple 服务
-# 规则数: 1638
+# 规则数: 1640
 # 目标: apple
 DOMAIN,apple-events.akamaized.net
 # 目标: apple
@@ -18,8 +18,6 @@ DOMAIN,beatselectronicsllc.tt.omtrdc.net
 DOMAIN,cp4.cloudflare.com
 # 目标: apple
 DOMAIN,e16991.b.akamaiedge.net
-# 目标: apple
-DOMAIN,lookup-api.apple.com.edgekey.net
 # 目标: apple
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 # 目标: apple
@@ -288,6 +286,8 @@ DOMAIN-SUFFIX,apple.com.co
 DOMAIN-SUFFIX,apple.com.de
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.do
+# 目标: apple
+DOMAIN-SUFFIX,apple.com.edgekey.net
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.gr
 # 目标: apple
@@ -1943,8 +1943,6 @@ DOMAIN-SUFFIX,gobuyonlinestore.net
 # 目标: apple
 DOMAIN-SUFFIX,goodsdunk.net
 # 目标: apple
-DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
-# 目标: apple
 DOMAIN-SUFFIX,headphonepubs.com
 # 目标: apple
 DOMAIN-SUFFIX,headphones-cool.com
@@ -2040,6 +2038,8 @@ DOMAIN-SUFFIX,icloud.ch
 DOMAIN-SUFFIX,icloud.com
 # 目标: apple
 DOMAIN-SUFFIX,icloud.com.cn
+# 目标: apple
+DOMAIN-SUFFIX,icloud.com.edgekey.net
 # 目标: apple
 DOMAIN-SUFFIX,icloud.de
 # 目标: apple
@@ -2971,8 +2971,6 @@ DOMAIN-SUFFIX,spektral.cc
 # 目标: apple
 DOMAIN-SUFFIX,spiritclubs.com
 # 目标: apple
-DOMAIN-SUFFIX,store.apple.com.edgekey.net
-# 目标: apple
 DOMAIN-SUFFIX,straightouttasomewhere.com
 # 目标: apple
 DOMAIN-SUFFIX,studiobeatsbydrdre.com
@@ -3090,8 +3088,6 @@ DOMAIN-SUFFIX,wuxiapple.com
 DOMAIN-SUFFIX,wwapple.net
 # 目标: apple
 DOMAIN-SUFFIX,www-sms-apple.com
-# 目标: apple
-DOMAIN-SUFFIX,www.apple.com.edgekey.net
 # 目标: apple
 DOMAIN-SUFFIX,wwwapple.com
 # 目标: apple
@@ -3247,11 +3243,19 @@ USER-AGENT,com.apple.tv*
 # 目标: apple
 DOMAIN-SUFFIX,appletvapp.apple
 # 目标: apple
+DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
+# 目标: apple
 DOMAIN-SUFFIX,safebrowsing.apple
+# 目标: apple
+DOMAIN-SUFFIX,store.apple.com.edgekey.net
+# 目标: apple
+DOMAIN-SUFFIX,www.apple.com.edgekey.net
 # 目标: apple
 DOMAIN,edge.apple
 # 目标: apple
 DOMAIN,icons.axm-usercontent-apple.com
+# 目标: apple
+DOMAIN,lookup-api.apple.com.edgekey.net
 # 目标: apple
 IP-CIDR,139.178.128.0/18
 # 目标: apple
