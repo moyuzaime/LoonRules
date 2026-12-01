@@ -1,14 +1,19 @@
-# LoonRules 规则梳理说明
+# ProxyRules · Loon 规则梳理说明
 
-> 仓库：`moyuzaime/LoonRules` — 面向 Loon 的自定义域名远程规则集仓库。
+> 项目名 ProxyRules；仓库：`moyuzaime/LoonRules` — 面向 Loon 的自定义域名远程规则集仓库。
+> 2026-12-01 起已并入原 moyuzaime/egern 的 Egern 模块（`ChinaUnicom/`、`ChinaBroadnet/`、`test/`），
+> 双仓库完整提交历史保留；Egern 部分见仓库根 [README.md](README.md) 与 [docs/EGERN_MODULES.md](docs/EGERN_MODULES.md)。
 > 核心定位：`Custom/` 只维护自定义域名规则；第三方 Loon 规则以独立目录 `Rules/` 自动镜像，
 > 不混入 `Custom/`，也不包含任何订阅 Token / 私有配置 / 证书 / 密码。
 
 ## 1. 目录结构
 
 ```
-LoonRules/
-├── README.md                      # 使用说明与维护约定
+ProxyRules/
+├── README.md                      # 使用说明与维护约定（Loon + Egern）
+├── ChinaUnicom/                   # Egern 中国联通小组件模块（YAML + 脚本）
+├── ChinaBroadnet/                 # Egern 中国广电小组件模块（YAML + 脚本）
+├── test/                          # Egern 模块冒烟测试
 ├── Custom/                        # 远程规则集（.list）
 │   ├── 18comic.list               # 禁漫天堂（已启用）
 │   ├── Picacomic.list             # 哔咔（已启用）

@@ -1,7 +1,7 @@
 name: 中国联通小组件
 description: 打开中国联通 App 余量页或微信「余量查询」页查询一次即可自动读取｜更新时间：2026-11-22 10:30（北京时间）
 author: iBL3ND
-homepage: https://github.com/moyuzaime/egern/tree/main/ChinaUnicom
+homepage: https://github.com/moyuzaime/LoonRules/tree/main/ChinaUnicom
 icon: https://iili.io/nEuB6Jt.png
 
 compat_arguments:
@@ -76,7 +76,7 @@ compat_arguments_schema:
 scriptings:
   - generic:
       name: 中国联通小组件
-      script_url: https://raw.githubusercontent.com/moyuzaime/egern/main/ChinaUnicom/ChinaUnicom_Widget.js
+      script_url: https://raw.githubusercontent.com/moyuzaime/LoonRules/main/ChinaUnicom/ChinaUnicom_Widget.js
       update_interval: 21600
       timeout: 20
       env:
@@ -92,7 +92,7 @@ scriptings:
   - http_request:
       name: 中国联通 App 请求侦察
       match: '^https://m\.client\.10010\.com/'
-      script_url: https://raw.githubusercontent.com/moyuzaime/egern/main/ChinaUnicom/ChinaUnicom_Widget.js
+      script_url: https://raw.githubusercontent.com/moyuzaime/LoonRules/main/ChinaUnicom/ChinaUnicom_Widget.js
       body_required: false
       max_size: 1048576
       timeout: 10
@@ -107,7 +107,7 @@ scriptings:
       # 保存小程序请求凭据（URL + 关键请求头 + 原始 body），供组件在没有 App 凭据时原样重放。
       # body_required 必须为 true，否则拿不到小程序接口的密文请求体。
       match: '^https://(mina\.10010\.com/wxapplet/weixinNew/|mxx\.client\.10010\.com/(?:servicequerybusiness|servicebusiness)/)'
-      script_url: https://raw.githubusercontent.com/moyuzaime/egern/main/ChinaUnicom/ChinaUnicom_Widget.js
+      script_url: https://raw.githubusercontent.com/moyuzaime/LoonRules/main/ChinaUnicom/ChinaUnicom_Widget.js
       body_required: true
       max_size: 1048576
       timeout: 10
@@ -119,7 +119,7 @@ scriptings:
       # mina：小程序自有接口（首页大球/手机号/账户）；mxx：小程序里的「余量查询」webview，字段最全。
       # 只匹配业务接口路径（不给整个 mxx 域缓冲响应体）；脚本再按字段识别：curntbalancecust 走账户、packageName+resources 走余量明细，非 JSON 直接跳过。
       match: '^https://(mina\.10010\.com/wxapplet/weixinNew/|mxx\.client\.10010\.com/(?:servicequerybusiness|servicebusiness)/)'
-      script_url: https://raw.githubusercontent.com/moyuzaime/egern/main/ChinaUnicom/ChinaUnicom_Widget.js
+      script_url: https://raw.githubusercontent.com/moyuzaime/LoonRules/main/ChinaUnicom/ChinaUnicom_Widget.js
       body_required: true
       max_size: 1048576
       timeout: 10

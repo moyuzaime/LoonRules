@@ -56,7 +56,7 @@ compat_arguments_schema:
 scriptings:
   - generic:
       name: 中国广电小组件
-      script_url: https://raw.githubusercontent.com/moyuzaime/egern/main/ChinaBroadnet/ChinaBroadnet_Widget.js
+      script_url: https://raw.githubusercontent.com/moyuzaime/LoonRules/main/ChinaBroadnet/ChinaBroadnet_Widget.js
       update_interval: 21600
       timeout: 20
       env:
@@ -69,7 +69,7 @@ scriptings:
   - schedule:
       name: 中国广电定时保活
       cron: '* * * * *'
-      script_url: https://raw.githubusercontent.com/moyuzaime/egern/main/ChinaBroadnet/ChinaBroadnet_Widget.js
+      script_url: https://raw.githubusercontent.com/moyuzaime/LoonRules/main/ChinaBroadnet/ChinaBroadnet_Widget.js
       update_interval: 21600
       timeout: 15
       env:
@@ -80,7 +80,7 @@ scriptings:
   - http_request:
       name: 中国广电 App / 微信 / 支付宝小程序自动捕获
       match: '^https://(?:app|wx|zfb)\.10099\.com\.cn/contact-web/api/busi/qryUserInfo'
-      script_url: https://raw.githubusercontent.com/moyuzaime/egern/main/ChinaBroadnet/ChinaBroadnet_Widget.js
+      script_url: https://raw.githubusercontent.com/moyuzaime/LoonRules/main/ChinaBroadnet/ChinaBroadnet_Widget.js
       body_required: true
       max_size: 1048576
       timeout: 10
