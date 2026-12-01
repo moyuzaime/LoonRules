@@ -20,6 +20,7 @@ import sys
 from urllib.parse import quote
 
 RAW_BASE = "https://raw.githubusercontent.com/moyuzaime/LoonRules/main"
+GH_TREE = "https://github.com/moyuzaime/LoonRules/tree/main"
 LOON_IMPORT = "https://www.nsloon.com/openloon/import?rules={q}"
 EGERN_IMPORT = "https://egernapp.com/rules/new/?match={q}&type=rule_set"
 
@@ -105,7 +106,9 @@ def main():
                 egern_url = RAW_BASE + "/" + egern_rel
                 loon_link = "[%s.list](%s)" % (name, LOON_IMPORT.format(q=quote(loon_url, safe="")))
                 egern_link = "[%s.yaml](%s)" % (name, EGERN_IMPORT.format(q=quote(egern_url, safe="")))
-                rows.append((describe(loon_group, os.path.join(dirpath, fn)), loon_dir, loon_link, egern_dir, egern_link))
+                loon_dir_link = "[%s](%s/%s)" % (loon_dir, GH_TREE, loon_dir)
+                egern_dir_link = "[%s](%s/%s)" % (egern_dir, GH_TREE, egern_dir)
+                rows.append((describe(loon_group, os.path.join(dirpath, fn)), loon_dir_link, loon_link, egern_dir_link, egern_link))
         sections.append((loon_group, egern_group, rows))
         total += len(rows)
 
@@ -120,6 +123,7 @@ def main():
         f.write("仓库内全部规则集（含自用规则）的 Loon / Egern 双版本对照，共 %d 个。\n\n" % total)
         f.write("- **Loon 规则**列：点击后经 Loon 官方通用链接直接唤起 Loon 进入导入流程（规则文件 `.list`）。\n")
         f.write("- **Egern 规则**列：点击后经 egernapp.com 通用链接直接唤起 Egern 添加规则集（`egern:/rules/new`，类型 `rule_set`，规则文件 `.yaml`）。\n")
+        f.write("- 两个**目录**列：链接到 GitHub 上对应目录（tree 页面），点击可直接浏览该目录下的文件。\n")
         f.write("- Egern 目录沿用转换约定：同名、`.list` → `.yaml`、目录结构原样保留（`Egern/` 前缀）。\n")
         f.write("- 本表由 [scripts/gen_comparison.py](scripts/gen_comparison.py) 生成并随每日同步更新；")
         f.write("格式/映射见 [docs/EGERN_RULES.md](docs/EGERN_RULES.md)。\n\n")
@@ -129,9 +133,9 @@ def main():
             f.write("## %s\n\n" % GROUP_TITLES.get(loon_group, loon_group))
             f.write("| 序号 | 说明 | 目录 | Loon 规则 | 目录 | Egern 规则 |\n")
             f.write("|---|---|---|---|---|---|\n")
-            for i, (desc, loon_dir, loon_link, egern_dir, egern_link) in enumerate(rows, 1):
-                f.write("| %d | %s | `%s` | %s | `%s` | %s |\n"
-                        % (i, desc, loon_dir, loon_link, egern_dir, egern_link))
+            for i, (desc, loon_dir_link, loon_link, egern_dir_link, egern_link) in enumerate(rows, 1):
+                f.write("| %d | %s | %s | %s | %s | %s |\n"
+                        % (i, desc, loon_dir_link, loon_link, egern_dir_link, egern_link))
             f.write("\n")
 
     print("done: %d rows -> RULES_COMPARISON.md" % total)
