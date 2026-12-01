@@ -31,7 +31,6 @@ IP 规则带 ",no-resolve" 且全文件一致时输出 no_resolve: true（文件
 import os
 import re
 import sys
-import time
 
 # --------------------------------------------------------------------------
 # 配置
@@ -234,7 +233,6 @@ def main():
         "dedup": {},
     }
 
-    start = time.time()
     for src_dir, dst_dir in SOURCES:
         base = os.path.join(root, src_dir)
         if not os.path.isdir(base):
@@ -249,7 +247,7 @@ def main():
                 convert_file(src, dst, stats)
 
     write_index(root, stats)
-    write_report(root, stats, time.time() - start)
+    write_report(root, stats)
     print("done: converted=%d files, skipped_empty=%d" % (stats["converted"], len(stats["skipped_empty"])))
 
 
@@ -295,11 +293,11 @@ def write_index(root, stats):
     stats["index_rows"] = len(rows)
 
 
-def write_report(root, stats, elapsed):
+def write_report(root, stats):
     out = os.path.join(root, "Egern", "Rules", "CONVERSION.md")
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write("# Loon → Egern 转换报告（自动生成）\n\n")
-        f.write("生成时间：%s（本地）\n\n" % time.strftime("%Y-%m-%d %H:%M"))
+        f.write("> 输出确定性：内容只随 Loon 规则变化而变化，不写生成时间/耗时，避免定时任务空提交。\n\n")
         f.write("- 转换文件数：%d\n" % stats["converted"])
         f.write("- 仅注释模板（无生效规则，仍输出）：%d\n" % len(stats["templates"]))
         f.write("- 跳过（完全空文件）：%d\n\n" % len(stats["skipped_empty"]))
@@ -333,7 +331,6 @@ def write_report(root, stats, elapsed):
         f.write("\n- 跳过的完全空文件：\n\n")
         for p in stats["skipped_empty"]:
             f.write("  - %s\n" % p)
-        f.write("\n耗时 %.1f 秒。\n" % elapsed)
 
 
 if __name__ == "__main__":

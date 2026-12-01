@@ -84,10 +84,13 @@ https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/A
 
 ## 维护
 
-Loon 规则变化（含 `Custom/` 自用规则的新增/修改与每天 08:00 的自动同步）后，重新生成一次：
+`Egern/` 随仓库每日 08:00（北京时间）的 GitHub Actions 自动更新：同步任务抓取上游 Loon 规则后，
+自动重跑 `scripts/loon2egern.py`，`Rules/` 与 `Egern/` 一并提交（无变化则跳过）。
+手动改动 Loon 规则后，可本地运行同一脚本立即生成：
 
 ```bash
 python scripts/loon2egern.py
 ```
 
-脚本幂等、仅标准库；自用规则约定 Loon 与 Egern 两个版本一并生成、一并提交。
+脚本幂等、仅标准库、输出确定性（不写时间戳，重跑无变化不产生 diff）；
+自用规则约定 Loon 与 Egern 两个版本一并生成、一并提交。

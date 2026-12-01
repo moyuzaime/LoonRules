@@ -77,6 +77,7 @@ QuixoticHeart / blackmatrix7 / Unified 三套目录）与 [Egern/Custom/](Egern/
 ### 第三方 Loon 规则（自动同步）
 
 `Rules/` 下是每天自动整合的第三方 Loon 规则：只收录 Loon 格式，其他工具格式一律忽略。
+同一次同步任务会把结果转换为 Egern 规则集（`Egern/Rules/`，见 [docs/EGERN_RULES.md](docs/EGERN_RULES.md)）。
 来源、抓取回退、去重与冲突策略见 [docs/THIRD_PARTY_RULES.md](docs/THIRD_PARTY_RULES.md)，
 完整清单与一键导入见 [Rules/INDEX.md](Rules/INDEX.md)。
 
@@ -134,7 +135,7 @@ https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Custom/Direct.list
 4. 修改后先在 Loon 中更新订阅并检查请求记录，再作为稳定规则发布。
 5. 本仓库中的规则应仅包含明确需要自定义的域名，不复制私人配置。
 6. 新增或修改 `Custom/` 自用规则后运行 `python scripts/loon2egern.py`，Loon（`.list`）与
-   Egern（`.yaml`）两个版本一并生成、一并提交。
+   Egern（`.yaml`）两个版本一并生成、一并提交（每日 Actions 也会自动重新生成 `Egern/`）。
 
 **Egern 模块**
 

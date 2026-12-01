@@ -3,7 +3,8 @@ name: Sync Loon rules
 # 每天 08:00（北京时间）自动整合两个来源的 Loon 规则：
 #   - QuixoticHeart/rule-set（ruleset 分支 loon/）
 #   - blackmatrix7/ios_rule_script（master 分支 rule/Loon/，按分类目录镜像）
-# 只有内容变化时才会提交，避免空提交刷历史。
+# 随后运行 scripts/loon2egern.py 把 Rules/ 与 Custom/ 全量转换为 Egern/ 规则集。
+# 转换输出是确定性的（不写时间戳），只有 Rules/ 或 Egern/ 内容变化时才提交，避免空提交刷历史。
 on:
   schedule:
     - cron: "0 0 * * *" # UTC 00:00 = 北京时间 08:00
@@ -46,6 +47,13 @@ jobs:
             --repo-root . \
             --summary-out "$RUNNER_TEMP/sync-summary.json"
 
+      - name: Convert to Egern rules
+        if: ${{ !inputs.dry_run }}
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python scripts/loon2egern.py .
+
       - name: Write job summary
         if: always()
         run: |
@@ -65,21 +73,21 @@ jobs:
         if: ${{ !inputs.dry_run }}
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- Rules)" ]; then
+          if [ -z "$(git status --porcelain -- Rules Egern)" ]; then
             echo "规则内容无变化，跳过提交"
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Rules
+          git add Rules Egern
 
           MSG=$(python - <<'PY'
           import json, os
           path = os.path.join(os.environ["RUNNER_TEMP"], "sync-summary.json")
           s = json.load(open(path, encoding="utf-8"))
           print(
-              "chore(rules): 自动同步 Loon 规则"
+              "chore(rules): 自动同步 Loon 规则与 Egern 转换版"
               f"（统一库 {s['unified_categories']} 类 / {s['unified_rules']} 条；"
               f"来源一 {s['quixoticheart_files']} 个，来源二 {s['blackmatrix7_categories']} 类，"
               f"冲突 {s['conflicts']}）"
