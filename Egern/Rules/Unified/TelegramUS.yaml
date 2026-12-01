@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: TelegramUS
+# 合并来源: blackmatrix7/ios_rule_script TelegramUS
+# 规则数: 4
+# 目标: TelegramUS
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/TelegramUS.list
+ip_cidr_set:
+- 91.108.12.0/22
+- '2001:b28:f23d::/48'

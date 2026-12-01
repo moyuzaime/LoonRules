@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AMP/AMP.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AMP/AMP.list
+# 规则数: 5
+# 目标: AMP
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AMP/AMP.list
+domain_set:
+- amp.akamaized.net
+domain_suffix_set:
+- amp.dev
+- ampproject.com
+- ampproject.net
+- ampproject.org

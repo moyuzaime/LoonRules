@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: Embl
+# 合并来源: blackmatrix7/ios_rule_script Embl
+# 规则数: 7
+# 目标: Embl
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Embl.list
+domain_suffix_set:
+- ebi.ac.uk
+- embl-hamburg.de
+- embl.de
+- embl.fr
+- embl.it
+- embl.org
+- emblstatic.net

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: MOMOShop
+# 合并来源: blackmatrix7/ios_rule_script MOMOShop
+# 说明: MOMO購物網
+# 规则数: 4
+# 目标: MOMOShop
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/MOMOShop.list
+domain_suffix_set:
+- momo.dm
+- momo5188.com
+- momomall.com.tw
+- momoshop.com.tw

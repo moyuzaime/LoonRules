@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ShiNongZhiKe/ShiNongZhiKe.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ShiNongZhiKe/ShiNongZhiKe.list
+# 说明: 识农智能科技
+# 规则数: 3
+# 目标: ShiNongZhiKe
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ShiNongZhiKe/ShiNongZhiKe.list
+domain_suffix_set:
+- senseagro.cn
+- senseagro.com
+- senseagro.com.cn

@@ -1,0 +1,28 @@
+# 统一规则库 | 分类: AliPay
+# 合并来源: blackmatrix7/ios_rule_script AliPay
+# 说明: 支付宝
+# 规则数: 21
+# 目标: AliPay
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AliPay.list
+domain_suffix_set:
+- alipay
+- alipay-corp.com
+- alipay-eco.com
+- alipay-inc.com
+- alipay-traffic.com
+- alipay.cn
+- alipay.com
+- alipay.com.cn
+- alipay.hk
+- alipay.net
+- alipaydesign.com
+- alipaydev.com
+- alipaydns.com
+- alipayeshop.com
+- alipaylog.com
+- alipaymo.com
+- alipayobjects.com
+- alipayplus.com
+- ifaa.org.cn
+- luohanacademy.com
+- sinopayment.com.cn

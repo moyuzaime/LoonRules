@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/DigiCert/DigiCert.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DigiCert/DigiCert.list
+# 规则数: 14
+# 目标: DigiCert
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/DigiCert/DigiCert.list
+domain_suffix_set:
+- dcocsp.cn
+- digicert-cn.com
+- digicert-validation.com
+- digicert.cn
+- digicert.com
+- digitalcertvalidation.com
+- freessl.com
+- geotrust.com
+- public-trust.com
+- quovadisglobal.com
+- rapidssl.com
+- thawte.com
+- thawte.de
+- thawte.fr

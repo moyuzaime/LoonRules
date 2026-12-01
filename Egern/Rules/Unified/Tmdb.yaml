@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Tmdb
+# 合并来源: blackmatrix7/ios_rule_script Tmdb
+# 规则数: 2
+# 目标: Tmdb
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Tmdb.list
+domain_suffix_set:
+- themoviedb.org
+- tmdb.org

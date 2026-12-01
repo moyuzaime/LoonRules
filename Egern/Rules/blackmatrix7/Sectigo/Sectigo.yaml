@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Sectigo/Sectigo.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Sectigo/Sectigo.list
+# 规则数: 7
+# 目标: Sectigo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Sectigo/Sectigo.list
+domain_suffix_set:
+- enterprisessl.com
+- hackerguardian.com
+- instantssl.com
+- optimumssl.com
+- positivessl.com
+- sectigo.com
+- usertrust.com

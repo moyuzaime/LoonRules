@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CHT/CHT.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CHT/CHT.list
+# 规则数: 7
+# 目标: CHT
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CHT/CHT.list
+domain_suffix_set:
+- cht.com.tw
+- chtf.org.tw
+- emome.net
+- gtlsca.nat.gov.tw
+- hinet.net
+- litv.tv
+- xuite.net

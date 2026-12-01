@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: XiaoHongShu
+# 合并来源: blackmatrix7/ios_rule_script XiaoHongShu
+# 说明: 小红书
+# 规则数: 4
+# 目标: XiaoHongShu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/XiaoHongShu.list
+domain_suffix_set:
+- fengkongcloud.com
+- xhscdn.com
+- xhscdn.net
+- xiaohongshu.com

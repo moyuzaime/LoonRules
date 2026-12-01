@@ -1,0 +1,34 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/PingAn/PingAn.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/PingAn/PingAn.list
+# 说明: 平安
+# 规则数: 27
+# 目标: PingAn
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/PingAn/PingAn.list
+domain_suffix_set:
+- 1010-0000.com
+- 18ebank.com
+- 1qianbao.cn
+- 1qianbao.com
+- 1qianbao.com.cn
+- 1qianbao.net
+- 4008000000.com
+- 4008824365.com
+- 4008880999.cn
+- 4008880999.com
+- 4008880999.net
+- eka.cn
+- ekapay.cn
+- mingyuanfund.com
+- olatop.cn
+- olatop.com
+- olatop.net
+- pingan.com
+- pingan.com.cn
+- pingan.com.hk
+- pinganonline.com.cn
+- pinganventures.com
+- yiqianbao.com.cn
+- yiqianbao.net
+- yqb.com
+- yqbimg.com
+- yqbimg.net

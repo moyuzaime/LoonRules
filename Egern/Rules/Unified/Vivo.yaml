@@ -1,0 +1,20 @@
+# 统一规则库 | 分类: Vivo
+# 合并来源: blackmatrix7/ios_rule_script Vivo
+# 规则数: 14
+# 目标: Vivo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Vivo.list
+domain_suffix_set:
+- bbk.com
+- bbktel.com.cn
+- funtouchos.com
+- gdbbk.com
+- iqoo.com
+- vivo.cn
+- vivo.com
+- vivo.com.cn
+- vivo.xyz
+- vivoglobal.com
+- vivosjpt.com
+- vivotc.com
+- vmic.xyz
+- vsearch.club

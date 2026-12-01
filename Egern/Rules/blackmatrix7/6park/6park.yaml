@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/6park/6park.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/6park/6park.list
+# 说明: 留园网
+# 规则数: 4
+# 目标: 6park
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/6park/6park.list
+domain_suffix_set:
+- 6park.com
+- 6parkbbs.com
+- 6parknews.com
+- cool18.com

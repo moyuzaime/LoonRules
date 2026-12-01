@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: Clubhouse
+# 合并来源: blackmatrix7/ios_rule_script Clubhouse
+# 规则数: 5
+# 目标: Clubhouse
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Clubhouse.list
+domain_set:
+- clubhouse.pubnub.com
+- clubhouseprod.s3.amazonaws.com
+domain_suffix_set:
+- clubhouse.com
+- clubhouseapi.com
+- joinclubhouse.com

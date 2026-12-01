@@ -1,0 +1,42 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/WeChat/WeChat_Resolve.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WeChat/WeChat_Resolve.list
+# 说明: 微信
+# 规则数: 33
+# 目标: WeChat
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/WeChat/WeChat_Resolve.list
+domain_set:
+- apd-pcdnwxlogin.teg.tencent-cloud.net
+- btrace.qq.com
+- dldir1.qq.com
+- slife.xy-asia.com
+- soup.v.qq.com
+- vweixinf.tc.qq.com
+- weixin110.qq.com
+- wup.imtt.qq.com
+domain_suffix_set:
+- iot-tencent.com
+- lbs.gtimg.com
+- map.qq.com
+- qlogo.cn
+- qpic.cn
+- servicewechat.com
+- tenpay.com
+- up-hl.3g.qq.com
+- vweixinthumb.tc.qq.com
+- wechat.com
+- wechatlegal.net
+- wechatos.net
+- wechatpay.com
+- weixin.com
+- weixin.qq.com
+- weixinbridge.com
+- weixinsxy.com
+- wx.gtimg.com
+- wx.qq.com
+- wxapp.tc.qq.com
+- wxs.qq.com
+- yun-hl.3g.qq.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,MicroMessenger*
+# [未转换] USER-AGENT,WeChat*
+# [未转换] IP-ASN,132203

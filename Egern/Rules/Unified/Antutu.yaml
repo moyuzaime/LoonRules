@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Antutu
+# 合并来源: blackmatrix7/ios_rule_script Antutu
+# 说明: 安兔兔
+# 规则数: 1
+# 目标: Antutu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Antutu.list
+domain_suffix_set:
+- antutu.com

@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HKBN/HKBN.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HKBN/HKBN.list
+# 规则数: 6
+# 目标: HKBN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HKBN/HKBN.list
+domain_suffix_set:
+- csifund.org
+- hkbn.com.hk
+- hkbn.net
+- hkbnes.net
+- jos.com
+- speedtest.com.hk

@@ -1,0 +1,32 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AbemaTV/AbemaTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AbemaTV/AbemaTV.list
+# 规则数: 24
+# 目标: AbemaTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AbemaTV/AbemaTV.list
+domain_suffix_set:
+- abema-tv.com
+- abema.io
+- abema.tv
+- abematv.akamaized.net
+- adx.promo
+- ameba.jp
+- amebame.com
+- amebaownd.com
+- amebaowndme.com
+- ameblo.jp
+- bucketeer.jp
+- d1otoma47x30pg.cloudfront.net
+- d2wy8f7a9ursnm.cloudfront.net
+- dokusho-ojikan.jp
+- ds-linear-abematv.akamaized.net
+- ds-vod-abematv.akamaized.net
+- hayabusa.dev
+- hayabusa.io
+- hayabusa.media
+- linear-abematv.akamaized.net
+- vod-abematv.akamaized.net
+- winticket.jp
+domain_keyword_set:
+- abematv.akamaized.net
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,AbemaTV*

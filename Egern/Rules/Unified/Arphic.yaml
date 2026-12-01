@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Arphic
+# 合并来源: blackmatrix7/ios_rule_script Arphic
+# 规则数: 4
+# 目标: Arphic
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Arphic.list
+domain_suffix_set:
+- arphic.com
+- arphic.com.cn
+- arphic.com.tw
+- ifontcloud.com

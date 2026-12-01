@@ -1,0 +1,24 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ZhiYinManKe/ZhiYinManKe.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ZhiYinManKe/ZhiYinManKe.list
+# 说明: 知音漫客
+# 规则数: 17
+# 目标: ZhiYinManKe
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ZhiYinManKe/ZhiYinManKe.list
+domain_suffix_set:
+- 51kanmanhua.com
+- mkdata.top
+- mkpush.com
+- mkzcdn.com
+- mkzhan.cn
+- mkzhan.com
+- mkzhan.com.cn
+- mkzhan.net
+- xiaomingtaiji.cc
+- xiaomingtaiji.cn
+- xiaomingtaiji.com
+- xiaomingtaiji.com.cn
+- xiaomingtaiji.net
+- xiaoshuohui.com.cn
+- xiaoshuohui.net
+- zymk.cn
+- zymkcdn.com

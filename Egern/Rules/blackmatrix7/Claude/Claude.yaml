@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Claude/Claude.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Claude/Claude.list
+# 规则数: 3
+# 目标: Claude
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Claude/Claude.list
+domain_set:
+- cdn.usefathom.com
+domain_suffix_set:
+- anthropic.com
+- claude.ai

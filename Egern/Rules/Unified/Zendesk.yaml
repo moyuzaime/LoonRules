@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: Zendesk
+# 合并来源: blackmatrix7/ios_rule_script Zendesk
+# 规则数: 6
+# 目标: Zendesk
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Zendesk.list
+domain_suffix_set:
+- outbound.io
+- zdassets.com
+- zdusercontent.com
+- zendesk.com
+- zndsk.com
+- zopim.com

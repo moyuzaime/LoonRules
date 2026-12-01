@@ -1,0 +1,22 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/MeiZu/MeiZu.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/MeiZu/MeiZu.list
+# 说明: 魅族
+# 规则数: 15
+# 目标: MeiZu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/MeiZu/MeiZu.list
+domain_suffix_set:
+- flyme.cn
+- flyme.com
+- flyme.net
+- flymeauto.com
+- lipro.com
+- lipro.net
+- mblu.com
+- meiklife.cn
+- meizu.cn
+- meizu.com
+- meizu.com.hk
+- meizuapi.com
+- mklink.com.cn
+- mzres.com
+- mzssp.cn

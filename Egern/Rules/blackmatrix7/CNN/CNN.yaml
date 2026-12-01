@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CNN/CNN.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CNN/CNN.list
+# 规则数: 6
+# 目标: CNN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CNN/CNN.list
+domain_suffix_set:
+- cnn.com
+- cnn.io
+- cnn.it
+- cnnarabic.com
+- cnnlabs.com
+- cnnmoney.ch

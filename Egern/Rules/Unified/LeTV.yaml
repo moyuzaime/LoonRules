@@ -1,0 +1,20 @@
+# 统一规则库 | 分类: LeTV
+# 合并来源: blackmatrix7/ios_rule_script LeTV
+# 说明: 乐视
+# 规则数: 13
+# 目标: LeTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/LeTV.list
+domain_suffix_set:
+- le.com
+- lecloud.com
+- lelecdn.com
+- lemall.com
+- letv.com
+- letv8.com
+- letvcdn.com
+- letvcloud.com
+- letvimg.com
+- letvlive.com
+- letvstore.com
+- sanguowudi.com
+- videougc.com

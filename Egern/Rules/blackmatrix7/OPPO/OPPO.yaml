@@ -1,0 +1,62 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/OPPO/OPPO.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/OPPO/OPPO.list
+# 规则数: 56
+# 目标: OPPO
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/OPPO/OPPO.list
+domain_suffix_set:
+- aibreeno.com
+- allawnfs.com
+- allawno.com
+- allawntech.com
+- andes.tech
+- andesbrain.com
+- andesclouds.com.cn
+- breenomeet.cc
+- coloros.com
+- coloros.net
+- familyincloud.com
+- fenzijr.com
+- finzfin.com
+- finzjr.com
+- heytap.cn
+- heytap.com
+- heytapcloud.cn
+- heytapcloud.com
+- heytapcs.com
+- heytapdownload.com
+- heytapimage.com
+- heytapmobi.com
+- heytapugc.com
+- ibreeno.com
+- keke.cn
+- myoas.com
+- myoas.net
+- myoppo.com
+- nearme.com.cn
+- omeet.cc
+- opdwz.cn
+- oplustrust.com
+- oppo.cn
+- oppo.com
+- oppo.mobi
+- oppodataintel.cn
+- oppodigital.com
+- oppodigital.com.cn
+- oppoer.cn
+- oppoer.me
+- oppofind.com
+- oppomobile.com
+- oppopay.com
+- opposales.com
+- opposhop.cn
+- ortc.cc
+- realme.com
+- realme.net
+- realmebbs.com
+- realmemobile.com
+- realmeservice.com
+- sj6rgxtjg3tmb.com
+- vayol.com
+- wanyol.com
+- xiaobool.com
+- zeku.com

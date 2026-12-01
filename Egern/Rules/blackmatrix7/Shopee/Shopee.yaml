@@ -1,0 +1,27 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Shopee/Shopee.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Shopee/Shopee.list
+# 规则数: 21
+# 目标: Shopee
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Shopee/Shopee.list
+domain_suffix_set:
+- shopee.cl
+- shopee.cn
+- shopee.co.id
+- shopee.co.th
+- shopee.com
+- shopee.com.br
+- shopee.com.co
+- shopee.com.mx
+- shopee.com.my
+- shopee.es
+- shopee.fr
+- shopee.id
+- shopee.in
+- shopee.io
+- shopee.ph
+- shopee.sg
+- shopee.tw
+- shopee.vn
+- shopeemobile.com
+- shopeesz.com
+- shp.ee

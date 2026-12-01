@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Dailymotion/Dailymotion.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Dailymotion/Dailymotion.list
+# 规则数: 5
+# 目标: Dailymotion
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Dailymotion/Dailymotion.list
+domain_suffix_set:
+- dai.ly
+- dailymotion.com
+- dm-event.net
+- dmcdn.net
+- dmxleo.com

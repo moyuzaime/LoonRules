@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CKJR/CKJR.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CKJR/CKJR.list
+# 说明: 创客匠人
+# 规则数: 13
+# 目标: CKJR
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CKJR/CKJR.list
+domain_suffix_set:
+- 51ckjr.com
+- ckjr001.cn
+- ckjr001.com
+- ckjryy.com
+- meituo.shop
+- myckjr.cn
+- myckjr.com
+- qxckjr.com
+- sxyckjr.com
+- tengkackjr.com
+- tengkaxx.com
+- tjckjr.com
+- tkckjr.com

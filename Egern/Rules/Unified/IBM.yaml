@@ -1,0 +1,18 @@
+# 统一规则库 | 分类: IBM
+# 合并来源: blackmatrix7/ios_rule_script IBM
+# 规则数: 12
+# 目标: IBM
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/IBM.list
+domain_suffix_set:
+- appdomain.cloud
+- bluemix.com
+- bluemix.net
+- ibm
+- ibm.com
+- ibm.eu
+- ibm.net
+- ibm.us
+- s-bluemix.net
+- s81c.com
+- weather.com
+- weatherchannel

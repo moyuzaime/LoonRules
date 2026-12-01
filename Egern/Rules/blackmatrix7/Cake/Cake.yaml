@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Cake/Cake.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Cake/Cake.list
+# 规则数: 7
+# 目标: Cake
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Cake/Cake.list
+domain_set:
+- d1koerlbtsmkf8.cloudfront.net
+- d31wl6mro6753i.cloudfront.net
+- static-mycake.pstatic.net
+- vstatic-mycake.pstatic.net
+domain_suffix_set:
+- cake.day
+- cakeapp.me
+- mycake.me

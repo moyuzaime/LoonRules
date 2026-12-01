@@ -1,0 +1,22 @@
+# 统一规则库 | 分类: ZhihuAds
+# 合并来源: blackmatrix7/ios_rule_script ZhihuAds
+# 说明: 知乎广告拦截
+# 规则数: 15
+# 目标: ZhihuAds
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ZhihuAds.list
+domain_set:
+- appcloud2.in.zhihu.com
+- mqtt.zhihu.com
+- sugar.zhihu.com
+ip_cidr_set:
+- 118.89.204.198/32
+- '2402:4e00:1200:ed00:0:9089:6dac:96b6/128'
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,AVOS*
+# [未转换] URL-REGEX,^https?:\/\/(api\.zhihu\.com|(103\.41\.167\.(226|234|235|236)))\/brand\/question\/\d+/card\?
+# [未转换] URL-REGEX,^https?:\/\/(api\.zhihu\.com|(103\.41\.167\.(226|234|235|236)))\/commercial_api\/launch_v2\?
+# [未转换] URL-REGEX,^https?:\/\/(api\.zhihu\.com|(103\.41\.167\.(226|234|235|236)))\/explore\/entry\/tips
+# [未转换] URL-REGEX,^https?:\/\/(www\.zhihu\.com|(103\.41\.167\.(226|234|235|236)))\/api\/v4/(questions|anwsers)\/\d+/related-readings
+# [未转换] URL-REGEX,^https?:\/\/(www\.zhihu\.com|(103\.41\.167\.(226|234|235|236)))\/api\/v4\/answers\/\d+\/recommendations
+# [未转换] URL-REGEX,^https?:\/\/(www\.zhihu\.com|(103\.41\.167\.(226|234|235|236)))\/commercial_api\/banners_v3\/mobile_banner
+# [未转换] URL-REGEX,^https?:\/\/zhuanlan\.zhihu\.com\/api\/articles\/\d+\/recommendation

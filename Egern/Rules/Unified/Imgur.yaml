@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Imgur
+# 合并来源: blackmatrix7/ios_rule_script Imgur
+# 规则数: 2
+# 目标: Imgur
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Imgur.list
+domain_suffix_set:
+- imgur.com
+- imgurinc.com

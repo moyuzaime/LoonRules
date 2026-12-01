@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Movefree/Movefree.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Movefree/Movefree.list
+# 规则数: 7
+# 目标: Movefree
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Movefree/Movefree.list
+domain_suffix_set:
+- keepmovingwithmovefree.com
+- move-free.net
+- movefree.cn
+- movefreeoffers.com
+- movefreerewards.com
+- movefrees.com
+- schiffvitamins.com

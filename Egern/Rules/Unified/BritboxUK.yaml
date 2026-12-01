@@ -1,0 +1,15 @@
+# 统一规则库 | 分类: BritboxUK
+# 合并来源: blackmatrix7/ios_rule_script BritboxUK
+# 规则数: 8
+# 目标: BritboxUK
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/BritboxUK.list
+domain_set:
+- itvpnp.live.ott.irdeto.com
+- itvpnp.stage.ott.irdeto.com
+domain_suffix_set:
+- bb-static.com
+- bbc.co.uk
+- britbox.co.uk
+- britbox.com
+- itv.com
+- massive-itv.com

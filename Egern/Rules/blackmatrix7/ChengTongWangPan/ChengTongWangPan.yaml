@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ChengTongWangPan/ChengTongWangPan.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChengTongWangPan/ChengTongWangPan.list
+# 说明: 城通网盘
+# 规则数: 4
+# 目标: ChengTongWangPan
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ChengTongWangPan/ChengTongWangPan.list
+domain_suffix_set:
+- ctfile.com
+- ctfile.net
+- n802.com
+- tv002.com

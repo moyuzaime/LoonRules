@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Cloudflarecn/Cloudflarecn.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Cloudflarecn/Cloudflarecn.list
+# 规则数: 14
+# 目标: Cloudflarecn
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Cloudflarecn/Cloudflarecn.list
+domain_suffix_set:
+- cf-ns.com
+- cf-ns.net
+- cf-ns.site
+- cf-ns.tech
+- cftest5.cn
+- cftest6.cn
+- cftest7.com
+- cftest8.com
+- cloudflare-cn.com
+- cloudflarecn.net
+- cloudflareinsights-cn.com
+- cloudflareprod.com
+- cloudflarestaging.com
+- cloudflarestoragegw.com

@@ -1,0 +1,15 @@
+# 统一规则库 | 分类: KKBOX
+# 合并来源: blackmatrix7/ios_rule_script KKBOX
+# 规则数: 9
+# 目标: KKBOX
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/KKBOX.list
+domain_suffix_set:
+- kfs.io
+- kk.stream
+- kkbox-prime.com
+- kkbox.com
+- kkbox.com.tw
+- kktix.com
+- kktv.com.tw
+- kktv.me
+- theater-kktv.cdn.hinet.net

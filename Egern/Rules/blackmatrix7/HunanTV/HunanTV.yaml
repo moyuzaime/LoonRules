@@ -1,0 +1,16 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HunanTV/HunanTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HunanTV/HunanTV.list
+# 说明: 湖南TV
+# 规则数: 8
+# 目标: HunanTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HunanTV/HunanTV.list
+domain_suffix_set:
+- hifuntv.com
+- hitv.com
+- hunaniptv.com
+- hunantv.com
+- imgo.tv
+- mgtv.com
+- tazai.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,MGTV*

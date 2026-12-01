@@ -1,0 +1,19 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Zoho/Zoho.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Zoho/Zoho.list
+# 规则数: 13
+# 目标: Zoho
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Zoho/Zoho.list
+domain_suffix_set:
+- zoho.com
+- zoho.com.au
+- zoho.eu
+- zoho.in
+- zohocdn.com
+- zohomeetups.com
+- zohomerchandise.com
+- zohopublic.com
+- zohoschools.com
+- zohostatic.com
+- zohostatic.in
+- zohouniversity.com
+- zohowebstatic.com

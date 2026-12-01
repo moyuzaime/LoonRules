@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Cloud/360Cloud/360Cloud_Resolve.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Cloud/360Cloud/360Cloud_Resolve.list
+# 规则数: 9
+# 目标: 360Cloud
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Cloud/360Cloud/360Cloud_Resolve.list
+ip_cidr_set:
+- 101.197.0.0/16
+- 101.198.0.0/17
+- 101.198.128.0/18
+- 101.198.192.0/19
+- 101.199.32.0/19
+- 104.192.108.0/23
+- 104.192.110.0/24
+- '2405:a900:ffee::/48'
+- '2405:a900:fffe::/48'

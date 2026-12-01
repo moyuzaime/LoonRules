@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Apkpure/Apkpure.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apkpure/Apkpure.list
+# 规则数: 4
+# 目标: Apkpure
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Apkpure/Apkpure.list
+domain_suffix_set:
+- apkpure.com
+- cdnpure.com
+- pureapk.com
+- winudf.com

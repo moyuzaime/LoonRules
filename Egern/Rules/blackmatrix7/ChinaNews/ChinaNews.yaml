@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ChinaNews/ChinaNews.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaNews/ChinaNews.list
+# 说明: 中国新闻网
+# 规则数: 4
+# 目标: ChinaNews
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ChinaNews/ChinaNews.list
+domain_suffix_set:
+- chinanews.com
+- chinanews.com.cn
+- cns.com.cn
+- ecns.cn

@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HaiNanHangKong/HaiNanHangKong.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HaiNanHangKong/HaiNanHangKong.list
+# 说明: 海南航空
+# 规则数: 6
+# 目标: HaiNanHangKong
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HaiNanHangKong/HaiNanHangKong.list
+domain_suffix_set:
+- 10044.cn
+- hainanairlines.com
+- hnacargo.com
+- hnair.com
+- hnair.net
+domain_keyword_set:
+- hnagroup

@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Patreon/Patreon.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Patreon/Patreon.list
+# 规则数: 4
+# 目标: Patreon
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Patreon/Patreon.list
+domain_set:
+- live-patreon-marketing.pantheonsite.io
+domain_suffix_set:
+- patreon.com
+- patreoncommunity.com
+- patreonusercontent.com

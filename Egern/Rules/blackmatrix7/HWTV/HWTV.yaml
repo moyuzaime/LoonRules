@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HWTV/HWTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HWTV/HWTV.list
+# 规则数: 3
+# 目标: HWTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HWTV/HWTV.list
+domain_suffix_set:
+- 5itv.tv
+- ocnttv.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,HWTVMobile*

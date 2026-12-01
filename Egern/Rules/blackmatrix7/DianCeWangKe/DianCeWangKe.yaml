@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/DianCeWangKe/DianCeWangKe.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DianCeWangKe/DianCeWangKe.list
+# 说明: 点测网科
+# 规则数: 8
+# 目标: DianCeWangKe
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/DianCeWangKe/DianCeWangKe.list
+domain_suffix_set:
+- pgyer.cc
+- pgyer.com
+- pgyer.im
+- qcers.com
+- qcers.net
+- testin.im
+- tracup.com
+- xcxwo.com

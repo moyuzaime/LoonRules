@@ -1,0 +1,17 @@
+# 统一规则库 | 分类: mytvsuper
+# 合并来源: QuixoticHeart/rule-set mytvsuper; blackmatrix7/ios_rule_script myTVSUPER
+# 说明: MyTV SUPER 在线视频点播服务平台
+# 规则数: 7
+# 目标: mytvsuper
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/mytvsuper.list
+domain_set:
+- mytvsuperlimited.hb.omtrdc.net
+- mytvsuperlimited.sc.omtrdc.net
+domain_suffix_set:
+- mytvsuper.com
+- tvb.com
+domain_keyword_set:
+- nowtv100
+- rthklive
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,mytv*

@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/LiTV/LiTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/LiTV/LiTV.list
+# 规则数: 2
+# 目标: LiTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/LiTV/LiTV.list
+domain_set:
+- litvfreemobile-hichannel.cdn.hinet.net
+domain_suffix_set:
+- litv.tv

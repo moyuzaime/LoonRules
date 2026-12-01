@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ShenMa/ShenMa.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ShenMa/ShenMa.list
+# 说明: 神马
+# 规则数: 13
+# 目标: ShenMa
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ShenMa/ShenMa.list
+domain_suffix_set:
+- shenma-inc.com
+- sm.cn
+- smapi.cn
+- uczzd.cn
+- uczzd.com
+- uczzd.com.cn
+- uczzd.net
+- xiaoshuo1-sm.com
+- xiaoshuo2-sm.com
+- xiaoshuo3-sm.com
+- xiaoshuo4-sm.com
+- xiaoshuo5-sm.com
+- yisou.com

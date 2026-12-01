@@ -1,0 +1,26 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/TigerFintech/TigerFintech.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TigerFintech/TigerFintech.list
+# 说明: 老虎证券
+# 规则数: 19
+# 目标: TigerFintech
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/TigerFintech/TigerFintech.list
+domain_suffix_set:
+- ftfast.com
+- iotaskyt.com
+- iotaskyty.com
+- itiger.com
+- itigergrowtha.com
+- itigerup.com
+- laohu8.com
+- play-analytics.com
+- skytigris.cn
+- tbdesk.com
+- tigerbbs.cn
+- tigerbbs.com
+- tigerbrokers.net
+- tigerfintech.com
+- tigertcp.cn
+- tigr.link
+- xiaohu8.com
+- zhijianfengyi.cn
+- zhijianfengyi.com

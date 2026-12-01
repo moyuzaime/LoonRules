@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AnTianKeJi/AnTianKeJi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AnTianKeJi/AnTianKeJi.list
+# 说明: 安天科技
+# 规则数: 11
+# 目标: AnTianKeJi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AnTianKeJi/AnTianKeJi.list
+domain_suffix_set:
+- antiy.cn
+- antiy.com
+- antiy.net.cn
+- antiycloud.com
+- avlinsight.com
+- avlsec.com
+- avlyun.cn
+- avlyun.com
+- avlyun.net
+- avlyun.org
+- cloud-backup.com.cn

@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: AmazonTrust
+# 合并来源: blackmatrix7/ios_rule_script AmazonTrust
+# 规则数: 3
+# 目标: AmazonTrust
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AmazonTrust.list
+domain_suffix_set:
+- amazontrust.com
+- awstrust.com
+- ss2.us

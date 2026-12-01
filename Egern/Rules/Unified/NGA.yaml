@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: NGA
+# 合并来源: blackmatrix7/ios_rule_script NGA
+# 规则数: 4
+# 目标: NGA
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/NGA.list
+domain_suffix_set:
+- 178.com
+- nga.cn
+- ngabbs.com
+- ngacn.cc

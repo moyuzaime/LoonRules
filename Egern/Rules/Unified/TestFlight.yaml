@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: TestFlight
+# 合并来源: blackmatrix7/ios_rule_script TestFlight
+# 规则数: 3
+# 目标: TestFlight
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/TestFlight.list
+domain_set:
+- beta.apple.com
+- testflight.apple.com
+domain_keyword_set:
+- testflight

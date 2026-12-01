@@ -1,0 +1,17 @@
+# 统一规则库 | 分类: TaiheMusic
+# 合并来源: blackmatrix7/ios_rule_script TaiheMusic
+# 说明: 太合音乐
+# 规则数: 9
+# 目标: TaiheMusic
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/TaiheMusic.list
+domain_suffix_set:
+- 91q.com
+- dmhmusic.com
+- qianqian.com
+- submusic.cn
+- taihe.com
+- ttplayer.com
+- youyou.com
+- youyou001.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,baiduyinyue

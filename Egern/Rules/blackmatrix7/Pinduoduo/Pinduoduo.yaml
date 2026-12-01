@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Pinduoduo/Pinduoduo.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Pinduoduo/Pinduoduo.list
+# 说明: 拼多多
+# 规则数: 3
+# 目标: Pinduoduo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Pinduoduo/Pinduoduo.list
+domain_suffix_set:
+- pddpic.com
+- pinduoduo.com
+- yangkeduo.com

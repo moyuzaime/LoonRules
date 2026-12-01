@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Gog/Gog.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Gog/Gog.list
+# 规则数: 4
+# 目标: Gog
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Gog/Gog.list
+domain_set:
+- gog.salesmanago.com
+domain_suffix_set:
+- gog-statics.com
+- gog.com
+- gog.qtlglb.com

@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Gigabyte/Gigabyte.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Gigabyte/Gigabyte.list
+# 规则数: 7
+# 目标: Gigabyte
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Gigabyte/Gigabyte.list
+domain_suffix_set:
+- aorus.com
+- aoruszone.cn
+- gigabyte.cn
+- gigabyte.com
+- gigabyte2.azureedge.net
+- sa78gs.wpc.edgecastcdn.net
+- sni1dcb6gl.wpc.edgecastcdn.net

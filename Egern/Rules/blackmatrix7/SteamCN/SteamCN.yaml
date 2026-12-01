@@ -1,0 +1,24 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/SteamCN/SteamCN.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list
+# 规则数: 17
+# 目标: SteamCN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/SteamCN/SteamCN.list
+domain_set:
+- csgo.wmsj.cn
+- dl.steam.clngaa.com
+- dl.steam.ksyna.com
+- dota2.wmsj.cn
+- st.dl.bscstorage.net
+- st.dl.eccdnx.com
+- st.dl.pinyuncloud.com
+- steampipe.steamcontent.tnkjmec.com
+- steampowered.com.8686c.com
+- steamstatic.com.8686c.com
+- wmsjsteam.com
+- xz.pphimalayanrt.com
+domain_suffix_set:
+- cm.steampowered.com
+- steamchina.com
+- steamcontent.com
+- steamserver.net
+- steamusercontent.com

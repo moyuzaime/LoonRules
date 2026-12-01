@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/XueErSi/XueErSi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/XueErSi/XueErSi.list
+# 说明: 学而思
+# 规则数: 3
+# 目标: XueErSi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/XueErSi/XueErSi.list
+domain_suffix_set:
+- speiyou.com
+- xesimg.com
+- xueersi.com

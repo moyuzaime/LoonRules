@@ -1,0 +1,22 @@
+# 统一规则库 | 分类: Voxmedia
+# 合并来源: blackmatrix7/ios_rule_script Voxmedia
+# 规则数: 16
+# 目标: Voxmedia
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Voxmedia.list
+domain_suffix_set:
+- cstatic.net
+- curbed.com
+- eater.com
+- funnyordie.com
+- meridian.net
+- polygon.com
+- racked.com
+- recode.net
+- sbnation.com
+- theverge.com
+- vox-cdn.com
+- vox.com
+- voxcreative.com
+- voxfieldguide.com
+- voxmedia.com
+- voxops.net

@@ -1,0 +1,8 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/FitnessPlus/FitnessPlus.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/FitnessPlus/FitnessPlus.list
+# 规则数: 2
+# 目标: FitnessPlus
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/FitnessPlus/FitnessPlus.list
+domain_set:
+- amp-api.fitness.apple.com
+- hls-svod.itunes.apple.com

@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Origin
+# 合并来源: blackmatrix7/ios_rule_script Origin
+# 规则数: 7
+# 目标: Origin
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Origin.list
+domain_set:
+- cloudsync-prod.s3.amazonaws.com
+- eaasserts-a.akamaihd.net
+- origin-a.akamaihd.net
+- originasserts.akamaized.net
+- rtm.tnt-ea.com
+domain_suffix_set:
+- ea.com
+- origin.com

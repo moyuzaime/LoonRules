@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Battle/Battle.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Battle/Battle.list
+# 规则数: 8
+# 目标: Battle
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Battle/Battle.list
+domain_set:
+- blizzard.nefficient.co.kr
+- blzddist1-a.akamaihd.net
+- blzddistkr1-a.akamaihd.net
+- bnetproduct-a.akamaihd.net
+- cdn.blz-contentstack.com
+domain_suffix_set:
+- battle.net
+- battlenet.com.cn
+- blizzard.com

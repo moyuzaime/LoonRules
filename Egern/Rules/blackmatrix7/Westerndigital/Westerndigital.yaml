@@ -1,0 +1,29 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Westerndigital/Westerndigital.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Westerndigital/Westerndigital.list
+# 规则数: 23
+# 目标: Westerndigital
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Westerndigital/Westerndigital.list
+domain_suffix_set:
+- g-technology.com
+- sandisk.ae
+- sandisk.cn
+- sandisk.co.jp
+- sandisk.co.kr
+- sandisk.co.uk
+- sandisk.com
+- sandisk.com.au
+- sandisk.com.br
+- sandisk.com.tr
+- sandisk.com.tw
+- sandisk.de
+- sandisk.es
+- sandisk.fr
+- sandisk.hk
+- sandisk.id
+- sandisk.in
+- sandisk.it
+- sandisk.nl
+- sandisk.sg
+- wd.com
+- wdc.com
+- westerndigital.com

@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Gitee
+# 合并来源: blackmatrix7/ios_rule_script Gitee
+# 规则数: 2
+# 目标: Gitee
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Gitee.list
+domain_suffix_set:
+- gitee.com
+- gitee.io

@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/XueQiu/XueQiu.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/XueQiu/XueQiu.list
+# 说明: 雪球
+# 规则数: 11
+# 目标: XueQiu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/XueQiu/XueQiu.list
+domain_suffix_set:
+- aiganggu.com
+- danjuanapp.com
+- danjuanfunds.com
+- iganggu.com
+- imedao.com
+- imeigu.cn
+- imeigu.com.cn
+- ncfjj.com
+- snowballfinance.com
+- snowballsecurities.com
+- xueqiu.com

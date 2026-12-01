@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: Olevod
+# 合并来源: blackmatrix7/ios_rule_script Olevod
+# 规则数: 5
+# 目标: Olevod
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Olevod.list
+domain_suffix_set:
+- haiwaikan.com
+- iole.tv
+- olehd.com
+- olelive.com
+domain_keyword_set:
+- olevod

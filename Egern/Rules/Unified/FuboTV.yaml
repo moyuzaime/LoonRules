@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: FuboTV
+# 合并来源: blackmatrix7/ios_rule_script FuboTV
+# 规则数: 2
+# 目标: FuboTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/FuboTV.list
+domain_suffix_set:
+- fubo.tv
+- fubotv.com

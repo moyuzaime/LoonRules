@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/WildRift/WildRift.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WildRift/WildRift.list
+# 规则数: 3
+# 目标: WildRift
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/WildRift/WildRift.list
+domain_suffix_set:
+- pvp.net
+- riotcdn.net
+- riotgames.com

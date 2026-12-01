@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Collabora/Collabora.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Collabora/Collabora.list
+# 规则数: 4
+# 目标: Collabora
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Collabora/Collabora.list
+domain_suffix_set:
+- collabora.co.uk
+- collabora.com
+- collabora.org
+- collaboraoffice.com

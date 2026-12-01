@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Spark
+# 合并来源: blackmatrix7/ios_rule_script Spark
+# 规则数: 5
+# 目标: Spark
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Spark.list
+domain_suffix_set:
+- amplitude.com
+- firebaseio.com
+- hockeyapp.net
+- readdle.com
+- smartmailcloud.com

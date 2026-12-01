@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Mojitianqi/Mojitianqi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Mojitianqi/Mojitianqi.list
+# 说明: 墨迹天气
+# 规则数: 7
+# 目标: Mojitianqi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Mojitianqi/Mojitianqi.list
+domain_suffix_set:
+- airnut.com
+- moji.com
+- mojicb.com
+- mojichina.com
+- mojitest.com
+- moweather.com
+- xiaomo.cn

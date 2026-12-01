@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Coolapk
+# 合并来源: blackmatrix7/ios_rule_script Coolapk
+# 规则数: 3
+# 目标: Coolapk
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Coolapk.list
+domain_suffix_set:
+- coolapk.com
+- coolapkmarket.com
+- coolapkmarket.net

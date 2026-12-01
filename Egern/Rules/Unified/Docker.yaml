@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Docker
+# 合并来源: blackmatrix7/ios_rule_script Docker
+# 规则数: 7
+# 目标: Docker
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Docker.list
+domain_set:
+- d1q6f0aelx0por.cloudfront.net
+- d2wy8f7a9ursnm.cloudfront.net
+- d36jcksde1wxzq.cloudfront.net
+domain_suffix_set:
+- compose-spec.io
+- docker.com
+- docker.io
+- dockerhub.com

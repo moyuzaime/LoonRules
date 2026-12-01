@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Picsee/Picsee.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Picsee/Picsee.list
+# 规则数: 6
+# 目标: Picsee
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Picsee/Picsee.list
+domain_suffix_set:
+- pics.ee
+- picsee.co
+- picsee.pro
+- pise.pw
+- pros.ee
+- pse.is

@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: AppleMail
+# 合并来源: blackmatrix7/ios_rule_script AppleMail
+# 规则数: 2
+# 目标: AppleMail
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AppleMail.list
+domain_suffix_set:
+- mail.icloud.com.cn
+- mail.me.com

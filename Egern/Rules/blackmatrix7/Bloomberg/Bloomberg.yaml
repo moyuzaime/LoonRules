@@ -1,0 +1,28 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Bloomberg/Bloomberg.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Bloomberg/Bloomberg.list
+# 规则数: 22
+# 目标: Bloomberg
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Bloomberg/Bloomberg.list
+domain_suffix_set:
+- bloomberg.co.kr
+- bloomberg.com
+- bloomberg.com.br
+- bloomberg.fm
+- bloomberg.tv
+- bloombergapps.com
+- bloombergarcade.com
+- bloombergbeta.com
+- blpprofessional.com
+- bmia.org
+- bnef.com
+- businessweek.com
+- businessweekmag.com
+- bwbx.io
+- citylab.com
+- gotraffic.net
+- londonmithraeum.com
+- neweconomyforum.com
+- newenergyfinance.com
+- quicktake.video
+- techatbloomberg.com
+- tictoc.video

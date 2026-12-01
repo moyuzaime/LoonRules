@@ -1,0 +1,21 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/DiLianWangLuo/DiLianWangLuo.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DiLianWangLuo/DiLianWangLuo.list
+# 说明: 帝联网络
+# 规则数: 14
+# 目标: DiLianWangLuo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/DiLianWangLuo/DiLianWangLuo.list
+domain_suffix_set:
+- acadn.cn
+- acadn.com
+- bbbcdns.com
+- dlgslb.cn
+- dlgslb.net
+- dwion.com
+- fastcdn.com
+- fastcdn.com.cn
+- flxdns.cn
+- flxdns.com
+- globalcdn.cn
+- mcadn.cn
+- tlgslb.cn
+- tlgslb.com

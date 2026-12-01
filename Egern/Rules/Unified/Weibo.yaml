@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: Weibo
+# 合并来源: blackmatrix7/ios_rule_script Weibo
+# 说明: 微博
+# 规则数: 4
+# 目标: Weibo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Weibo.list
+domain_suffix_set:
+- weibo.cn
+- weibo.com
+- weibocdn.com
+domain_keyword_set:
+- weibo

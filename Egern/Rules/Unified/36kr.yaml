@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: 36kr
+# 合并来源: blackmatrix7/ios_rule_script 36kr
+# 说明: 36氪
+# 规则数: 4
+# 目标: 36kr
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/36kr.list
+domain_suffix_set:
+- 36dianping.com
+- 36kr.com
+- 36krcdn.com
+- 36krcnd.com

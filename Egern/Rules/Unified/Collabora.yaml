@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Collabora
+# 合并来源: blackmatrix7/ios_rule_script Collabora
+# 规则数: 4
+# 目标: Collabora
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Collabora.list
+domain_suffix_set:
+- collabora.co.uk
+- collabora.com
+- collabora.org
+- collaboraoffice.com

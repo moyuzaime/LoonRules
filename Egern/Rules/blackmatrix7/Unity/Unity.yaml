@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Unity/Unity.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Unity/Unity.list
+# 规则数: 9
+# 目标: Unity
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Unity/Unity.list
+domain_suffix_set:
+- multiplay.cn
+- unity.cn
+- unity.com
+- unity3d.com
+- unity3dusercontent.com
+- unitychina.cn
+- unityedu.cn
+- unityedu.com
+- unityedu.com.cn

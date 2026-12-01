@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Hpplay/Hpplay.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Hpplay/Hpplay.list
+# 说明: 乐播投屏
+# 规则数: 5
+# 目标: Hpplay
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Hpplay/Hpplay.list
+domain_suffix_set:
+- hpplay.cn
+- hpplay.com.cn
+- mirrorcast.cn
+- mirrorcast.com.cn
+- mirrorcast.tv

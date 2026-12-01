@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/PChomeTW/PChomeTW.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/PChomeTW/PChomeTW.list
+# 说明: PChome Online 網路家庭
+# 规则数: 5
+# 目标: PChomeTW
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/PChomeTW/PChomeTW.list
+domain_suffix_set:
+- ecapi-pchome.cdn.hinet.net
+- ecimg.tw
+- pchome.com.tw
+- pchomepay.com.tw
+- pcloud.tw

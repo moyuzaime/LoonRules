@@ -1,0 +1,43 @@
+# 统一规则库 | 分类: CCTV
+# 合并来源: blackmatrix7/ios_rule_script CCTV
+# 规则数: 37
+# 目标: CCTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/CCTV.list
+domain_suffix_set:
+- cctv.cn
+- cctv.com
+- cctvlib.cn
+- cctvlib.com.cn
+- cctvlibrary.cn
+- cctvlibrary.com.cn
+- cctvpic.com
+- cctvpro.cn
+- cctvpro.com.cn
+- chinaepg.cn
+- chinalive.com
+- citv.net.cn
+- cnms.net.cn
+- cntv.cn
+- cntv.com.cn
+- cntvwb.cn
+- gjgbdszt.cn
+- gjgbdszt.com.cn
+- gjgbdszt.net.cn
+- ipanda.cn
+- ipanda.com
+- ipanda.com.cn
+- ipanda.net
+- livechina.cn
+- livechina.com
+- olympicchannelchina.cn
+- tvcc.cn
+- tvcc.com.cn
+- xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
+- xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
+- xn--fiq53l90et9fpncc7joo6apn8a.cn
+- xn--kprv4ewxfr9cpxcc7joo6apn8a.cn
+- xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
+- zggbdszt.cn
+- zggbdszt.com.cn
+- zggbdszt.net.cn
+- zygbdszt.net.cn

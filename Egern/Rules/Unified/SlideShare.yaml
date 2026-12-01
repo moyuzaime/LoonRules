@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: SlideShare
+# 合并来源: blackmatrix7/ios_rule_script SlideShare
+# 规则数: 3
+# 目标: SlideShare
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/SlideShare.list
+domain_suffix_set:
+- slideshare.com
+- slideshare.net
+- slidesharecdn.com

@@ -1,0 +1,58 @@
+# 来源: QuixoticHeart/rule-set@ruleset/loon/douyin.list
+# 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/douyin.list
+# 说明: 抖音短视频平台
+# 规则数: 51
+# 目标: douyin
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/douyin.list
+domain_suffix_set:
+- amemv.com
+- bdxiguavod.com
+- bytecdn.cn
+- bytecdntp.com
+- byted-static.com
+- bytedance.com
+- bytedance.net
+- bytedns.net
+- bytednsdoc.com
+- byteeffecttos.com
+- bytegecko.com
+- byteimg.com
+- bytemaimg.com
+- bytetcc.com
+- bytexservice.com
+- douyin.com
+- douyinact.com
+- douyinact.net
+- douyincdn.com
+- douyinclips.com
+- douyinhanyu.com
+- douyinliving.com
+- douyinmusicclips.com
+- douyinmusicvideo.com
+- douyinpic.com
+- douyinshortvideo.com
+- douyinstatic.com
+- douyinvideo.net
+- douyinvod.com
+- dymusictape.com
+- dymusicvideo.com
+- dyshortvideo.com
+- dyvideotape.com
+- huaxiong.com
+- huoshan.com
+- huoshanstatic.com
+- huoshanzhibo.com
+- idouyinpic.com
+- idouyinstatic.com
+- idouyinvod.com
+- iesdouyin.com
+- iesdouyin.net
+- ixigua.com
+- ixiguavideo.com
+- ndcpp.com
+- pstatp.com
+- snssdk.com
+- toutiao.com
+- zijiecdn.com
+- zijiecdn.net
+- zjcdn.com

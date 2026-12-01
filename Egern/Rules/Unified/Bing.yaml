@@ -1,0 +1,16 @@
+# 统一规则库 | 分类: Bing
+# 合并来源: blackmatrix7/ios_rule_script Bing
+# 说明: 必应
+# 规则数: 9
+# 目标: Bing
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Bing.list
+domain_suffix_set:
+- bing.com
+- bing.com.cn
+- bing.net
+- bingads.com
+- bingagencyawards.com
+- bingapistatistics.com
+- bingsandbox.com
+- bingvisualsearch.com
+- bingworld.com

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Gog
+# 合并来源: blackmatrix7/ios_rule_script Gog
+# 规则数: 4
+# 目标: Gog
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Gog.list
+domain_set:
+- gog.salesmanago.com
+domain_suffix_set:
+- gog-statics.com
+- gog.com
+- gog.qtlglb.com

@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Rockstar/Rockstar.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Rockstar/Rockstar.list
+# 规则数: 5
+# 目标: Rockstar
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Rockstar/Rockstar.list
+domain_suffix_set:
+- gamedownloads-rockstargames-com.akamaized.net
+- media-rockstargames-com.akamaized.net
+- rockstargames.com
+- rsg.sc
+- videos-rockstargames-com.akamaized.net

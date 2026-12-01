@@ -1,0 +1,45 @@
+# 来源: QuixoticHeart/rule-set@ruleset/loon/spotify.list
+# 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/spotify.list
+# 说明: Spotify 音乐流媒体平台
+# 规则数: 33
+# 目标: spotify
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/spotify.list
+no_resolve: true
+domain_set:
+- audio4-ak-spotify-com.akamaized.net
+- cdn-spotify-experiments.conductrics.com
+- heads-ak-spotify-com.akamaized.net
+- spotify.map.fastly.net
+- spotify.map.fastlylb.net
+domain_suffix_set:
+- audio-ak-spotify-com.akamaized.net
+- byspotify.com
+- heads4-ak-spotify-com.akamaized.net
+- lifeatspotify.com
+- pscdn.co
+- scdn.co
+- spoti.fi
+- spotify-com.akamaized.net
+- spotify-everywhere.com
+- spotify.app.link
+- spotify.com
+- spotify.com.edgesuite.net
+- spotify.design
+- spotify.link
+- spotifycdn.com
+- spotifycdn.net
+- spotifycharts.com
+- spotifycodes.com
+- spotifyforbrands.com
+- spotifyforvendors.com
+- spotifyjobs.com
+- spotifynewsroom.jp
+- spotilocal.com
+- tospotify.com
+domain_keyword_set:
+- spotify
+ip_cidr_set:
+- 104.154.127.126/32
+- 35.186.224.47/32
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] PROCESS-NAME,com.spotify.music

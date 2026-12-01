@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/BesTV/BesTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/BesTV/BesTV.list
+# 规则数: 7
+# 目标: BesTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/BesTV/BesTV.list
+domain_suffix_set:
+- bbtv.cn
+- bestv.com.cn
+- bestvcdn.cn
+- bestvcdn.com
+- bestvcdn.com.cn
+- bestvcdn.net
+- smgbb.cn

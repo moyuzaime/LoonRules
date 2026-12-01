@@ -1,0 +1,29 @@
+# 统一规则库 | 分类: abema
+# 合并来源: QuixoticHeart/rule-set abema; blackmatrix7/ios_rule_script Abema
+# 说明: abema 视频流媒体平台
+# 规则数: 21
+# 目标: abema
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/abema.list
+domain_set:
+- abematv.akamaized.net
+- ds-linear-abematv.akamaized.net
+- ds-vod-abematv.akamaized.net
+- linear-abematv.akamaized.net
+- vod-abematv.akamaized.net
+domain_suffix_set:
+- abema-tv.com
+- abema.io
+- abema.tv
+- abematv.co.jp
+- adx.promo
+- ameba.jp
+- amebame.com
+- amebaownd.com
+- amebaowndme.com
+- ameblo.jp
+- bucketeer.jp
+- dokusho-ojikan.jp
+- hayabusa.dev
+- hayabusa.io
+- hayabusa.media
+- winticket.jp

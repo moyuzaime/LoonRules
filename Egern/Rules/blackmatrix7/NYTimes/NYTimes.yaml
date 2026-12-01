@@ -1,0 +1,22 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/NYTimes/NYTimes.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/NYTimes/NYTimes.list
+# 规则数: 16
+# 目标: NYTimes
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/NYTimes/NYTimes.list
+domain_suffix_set:
+- d1f1eryiqyjs0r.cloudfront.net
+- d3lar09xbwlsge.cloudfront.net
+- d3q1qj9jzsu8nw.cloudfront.net
+- dc8xl0ndzn2cb.cloudfront.net
+- nyt.com
+- nyt.net
+- nytchina.com
+- nytcn.me
+- nytco.com
+- nyti.ms
+- nytimes.com
+- nytimg.com
+- nytlog.com
+- nytstyle.com
+- timestalks.com
+- tynt.com

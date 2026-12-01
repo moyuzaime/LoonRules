@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Keep
+# 合并来源: blackmatrix7/ios_rule_script Keep
+# 规则数: 5
+# 目标: Keep
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Keep.list
+domain_suffix_set:
+- calorietech.com
+- gotokeep.com
+- keep.com
+- keep.com.cn
+- keepcdn.com

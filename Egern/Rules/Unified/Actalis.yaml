@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Actalis
+# 合并来源: blackmatrix7/ios_rule_script Actalis
+# 规则数: 2
+# 目标: Actalis
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Actalis.list
+domain_suffix_set:
+- actalis.com
+- actalis.it

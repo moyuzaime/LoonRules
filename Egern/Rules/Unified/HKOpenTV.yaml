@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: HKOpenTV
+# 合并来源: blackmatrix7/ios_rule_script HKOpenTV
+# 规则数: 2
+# 目标: HKOpenTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HKOpenTV.list
+domain_suffix_set:
+- fantv.hk
+- hkopentv.com

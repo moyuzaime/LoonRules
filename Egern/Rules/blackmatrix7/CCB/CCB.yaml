@@ -1,0 +1,25 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CCB/CCB.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CCB/CCB.list
+# 说明: 建设银行
+# 规则数: 18
+# 目标: CCB
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CCB/CCB.list
+domain_suffix_set:
+- ccb-life.com.cn
+- ccb.cn
+- ccb.com
+- ccb.com.cn
+- ccbcos.com
+- ccbfund.cn
+- ccbfund.com
+- ccbfund.com.cn
+- ccbfutures.cn
+- ccbfutures.com
+- ccbhome.cn
+- ccbhome.net
+- ccbintl.com.hk
+- ccbleasing.com
+- ccblife-test.com.cn
+- ccbseoul.com
+- ccbtrust.com.cn
+- ccbxt.com

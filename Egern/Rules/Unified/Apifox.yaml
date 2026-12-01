@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Apifox
+# 合并来源: blackmatrix7/ios_rule_script Apifox
+# 规则数: 2
+# 目标: Apifox
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Apifox.list
+domain_suffix_set:
+- apifox.cn
+- apifox.com

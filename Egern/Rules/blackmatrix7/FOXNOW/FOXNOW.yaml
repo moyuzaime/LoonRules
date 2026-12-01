@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/FOXNOW/FOXNOW.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/FOXNOW/FOXNOW.list
+# 说明: FOX NOW
+# 规则数: 4
+# 目标: FOXNOW
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/FOXNOW/FOXNOW.list
+domain_suffix_set:
+- fox.com
+- foxdcg.com
+- uplynk.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,FOX%20NOW*

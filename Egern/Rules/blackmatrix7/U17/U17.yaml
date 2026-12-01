@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/U17/U17.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/U17/U17.list
+# 说明: 有妖气
+# 规则数: 3
+# 目标: U17
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/U17/U17.list
+domain_suffix_set:
+- u17.com
+- u17i.com
+- u17t.com

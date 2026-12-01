@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Apkpure
+# 合并来源: blackmatrix7/ios_rule_script Apkpure
+# 规则数: 4
+# 目标: Apkpure
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Apkpure.list
+domain_suffix_set:
+- apkpure.com
+- cdnpure.com
+- pureapk.com
+- winudf.com

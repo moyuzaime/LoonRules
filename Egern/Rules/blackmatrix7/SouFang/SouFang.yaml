@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/SouFang/SouFang.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SouFang/SouFang.list
+# 说明: 搜房
+# 规则数: 10
+# 目标: SouFang
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/SouFang/SouFang.list
+domain_suffix_set:
+- fang.com
+- hkproperty.com
+- houselight.cn
+- nree.cn
+- soufun.com
+- soufun.com.cn
+- soufunimg.com
+- txsf.com
+- villachina.com
+- villachina.com.cn

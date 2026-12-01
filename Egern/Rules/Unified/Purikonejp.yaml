@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Purikonejp
+# 合并来源: blackmatrix7/ios_rule_script Purikonejp
+# 规则数: 3
+# 目标: Purikonejp
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Purikonejp.list
+domain_suffix_set:
+- api-priconne-redive.cygames.jp
+- omotenashi.cygames.jp
+- prd-priconne-redive.akamaized.net

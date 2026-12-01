@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/9News/9News.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/9News/9News.list
+# 规则数: 14
+# 目标: 9News
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/9News/9News.list
+domain_suffix_set:
+- 9cdn.net
+- 9nation.com.au
+- 9news.com.au
+- 9now.com.au
+- freeviewplus.net.au
+- mi9.com.au
+- mi9cdn.com
+- nine.com.au
+- nineentertainment.com.au
+- nineentertainmentco.com.au
+- ninemediaroom.com.au
+- ninemsn.com.au
+- static9.net.au
+- yourtv.com.au

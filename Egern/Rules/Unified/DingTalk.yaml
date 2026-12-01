@@ -1,0 +1,18 @@
+# 统一规则库 | 分类: DingTalk
+# 合并来源: blackmatrix7/ios_rule_script DingTalk
+# 说明: 钉钉
+# 规则数: 11
+# 目标: DingTalk
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DingTalk.list
+domain_suffix_set:
+- ddurl.to
+- dg-work.cn
+- dingding.xin
+- dingtalk.cn
+- dingtalk.com
+- dingtalk.com.cn
+- dingtalk.net
+- dingtalkapps.com
+- laiwang.com
+- lwurl.to
+- realapp.xin

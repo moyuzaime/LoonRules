@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Reddit/Reddit.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Reddit/Reddit.list
+# 规则数: 8
+# 目标: Reddit
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Reddit/Reddit.list
+domain_suffix_set:
+- redd.it
+- reddit.com
+- redditmail.com
+- redditmedia.com
+- redditstatic.com
+- reddituploads.com
+- reddituploads.com.cdn-cf.behance.net
+- reddituploads.com.cdn-cf.dropbox.com

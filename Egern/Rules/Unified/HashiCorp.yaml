@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: HashiCorp
+# 合并来源: blackmatrix7/ios_rule_script HashiCorp
+# 规则数: 8
+# 目标: HashiCorp
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HashiCorp.list
+domain_suffix_set:
+- consul.io
+- hashicorp.com
+- nomadproject.io
+- packer.io
+- terraform.io
+- vagrantcloud.com
+- vagrantup.com
+- vaultproject.io

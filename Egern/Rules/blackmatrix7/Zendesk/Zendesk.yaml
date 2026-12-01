@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Zendesk/Zendesk.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Zendesk/Zendesk.list
+# 规则数: 6
+# 目标: Zendesk
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Zendesk/Zendesk.list
+domain_suffix_set:
+- outbound.io
+- zdassets.com
+- zdusercontent.com
+- zendesk.com
+- zndsk.com
+- zopim.com

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: HuluJP
+# 合并来源: blackmatrix7/ios_rule_script HuluJP
+# 规则数: 5
+# 目标: HuluJP
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HuluJP.list
+domain_suffix_set:
+- happyon.jp
+- hjholdings.jp
+- hulu.jp
+- streaks.jp
+- yb.uncn.jp

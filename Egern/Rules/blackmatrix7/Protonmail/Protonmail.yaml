@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Protonmail/Protonmail.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Protonmail/Protonmail.list
+# 规则数: 5
+# 目标: Protonmail
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Protonmail/Protonmail.list
+domain_suffix_set:
+- pm.me
+- proton.me
+- protonmail.ch
+- protonmail.com
+- protonstatus.com

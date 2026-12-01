@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ALJazeera/ALJazeera.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ALJazeera/ALJazeera.list
+# 规则数: 7
+# 目标: ALJazeera
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ALJazeera/ALJazeera.list
+domain_suffix_set:
+- ajplus.net
+- aljazeera.com
+- aljazeera.net
+- palestineremix.com
+- sarajevopodopsadom.com
+- srebrenica360.com
+- syhacked.com

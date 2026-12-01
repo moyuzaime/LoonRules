@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: MiWu
+# 合并来源: blackmatrix7/ios_rule_script MiWu
+# 说明: 米物
+# 规则数: 3
+# 目标: MiWu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/MiWu.list
+domain_suffix_set:
+- miiiw.cn
+- miiiw.com
+- miiiw.net

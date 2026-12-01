@@ -1,0 +1,15 @@
+# 统一规则库 | 分类: Download
+# 合并来源: blackmatrix7/ios_rule_script Download
+# 规则数: 7
+# 目标: Download
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Download.list
+domain_suffix_set:
+- qbittorrent.org
+domain_keyword_set:
+- aria2
+- thunder
+- xlliveud
+- xunlei
+- yunpan
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] URL-REGEX,assets\d+\.xboxlive\.(com|cn)

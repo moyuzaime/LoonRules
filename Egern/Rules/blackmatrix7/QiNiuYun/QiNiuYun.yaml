@@ -1,0 +1,60 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/QiNiuYun/QiNiuYun.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/QiNiuYun/QiNiuYun.list
+# 说明: 七牛云
+# 规则数: 53
+# 目标: QiNiuYun
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/QiNiuYun/QiNiuYun.list
+domain_suffix_set:
+- atlab.ai
+- cdnhub.net
+- cloudappl.com
+- clouddn.com
+- cloudvdn.com
+- doxygen.io
+- everbox.net
+- fusionappl.com
+- goproxy.cn
+- kirkcloud.com
+- niuclass.net
+- pilidns.com
+- qbox.me
+- qbox.net
+- qibox.com
+- qiniu-enterprise.com
+- qiniu-solutions.com
+- qiniu.co
+- qiniu.com
+- qiniu.com.cn
+- qiniu.in
+- qiniu.io
+- qiniu.org
+- qiniu.us
+- qiniu.work
+- qiniuapi.com
+- qiniuapp.com
+- qiniublob.com
+- qiniucc.com
+- qiniucdn.com
+- qiniucloud.net
+- qiniucs.com
+- qiniudn.com
+- qiniudns.com
+- qiniudns.net
+- qiniudns2.com
+- qiniug.com
+- qiniuimg.com
+- qiniuinc.com
+- qiniukodo.com
+- qiniup.com
+- qiniupkg.com
+- qiniuqcdn.com
+- qiniurs.com
+- qiniutek.com
+- qnfcdn.com
+- qnlinking.com
+- qnqcdn.net
+- qnsdk.com
+- qnssl.com
+- qnydns.com
+- qnydns.net
+- staticfile.org

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Roblox
+# 合并来源: blackmatrix7/ios_rule_script Roblox
+# 规则数: 3
+# 目标: Roblox
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Roblox.list
+domain_suffix_set:
+- rbxcdn.com
+domain_keyword_set:
+- roblox
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,Roblox*

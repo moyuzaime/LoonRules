@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Razer
+# 合并来源: blackmatrix7/ios_rule_script Razer
+# 规则数: 2
+# 目标: Razer
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Razer.list
+domain_suffix_set:
+- razer.com
+- razerzone.com

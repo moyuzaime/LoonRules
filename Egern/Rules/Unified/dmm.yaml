@@ -1,0 +1,39 @@
+# 统一规则库 | 分类: dmm
+# 合并来源: QuixoticHeart/rule-set dmm; blackmatrix7/ios_rule_script DMM
+# 说明: DMM 在线内容提供商
+# 规则数: 33
+# 目标: dmm
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/dmm.list
+domain_suffix_set:
+- akabeesoft2.com
+- akabeesoft3.com
+- akatsukiworks.com
+- alicesoft.com
+- api-p.videomarket.jp
+- bluekai.com
+- cosmiccute.com
+- ddo.jp
+- dmm-extension.com
+- dmm.co.jp
+- dmm.com
+- dmm.hk
+- dmmapis.com
+- dmmrex.com
+- fanza.jp
+- fout.jp
+- gmossp-sp.jp
+- hibiki-site.com
+- i-mobile.co.jp
+- im-apps.net
+- impact-ad.jp
+- ladsp.com
+- microad.co.jp
+- microad.jp
+- minori.ph
+- navismithapis-cdn.com
+- socdm.com
+- tenco.cc
+- wheel-soft.com
+ip_cidr_set:
+- 125.6.189.7/32
+- 203.104.209.7/32

@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Dubox
+# 合并来源: blackmatrix7/ios_rule_script Dubox
+# 说明: 百度网盘国际版
+# 规则数: 2
+# 目标: Dubox
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Dubox.list
+domain_suffix_set:
+- dubox.com
+- duboxcdn.com

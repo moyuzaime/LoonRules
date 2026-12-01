@@ -1,0 +1,16 @@
+# 统一规则库 | 分类: 1337x
+# 合并来源: blackmatrix7/ios_rule_script 1337x
+# 规则数: 10
+# 目标: 1337x
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/1337x.list
+domain_suffix_set:
+- 1337x.gd
+- 1337x.is
+- 1337x.st
+- 1337x.to
+- 1337x.tw
+- 1337xto.to
+- 1337xx.to
+- x1337x.eu
+- x1337x.se
+- x1337x.ws

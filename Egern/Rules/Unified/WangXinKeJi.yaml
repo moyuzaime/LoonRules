@@ -1,0 +1,33 @@
+# 统一规则库 | 分类: WangXinKeJi
+# 合并来源: blackmatrix7/ios_rule_script WangXinKeJi
+# 说明: 网心科技
+# 规则数: 26
+# 目标: WangXinKeJi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/WangXinKeJi.list
+domain_suffix_set:
+- 0101cdn.com
+- hiveshared.com
+- ionecloud.cn
+- kuiniuca.com
+- miuapp.com.cn
+- onething.net
+- onethingc.com
+- onethingcloud.cn
+- onethingcloud.com
+- onethingd.com
+- onethingn.com
+- onethingpcs.com
+- onethingtech.com.cn
+- onethingtech.net
+- peiluyou.com
+- seekr.com.cn
+- uhabo.com
+- walk-live.com
+- wezhibo.net
+- wezhibo.tv
+- wzhibo.net
+- wzhibo.tv
+- xunleioa.com
+- xycdn.com
+- xycloud.com
+- xylive.tv

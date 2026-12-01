@@ -1,0 +1,19 @@
+# 统一规则库 | 分类: Hupu
+# 合并来源: blackmatrix7/ios_rule_script Hupu
+# 说明: 虎扑
+# 规则数: 12
+# 目标: Hupu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Hupu.list
+domain_suffix_set:
+- afpchinesesports.com
+- goalhi.cn
+- hellof1.com
+- hoopchina.com
+- hoopchina.com.cn
+- hupu.com
+- hupu.gg
+- hupu.io
+- hupucdn.com
+- hupujrs.com
+- shihuo.cn
+- vwanjia.com

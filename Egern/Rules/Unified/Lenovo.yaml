@@ -1,0 +1,39 @@
+# 统一规则库 | 分类: Lenovo
+# 合并来源: blackmatrix7/ios_rule_script Lenovo
+# 说明: 联想
+# 规则数: 32
+# 目标: Lenovo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Lenovo.list
+domain_suffix_set:
+- blurdev.com
+- cftsupport.com
+- fm365.com
+- idea123.cn
+- ileapcloud.com
+- jhwan.com.cn
+- juhuiwan.com
+- juhuiwan.com.cn
+- juhuiwan.net
+- lenauth.com
+- lenovo.cn
+- lenovo.com
+- lenovo.com.cn
+- lenovocloudos.com
+- lenovoeservice.com
+- lenovogame.com
+- lenovomm.cn
+- lenovomm.com
+- lenovovip.com.cn
+- lx.pub
+- lx.run
+- lxzjjt.cn
+- lxzjjt.com
+- surepush.cn
+- thinkcloudlab.com
+- thinkpad.com
+- zhiliaowenda.com.cn
+- zui.cn
+- zui.com
+- zuk.cn
+- zuk.com
+- zuk.com.cn

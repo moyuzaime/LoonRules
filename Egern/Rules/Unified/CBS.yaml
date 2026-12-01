@@ -1,0 +1,42 @@
+# 统一规则库 | 分类: CBS
+# 合并来源: blackmatrix7/ios_rule_script CBS
+# 规则数: 35
+# 目标: CBS
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/CBS.list
+domain_suffix_set:
+- amlg.io
+- cbs.com
+- cbsaavideo.com
+- cbscorporation.com
+- cbsi.com
+- cbsi.live.ott.irdeto.com
+- cbsi.video
+- cbsiam.com
+- cbsig.net
+- cbsimg.net
+- cbsinteractive.com
+- cbsistatic.com
+- cbsivideo.com
+- cbsnews.com
+- cbsplaylistserver.aws.syncbak.com
+- cbspressexpress.com
+- cbsradio.com
+- cbsservice.aws.syncbak.com
+- cbssports.com
+- cbsstatic.com
+- cbsstore.com
+- cbssvideo.com
+- cbstelevisioncity.com
+- mtvnservices.com
+- paramount.com
+- paramountplus.com
+- pluto.tv
+- plutotv.net
+- pplusstatic.com
+- showtime.com
+- viacbs.com
+- viacom.com
+- viacomcbs.com
+- viacomcbspressexpress.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,PPlus*

@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Nikkei/Nikkei.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Nikkei/Nikkei.list
+# 规则数: 3
+# 目标: Nikkei
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Nikkei/Nikkei.list
+domain_suffix_set:
+- nikkei.co.jp
+- nikkei.com
+- nikkei.jp

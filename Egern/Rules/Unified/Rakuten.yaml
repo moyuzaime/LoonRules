@@ -1,0 +1,24 @@
+# 统一规则库 | 分类: Rakuten
+# 合并来源: blackmatrix7/ios_rule_script Rakuten
+# 规则数: 18
+# 目标: Rakuten
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Rakuten.list
+domain_suffix_set:
+- ebates.com
+- infoseek.co.jp
+- o50.jp
+- r10.to
+- r10s.com
+- r10s.jp
+- rakuten-static.com
+- rakuten.ca
+- rakuten.co.jp
+- rakuten.com
+- rakuten.com.tw
+- rakuten.ne.jp
+- rakuten.tw
+- rclon.com
+- rebates.jp
+- showtime.co.jp
+- viber.co.jp
+- viber.com

@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: DouBan
+# 合并来源: blackmatrix7/ios_rule_script DouBan
+# 说明: 豆瓣
+# 规则数: 3
+# 目标: DouBan
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DouBan.list
+domain_suffix_set:
+- douban.com
+- douban.fm
+- doubanio.com

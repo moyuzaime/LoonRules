@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HoYoverse/HoYoverse.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HoYoverse/HoYoverse.list
+# 说明: 米哈游HoYoverse
+# 规则数: 11
+# 目标: HoYoverse
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HoYoverse/HoYoverse.list
+domain_suffix_set:
+- genshinimpact.com
+- honkaiimpact3.com
+- honkaistarrail.com
+- hoyo.link
+- hoyolab.com
+- hoyoverse.com
+- juequling.com
+- n0vadesktop.com
+- starrails.com
+- themisweeps.com
+- yuanshen.com

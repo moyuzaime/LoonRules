@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: U17
+# 合并来源: blackmatrix7/ios_rule_script U17
+# 说明: 有妖气
+# 规则数: 3
+# 目标: U17
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/U17.list
+domain_suffix_set:
+- u17.com
+- u17i.com
+- u17t.com

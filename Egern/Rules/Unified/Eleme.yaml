@@ -1,0 +1,20 @@
+# 统一规则库 | 分类: Eleme
+# 合并来源: blackmatrix7/ios_rule_script Eleme
+# 说明: 饿了么
+# 规则数: 13
+# 目标: Eleme
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Eleme.list
+domain_suffix_set:
+- ele.me
+- ele.to
+- eleme.cn
+- eleme.com.cn
+- eleme.io
+- elemecdn.cn
+- elemecdn.com
+- elenet.me
+- fengniaopaotui.cn
+- fengniaozhongbao.cn
+- xingxuanwaimai.com
+- xyzele.com
+- youcaishop.cn

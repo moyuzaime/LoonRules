@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: VikACG
+# 合并来源: blackmatrix7/ios_rule_script VikACG
+# 规则数: 2
+# 目标: VikACG
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/VikACG.list
+domain_suffix_set:
+- picjs.xyz
+- vikacg.com

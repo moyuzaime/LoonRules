@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: ZhuanZhuan
+# 合并来源: blackmatrix7/ios_rule_script ZhuanZhuan
+# 说明: 转转
+# 规则数: 4
+# 目标: ZhuanZhuan
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ZhuanZhuan.list
+domain_suffix_set:
+- zhuan-zhuan.cn
+- zhuancorp.com
+- zhuanspirit.com
+- zhuanzhuan.com

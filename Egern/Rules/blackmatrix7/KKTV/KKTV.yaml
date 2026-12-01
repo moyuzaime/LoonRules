@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/KKTV/KKTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/KKTV/KKTV.list
+# 规则数: 6
+# 目标: KKTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/KKTV/KKTV.list
+domain_set:
+- kktv-theater.kk.stream
+- theater-kktv.cdn.hinet.net
+domain_suffix_set:
+- kktv.com.tw
+- kktv.me
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,KKTV*
+# [未转换] USER-AGENT,com.kktv.ios.kktv*

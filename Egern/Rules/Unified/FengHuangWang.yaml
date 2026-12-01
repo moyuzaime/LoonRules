@@ -1,0 +1,16 @@
+# 统一规则库 | 分类: FengHuangWang
+# 合并来源: blackmatrix7/ios_rule_script FengHuangWang
+# 说明: 凤凰网
+# 规则数: 9
+# 目标: FengHuangWang
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/FengHuangWang.list
+domain_suffix_set:
+- fengcx.com
+- fengedu.com
+- fengzhibo.com.cn
+- ifeng.com
+- ifengimg.com
+- ifengweekly.com
+- phoenixcenter.cn
+- phoenixtv.com
+- phoenixtv.com.cn

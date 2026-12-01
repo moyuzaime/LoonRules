@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Japonx/Japonx.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Japonx/Japonx.list
+# 规则数: 10
+# 目标: Japonx
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Japonx/Japonx.list
+domain_suffix_set:
+- japonx.com
+- japonx.net
+- japonx.tv
+- japonx.vip
+- japronx.com
+- japronx.net
+- japronx.tv
+- japronx.vip
+domain_keyword_set:
+- japonx
+- japronx

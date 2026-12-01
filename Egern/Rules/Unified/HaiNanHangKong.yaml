@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: HaiNanHangKong
+# 合并来源: blackmatrix7/ios_rule_script HaiNanHangKong
+# 说明: 海南航空
+# 规则数: 6
+# 目标: HaiNanHangKong
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HaiNanHangKong.list
+domain_suffix_set:
+- 10044.cn
+- hainanairlines.com
+- hnacargo.com
+- hnair.com
+- hnair.net
+domain_keyword_set:
+- hnagroup

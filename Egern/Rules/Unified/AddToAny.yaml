@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: AddToAny
+# 合并来源: blackmatrix7/ios_rule_script AddToAny
+# 规则数: 1
+# 目标: AddToAny
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AddToAny.list
+domain_suffix_set:
+- addtoany.com

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Jwplayer
+# 合并来源: blackmatrix7/ios_rule_script Jwplayer
+# 规则数: 5
+# 目标: Jwplayer
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Jwplayer.list
+domain_suffix_set:
+- jwpcdn.com
+- jwplatform.com
+- jwplayer.com
+- jwpltx.com
+- jwpsrv.com

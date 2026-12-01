@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Origin/Origin.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Origin/Origin.list
+# 规则数: 7
+# 目标: Origin
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Origin/Origin.list
+domain_set:
+- cloudsync-prod.s3.amazonaws.com
+- eaasserts-a.akamaihd.net
+- origin-a.akamaihd.net
+- originasserts.akamaized.net
+- rtm.tnt-ea.com
+domain_suffix_set:
+- ea.com
+- origin.com

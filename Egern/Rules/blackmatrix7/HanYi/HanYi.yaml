@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HanYi/HanYi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HanYi/HanYi.list
+# 说明: 汉仪
+# 规则数: 9
+# 目标: HanYi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HanYi/HanYi.list
+domain_set:
+- hellofontpreview.oss-cn-beijing.aliyuncs.com
+- hellowebfonts.oss-cn-beijing.aliyuncs.com
+domain_suffix_set:
+- fontstar.com.cn
+- fontstudio.cn
+- hanyi.com
+- hanyi.com.cn
+- hellowebfont.com
+- ifont.cn
+- joytype.com

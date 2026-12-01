@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: AOL
+# 合并来源: blackmatrix7/ios_rule_script AOL
+# 规则数: 4
+# 目标: AOL
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AOL.list
+domain_suffix_set:
+- aol.ca
+- aol.co.uk
+- aol.com
+- aolnews.com

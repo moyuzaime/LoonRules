@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Asahi/Asahi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Asahi/Asahi.list
+# 规则数: 7
+# 目标: Asahi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Asahi/Asahi.list
+domain_set:
+- asahishimbun.sc.omtrdc.net
+domain_suffix_set:
+- aiasahi.jp
+- asagaku.com
+- asahi.com
+- asahicom.jp
+- asakonet.co.jp
+- nikkansports.com

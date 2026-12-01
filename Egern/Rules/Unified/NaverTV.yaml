@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: NaverTV
+# 合并来源: blackmatrix7/ios_rule_script NaverTV
+# 规则数: 3
+# 目标: NaverTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/NaverTV.list
+domain_suffix_set:
+- naver.com
+- smartmediarep.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,Naver%20TV*

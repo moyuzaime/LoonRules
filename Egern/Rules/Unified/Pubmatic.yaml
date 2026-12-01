@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: Pubmatic
+# 合并来源: blackmatrix7/ios_rule_script Pubmatic
+# 规则数: 1
+# 目标: Pubmatic
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Pubmatic.list
+domain_suffix_set:
+- ads.pubmatic.com

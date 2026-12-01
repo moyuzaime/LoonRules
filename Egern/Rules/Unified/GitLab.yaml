@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: GitLab
+# 合并来源: blackmatrix7/ios_rule_script GitLab
+# 规则数: 6
+# 目标: GitLab
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/GitLab.list
+domain_suffix_set:
+- gitlab-assets.oss-cn-hongkong.aliyuncs.com
+- gitlab-static.net
+- gitlab.com
+- gitlab.net
+- gitter-static.net
+- gitter.im

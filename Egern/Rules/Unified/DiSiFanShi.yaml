@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: DiSiFanShi
+# 合并来源: blackmatrix7/ios_rule_script DiSiFanShi
+# 说明: 第四范式
+# 规则数: 4
+# 目标: DiSiFanShi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DiSiFanShi.list
+domain_suffix_set:
+- 4paradigm.com
+- aihero100.com
+- tuijianxitong.cn
+- v1zhushou.com

@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/115/115.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/115/115.list
+# 规则数: 10
+# 目标: 115
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/115/115.list
+domain_set:
+- fhnfile.oss-cn-shenzhen.aliyuncs.com
+domain_suffix_set:
+- 115.com
+- 115cdn.com
+- 115cdn.net
+- 115img.com
+- 116cd.cn
+- 116cd.com
+- 116cd.net
+- anxia.com
+- sq.cc

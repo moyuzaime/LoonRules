@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Claude
+# 合并来源: blackmatrix7/ios_rule_script Claude
+# 规则数: 3
+# 目标: Claude
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Claude.list
+domain_set:
+- cdn.usefathom.com
+domain_suffix_set:
+- anthropic.com
+- claude.ai

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: 8btc
+# 合并来源: blackmatrix7/ios_rule_script 8btc
+# 规则数: 5
+# 目标: 8btc
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/8btc.list
+domain_suffix_set:
+- 8btc.com
+- bystack.com
+- chainnode.com
+- matpool.com
+- matpool.net

@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: WoLai
+# 合并来源: blackmatrix7/ios_rule_script WoLai
+# 说明: 我来
+# 规则数: 5
+# 目标: WoLai
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/WoLai.list
+domain_suffix_set:
+- wol.tv
+- wolai.com
+- wolai.ren
+- wostatic.cn
+- woyun.work

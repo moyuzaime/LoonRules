@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: VK
+# 合并来源: blackmatrix7/ios_rule_script VK
+# 规则数: 7
+# 目标: VK
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/VK.list
+domain_suffix_set:
+- mvk.com
+- userapi.com
+- vk-cdn.me
+- vk-cdn.net
+- vk-portal.net
+- vk.cc
+- vk.com

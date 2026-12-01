@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Aerogard/Aerogard.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Aerogard/Aerogard.list
+# 规则数: 3
+# 目标: Aerogard
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Aerogard/Aerogard.list
+domain_suffix_set:
+- aerogard.com.au
+- aerogard.com.cn
+- aerogardcn.com

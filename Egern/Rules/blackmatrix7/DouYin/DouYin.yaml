@@ -1,0 +1,21 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/DouYin/DouYin.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DouYin/DouYin.list
+# 说明: 抖音
+# 规则数: 13
+# 目标: DouYin
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/DouYin/DouYin.list
+domain_set:
+- lf3-static.bytednsdoc.com
+- v5-dy-o-abtest.zjcdn.com
+domain_suffix_set:
+- amemv.com
+- douyincdn.com
+- douyinpic.com
+- douyinstatic.com
+- douyinvod.com
+- idouyinvod.com
+- ixigua.com
+- ixiguavideo.com
+- pstatp.com
+- snssdk.com
+- toutiao.com

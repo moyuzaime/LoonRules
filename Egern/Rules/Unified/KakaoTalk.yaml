@@ -1,0 +1,22 @@
+# 统一规则库 | 分类: KakaoTalk
+# 合并来源: blackmatrix7/ios_rule_script KakaoTalk
+# 规则数: 21
+# 目标: KakaoTalk
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/KakaoTalk.list
+domain_suffix_set:
+- daum.net
+- daumcdn.net
+- daumkakao.io
+- daumpotplayer.com
+- kakao.co.kr
+- kakao.com
+- kakaocdn.net
+- kakaocorp.com
+- potplayer.tv
+ip_cidr_set:
+- 1.201.0.0/24
+- 103.246.56.0/22
+- 103.27.148.0/22
+- 110.76.140.0/22
+- 113.61.104.0/22
+- 27.0.236.0/22

@@ -1,0 +1,26 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/FangZhengDianZi/FangZhengDianZi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/FangZhengDianZi/FangZhengDianZi.list
+# 说明: 方正电子
+# 规则数: 19
+# 目标: FangZhengDianZi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/FangZhengDianZi/FangZhengDianZi.list
+domain_suffix_set:
+- cloudpress.cn
+- cloudpub.cn
+- fangzhengshufa.com
+- founder.com.cn
+- founderfx.cn
+- founderfx.com.cn
+- founderss.cn
+- foundertype.com
+- fzdzyun.cn
+- fzdzyun.com
+- fzdzyun.com.cn
+- fzyun.cn
+- fzyun.net
+- newaircloud.com
+- study-cloud.cn
+- study-cloud.com
+- w2press.cn
+- wisestcloud.com
+- xiezixiansheng.com

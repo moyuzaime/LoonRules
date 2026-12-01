@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Classic
+# 合并来源: blackmatrix7/ios_rule_script Classic
+# 规则数: 4
+# 目标: Classic
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Classic.list
+domain_set:
+- asia.battle.net
+- europe.battle.net
+- useast.battle.net
+- uswest.battle.net

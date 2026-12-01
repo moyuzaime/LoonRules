@@ -1,0 +1,16 @@
+# 统一规则库 | 分类: GoogleDrive
+# 合并来源: blackmatrix7/ios_rule_script GoogleDrive
+# 规则数: 8
+# 目标: GoogleDrive
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/GoogleDrive.list
+domain_set:
+- www.googleapis.com
+domain_suffix_set:
+- docs.google.com
+- drive.google.com
+- googledrive.com
+- googleusercontent.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*
+# [未转换] USER-AGENT,*com.google.Drive*
+# [未转换] USER-AGENT,Google.Drive*

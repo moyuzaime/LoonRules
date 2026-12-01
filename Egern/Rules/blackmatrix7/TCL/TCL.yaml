@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/TCL/TCL.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TCL/TCL.list
+# 规则数: 7
+# 目标: TCL
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/TCL/TCL.list
+domain_suffix_set:
+- alcatel-home.com
+- alcatelmobile.com
+- blackberry.com
+- hmeng.cn
+- hmeng.net.cn
+- tcl.com
+- tcl.com.cn

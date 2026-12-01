@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: PBS
+# 合并来源: blackmatrix7/ios_rule_script PBS
+# 规则数: 2
+# 目标: PBS
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/PBS.list
+domain_suffix_set:
+- pbs.org
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,PBS*

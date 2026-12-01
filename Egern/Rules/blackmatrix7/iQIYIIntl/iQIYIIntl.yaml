@@ -1,0 +1,28 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/iQIYIIntl/iQIYIIntl.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/iQIYIIntl/iQIYIIntl.list
+# 规则数: 19
+# 目标: iQIYIIntl
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/iQIYIIntl/iQIYIIntl.list
+no_resolve: true
+domain_set:
+- cache.video.iqiyi.com
+domain_suffix_set:
+- inter.iqiyi.com
+- intl-rcd.iqiyi.com
+- intl-subscription.iqiyi.com
+- intl.iqiyi.com
+- iq.com
+ip_cidr_set:
+- 104.85.165.17/32
+- 110.238.107.47/32
+- 118.26.32.162/32
+- 159.138.102.146/32
+- 184.51.102.0/24
+- 203.80.97.203/32
+- 210.71.227.202/32
+- 23.200.145.146/32
+- 23.210.215.186/32
+- 23.211.15.0/24
+- 23.219.172.0/24
+- 23.40.242.10/32
+- 23.59.252.0/24

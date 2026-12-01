@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/TianYaForum/TianYaForum.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TianYaForum/TianYaForum.list
+# 说明: 天涯社区
+# 规则数: 13
+# 目标: TianYaForum
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/TianYaForum/TianYaForum.list
+domain_suffix_set:
+- gz12301.com
+- hainan.com
+- hainan.net
+- hi114.cn
+- hibusiness.com
+- hifortune.net
+- laibafile.cn
+- tianya.cn
+- tianya.com.cn
+- tianyablog.com
+- tianyaclub.com
+- tianyaui.com
+- tysurl.com

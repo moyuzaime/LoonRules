@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: ChinaDNS
+# 合并来源: blackmatrix7/ios_rule_script ChinaDNS
+# 规则数: 5
+# 目标: ChinaDNS
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ChinaDNS.list
+domain_suffix_set:
+- dns.alidns.com
+- doh.360.cn
+- doh.pub
+ip_cidr_set:
+- 1.12.12.12/32

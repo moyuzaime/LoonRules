@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: W3schools
+# 合并来源: blackmatrix7/ios_rule_script W3schools
+# 规则数: 1
+# 目标: W3schools
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/W3schools.list
+domain_suffix_set:
+- w3schools.com

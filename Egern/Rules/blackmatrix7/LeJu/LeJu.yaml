@@ -1,0 +1,27 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/LeJu/LeJu.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/LeJu/LeJu.list
+# 说明: 乐居
+# 规则数: 20
+# 目标: LeJu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/LeJu/LeJu.list
+domain_suffix_set:
+- 91leju.cn
+- 91leju.com.cn
+- 91leju.net
+- dichan.com
+- dichan.net
+- esfimg.com
+- fangdudu.com
+- houseimg.com
+- ileju.cn
+- ileju.com
+- jiajuimg.com
+- leju.cn
+- leju.com
+- ljimg.com
+- quanup.com
+- sousea.com
+- xhaiwai.com
+- xhwhouse.cn
+- xhwhouse.com
+- yiqisooimg.com

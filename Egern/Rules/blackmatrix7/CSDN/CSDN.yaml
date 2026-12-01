@@ -1,0 +1,28 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CSDN/CSDN.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CSDN/CSDN.list
+# 规则数: 22
+# 目标: CSDN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CSDN/CSDN.list
+domain_suffix_set:
+- codechina.net
+- csdn.com
+- csdn.net
+- csdn.net.cn
+- csdnimg.cn
+- csto.com
+- datasea.cn
+- gitbook.cn
+- gitchat.cn
+- gitcode.com
+- gitcode.net
+- iteye.com
+- kaifayun.com
+- linuxpower.com.cn
+- powerlinux.com.cn
+- programmer.com.cn
+- programmer.net.cn
+- qualcomm-challenge.com
+- tinymind.cn
+- tinymind.com
+- tinymind.com.cn
+- topcto50.com

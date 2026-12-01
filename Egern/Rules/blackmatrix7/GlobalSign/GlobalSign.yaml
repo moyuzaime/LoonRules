@@ -1,0 +1,19 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/GlobalSign/GlobalSign.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/GlobalSign/GlobalSign.list
+# 规则数: 13
+# 目标: GlobalSign
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/GlobalSign/GlobalSign.list
+domain_suffix_set:
+- globalsign-media.com
+- globalsign.be
+- globalsign.ch
+- globalsign.co.uk
+- globalsign.com
+- globalsign.com.au
+- globalsign.com.hk
+- globalsign.com.sg
+- globalsign.es
+- globalsign.eu
+- globalsign.fr
+- globalsign.net
+- globalsign.nl

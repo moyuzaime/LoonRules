@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: iCloudPrivateRelay
+# 合并来源: blackmatrix7/ios_rule_script iCloudPrivateRelay
+# 规则数: 6
+# 目标: iCloudPrivateRelay
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/iCloudPrivateRelay.list
+domain_set:
+- mask-api.fe.apple-dns.net
+- mask-api.icloud.com
+- mask-t.apple-dns.net
+- mask.apple-dns.net
+domain_suffix_set:
+- mask-h2.icloud.com
+- mask.icloud.com

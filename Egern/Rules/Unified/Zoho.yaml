@@ -1,0 +1,19 @@
+# 统一规则库 | 分类: Zoho
+# 合并来源: blackmatrix7/ios_rule_script Zoho
+# 规则数: 13
+# 目标: Zoho
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Zoho.list
+domain_suffix_set:
+- zoho.com
+- zoho.com.au
+- zoho.eu
+- zoho.in
+- zohocdn.com
+- zohomeetups.com
+- zohomerchandise.com
+- zohopublic.com
+- zohoschools.com
+- zohostatic.com
+- zohostatic.in
+- zohouniversity.com
+- zohowebstatic.com

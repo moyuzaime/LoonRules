@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/PikPak/PikPak.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/PikPak/PikPak.list
+# 规则数: 7
+# 目标: PikPak
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/PikPak/PikPak.list
+domain_suffix_set:
+- dlandroid.rcv.sandai.net
+- hub5idx.v6.shub.sandai.net
+- hub5pn.wap.sandai.net
+- hub5pnc.sandai.net
+- hub5pr.v6.phub.sandai.net
+- hubciddata.sandai.net
+domain_keyword_set:
+- mypikpak

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: TianTianKanKan
+# 合并来源: blackmatrix7/ios_rule_script TianTianKanKan
+# 说明: 天天看看
+# 规则数: 4
+# 目标: TianTianKanKan
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/TianTianKanKan.list
+domain_suffix_set:
+- ibangtiao.com
+- kankanpro.cn
+- kkstudy.cn
+- taogepian.com

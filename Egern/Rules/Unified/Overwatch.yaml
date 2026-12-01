@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: Overwatch
+# 合并来源: blackmatrix7/ios_rule_script Overwatch
+# 规则数: 14
+# 目标: Overwatch
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Overwatch.list
+ip_cidr_set:
+- 185.60.112.157/32
+- 185.60.114.159/32
+- 203.66.81.98/32
+- 211.234.110.1/32
+- 24.105.30.129/32
+- 24.105.62.129/32
+- 54.207.107.12/32

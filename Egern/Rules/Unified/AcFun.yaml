@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: AcFun
+# 合并来源: blackmatrix7/ios_rule_script AcFun
+# 规则数: 5
+# 目标: AcFun
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AcFun.list
+domain_suffix_set:
+- acfun.cn
+- acfun.com
+- acfun.tv
+- aixifan.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,AcFun*

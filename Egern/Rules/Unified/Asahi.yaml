@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Asahi
+# 合并来源: blackmatrix7/ios_rule_script Asahi
+# 规则数: 7
+# 目标: Asahi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Asahi.list
+domain_set:
+- asahishimbun.sc.omtrdc.net
+domain_suffix_set:
+- aiasahi.jp
+- asagaku.com
+- asahi.com
+- asahicom.jp
+- asakonet.co.jp
+- nikkansports.com

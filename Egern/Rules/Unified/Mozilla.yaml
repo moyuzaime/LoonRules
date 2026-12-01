@@ -1,0 +1,27 @@
+# 统一规则库 | 分类: Mozilla
+# 合并来源: blackmatrix7/ios_rule_script Mozilla
+# 规则数: 21
+# 目标: Mozilla
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Mozilla.list
+domain_suffix_set:
+- bugzilla.org
+- crates.io
+- docs.rs
+- extensionworkshop.com
+- firefox.com
+- firefox.com.cn
+- firefoxusercontent.com
+- getpocket.com
+- mdn.mozillademos.org
+- media.prod.mdn.mozit.cloud
+- mofoprod.net
+- mozilla.com
+- mozilla.community
+- mozilla.net
+- mozilla.org
+- pocket-image-cache.com
+- rust-lang.org
+- rustup.rs
+- seamonkey-project.org
+- sentry.prod.mozaws.net
+- thunderbird.net

@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Shanling/Shanling.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Shanling/Shanling.list
+# 说明: 山灵音响
+# 规则数: 2
+# 目标: Shanling
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Shanling/Shanling.list
+domain_suffix_set:
+- onixhiend.com
+- shanling.com

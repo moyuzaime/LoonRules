@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Jquery
+# 合并来源: blackmatrix7/ios_rule_script Jquery
+# 规则数: 3
+# 目标: Jquery
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Jquery.list
+domain_suffix_set:
+- jquery.com
+- jquerymobile.com
+- jqueryui.com

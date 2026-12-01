@@ -1,0 +1,21 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/SuiShiChuanMei/SuiShiChuanMei.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SuiShiChuanMei/SuiShiChuanMei.list
+# 说明: 随视传媒
+# 规则数: 14
+# 目标: SuiShiChuanMei
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/SuiShiChuanMei/SuiShiChuanMei.list
+domain_suffix_set:
+- 91friend.com
+- adsit.cn
+- aojiamarly.com
+- ebaidutv.com
+- mipujia.cn
+- mipujia.com
+- mobhui.cn
+- mobhui.com
+- quyaoya.cn
+- quyaoya.com
+- smartsocial.cn
+- socialjia.com
+- socialpls.com
+- weibopie.com

@@ -1,0 +1,16 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Picacg/Picacg.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Picacg/Picacg.list
+# 规则数: 10
+# 目标: Picacg
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Picacg/Picacg.list
+domain_suffix_set:
+- bikaa.xyz
+- bikac.xyz
+- bikaios.xyz
+- manhuabika.com
+- picacgp.com
+- picacgy.com
+- picacn.xyz
+- picacomic.com
+- picacomic.xyz
+- wikawika.xyz

@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Python/Python.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Python/Python.list
+# 规则数: 6
+# 目标: Python
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Python/Python.list
+domain_suffix_set:
+- pycon.org
+- pypa.io
+- pypi.io
+- pypi.org
+- python.org
+- pythonhosted.org

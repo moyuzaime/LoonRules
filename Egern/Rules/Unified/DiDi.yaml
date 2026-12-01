@@ -1,0 +1,32 @@
+# 统一规则库 | 分类: DiDi
+# 合并来源: blackmatrix7/ios_rule_script DiDi
+# 说明: 滴滴出行
+# 规则数: 25
+# 目标: DiDi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DiDi.list
+domain_suffix_set:
+- apptaxi.com.cn
+- cxyule.com
+- didi-food.com
+- didi.cn
+- didi.xin
+- didialift.com
+- didiapp.net.cn
+- didiaustralia.blog
+- didichuxing.com
+- didiglobal.com
+- didimobility.co.jp
+- didimobility.com
+- didiopenapi.com
+- didiqiche.com
+- didistatic.com
+- diditaxi.com
+- diditaxi.com.cn
+- didiwuxian.com
+- didiyun.com
+- didiyun.org
+- didiyunapi.com
+- juyanwenjuan.com
+- udache.com
+- xiaojuchefu.cn
+- xiaojukeji.com

@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: Entrust
+# 合并来源: blackmatrix7/ios_rule_script Entrust
+# 规则数: 7
+# 目标: Entrust
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Entrust.list
+domain_suffix_set:
+- affirmtrust.com
+- atos.net
+- certificat2.com
+- entrust.net
+- entrustdatacard.com
+- myatos.net
+- trendmicro.com

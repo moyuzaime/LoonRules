@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Pinduoduo
+# 合并来源: blackmatrix7/ios_rule_script Pinduoduo
+# 说明: 拼多多
+# 规则数: 3
+# 目标: Pinduoduo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Pinduoduo.list
+domain_suffix_set:
+- pddpic.com
+- pinduoduo.com
+- yangkeduo.com

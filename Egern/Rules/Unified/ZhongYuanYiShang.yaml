@@ -1,0 +1,16 @@
+# 统一规则库 | 分类: ZhongYuanYiShang
+# 合并来源: blackmatrix7/ios_rule_script ZhongYuanYiShang
+# 说明: 中元易尚
+# 规则数: 9
+# 目标: ZhongYuanYiShang
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ZhongYuanYiShang.list
+domain_suffix_set:
+- bjesound.com
+- earlymen.com.cn
+- esound.cn
+- esound.net.cn
+- esound.vip
+- flymodem.cn
+- flymodem.com.cn
+- flymodem.net
+- iotboss.cn

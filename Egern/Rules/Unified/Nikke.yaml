@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Nikke
+# 合并来源: blackmatrix7/ios_rule_script Nikke
+# 规则数: 8
+# 目标: Nikke
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Nikke.list
+domain_suffix_set:
+- anticheatexpert.com
+- centauriglobal.com
+- gamepass.com
+- iegcom.com
+- intlgame.com
+- nikke-kr.com
+ip_cidr_set:
+- 43.152.114.31/32

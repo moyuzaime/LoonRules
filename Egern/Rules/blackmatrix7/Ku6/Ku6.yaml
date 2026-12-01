@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Ku6/Ku6.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Ku6/Ku6.list
+# 说明: 酷6
+# 规则数: 11
+# 目标: Ku6
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Ku6/Ku6.list
+domain_suffix_set:
+- feedsp.com
+- juchang.cn
+- juchang.com.cn
+- ku6.cn
+- ku6.com
+- ku6.com.cn
+- ku6.net
+- ku6cdn.com
+- ku6img.com
+- ku6vms.com
+- weiguan.com

@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: YiChe
+# 合并来源: blackmatrix7/ios_rule_script YiChe
+# 说明: 易车
+# 规则数: 5
+# 目标: YiChe
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/YiChe.list
+domain_suffix_set:
+- bitauto.com
+- bitautoimg.com
+- cheyisou.com
+- yccdn.com
+- yiche.com

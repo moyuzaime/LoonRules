@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Nike/Nike.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Nike/Nike.list
+# 规则数: 11
+# 目标: Nike
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Nike/Nike.list
+domain_suffix_set:
+- nike.com
+- nike.com.br
+- nike.com.hk
+- nikecdn.com
+- nikecloud.com
+- nikeinc.com.cn
+- nikestore.com.au
+- niketracking.com
+- static-nike.com
+- swoo.sh
+- swoosh.com

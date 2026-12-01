@@ -1,0 +1,31 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Oracle/Oracle.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Oracle/Oracle.list
+# 规则数: 25
+# 目标: Oracle
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Oracle/Oracle.list
+domain_suffix_set:
+- a1cbafa5ea9a6480cb8e9ffba46cbad9-466059813.us-west-2.elb.amazonaws.com
+- addthis.com
+- addthis.com.edgekey.net
+- addthiscdn.com
+- addthisedge.com
+- ateam-oracle.com
+- bluekai.com
+- bronto.com
+- covid19-rx.org
+- covid19rx.org
+- eloqua.com
+- eloquaeditors.com
+- eloquapreview.com
+- en25.com
+- java
+- java.com
+- java.net
+- oracle
+- oracle.com
+- oraclecloud.com
+- oraclefoundation.org
+- oracleimg.com
+- oracleinfinity.io
+- responsys.net
+- sun.com

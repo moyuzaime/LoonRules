@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/DiSiFanShi/DiSiFanShi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DiSiFanShi/DiSiFanShi.list
+# 说明: 第四范式
+# 规则数: 4
+# 目标: DiSiFanShi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/DiSiFanShi/DiSiFanShi.list
+domain_suffix_set:
+- 4paradigm.com
+- aihero100.com
+- tuijianxitong.cn
+- v1zhushou.com

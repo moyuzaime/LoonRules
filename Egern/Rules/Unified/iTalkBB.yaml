@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: iTalkBB
+# 合并来源: blackmatrix7/ios_rule_script iTalkBB
+# 规则数: 3
+# 目标: iTalkBB
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/iTalkBB.list
+domain_suffix_set:
+- api.tv.colnv.com
+- italkbb.com
+- italkbbtv.com

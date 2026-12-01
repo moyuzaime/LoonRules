@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/FengXiaWangLuo/FengXiaWangLuo.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/FengXiaWangLuo/FengXiaWangLuo.list
+# 说明: 凤侠网络
+# 规则数: 8
+# 目标: FengXiaWangLuo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/FengXiaWangLuo/FengXiaWangLuo.list
+domain_suffix_set:
+- 158c.com
+- ali213.net
+- fengyx.com
+- fhyx.com
+- iyouxia.com
+- qu2345.com
+- wy213.com
+- wy213.net

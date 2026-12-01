@@ -1,0 +1,27 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Synology/Synology.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Synology/Synology.list
+# 规则数: 19
+# 目标: Synology
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Synology/Synology.list
+domain_set:
+- d2f0395ykn6hxb.cloudfront.net
+domain_suffix_set:
+- diskstation.me
+- dscloud.biz
+- dscloud.me
+- dscloud.mobi
+- dsmunas.com
+- dsmunas.net
+- dsmunas.org
+- familyds.com
+- familyds.net
+- familyds.org
+- i234.me
+- myds.com
+- quickconnect.to
+- synodns.com
+- synology.cn
+- synology.com
+- synology.me
+domain_keyword_set:
+- synology

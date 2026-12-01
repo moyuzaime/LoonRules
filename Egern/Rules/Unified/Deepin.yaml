@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Deepin
+# 合并来源: blackmatrix7/ios_rule_script Deepin
+# 说明: 深度科技
+# 规则数: 7
+# 目标: Deepin
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Deepin.list
+domain_suffix_set:
+- chinauos.com
+- deepin.cn
+- deepin.com
+- deepin.io
+- deepin.org
+- linglong.dev
+- uniontech.com

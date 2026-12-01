@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Teams
+# 合并来源: blackmatrix7/ios_rule_script Teams
+# 规则数: 4
+# 目标: Teams
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Teams.list
+domain_set:
+- teams.events.data.microsoft.com
+domain_suffix_set:
+- teams.cdn.live.net
+- teams.live.com
+- teams.microsoft.com

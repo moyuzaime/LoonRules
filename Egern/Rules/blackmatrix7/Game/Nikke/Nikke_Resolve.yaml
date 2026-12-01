@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Game/Nikke/Nikke_Resolve.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Game/Nikke/Nikke_Resolve.list
+# 规则数: 7
+# 目标: Nikke
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Game/Nikke/Nikke_Resolve.list
+domain_suffix_set:
+- anticheatexpert.com
+- centauriglobal.com
+- gamepass.com
+- iegcom.com
+- intlgame.com
+- nikke-kr.com
+ip_cidr_set:
+- 43.152.114.31/32

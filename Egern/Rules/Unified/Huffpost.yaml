@@ -1,0 +1,24 @@
+# 统一规则库 | 分类: Huffpost
+# 合并来源: blackmatrix7/ios_rule_script Huffpost
+# 规则数: 18
+# 目标: Huffpost
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Huffpost.list
+domain_suffix_set:
+- huffingtonpost.ca
+- huffingtonpost.co.uk
+- huffingtonpost.co.za
+- huffingtonpost.com
+- huffingtonpost.com.au
+- huffingtonpost.com.mx
+- huffingtonpost.de
+- huffingtonpost.es
+- huffingtonpost.fr
+- huffingtonpost.gr
+- huffingtonpost.in
+- huffingtonpost.it
+- huffingtonpost.jp
+- huffingtonpost.kr
+- huffpost.com
+- huffpostarabi.com
+- huffpostbrasil.com
+- huffpostmaghreb.com

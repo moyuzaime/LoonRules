@@ -1,0 +1,24 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Faronics/Faronics.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Faronics/Faronics.list
+# 规则数: 18
+# 目标: Faronics
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Faronics/Faronics.list
+domain_suffix_set:
+- clickedu.co.uk
+- deepfreeze.co.uk
+- deepfreeze.com
+- deepfreeze.com.br
+- deepfreeze.eu
+- deepfreeze.net
+- deepfreeze.tech
+- faronics.ca
+- faronics.co.uk
+- faronics.com
+- faronics.com.au
+- faronics.com.sg
+- faronics.eu
+- faronics.kayako.com
+- faronics.tech
+- faronicslabs.com
+- faronicswise.co.uk
+- faronicswise.com

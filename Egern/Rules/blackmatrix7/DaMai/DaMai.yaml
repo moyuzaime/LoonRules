@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/DaMai/DaMai.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DaMai/DaMai.list
+# 说明: 红马传媒(大麦网)
+# 规则数: 11
+# 目标: DaMai
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/DaMai/DaMai.list
+domain_suffix_set:
+- baotoo.com
+- damai.cn
+- damaicdn.cn
+- dmcdn.cn
+- jtwsm.cn
+- maikr.com
+- maitix.com
+- maitix.net
+- piao.com.cn
+- piaogroup.com
+- yanchupiaojia.com

@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Viki
+# 合并来源: blackmatrix7/ios_rule_script Viki
+# 规则数: 8
+# 目标: Viki
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Viki.list
+domain_suffix_set:
+- kalhlspd-a.akamaihd.net
+- m-content-viki.s.llnwi.net
+- twemoji.maxcdn.com
+- viki.com
+- viki.io
+- viki.net
+- vikidash.akamaized.net
+- vikiplatform.com

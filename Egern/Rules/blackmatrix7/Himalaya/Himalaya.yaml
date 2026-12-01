@@ -1,0 +1,26 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Himalaya/Himalaya.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Himalaya/Himalaya.list
+# 说明: 喜马拉雅
+# 规则数: 18
+# 目标: Himalaya
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Himalaya/Himalaya.list
+domain_suffix_set:
+- 9nali.com
+- conchdate.com
+- himalaya.com
+- himalaya.cool
+- qingxuetang.com
+- soundconch.com
+- tableauxmly.com
+- xima.tv
+- ximalaya.com
+- ximalaya.fm
+- ximalaya.tv
+- ximalayadata.com
+- xmcdn.com
+- zhishif.com
+- zhishinn.com
+- zhishiu.com
+- zhishiv.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,Himalaya*

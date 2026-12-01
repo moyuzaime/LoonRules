@@ -1,0 +1,19 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/LinkedIn/LinkedIn.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/LinkedIn/LinkedIn.list
+# 规则数: 12
+# 目标: LinkedIn
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/LinkedIn/LinkedIn.list
+domain_set:
+- e122475.dscg.akamaiedge.net
+- licdn.cn.cdn20.com
+- linkedin.sc.omtrdc.net
+domain_suffix_set:
+- bizographics.com
+- l-0005.dc-msedge.net
+- l-0005.l-msedge.net
+- licdn.cn
+- licdn.com
+- linkedin.at
+- linkedin.cn
+- linkedin.com
+- lnkd.in

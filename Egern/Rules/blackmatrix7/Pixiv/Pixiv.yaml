@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Pixiv/Pixiv.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Pixiv/Pixiv.list
+# 规则数: 8
+# 目标: Pixiv
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Pixiv/Pixiv.list
+domain_suffix_set:
+- booth.pm
+- fanbox.cc
+- pixiv.cat
+- pixiv.co.jp
+- pixiv.me
+- pixiv.net
+- pixiv.org
+- pximg.net

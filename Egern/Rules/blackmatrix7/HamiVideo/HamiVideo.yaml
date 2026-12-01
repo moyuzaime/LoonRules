@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HamiVideo/HamiVideo.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HamiVideo/HamiVideo.list
+# 规则数: 4
+# 目标: HamiVideo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HamiVideo/HamiVideo.list
+domain_set:
+- hls-hichannel.cdn.hinet.net
+domain_suffix_set:
+- hamivideo.hinet.net
+- ott.hinet.net
+domain_keyword_set:
+- hamivideo.cdn.hinet.net

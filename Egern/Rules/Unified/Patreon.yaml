@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Patreon
+# 合并来源: blackmatrix7/ios_rule_script Patreon
+# 规则数: 4
+# 目标: Patreon
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Patreon.list
+domain_set:
+- live-patreon-marketing.pantheonsite.io
+domain_suffix_set:
+- patreon.com
+- patreoncommunity.com
+- patreonusercontent.com

@@ -1,0 +1,16 @@
+# 统一规则库 | 分类: SMZDM
+# 合并来源: blackmatrix7/ios_rule_script SMZDM
+# 说明: 什么值得买
+# 规则数: 9
+# 目标: SMZDM
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/SMZDM.list
+domain_suffix_set:
+- faxianpindao.com
+- quaolai.com
+- smzdm.com
+- smzdmimg.com
+- valueq-sea.com
+- wanwuzhinan.com
+- zdm.net
+- zdmimg.com
+- zhidemai.com

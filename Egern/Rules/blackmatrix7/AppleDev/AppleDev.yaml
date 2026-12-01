@@ -1,0 +1,46 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AppleDev/AppleDev.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AppleDev/AppleDev.list
+# 规则数: 40
+# 目标: AppleDev
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AppleDev/AppleDev.list
+domain_suffix_set:
+- apple-cloudkit.com
+- apple-mapkit.com
+- apple.com.akadns.net
+- appleswift.com
+- appleworldwidedeveloper.hb-api.omtrdc.net
+- appleworldwidedeveloper.sc.omtrdc.net
+- calendarserver.org
+- carekit.org
+- courier-push-apple.com.akadns.net
+- cups.org
+- developer.apple.com
+- developerservices2.apple.com
+- devimages-cdn.apple.com
+- devstreaming-cdn.apple.com
+- foundationdb.org
+- macosforge.org
+- macruby.com
+- macruby.net
+- macruby.org
+- notary-submissions-prod.s3-accelerate.amazonaws.com
+- notary-submissions-prod.s3.us-west-2.amazonaws.com
+- p-events-delivery.akamaized.net
+- playgrounds-cdn.apple.com
+- push-apple.com.akadns.net
+- researchandcare.org
+- researchkit.cn
+- researchkit.com.cn
+- researchkit.hk
+- researchkit.net
+- researchkit.org
+- researchkit.tv
+- servicetalk.io
+- swift.org
+- swiftui.cn
+- swiftui.com.cn
+- timestamp.apple.com
+- webkit.org
+- webkitgtk.org
+- webobjects.com
+- wpewebkit.org

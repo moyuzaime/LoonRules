@@ -1,0 +1,19 @@
+# 统一规则库 | 分类: Salesforce
+# 合并来源: blackmatrix7/ios_rule_script Salesforce
+# 规则数: 13
+# 目标: Salesforce
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Salesforce.list
+domain_suffix_set:
+- force.com
+- heroku.com
+- herokuapp.com
+- herokucdn.com
+- mulesoft.com
+- salesforce.com
+- salesforce.org
+- salesforceliveagent.com
+- sfdcdigital.com
+- sfdcstatic.com
+- tableau.com
+- trailblazer.me
+- trailhead.com

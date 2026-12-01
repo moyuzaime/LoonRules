@@ -1,0 +1,39 @@
+# 统一规则库 | 分类: Verisign
+# 合并来源: blackmatrix7/ios_rule_script Verisign
+# 规则数: 33
+# 目标: Verisign
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Verisign.list
+domain_suffix_set:
+- verisign.asia
+- verisign.biz
+- verisign.ch
+- verisign.co.in
+- verisign.co.uk
+- verisign.com
+- verisign.com.au
+- verisign.com.br
+- verisign.com.cn
+- verisign.com.es
+- verisign.com.hk
+- verisign.com.sg
+- verisign.com.tw
+- verisign.com.vn
+- verisign.de
+- verisign.dk
+- verisign.es
+- verisign.fr
+- verisign.hk
+- verisign.in
+- verisign.info
+- verisign.jobs
+- verisign.mobi
+- verisign.name
+- verisign.net
+- verisign.org
+- verisign.pro
+- verisign.se
+- verisign.sg
+- verisign.tw
+- verisign.us
+- verisign.vn
+- verisigninc.com

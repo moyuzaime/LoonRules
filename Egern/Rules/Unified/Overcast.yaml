@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Overcast
+# 合并来源: blackmatrix7/ios_rule_script Overcast
+# 规则数: 2
+# 目标: Overcast
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Overcast.list
+domain_suffix_set:
+- overcast.fm
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,Overcast*

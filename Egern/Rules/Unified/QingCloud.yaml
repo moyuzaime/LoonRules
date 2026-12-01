@@ -1,0 +1,19 @@
+# 统一规则库 | 分类: QingCloud
+# 合并来源: blackmatrix7/ios_rule_script QingCloud
+# 说明: 青云QingCloud
+# 规则数: 12
+# 目标: QingCloud
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/QingCloud.list
+domain_suffix_set:
+- anybox.com
+- frontwize.com
+- kubesphere.com.cn
+- qingcache.com
+- qingcloud.cn
+- qingcloud.com
+- qingcloud.com.cn
+- qingstor.com
+- qingstorage.com
+- quanxiangyun.com
+- routewize.com
+- yunify.com

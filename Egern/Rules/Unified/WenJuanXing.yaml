@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: WenJuanXing
+# 合并来源: blackmatrix7/ios_rule_script WenJuanXing
+# 说明: 问卷星
+# 规则数: 4
+# 目标: WenJuanXing
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/WenJuanXing.list
+domain_suffix_set:
+- sojump.com
+- wjx.cn
+- wjx.com
+- wjx.top

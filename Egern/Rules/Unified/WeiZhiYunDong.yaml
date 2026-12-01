@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: WeiZhiYunDong
+# 合并来源: blackmatrix7/ios_rule_script WeiZhiYunDong
+# 说明: 微至云动
+# 规则数: 4
+# 目标: WeiZhiYunDong
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/WeiZhiYunDong.list
+domain_suffix_set:
+- dicom365.com
+- dycom365.com
+- wedcm.com
+- weiyunyingxiang.com

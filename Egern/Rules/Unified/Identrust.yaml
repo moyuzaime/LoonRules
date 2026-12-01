@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Identrust
+# 合并来源: blackmatrix7/ios_rule_script Identrust
+# 规则数: 3
+# 目标: Identrust
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Identrust.list
+domain_suffix_set:
+- identrust.co.uk
+- identrust.com
+- identrust.net

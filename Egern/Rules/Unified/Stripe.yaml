@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: Stripe
+# 合并来源: blackmatrix7/ios_rule_script Stripe
+# 规则数: 1
+# 目标: Stripe
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Stripe.list
+domain_keyword_set:
+- stripe

@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: MOOV
+# 合并来源: blackmatrix7/ios_rule_script MOOV
+# 规则数: 2
+# 目标: MOOV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/MOOV.list
+domain_suffix_set:
+- moov.hk
+- mtg.now.com

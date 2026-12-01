@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: AFP
+# 合并来源: blackmatrix7/ios_rule_script AFP
+# 规则数: 2
+# 目标: AFP
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AFP.list
+domain_suffix_set:
+- afp.com
+- afpforum.com

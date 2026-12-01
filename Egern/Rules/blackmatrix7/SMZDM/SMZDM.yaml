@@ -1,0 +1,16 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/SMZDM/SMZDM.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SMZDM/SMZDM.list
+# 说明: 什么值得买
+# 规则数: 9
+# 目标: SMZDM
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/SMZDM/SMZDM.list
+domain_suffix_set:
+- faxianpindao.com
+- quaolai.com
+- smzdm.com
+- smzdmimg.com
+- valueq-sea.com
+- wanwuzhinan.com
+- zdm.net
+- zdmimg.com
+- zhidemai.com

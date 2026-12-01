@@ -1,0 +1,31 @@
+# 统一规则库 | 分类: CaiXinChuanMei
+# 合并来源: blackmatrix7/ios_rule_script CaiXinChuanMei
+# 说明: 财新传媒
+# 规则数: 24
+# 目标: CaiXinChuanMei
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/CaiXinChuanMei.list
+domain_suffix_set:
+- caing.cn
+- caing.com
+- caixin.com
+- caixinmedia.cn
+- caixinmedia.com
+- caixinmedia.com.cn
+- caixinonline.com
+- healthpoint.cn
+- healthpoint.com.cn
+- icaing.cn
+- jianhangcaifu.com
+- lifetmt.cn
+- lifetmt.com
+- lifetmt.com.cn
+- lifetmt.net
+- lifetmt.org
+- weinews.cn
+- weinews.com.cn
+- whyenjoy.com
+- whyenjoy.com.cn
+- wusuobuneng.cn
+- wusuobuneng.com
+- wusuobuneng.com.cn
+- wusuobuneng.org

@@ -1,0 +1,46 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ChinaMobile/ChinaMobile_Resolve.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMobile/ChinaMobile_Resolve.list
+# 说明: 中国移动
+# 规则数: 38
+# 目标: ChinaMobile
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ChinaMobile/ChinaMobile_Resolve.list
+domain_suffix_set:
+- 10086.cn
+- 10086kuaixiu.com
+- 12530.com
+- 139.com
+- andfx.cn
+- andfx.net
+- chinamobile.com
+- chinamobiledevice.com
+- chinamobileltd.com
+- cmccb2b.com
+- cmdcl.cn
+- cmdcxls.com
+- cmecloud.cn
+- cmicrwx.cn
+- cmpassport.com
+- cmvideo.cn
+- cxzx10086.cn
+- ecpan.cn
+- fetion-portal.com
+- fetionpic.com
+- fxltsbl.com
+- lovev.cn
+- lovev.com
+- migu.cn
+- migucc.cn
+- migucdn.cn
+- migucloud.com
+- migufm.com
+- migugk.com
+- migutv.com
+- miguvideo.com
+- miguvideo.com.cn
+- mmarket.com
+- mmarket6.com
+- monternet.com
+- warmchina121.com
+- zdsdp.com
+ip_cidr_set:
+- 117.161.2.5/32

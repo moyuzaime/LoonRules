@@ -1,0 +1,29 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/NBC/NBC.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/NBC/NBC.list
+# 规则数: 22
+# 目标: NBC
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/NBC/NBC.list
+domain_set:
+- nbcstreaming.sc.omtrdc.net
+domain_suffix_set:
+- bravotv.com
+- cnbc.com
+- cnbcfm.com
+- eluniverso.com
+- eonline.com
+- msnbc.com
+- nbc-sports.go-vip.net
+- nbc.co
+- nbc.com
+- nbcnews.com
+- nbcsports.com
+- nbcsports.h-cdn.com
+- nbcudigitaladops.com
+- nbcuni.com
+- oxygen.com
+- peacocktv.com
+- s-nbcnews.com
+- syfy.com
+- telemundo.com
+- universalkids.com
+- usanetwork.com

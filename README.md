@@ -18,6 +18,7 @@
 | Loon | [Plugins/](Plugins/) | Loon 插件（去广告等） |
 | Egern | [ChinaUnicom/](ChinaUnicom/) | 中国联通小组件模块（YAML + Widget 脚本） |
 | Egern | [ChinaBroadnet/](ChinaBroadnet/) | 中国广电小组件模块（YAML + Widget 脚本） |
+| Egern | [Egern/Rules/](Egern/Rules/)、[Egern/Custom/](Egern/Custom/) | 由 Loon 规则转换的 Egern 规则集（脚本生成，见 [Egern/Rules/INDEX.md](Egern/Rules/INDEX.md)） |
 | 公共 | [docs/](docs/)、[scripts/](scripts/)、[test/](test/)、.github/ | 文档、同步脚本、冒烟测试、CI 工作流 |
 
 ## Egern 模块
@@ -30,6 +31,14 @@
 两个模块均支持 App / 微信与支付宝小程序自动抓取、三种显示样式（`classic` / `dash` / `ios`）、
 今日流量估算、锁屏组件与自动重试，数据只保存在本机。功能、参数、测试与常见问题的完整说明见
 [docs/EGERN_MODULES.md](docs/EGERN_MODULES.md)，联通模块细节见 [ChinaUnicom/README.md](ChinaUnicom/README.md)。
+
+### Egern 规则集（由 Loon 规则转换）
+
+仓库内全部 Loon 规则已同步提供 Egern 可用的版本：[Egern/Rules/](Egern/Rules/)（镜像 `Rules/` 的
+QuixoticHeart / blackmatrix7 / Unified 三套目录）与 [Egern/Custom/](Egern/Custom/)，由
+[scripts/loon2egern.py](scripts/loon2egern.py) 生成，同名换 `.yaml` 扩展名。
+索引与全部 Raw URL 见 [Egern/Rules/INDEX.md](Egern/Rules/INDEX.md)，格式、映射与不支持类型的处理
+见 [docs/EGERN_RULES.md](docs/EGERN_RULES.md)，转换报告见 [Egern/Rules/CONVERSION.md](Egern/Rules/CONVERSION.md)。
 
 ---
 
@@ -130,6 +139,11 @@ https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Custom/Direct.list
 1. 改动直接提交到 `main`，不开分支。
 2. 每次改动都在模块 YAML 的 `description` 里写入「更新时间」（北京时间）。
 3. 改动后运行 `node test/unicom-mini-replay.smoke.mjs`，并把结果更新到 [docs/EGERN_MODULES.md](docs/EGERN_MODULES.md)「测试」小节。
+
+**Egern 规则集**
+
+Loon 规则变更（含每天 08:00 的自动同步）后运行 `python scripts/loon2egern.py` 重新生成
+`Egern/Rules/` 与 `Egern/Custom/` 并一起提交（约定见 [docs/EGERN_RULES.md](docs/EGERN_RULES.md)）。
 
 ## 许可
 

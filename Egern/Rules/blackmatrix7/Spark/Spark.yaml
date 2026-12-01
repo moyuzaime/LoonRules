@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Spark/Spark.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Spark/Spark.list
+# 规则数: 5
+# 目标: Spark
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Spark/Spark.list
+domain_suffix_set:
+- amplitude.com
+- firebaseio.com
+- hockeyapp.net
+- readdle.com
+- smartmailcloud.com

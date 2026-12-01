@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Sling
+# 合并来源: blackmatrix7/ios_rule_script Sling
+# 规则数: 5
+# 目标: Sling
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Sling.list
+domain_suffix_set:
+- dishworld.com
+- movenetworks.com
+- movetv.com
+- sling.com
+- slinginternational.com

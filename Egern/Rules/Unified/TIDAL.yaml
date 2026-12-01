@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: TIDAL
+# 合并来源: blackmatrix7/ios_rule_script TIDAL
+# 规则数: 6
+# 目标: TIDAL
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/TIDAL.list
+domain_suffix_set:
+- tidal-cms.s3.amazonaws.com
+- tidal.com
+- tidalhifi.com
+- wimpmusic.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,TIDAL*
+# [未转换] USER-AGENT,TIDAL*dia

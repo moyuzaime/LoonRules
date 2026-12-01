@@ -1,0 +1,15 @@
+# 统一规则库 | 分类: Pixnet
+# 合并来源: blackmatrix7/ios_rule_script Pixnet
+# 规则数: 9
+# 目标: Pixnet
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Pixnet.list
+domain_suffix_set:
+- pimg.tw
+- pixanalytics.com
+- pixfs.net
+- pixinsight.com.tw
+- pixnet.cc
+- pixnet.net
+- pixnet.pro
+- pixnet.tw
+- pixplug.in

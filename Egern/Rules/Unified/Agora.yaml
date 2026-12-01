@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Agora
+# 合并来源: blackmatrix7/ios_rule_script Agora
+# 说明: 声网
+# 规则数: 3
+# 目标: Agora
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Agora.list
+domain_suffix_set:
+- agora.io
+- agoraio.cn
+- agoralab.co

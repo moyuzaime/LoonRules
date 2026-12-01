@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Pixnet/Pixnet.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Pixnet/Pixnet.list
+# 规则数: 9
+# 目标: Pixnet
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Pixnet/Pixnet.list
+domain_suffix_set:
+- pimg.tw
+- pixanalytics.com
+- pixfs.net
+- pixinsight.com.tw
+- pixnet.cc
+- pixnet.net
+- pixnet.pro
+- pixnet.tw
+- pixplug.in

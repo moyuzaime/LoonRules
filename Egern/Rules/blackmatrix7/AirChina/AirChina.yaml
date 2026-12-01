@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AirChina/AirChina.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AirChina/AirChina.list
+# 说明: 中国国航
+# 规则数: 2
+# 目标: AirChina
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AirChina/AirChina.list
+domain_suffix_set:
+- airchina.com.cn
+- airchinacargo.com

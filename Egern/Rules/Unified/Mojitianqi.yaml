@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Mojitianqi
+# 合并来源: blackmatrix7/ios_rule_script Mojitianqi
+# 说明: 墨迹天气
+# 规则数: 7
+# 目标: Mojitianqi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Mojitianqi.list
+domain_suffix_set:
+- airnut.com
+- moji.com
+- mojicb.com
+- mojichina.com
+- mojitest.com
+- moweather.com
+- xiaomo.cn

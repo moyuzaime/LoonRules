@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: HuaShuTV
+# 合并来源: blackmatrix7/ios_rule_script HuaShuTV
+# 说明: 华数TV
+# 规则数: 6
+# 目标: HuaShuTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HuaShuTV.list
+domain_suffix_set:
+- hzcnc.com
+- hzdtv.tv
+- hzman.net
+- wasu.cn
+- wasu.tv
+- wasumedia.cn

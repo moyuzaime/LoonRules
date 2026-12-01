@@ -1,0 +1,17 @@
+# 统一规则库 | 分类: 115
+# 合并来源: blackmatrix7/ios_rule_script 115
+# 规则数: 10
+# 目标: 115
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/115.list
+domain_set:
+- fhnfile.oss-cn-shenzhen.aliyuncs.com
+domain_suffix_set:
+- 115.com
+- 115cdn.com
+- 115cdn.net
+- 115img.com
+- 116cd.cn
+- 116cd.com
+- 116cd.net
+- anxia.com
+- sq.cc

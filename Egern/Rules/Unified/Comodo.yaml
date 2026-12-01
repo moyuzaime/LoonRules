@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Comodo
+# 合并来源: blackmatrix7/ios_rule_script Comodo
+# 规则数: 5
+# 目标: Comodo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Comodo.list
+domain_suffix_set:
+- comodo.com
+- comodoca.com
+- comodoca2.com
+- comodoca3.com
+- comodoca4.com

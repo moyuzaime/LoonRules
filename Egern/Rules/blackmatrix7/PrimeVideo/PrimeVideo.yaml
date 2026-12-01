@@ -1,0 +1,27 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/PrimeVideo/PrimeVideo.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/PrimeVideo/PrimeVideo.list
+# 规则数: 18
+# 目标: PrimeVideo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/PrimeVideo/PrimeVideo.list
+domain_set:
+- atv-ps.amazon.com
+- avodmp4s3ww-a.akamaihd.net
+- d1v5ir2lpwr8os.cloudfront.net
+- d22qjgkvxw22r6.cloudfront.net
+- d25xi40x97liuc.cloudfront.net
+- d27xxe7juh1us6.cloudfront.net
+- dmqdd6hw24ucf.cloudfront.net
+- fls-na.amazon.com
+- www.amazon.com
+domain_suffix_set:
+- aiv-cdn.net
+- aiv-delivery.net
+- amazonvideo.com
+- media-amazon.com
+- primevideo.com
+- pv-cdn.net
+domain_keyword_set:
+- avoddashs
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,InstantVideo.US*
+# [未转换] USER-AGENT,Prime%20Video*

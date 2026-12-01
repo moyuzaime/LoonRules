@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: BoXun
+# 合并来源: blackmatrix7/ios_rule_script BoXun
+# 规则数: 2
+# 目标: BoXun
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/BoXun.list
+domain_suffix_set:
+- bowenpress.com
+- boxun.com

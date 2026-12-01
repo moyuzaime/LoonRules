@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AppleMusic/AppleMusic.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AppleMusic/AppleMusic.list
+# 规则数: 10
+# 目标: AppleMusic
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AppleMusic/AppleMusic.list
+domain_set:
+- aod-ssl.itunes.apple.com
+- aod.itunes.apple.com
+- audio-ssl.itunes.apple.com
+- audio.itunes.apple.com
+- mvod.itunes.apple.com
+- streamingaudio.itunes.apple.com
+domain_suffix_set:
+- applemusic.com
+- blobstore.apple.com
+- music.apple.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,Music*

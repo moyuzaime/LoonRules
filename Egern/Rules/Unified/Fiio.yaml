@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Fiio
+# 合并来源: blackmatrix7/ios_rule_script Fiio
+# 说明: 飞傲
+# 规则数: 4
+# 目标: Fiio
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Fiio.list
+domain_suffix_set:
+- fiio.cn
+- fiio.com
+- fiio.com.cn
+- fiio.net

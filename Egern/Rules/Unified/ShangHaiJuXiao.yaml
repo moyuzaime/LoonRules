@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: ShangHaiJuXiao
+# 合并来源: blackmatrix7/ios_rule_script ShangHaiJuXiao
+# 说明: 上海聚效
+# 规则数: 5
+# 目标: ShangHaiJuXiao
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ShangHaiJuXiao.list
+domain_suffix_set:
+- bubuying.net
+- kuaishuru.net
+- mdvdns.com
+- mediav.com
+- mvad.com

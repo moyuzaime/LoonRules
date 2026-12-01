@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Embl/Embl.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Embl/Embl.list
+# 规则数: 7
+# 目标: Embl
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Embl/Embl.list
+domain_suffix_set:
+- ebi.ac.uk
+- embl-hamburg.de
+- embl.de
+- embl.fr
+- embl.it
+- embl.org
+- emblstatic.net

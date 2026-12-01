@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/56/56.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/56/56.list
+# 说明: 56网
+# 规则数: 10
+# 目标: 56
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/56/56.list
+domain_suffix_set:
+- 56.com
+- 56img.com
+- 56imgs.com
+- icaneasy.com
+- icanvideo.com
+- qf.com.cn
+- qianfan.tv
+- somama.com
+- v-56.com
+- vicovico.com

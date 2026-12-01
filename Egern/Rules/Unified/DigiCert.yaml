@@ -1,0 +1,20 @@
+# 统一规则库 | 分类: DigiCert
+# 合并来源: blackmatrix7/ios_rule_script DigiCert
+# 规则数: 14
+# 目标: DigiCert
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DigiCert.list
+domain_suffix_set:
+- dcocsp.cn
+- digicert-cn.com
+- digicert-validation.com
+- digicert.cn
+- digicert.com
+- digitalcertvalidation.com
+- freessl.com
+- geotrust.com
+- public-trust.com
+- quovadisglobal.com
+- rapidssl.com
+- thawte.com
+- thawte.de
+- thawte.fr

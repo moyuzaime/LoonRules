@@ -1,0 +1,18 @@
+# 统一规则库 | 分类: HoYoverse
+# 合并来源: blackmatrix7/ios_rule_script HoYoverse
+# 说明: 米哈游HoYoverse
+# 规则数: 11
+# 目标: HoYoverse
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HoYoverse.list
+domain_suffix_set:
+- genshinimpact.com
+- honkaiimpact3.com
+- honkaistarrail.com
+- hoyo.link
+- hoyolab.com
+- hoyoverse.com
+- juequling.com
+- n0vadesktop.com
+- starrails.com
+- themisweeps.com
+- yuanshen.com

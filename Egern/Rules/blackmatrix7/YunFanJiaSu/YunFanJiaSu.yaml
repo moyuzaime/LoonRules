@@ -1,0 +1,39 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/YunFanJiaSu/YunFanJiaSu.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YunFanJiaSu/YunFanJiaSu.list
+# 说明: 云帆加速
+# 规则数: 32
+# 目标: YunFanJiaSu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/YunFanJiaSu/YunFanJiaSu.list
+domain_suffix_set:
+- cdndns2.cn
+- cdndns2.net
+- cdnnodedns.cn
+- mogecloud.cn
+- mogecloud.com
+- mogecloud.net
+- mogengyun.cn
+- mogengyun.com
+- mogengyun.net
+- wertalk.com
+- yfcache.cn
+- yfcache.com
+- yfcalc.com
+- yfcdn.cn
+- yfcdn.net
+- yfcloud.com
+- yfcloud.io
+- yfcloud.work
+- yfdns.cn
+- yfdns.net
+- yfdts.net
+- yflive.cn
+- yflive.net
+- yfp2p.net
+- yfscdn.com
+- yfscdn.net
+- yunfancdn.cn
+- yunfancdn.com
+- yunfancdn.com.cn
+- yunfancdn.net
+- yunfandns.cn
+- yunfandns.com

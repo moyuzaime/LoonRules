@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: DigitalOcean
+# 合并来源: blackmatrix7/ios_rule_script DigitalOcean
+# 规则数: 4
+# 目标: DigitalOcean
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DigitalOcean.list
+domain_suffix_set:
+- digitalocean.com
+- digitaloceanspaces.com
+- do.co
+- nginxconfig.io

@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: MicrosoftEdge
+# 合并来源: blackmatrix7/ios_rule_script MicrosoftEdge
+# 规则数: 4
+# 目标: MicrosoftEdge
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/MicrosoftEdge.list
+domain_set:
+- edge.activity.windows.com
+- edge.microsoft.com
+- iecvlist.microsoft.com
+- msedge.api.cdp.microsoft.com

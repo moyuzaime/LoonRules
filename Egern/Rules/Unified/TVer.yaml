@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: TVer
+# 合并来源: blackmatrix7/ios_rule_script TVer
+# 规则数: 7
+# 目标: TVer
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/TVer.list
+domain_suffix_set:
+- dogatch.jp
+- edge.api.brightcove.com
+- gorin.jp
+- screens-lab.jp
+- tver.co.jp
+- tver.jp
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,TVer-Release*

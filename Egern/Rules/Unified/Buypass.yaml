@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Buypass
+# 合并来源: blackmatrix7/ios_rule_script Buypass
+# 规则数: 5
+# 目标: Buypass
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Buypass.list
+domain_suffix_set:
+- buypass-ssl.com
+- buypass.com
+- buypass.no
+- buypass.se
+- minid.no

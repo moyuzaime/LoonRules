@@ -1,0 +1,23 @@
+# 统一规则库 | 分类: DtDNS
+# 合并来源: blackmatrix7/ios_rule_script DtDNS
+# 规则数: 17
+# 目标: DtDNS
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DtDNS.list
+domain_suffix_set:
+- 3d-game.com
+- 4irc.com
+- b0ne.com
+- chatnook.com
+- darktech.org
+- deaftone.com
+- dtdns.com
+- dtdns.net
+- effers.com
+- etowns.net
+- etowns.org
+- flnet.org
+- gotgeeks.com
+- scieron.com
+- slyip.com
+- slyip.net
+- suroot.com

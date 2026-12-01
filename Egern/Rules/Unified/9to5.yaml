@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: 9to5
+# 合并来源: blackmatrix7/ios_rule_script 9to5
+# 规则数: 7
+# 目标: 9to5
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/9to5.list
+domain_suffix_set:
+- 9to5google.com
+- 9to5mac.com
+- 9to5terminal.com
+- 9to5toys.com
+- dronedj.com
+- electrek.co
+- spaceexplored.com

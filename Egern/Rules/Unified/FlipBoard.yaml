@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: FlipBoard
+# 合并来源: blackmatrix7/ios_rule_script FlipBoard
+# 规则数: 2
+# 目标: FlipBoard
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/FlipBoard.list
+domain_suffix_set:
+- flipboard.com
+- flipchina.cn

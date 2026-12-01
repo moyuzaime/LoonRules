@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: AppleNews
+# 合并来源: blackmatrix7/ios_rule_script AppleNews
+# 规则数: 2
+# 目标: AppleNews
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AppleNews.list
+domain_set:
+- gspe1-ssl.ls.apple.com
+- news-client-search.apple.com

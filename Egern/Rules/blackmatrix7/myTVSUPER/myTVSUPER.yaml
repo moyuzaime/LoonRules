@@ -1,0 +1,16 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/myTVSUPER/myTVSUPER.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/myTVSUPER/myTVSUPER.list
+# 规则数: 7
+# 目标: myTVSUPER
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/myTVSUPER/myTVSUPER.list
+domain_set:
+- mytvsuperlimited.hb.omtrdc.net
+- mytvsuperlimited.sc.omtrdc.net
+domain_suffix_set:
+- mytvsuper.com
+- tvb.com
+domain_keyword_set:
+- nowtv100
+- rthklive
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,mytv*

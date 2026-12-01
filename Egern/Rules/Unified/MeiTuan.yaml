@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: MeiTuan
+# 合并来源: blackmatrix7/ios_rule_script MeiTuan
+# 说明: 美团
+# 规则数: 7
+# 目标: MeiTuan
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/MeiTuan.list
+domain_suffix_set:
+- dianping.com
+- maoyan.com
+- meituan.com
+- meituan.net
+- mtyun.com
+- neixin.cn
+- sankuai.com

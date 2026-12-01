@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/YiChe/YiChe.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YiChe/YiChe.list
+# 说明: 易车
+# 规则数: 5
+# 目标: YiChe
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/YiChe/YiChe.list
+domain_suffix_set:
+- bitauto.com
+- bitautoimg.com
+- cheyisou.com
+- yccdn.com
+- yiche.com

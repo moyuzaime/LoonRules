@@ -1,0 +1,24 @@
+# 来源: QuixoticHeart/rule-set@ruleset/loon/apns.list
+# 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/apns.list
+# 说明: Apple Push Notification Service 苹果推送服务
+# 规则数: 13
+# 目标: apns
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/apns.list
+no_resolve: true
+domain_set:
+- identity.apple.com
+domain_suffix_set:
+- akadns.net
+- push.apple.com
+domain_keyword_set:
+- apple.com.edgekey.net
+ip_cidr_set:
+- 17.188.128.0/18
+- 17.188.20.0/23
+- 17.249.0.0/16
+- 17.252.0.0/16
+- 17.57.144.0/22
+- '2403:300:a42::/48'
+- '2403:300:a51::/48'
+- '2620:149:a44::/48'
+- '2a01:b740:a42::/48'

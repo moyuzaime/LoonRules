@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: Intercom
+# 合并来源: blackmatrix7/ios_rule_script Intercom
+# 规则数: 4
+# 目标: Intercom
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Intercom.list
+domain_suffix_set:
+- intercom.com
+- intercom.io
+- intercomassets.com
+- intercomcdn.com

@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: KuaiDi100
+# 合并来源: blackmatrix7/ios_rule_script KuaiDi100
+# 说明: 快递100
+# 规则数: 6
+# 目标: KuaiDi100
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/KuaiDi100.list
+domain_suffix_set:
+- baidiapp.com
+- baidinet.com
+- ckd.im
+- kd100.com
+- kuaidi100.com
+- kuaidilab.com

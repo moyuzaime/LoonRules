@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/TelegramNL/TelegramNL_Resolve.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TelegramNL/TelegramNL_Resolve.list
+# 规则数: 5
+# 目标: TelegramNL
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/TelegramNL/TelegramNL_Resolve.list
+ip_cidr_set:
+- 149.154.160.0/20
+- 91.108.4.0/22
+- 91.108.8.0/22
+- '2001:67c:4e8::/48'
+- '2001:b28:f23c::/48'

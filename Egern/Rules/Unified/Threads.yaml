@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: Threads
+# 合并来源: blackmatrix7/ios_rule_script Threads
+# 规则数: 1
+# 目标: Threads
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Threads.list
+domain_suffix_set:
+- threads.net

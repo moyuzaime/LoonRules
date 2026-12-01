@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: SourceForge
+# 合并来源: blackmatrix7/ios_rule_script SourceForge
+# 规则数: 4
+# 目标: SourceForge
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/SourceForge.list
+domain_suffix_set:
+- fsdn.com
+- sf.net
+- sourceforge.com
+- sourceforge.net

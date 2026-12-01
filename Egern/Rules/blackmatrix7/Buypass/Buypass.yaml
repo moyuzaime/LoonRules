@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Buypass/Buypass.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Buypass/Buypass.list
+# 规则数: 5
+# 目标: Buypass
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Buypass/Buypass.list
+domain_suffix_set:
+- buypass-ssl.com
+- buypass.com
+- buypass.no
+- buypass.se
+- minid.no

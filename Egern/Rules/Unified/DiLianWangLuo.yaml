@@ -1,0 +1,21 @@
+# 统一规则库 | 分类: DiLianWangLuo
+# 合并来源: blackmatrix7/ios_rule_script DiLianWangLuo
+# 说明: 帝联网络
+# 规则数: 14
+# 目标: DiLianWangLuo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DiLianWangLuo.list
+domain_suffix_set:
+- acadn.cn
+- acadn.com
+- bbbcdns.com
+- dlgslb.cn
+- dlgslb.net
+- dwion.com
+- fastcdn.com
+- fastcdn.com.cn
+- flxdns.cn
+- flxdns.com
+- globalcdn.cn
+- mcadn.cn
+- tlgslb.cn
+- tlgslb.com

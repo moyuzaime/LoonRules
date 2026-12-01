@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/BOCOM/BOCOM.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/BOCOM/BOCOM.list
+# 说明: 交通银行
+# 规则数: 6
+# 目标: BOCOM
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/BOCOM/BOCOM.list
+domain_suffix_set:
+- 95559.com.cn
+- 95559.sh.cn
+- bankcomm.com
+- bankcomm.com.au
+- bankcomm.com.mo
+- bankcomm.com.tw

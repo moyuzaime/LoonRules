@@ -1,0 +1,19 @@
+# 统一规则库 | 分类: Mail
+# 合并来源: blackmatrix7/ios_rule_script Mail
+# 规则数: 12
+# 目标: Mail
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Mail.list
+domain_set:
+- apple.imap.mail.yahoo.com
+- apple.smtp.mail.yahoo.com
+- imap-mail.outlook.com
+- imap.gmail.com
+- outlook.office365.com
+- pop.gmail.com
+- smtp-mail.outlook.com
+- smtp.gmail.com
+- smtp.office365.com
+domain_suffix_set:
+- imap.yandex.com
+- m.hotmail.com
+- smtp.yandex.com

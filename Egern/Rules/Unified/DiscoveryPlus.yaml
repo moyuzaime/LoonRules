@@ -1,0 +1,26 @@
+# 统一规则库 | 分类: DiscoveryPlus
+# 合并来源: blackmatrix7/ios_rule_script DiscoveryPlus
+# 规则数: 17
+# 目标: DiscoveryPlus
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DiscoveryPlus.list
+domain_set:
+- discovery-us.conax.cloud
+- dplus-northamerica-cloudfront-gcs.prod-vod.h264.io
+- dplus-northamerica.media-edge.prod-vod.h264.io
+domain_suffix_set:
+- disco-api.com
+- discovery.com
+- discoveryplus.co.uk
+- discoveryplus.com
+- discoveryplus.in
+- dnitv.com
+- fwmrm.net
+- getblueshift.com
+- litix.io
+- mobile-collector.newrelic.com
+- uplynk.com
+domain_keyword_set:
+- discovery.uplynk.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,DPlus*
+# [未转换] USER-AGENT,discovery+*

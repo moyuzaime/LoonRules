@@ -1,0 +1,17 @@
+# 统一规则库 | 分类: Slack
+# 合并来源: blackmatrix7/ios_rule_script Slack
+# 规则数: 11
+# 目标: Slack
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Slack.list
+domain_suffix_set:
+- slack-core.com
+- slack-edge.com
+- slack-files.com
+- slack-imgs.com
+- slack-msgs.com
+- slack-redir.net
+- slack.com
+- slackb.com
+- slackcertified.com
+- slackdemo.com
+- slackhq.com

@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Emojipedia
+# 合并来源: blackmatrix7/ios_rule_script Emojipedia
+# 规则数: 3
+# 目标: Emojipedia
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Emojipedia.list
+domain_suffix_set:
+- emojipedia.org
+- worldemojiawards.com
+- worldemojiday.com

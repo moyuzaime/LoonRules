@@ -1,0 +1,25 @@
+# 统一规则库 | 分类: PPTV
+# 合并来源: blackmatrix7/ios_rule_script PPTV
+# 规则数: 19
+# 目标: PPTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/PPTV.list
+domain_suffix_set:
+- bkrent.cn
+- g1d.net
+- iptv.com.cn
+- jiwunote.com.cn
+- kidkk.cn
+- kidpp.cn
+- kidsn.cn
+- kidyy.cn
+- pplive.cn
+- pplive.com
+- pplive.com.cn
+- pplive.net
+- pptv.com
+- pptvdata.com
+- pptvimg.com
+- pptvnet.com
+- pptvyun.com
+- snrent.cn
+- synacast.com

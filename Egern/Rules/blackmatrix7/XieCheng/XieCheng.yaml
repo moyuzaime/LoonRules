@@ -1,0 +1,36 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/XieCheng/XieCheng.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/XieCheng/XieCheng.list
+# 说明: 携程
+# 规则数: 29
+# 目标: XieCheng
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/XieCheng/XieCheng.list
+domain_suffix_set:
+- c-ctrip.com
+- colinker.com
+- ctrip.cn
+- ctrip.co.id
+- ctrip.co.kr
+- ctrip.co.th
+- ctrip.com
+- ctrip.com.hk
+- ctrip.my
+- ctrip.sg
+- ctripbiz.com
+- ctripbuy.hk
+- ctripteam.com
+- doticloud.com
+- easytrip.com
+- hhtravel.com
+- hhtravel.com.tw
+- izuchebao.com
+- lvtds.com
+- shuntu.cn
+- skysea.com
+- suanya.cn
+- suanya.com
+- tieyou.com
+- toptown.cn
+- toursbms.com
+- trip.com
+- tripcdn.com
+- vipdlt.com

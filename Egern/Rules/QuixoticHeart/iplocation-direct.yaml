@@ -1,0 +1,33 @@
+# 来源: QuixoticHeart/rule-set@ruleset/loon/iplocation-direct.list
+# 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/iplocation-direct.list
+# 说明: 修改国内软件 IP 归属地的直连规则，直连规则须放置在代理规则之前
+# 规则数: 25
+# 目标: iplocation-direct
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/iplocation-direct.list
+domain_set:
+- china-img.soulapp.cn
+- dotsocr.xiaohongshu.com
+- img.soulapp.cn
+- y.qq.com
+domain_suffix_set:
+- akm-tct.douyucdn.cn
+- bilivideo.com
+- danmuproxy.douyu.com
+- ecombdapi.com
+- hdslb.com
+- hls1a-akm.douyucdn.cn
+- hls3-akm.douyucdn.cn
+- hls3a-akm.douyucdn.cn
+- hlsa-akm.douyucdn.cn
+- img.douyucdn.cn
+- lf127.net
+- rednotecdn.com
+- szbdyd.com
+- tc-tct1.douyucdn.cn
+- tx2play1.douyucdn.cn
+- vplay1a.douyucdn.cn
+- vplay3a.douyucdn.cn
+- ws-tct.douyucdn.cn
+- ws3.douyucdn.cn
+- wsproxy.douyu.com
+- zijieapi.com

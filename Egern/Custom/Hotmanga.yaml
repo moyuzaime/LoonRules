@@ -1,0 +1,17 @@
+# 热辣漫画
+# API 域名（DOMAIN-SUFFIX 覆盖裸域与 mapi 子域）
+# 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Hotmanga.list
+domain_set:
+- api.manga2025.com
+- 2024manga.com
+- relamanhua.com
+- manga2024.com
+- m.manga2025.com
+- www.manga2025.com
+domain_suffix_set:
+- hotmangasg.com
+- hotmangasd.com
+- hotmangasf.com
+- elfgjfghkk.club
+- fgjfghkkcenter.club
+- fgjfghkk.club

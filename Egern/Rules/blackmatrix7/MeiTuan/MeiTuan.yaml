@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/MeiTuan/MeiTuan.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/MeiTuan/MeiTuan.list
+# 说明: 美团
+# 规则数: 7
+# 目标: MeiTuan
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/MeiTuan/MeiTuan.list
+domain_suffix_set:
+- dianping.com
+- maoyan.com
+- meituan.com
+- meituan.net
+- mtyun.com
+- neixin.cn
+- sankuai.com

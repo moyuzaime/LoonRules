@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/KingSmith/KingSmith.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/KingSmith/KingSmith.list
+# 说明: 金史密斯
+# 规则数: 4
+# 目标: KingSmith
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/KingSmith/KingSmith.list
+domain_suffix_set:
+- kingsmith.cn
+- kingsmith.com.cn
+- walkingpad.cn
+- walkingpad.com

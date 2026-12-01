@@ -1,0 +1,36 @@
+# 统一规则库 | 分类: NGAA
+# 合并来源: blackmatrix7/ios_rule_script NGAA
+# 说明: 新流云
+# 规则数: 29
+# 目标: NGAA
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/NGAA.list
+domain_suffix_set:
+- chinagslb.cn
+- chinagslb.com
+- chinagslb.net
+- cngslb.cn
+- cngslb.com
+- cngslb.net
+- ispcache.cn
+- ispcache.net
+- kuaifan.shop
+- ngaa.cn
+- ngaa.com.cn
+- ngaa.info
+- ngaa.net.cn
+- ngaa.org.cn
+- ngaa.shop
+- ngaa.top
+- ngaacdn.cn
+- ngaacdn.com
+- ngaacdn.net
+- ngaagslb.cn
+- ngaagslb.com
+- ngaagslb.net
+- sinocache.cn
+- sinocache.com.cn
+- sinocache.net
+- sinogslb.cn
+- sinogslb.com
+- sinogslb.net
+- speedin.shop

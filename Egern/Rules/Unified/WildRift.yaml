@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: WildRift
+# 合并来源: blackmatrix7/ios_rule_script WildRift
+# 规则数: 3
+# 目标: WildRift
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/WildRift.list
+domain_suffix_set:
+- pvp.net
+- riotcdn.net
+- riotgames.com

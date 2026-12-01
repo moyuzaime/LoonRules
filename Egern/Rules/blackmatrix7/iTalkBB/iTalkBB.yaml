@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/iTalkBB/iTalkBB.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/iTalkBB/iTalkBB.list
+# 规则数: 3
+# 目标: iTalkBB
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/iTalkBB/iTalkBB.list
+domain_suffix_set:
+- api.tv.colnv.com
+- italkbb.com
+- italkbbtv.com

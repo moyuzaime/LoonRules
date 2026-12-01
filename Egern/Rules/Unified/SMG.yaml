@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: SMG
+# 合并来源: blackmatrix7/ios_rule_script SMG
+# 规则数: 4
+# 目标: SMG
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/SMG.list
+domain_suffix_set:
+- cptn.tv
+- sava.sh.cn
+- smg.cn
+- smg.sh.cn

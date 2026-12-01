@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Niconico/Niconico.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Niconico/Niconico.list
+# 规则数: 10
+# 目标: Niconico
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Niconico/Niconico.list
+domain_suffix_set:
+- dmc.nico
+- nicodic.jp
+- nicomanga.jp
+- niconico.com
+- nicoseiga.jp
+- nicovideo.jp
+- nimg.jp
+- simg.jp
+- socdm.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,Niconico*

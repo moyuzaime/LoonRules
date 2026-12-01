@@ -1,0 +1,16 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Bing/Bing.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Bing/Bing.list
+# 说明: 必应
+# 规则数: 9
+# 目标: Bing
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Bing/Bing.list
+domain_suffix_set:
+- bing.com
+- bing.com.cn
+- bing.net
+- bingads.com
+- bingagencyawards.com
+- bingapistatistics.com
+- bingsandbox.com
+- bingvisualsearch.com
+- bingworld.com

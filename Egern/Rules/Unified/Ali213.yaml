@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: Ali213
+# 合并来源: blackmatrix7/ios_rule_script Ali213
+# 说明: 游侠网
+# 规则数: 1
+# 目标: Ali213
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Ali213.list
+domain_suffix_set:
+- ali213.net

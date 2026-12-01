@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: VipShop
+# 合并来源: blackmatrix7/ios_rule_script VipShop
+# 说明: 唯品会
+# 规则数: 4
+# 目标: VipShop
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/VipShop.list
+domain_suffix_set:
+- appsimg.com
+- appvipshop.com
+- vip.com
+- vipstatic.com

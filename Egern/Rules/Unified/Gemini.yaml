@@ -1,0 +1,21 @@
+# 统一规则库 | 分类: Gemini
+# 合并来源: blackmatrix7/ios_rule_script Gemini
+# 规则数: 13
+# 目标: Gemini
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Gemini.list
+domain_set:
+- ai.google.dev
+- alkalimakersuite-pa.clients6.google.com
+- makersuite.google.com
+domain_suffix_set:
+- bard.google.com
+- deepmind.com
+- deepmind.google
+- gemini.google.com
+- generativeai.google
+- proactivebackend-pa.googleapis.com
+- apis.google.com
+domain_keyword_set:
+- colab
+- developerprofiles
+- generativelanguage

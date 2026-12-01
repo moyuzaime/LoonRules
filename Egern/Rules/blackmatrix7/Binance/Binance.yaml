@@ -1,0 +1,19 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Binance/Binance.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Binance/Binance.list
+# 说明: 币安交易所
+# 规则数: 12
+# 目标: Binance
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Binance/Binance.list
+domain_suffix_set:
+- appsflayer.com
+- binance.cloud
+- binance.com
+- binance.me
+- binancecnt.com
+- binancefuture.com
+- bnappzh.co
+- bnbstatic.com
+- bnbzh.ac
+- bntrace.com
+- saasexch.cc
+- saasexch.com

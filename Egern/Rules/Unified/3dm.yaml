@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: 3dm
+# 合并来源: blackmatrix7/ios_rule_script 3dm
+# 规则数: 1
+# 目标: 3dm
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/3dm.list
+domain_suffix_set:
+- 3dmgame.com

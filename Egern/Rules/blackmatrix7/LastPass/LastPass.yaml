@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/LastPass/LastPass.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/LastPass/LastPass.list
+# 规则数: 2
+# 目标: LastPass
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/LastPass/LastPass.list
+domain_suffix_set:
+- lastpass.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,LastPass*

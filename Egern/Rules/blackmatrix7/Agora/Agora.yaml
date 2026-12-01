@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Agora/Agora.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Agora/Agora.list
+# 说明: 声网
+# 规则数: 3
+# 目标: Agora
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Agora/Agora.list
+domain_suffix_set:
+- agora.io
+- agoraio.cn
+- agoralab.co

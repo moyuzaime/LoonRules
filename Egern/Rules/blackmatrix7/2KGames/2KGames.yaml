@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/2KGames/2KGames.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/2KGames/2KGames.list
+# 规则数: 4
+# 目标: 2KGames
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/2KGames/2KGames.list
+domain_suffix_set:
+- 2k.com
+- 2kcoretech.online
+- 2kgames.com
+- take2games.com

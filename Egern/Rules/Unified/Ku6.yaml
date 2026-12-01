@@ -1,0 +1,18 @@
+# 统一规则库 | 分类: Ku6
+# 合并来源: blackmatrix7/ios_rule_script Ku6
+# 说明: 酷6
+# 规则数: 11
+# 目标: Ku6
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Ku6.list
+domain_suffix_set:
+- feedsp.com
+- juchang.cn
+- juchang.com.cn
+- ku6.cn
+- ku6.com
+- ku6.com.cn
+- ku6.net
+- ku6cdn.com
+- ku6img.com
+- ku6vms.com
+- weiguan.com

@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: QuickConnect
+# 合并来源: blackmatrix7/ios_rule_script QuickConnect
+# 规则数: 6
+# 目标: QuickConnect
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/QuickConnect.list
+domain_set:
+- account.synology.com
+- global.quickconnect.cn
+- sns.synology.com
+domain_suffix_set:
+- download.synology.com
+- quickconnect.com
+- quickconnect.to

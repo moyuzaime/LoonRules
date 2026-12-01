@@ -1,0 +1,22 @@
+# 统一规则库 | 分类: CEB
+# 合并来源: blackmatrix7/ios_rule_script CEB
+# 说明: 光大银行
+# 规则数: 15
+# 目标: CEB
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/CEB.list
+domain_suffix_set:
+- cebbank.com
+- ceblease.com
+- eb-ind.com
+- ebasset.com
+- ebchina.com
+- ebchinaintl.com
+- ebf.com.cn
+- ebfcn.com
+- ebfortune.com
+- ebscn-am.com
+- ebscn.com
+- ebtrust.com
+- everbright.com
+- secec.com
+- sunlife-everbright.com

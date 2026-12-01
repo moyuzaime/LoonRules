@@ -1,0 +1,28 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Zee/Zee.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Zee/Zee.list
+# 规则数: 22
+# 目标: Zee
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Zee/Zee.list
+domain_suffix_set:
+- bgr.in
+- bollywoodlife.com
+- careerfundas.com
+- cricketcountry.com
+- dnai.in
+- dnaindia.com
+- earngeek.com
+- ekhindi.com
+- ind.sh
+- india.com
+- indiancolleges.com
+- itripto.com
+- oncars.in
+- prepsure.com
+- thehealthsite.com
+- wionews.com
+- yo1health.com
+- zee.com
+- zeebiz.com
+- zeeentertainment.com
+- zeenews-fonts.s3.amazonaws.com
+- zeenews.com

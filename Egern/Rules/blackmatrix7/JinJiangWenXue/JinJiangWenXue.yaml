@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/JinJiangWenXue/JinJiangWenXue.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/JinJiangWenXue/JinJiangWenXue.list
+# 说明: 晋江文学
+# 规则数: 7
+# 目标: JinJiangWenXue
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/JinJiangWenXue/JinJiangWenXue.list
+domain_suffix_set:
+- chaba123.com
+- jjwxc.cn
+- jjwxc.com
+- jjwxc.net
+- jjwxc.org
+- jjycw.net
+- robook.com

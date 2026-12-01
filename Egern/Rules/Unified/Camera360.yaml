@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: Camera360
+# 合并来源: blackmatrix7/ios_rule_script Camera360
+# 规则数: 8
+# 目标: Camera360
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Camera360.list
+domain_suffix_set:
+- 360in.com
+- 52photo.com
+- c360dn.com
+- camera360.com
+- saladvideo.com
+- yipai.info
+- yipai360.com
+- ypjc.cloud

@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: Snap
+# 合并来源: blackmatrix7/ios_rule_script Snap
+# 规则数: 6
+# 目标: Snap
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Snap.list
+domain_suffix_set:
+- sc-cdn.net
+- snap-dev.net
+- snap.com
+- snapads.com
+- snapchat.com
+- snapkit.co

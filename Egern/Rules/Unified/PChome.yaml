@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: PChome
+# 合并来源: blackmatrix7/ios_rule_script PChome
+# 规则数: 5
+# 目标: PChome
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/PChome.list
+domain_suffix_set:
+- ecapi-pchome.cdn.hinet.net
+- ecimg.tw
+- pchome.com.tw
+- pchomepay.com.tw
+- pcloud.tw

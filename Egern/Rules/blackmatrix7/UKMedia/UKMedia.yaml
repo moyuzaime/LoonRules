@@ -1,0 +1,42 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/UKMedia/UKMedia.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/UKMedia/UKMedia.list
+# 规则数: 33
+# 目标: UKMedia
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/UKMedia/UKMedia.list
+domain_set:
+- itvpnp.live.ott.irdeto.com
+- itvpnp.stage.ott.irdeto.com
+- itvpnpmobile-a.akamaihd.net
+- vod-dash-ww-live.akamaized.net
+- vod-thumb-ww-live.akamaized.net
+- vs-cmaf-pushb-ww-live.akamaized.net
+domain_suffix_set:
+- bb-static.com
+- bbc
+- bbc-reporting-api.app
+- bbc.co
+- bbc.co.uk
+- bbc.com
+- bbc.in
+- bbc.net.uk
+- bbcchinese.com
+- bbci.co
+- bbci.co.uk
+- bbcmedia.co.uk
+- bbcpersian.com
+- bbcverticals.com
+- bidi.net.uk
+- britbox.co.uk
+- britbox.com
+- c4assets.com
+- channel4.com
+- itv.com
+- itvstatic.com
+- massive-itv.com
+domain_keyword_set:
+- bbcfmt
+- uk-live
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,All4*
+# [未转换] USER-AGENT,BBCiPlayer*
+# [未转换] USER-AGENT,ITV_Player*

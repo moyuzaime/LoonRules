@@ -1,0 +1,28 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Rarbg/Rarbg.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Rarbg/Rarbg.list
+# 规则数: 22
+# 目标: Rarbg
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Rarbg/Rarbg.list
+domain_suffix_set:
+- dyncdn.me
+- proxyrarbg.org
+- rarbg.bypassed.org
+- rarbg.is
+- rarbg.link
+- rarbg.me
+- rarbg.to
+- rarbg.unblocked.vc
+- rarbgaccess.org
+- rarbgaccessed.org
+- rarbgget.org
+- rarbggo.org
+- rarbgmirror.com
+- rarbgmirror.org
+- rarbgmirror.xyz
+- rarbgproxy.org
+- rarbgprx.org
+- rarbgs.com
+- rarbgto.org
+- rarbgunblock.com
+- rarbgunblock.org
+- rarbgway.org

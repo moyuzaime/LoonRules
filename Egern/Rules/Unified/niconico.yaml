@@ -1,0 +1,21 @@
+# 统一规则库 | 分类: niconico
+# 合并来源: QuixoticHeart/rule-set niconico; blackmatrix7/ios_rule_script Niconico
+# 说明: Niconico 视频网站
+# 规则数: 13
+# 目标: niconico
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/niconico.list
+domain_suffix_set:
+- nico
+- nico.ms
+- nicochannel.jp
+- nicodic.jp
+- nicomanga.jp
+- niconico.com
+- nicoseiga.jp
+- nicovideo.jp
+- nimg.jp
+- simg.jp
+- socdm.com
+- dmc.nico
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,Niconico*

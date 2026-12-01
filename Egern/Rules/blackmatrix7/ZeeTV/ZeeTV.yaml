@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/ZeeTV/ZeeTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ZeeTV/ZeeTV.list
+# 规则数: 9
+# 目标: ZeeTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/ZeeTV/ZeeTV.list
+domain_suffix_set:
+- z5.app
+- z5.com
+- zee5.com
+- zee5.in
+- zee5.tv
+- zeebioskop.com
+- zeetv.co.uk
+- zeetv.com
+- zeeuk.com

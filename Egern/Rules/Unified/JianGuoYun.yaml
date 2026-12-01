@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: JianGuoYun
+# 合并来源: blackmatrix7/ios_rule_script JianGuoYun
+# 说明: 坚果云
+# 规则数: 5
+# 目标: JianGuoYun
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/JianGuoYun.list
+domain_suffix_set:
+- gdfgq.club
+- jianguopuzi.com
+- jianguoyun.com
+- nutstore.net
+- nutstorehq.com

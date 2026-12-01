@@ -1,0 +1,52 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Apple/Apple.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple.list
+# 规则数: 43
+# 目标: Apple
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Apple/Apple.list
+no_resolve: true
+domain_keyword_set:
+- apple-support.akadns.net
+- apple.com.akadns.net
+- apple.com.edgekey.net
+- buy.itunes.apple.com
+- smp-device
+- testflight
+- icloud.com.akadns.net
+ip_cidr_set:
+- 139.178.128.0/18
+- 144.178.0.0/19
+- 144.178.36.0/22
+- 144.178.48.0/20
+- 17.0.0.0/8
+- 192.35.50.0/24
+- 198.183.17.0/24
+- 205.180.175.0/24
+- 63.92.224.0/19
+- 65.199.22.0/23
+- '2403:300::/32'
+- '2620:149::/32'
+- '2a01:b740::/32'
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,*FindMyiPhone?
+# [未转换] USER-AGENT,*Music?
+# [未转换] USER-AGENT,*WeatherFoundation*
+# [未转换] USER-AGENT,*com.apple.Maps?
+# [未转换] USER-AGENT,*com.apple.mobileme.fmip1
+# [未转换] USER-AGENT,FMDClient*
+# [未转换] USER-AGENT,FMFD*
+# [未转换] USER-AGENT,FindMyFriends*
+# [未转换] USER-AGENT,FindMyiPhone*
+# [未转换] USER-AGENT,Maps*
+# [未转换] USER-AGENT,Wallet*
+# [未转换] USER-AGENT,com.apple.Maps
+# [未转换] USER-AGENT,com.apple.appstored*
+# [未转换] USER-AGENT,fmflocatord*
+# [未转换] USER-AGENT,geod*
+# [未转换] USER-AGENT,locationd*
+# [未转换] USER-AGENT,passd*
+# [未转换] USER-AGENT,Music*
+# [未转换] USER-AGENT,AppleNews*
+# [未转换] USER-AGENT,AppleTV*
+# [未转换] USER-AGENT,com.apple.news*
+# [未转换] USER-AGENT,com.apple.trustd*
+# [未转换] USER-AGENT,com.apple.tv*

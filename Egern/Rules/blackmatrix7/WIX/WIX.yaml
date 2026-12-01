@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/WIX/WIX.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WIX/WIX.list
+# 规则数: 9
+# 目标: WIX
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/WIX/WIX.list
+domain_suffix_set:
+- editorx.com
+- parastorage.com
+- wix-code.com
+- wix.com
+- wixanswers.com
+- wixapps.net
+- wixmp.com
+- wixsite.com
+- wixstatic.com

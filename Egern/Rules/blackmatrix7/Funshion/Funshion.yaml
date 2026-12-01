@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Funshion/Funshion.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Funshion/Funshion.list
+# 说明: 风行网
+# 规则数: 10
+# 目标: Funshion
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Funshion/Funshion.list
+domain_suffix_set:
+- 9iwanwan.com
+- 9ixiuxiu.com
+- fspcdn.com
+- fun.tv
+- funshion.com
+- funshion.net
+- funshion.tv
+- ibidian.com
+- jvcsmart.cn
+- jvcsmart.com.cn

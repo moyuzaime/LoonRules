@@ -1,0 +1,38 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/SuNing/SuNing.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SuNing/SuNing.list
+# 说明: 苏宁
+# 规则数: 31
+# 目标: SuNing
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/SuNing/SuNing.list
+domain_suffix_set:
+- 10035.com.cn
+- chinadzfp.com
+- cloudytrace.cn
+- cloudytrace.com
+- cloudytrace.org
+- cnsuning.com
+- laox.cn
+- pinjiago.cn
+- pinjiago.com
+- redbaby.com.cn
+- sndlj.cn
+- snqrc.cn
+- suning.cn
+- suning.com
+- suningcdn.cn
+- suningcdn.com
+- suningcdn.net
+- suningcloud.com
+- suningdns.cn
+- suningdns.com
+- suningdns.net
+- suningestate.com
+- suninggslb.cn
+- suninggslb.net
+- suningholdings.com
+- suninghotel.com
+- suningmail.com
+- suningyunyou.cn
+- suningyunyou.com
+- wuliuyun.com
+- yifubao.com

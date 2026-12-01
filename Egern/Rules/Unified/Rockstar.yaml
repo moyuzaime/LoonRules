@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Rockstar
+# 合并来源: blackmatrix7/ios_rule_script Rockstar
+# 规则数: 5
+# 目标: Rockstar
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Rockstar.list
+domain_suffix_set:
+- gamedownloads-rockstargames-com.akamaized.net
+- media-rockstargames-com.akamaized.net
+- rockstargames.com
+- rsg.sc
+- videos-rockstargames-com.akamaized.net

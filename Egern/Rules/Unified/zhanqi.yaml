@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: zhanqi
+# 合并来源: blackmatrix7/ios_rule_script zhanqi
+# 说明: 战旗
+# 规则数: 1
+# 目标: zhanqi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/zhanqi.list
+domain_suffix_set:
+- zhanqi.tv

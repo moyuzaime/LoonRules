@@ -1,0 +1,15 @@
+# 统一规则库 | 分类: ZeeTV
+# 合并来源: blackmatrix7/ios_rule_script ZeeTV
+# 规则数: 9
+# 目标: ZeeTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ZeeTV.list
+domain_suffix_set:
+- z5.app
+- z5.com
+- zee5.com
+- zee5.in
+- zee5.tv
+- zeebioskop.com
+- zeetv.co.uk
+- zeetv.com
+- zeeuk.com

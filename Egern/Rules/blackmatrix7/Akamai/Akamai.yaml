@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Akamai/Akamai.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Akamai/Akamai.list
+# 规则数: 6
+# 目标: Akamai
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Akamai/Akamai.list
+domain_suffix_set:
+- akamai.com
+- akamai.net
+- akamaiedge.net
+- akamaihd.net
+- akamaistream.net
+- akamaized.net

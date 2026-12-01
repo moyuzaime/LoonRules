@@ -1,0 +1,30 @@
+# 统一规则库 | 分类: onedrive
+# 合并来源: QuixoticHeart/rule-set onedrive; blackmatrix7/ios_rule_script OneDrive
+# 说明: OneDrive 网盘
+# 规则数: 21
+# 目标: onedrive
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/onedrive.list
+domain_suffix_set:
+- 1drv.com
+- livefilestore.com
+- microsoftpersonalcontent.com
+- oneclient.sfx.ms
+- onedrive
+- onedrive.com
+- onedrive.live.com
+- onedriveupdater
+- photos.live.com
+- sharepoint.cn
+- sharepoint.com
+- sharepointonline.com
+- skydrive.wns.windows.com
+- spoprod-a.akamaihd.net
+- storage.live.com
+- storage.msn.com
+domain_keyword_set:
+- 1drv
+- onedrive
+- skydrive
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] PROCESS-NAME,OneDrive
+# [未转换] PROCESS-NAME,OneDriveUpdater

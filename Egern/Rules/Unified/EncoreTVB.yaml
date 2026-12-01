@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: EncoreTVB
+# 合并来源: blackmatrix7/ios_rule_script EncoreTVB
+# 规则数: 6
+# 目标: EncoreTVB
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/EncoreTVB.list
+domain_set:
+- bcbolt446c5271-a.akamaihd.net
+- content.jwplatform.com
+- edge.api.brightcove.com
+- videos-f.jwpsrv.com
+domain_suffix_set:
+- encoretvb.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,encoreTVB*

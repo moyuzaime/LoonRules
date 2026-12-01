@@ -1,0 +1,38 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AppleDaily/AppleDaily.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AppleDaily/AppleDaily.list
+# 规则数: 32
+# 目标: AppleDaily
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AppleDaily/AppleDaily.list
+domain_suffix_set:
+- appledaily.com
+- appledaily.com.hk
+- appledaily.com.tw
+- appledaily.hk
+- applefruity.com
+- applehealth.com.hk
+- atnext.com
+- bestmallawards.com
+- deluxe.com.hk
+- eracom.com.tw
+- next.hk
+- nextdigital.com.hk
+- nextdigital.com.tw
+- nextfilm.com.hk
+- nextmag.com.tw
+- nextmedia.com
+- nextmedia.com.tw
+- nextmgz.com
+- nextplus.com.hk
+- nexttv.com.tw
+- nextwork.com.hk
+- nextwork.com.tw
+- nextwork.hk
+- nextwork.tw
+- nxtdig.com.hk
+- nxtdig.com.tw
+- omoplanet.com
+- privilege.hk
+- privilege.tw
+- sharpdaily.tw
+- tomonews.net
+- twnextdigital.com

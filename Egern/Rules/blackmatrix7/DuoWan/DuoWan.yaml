@@ -1,0 +1,34 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/DuoWan/DuoWan.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/DuoWan/DuoWan.list
+# 说明: 多玩
+# 规则数: 27
+# 目标: DuoWan
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/DuoWan/DuoWan.list
+domain_suffix_set:
+- 5253.com
+- bcshipgo.com
+- bigda.com
+- blogchina.org
+- c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net
+- chinaduo.com
+- duowan.cn
+- duowan.com
+- duowan.com.cn
+- dwstatic.com
+- hiido.cn
+- hiido.com
+- hiido.net
+- huanju.cn
+- huanju.net
+- huanjuyun.com
+- joyy.com
+- joyyinc.com
+- joyyued.com
+- pikoplay.com
+- vooedit.com
+- yy.com
+- yy.com.cn
+- yyclouds.com
+- yygamedev.com
+- yystatic.com
+- zhiniu8.com

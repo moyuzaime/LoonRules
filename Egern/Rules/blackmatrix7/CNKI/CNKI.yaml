@@ -1,0 +1,24 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CNKI/CNKI.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CNKI/CNKI.list
+# 说明: 中国知网
+# 规则数: 17
+# 目标: CNKI
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CNKI/CNKI.list
+domain_suffix_set:
+- bbf.org.cn
+- bjsbnet.com
+- chndoi.cn
+- chndoi.com
+- chndoi.com.cn
+- chndoi.net
+- chndoi.org
+- cnki.net
+- cnkidoi.cn
+- cnkidoi.com
+- cnkidoi.net
+- cnkidoi.org
+- wuxizazhi.cn
+- wuxizazhi.com
+- wuxizazhi.com.cn
+- wuxizazhi.net
+- wuxizazhi.net.cn

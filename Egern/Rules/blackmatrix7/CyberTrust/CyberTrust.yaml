@@ -1,0 +1,8 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CyberTrust/CyberTrust.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CyberTrust/CyberTrust.list
+# 规则数: 2
+# 目标: CyberTrust
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CyberTrust/CyberTrust.list
+domain_suffix_set:
+- cybertrust.co.jp
+- cybertrust.ne.jp

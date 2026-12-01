@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Protonmail
+# 合并来源: blackmatrix7/ios_rule_script Protonmail
+# 规则数: 5
+# 目标: Protonmail
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Protonmail.list
+domain_suffix_set:
+- pm.me
+- proton.me
+- protonmail.ch
+- protonmail.com
+- protonstatus.com

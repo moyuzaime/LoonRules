@@ -1,0 +1,39 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Verisign/Verisign.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Verisign/Verisign.list
+# 规则数: 33
+# 目标: Verisign
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Verisign/Verisign.list
+domain_suffix_set:
+- verisign.asia
+- verisign.biz
+- verisign.ch
+- verisign.co.in
+- verisign.co.uk
+- verisign.com
+- verisign.com.au
+- verisign.com.br
+- verisign.com.cn
+- verisign.com.es
+- verisign.com.hk
+- verisign.com.sg
+- verisign.com.tw
+- verisign.com.vn
+- verisign.de
+- verisign.dk
+- verisign.es
+- verisign.fr
+- verisign.hk
+- verisign.in
+- verisign.info
+- verisign.jobs
+- verisign.mobi
+- verisign.name
+- verisign.net
+- verisign.org
+- verisign.pro
+- verisign.se
+- verisign.sg
+- verisign.tw
+- verisign.us
+- verisign.vn
+- verisigninc.com

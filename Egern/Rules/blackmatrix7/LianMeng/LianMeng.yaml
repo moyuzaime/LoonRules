@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/LianMeng/LianMeng.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/LianMeng/LianMeng.list
+# 说明: 脸萌
+# 规则数: 13
+# 目标: LianMeng
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/LianMeng/LianMeng.list
+domain_suffix_set:
+- 2333333333333.com
+- bqtalk.com
+- faceu.com
+- faceu.com.cn
+- faceu.mobi
+- faceu.net
+- heycan.com
+- qmoji.mobi
+- qmoji.net
+- ulikecam.cn
+- ulikecam.com
+- ulikecam.mobi
+- ulikecam.net

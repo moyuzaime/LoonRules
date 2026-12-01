@@ -1,0 +1,21 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Epic/Epic.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Epic/Epic.list
+# 规则数: 15
+# 目标: Epic
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Epic/Epic.list
+domain_suffix_set:
+- battlebreakers.com
+- eac-cdn.com
+- easy.ac
+- easyanticheat.net
+- epicgames.com
+- epicgames.dev
+- fortnite.com
+- helpshift.com
+- paragon.com
+- playparagon.com
+- roborecall.com
+- shadowcomplex.com
+- spyjinx.com
+- unrealengine.com
+- unrealtournament.com

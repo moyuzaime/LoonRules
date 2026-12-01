@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: CNN
+# 合并来源: blackmatrix7/ios_rule_script CNN
+# 规则数: 6
+# 目标: CNN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/CNN.list
+domain_suffix_set:
+- cnn.com
+- cnn.io
+- cnn.it
+- cnnarabic.com
+- cnnlabs.com
+- cnnmoney.ch

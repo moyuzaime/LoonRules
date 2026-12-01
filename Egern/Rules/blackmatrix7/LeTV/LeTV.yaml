@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/LeTV/LeTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/LeTV/LeTV.list
+# 说明: 乐视
+# 规则数: 13
+# 目标: LeTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/LeTV/LeTV.list
+domain_suffix_set:
+- le.com
+- lecloud.com
+- lelecdn.com
+- lemall.com
+- letv.com
+- letv8.com
+- letvcdn.com
+- letvcloud.com
+- letvimg.com
+- letvlive.com
+- letvstore.com
+- sanguowudi.com
+- videougc.com

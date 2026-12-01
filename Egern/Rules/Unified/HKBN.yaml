@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: HKBN
+# 合并来源: blackmatrix7/ios_rule_script HKBN
+# 规则数: 6
+# 目标: HKBN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HKBN.list
+domain_suffix_set:
+- csifund.org
+- hkbn.com.hk
+- hkbn.net
+- hkbnes.net
+- jos.com
+- speedtest.com.hk

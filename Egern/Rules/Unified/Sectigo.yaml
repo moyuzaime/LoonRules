@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: Sectigo
+# 合并来源: blackmatrix7/ios_rule_script Sectigo
+# 规则数: 7
+# 目标: Sectigo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Sectigo.list
+domain_suffix_set:
+- enterprisessl.com
+- hackerguardian.com
+- instantssl.com
+- optimumssl.com
+- positivessl.com
+- sectigo.com
+- usertrust.com

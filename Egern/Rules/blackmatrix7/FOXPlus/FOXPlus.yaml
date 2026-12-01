@@ -1,0 +1,14 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/FOXPlus/FOXPlus.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/FOXPlus/FOXPlus.list
+# 规则数: 7
+# 目标: FOXPlus
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/FOXPlus/FOXPlus.list
+domain_set:
+- cdn-fox-networks-group-green.akamaized.net
+- d3cv4a9a9wh0bt.cloudfront.net
+- foxsports01-i.akamaihd.net
+- foxsports02-i.akamaihd.net
+- foxsports03-i.akamaihd.net
+- staticasiafox.akamaized.net
+domain_suffix_set:
+- foxplus.com

@@ -1,0 +1,9 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/SlideShare/SlideShare.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SlideShare/SlideShare.list
+# 规则数: 3
+# 目标: SlideShare
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/SlideShare/SlideShare.list
+domain_suffix_set:
+- slideshare.com
+- slideshare.net
+- slidesharecdn.com

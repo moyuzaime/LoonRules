@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: AdColony
+# 合并来源: blackmatrix7/ios_rule_script AdColony
+# 规则数: 1
+# 目标: AdColony
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AdColony.list
+domain_suffix_set:
+- adcolony.com

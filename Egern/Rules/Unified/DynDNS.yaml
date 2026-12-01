@@ -1,0 +1,14 @@
+# 统一规则库 | 分类: DynDNS
+# 合并来源: blackmatrix7/ios_rule_script DynDNS
+# 规则数: 8
+# 目标: DynDNS
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DynDNS.list
+domain_suffix_set:
+- blogdns.org
+- dyn.com
+- dyndns-ip.com
+- dyndns-pics.com
+- dyndns.org
+- from-pr.com
+- from-sd.com
+- is-a-hunter.com

@@ -1,0 +1,33 @@
+# 统一规则库 | 分类: KuangShi
+# 合并来源: blackmatrix7/ios_rule_script KuangShi
+# 说明: 旷视
+# 规则数: 27
+# 目标: KuangShi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/KuangShi.list
+domain_suffix_set:
+- brainplusplus.com.cn
+- brainpp.cn
+- datafun.vip
+- face-plus-plus.com
+- faceid.com
+- faceplusplus.com
+- faceplusplus.com.cn
+- imageplusplus.cn
+- imageplusplus.com
+- imageplusplus.com.cn
+- imageplusplus.net
+- kaolacam.net
+- koalacam.net
+- kuangshitech.com
+- megcup.com
+- megvii-inc.com
+- megvii.com
+- visionhacker.com
+- xcyuntech.cn
+- xiaodaijl.com
+- xlsdn.cn
+- xlsdn.com
+- yuesuoping.com
+ip_cidr_set:
+- 114.98.177.194/31
+- 114.98.177.196/32

@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/PlayStation/PlayStation.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/PlayStation/PlayStation.list
+# 规则数: 4
+# 目标: PlayStation
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/PlayStation/PlayStation.list
+domain_suffix_set:
+- playstation.com
+- playstation.net
+- playstationnetwork.com
+- sonyentertainmentnetwork.com

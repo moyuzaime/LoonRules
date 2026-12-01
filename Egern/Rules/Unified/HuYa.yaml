@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: HuYa
+# 合并来源: blackmatrix7/ios_rule_script HuYa
+# 说明: 虎牙
+# 规则数: 4
+# 目标: HuYa
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HuYa.list
+domain_suffix_set:
+- huya.com
+- huyagame.cn
+- peiwanlu.com
+- snapplay.com

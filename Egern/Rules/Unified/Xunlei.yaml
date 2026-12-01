@@ -1,0 +1,38 @@
+# 统一规则库 | 分类: Xunlei
+# 合并来源: blackmatrix7/ios_rule_script Xunlei
+# 说明: 迅雷
+# 规则数: 31
+# 目标: Xunlei
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Xunlei.list
+domain_suffix_set:
+- 00cdn.com
+- 155.com
+- 2sonar.com
+- 88cdn.com
+- 8uri.cn
+- falconalliance.cn
+- fontong.com
+- geilijiasu.com
+- geilijiasu.net
+- gigaget.com
+- kanimg.com
+- kankan.com
+- kuaipan.cn
+- n0808.com
+- neoimaging.cn
+- newvr.com
+- p2cdn.com
+- sandai.net
+- sjzhushou.com
+- szxlxzb.com
+- thundercdn.com
+- thunderurl.com
+- xbase.cloud
+- xbase.xyz
+- xcloudbase.com
+- xlisp.net
+- xlpan.com
+- xlyouxi.net
+- xunlei.cn
+- xunlei.com
+- xunlei.net

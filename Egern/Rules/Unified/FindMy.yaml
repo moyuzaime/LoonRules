@@ -1,0 +1,10 @@
+# 统一规则库 | 分类: FindMy
+# 合并来源: blackmatrix7/ios_rule_script FindMy
+# 说明: 查找
+# 规则数: 3
+# 目标: FindMy
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/FindMy.list
+domain_set:
+- fmfmobile.icloud.com
+- fmipmobile.icloud.com
+- statici.icloud.com

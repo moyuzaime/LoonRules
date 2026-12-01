@@ -1,0 +1,13 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/OnePlus/OnePlus.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/OnePlus/OnePlus.list
+# 规则数: 7
+# 目标: OnePlus
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/OnePlus/OnePlus.list
+domain_suffix_set:
+- h2os.com
+- oneplus.cn
+- oneplus.com
+- oneplus.net
+- oneplusbbs.com
+- oneplusmobile.com
+- opstatics.com

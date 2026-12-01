@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Douyu/Douyu.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Douyu/Douyu.list
+# 说明: 斗鱼
+# 规则数: 13
+# 目标: Douyu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Douyu/Douyu.list
+domain_suffix_set:
+- bytefcdnrd.com
+- douyu.com
+- douyu.tv
+- douyuba.cn
+- douyucdn.cn
+- douyucdn2.cn
+- douyupcdn.cn
+- douyuscdn.com
+- douyutv.com
+- doyonoc.com
+- edgesrv.com
+- guguyuyin.com
+- oywtv.com

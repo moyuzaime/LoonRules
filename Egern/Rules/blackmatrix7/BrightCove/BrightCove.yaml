@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/BrightCove/BrightCove.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/BrightCove/BrightCove.list
+# 规则数: 14
+# 目标: BrightCove
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/BrightCove/BrightCove.list
+domain_suffix_set:
+- bcove.video
+- bcovlive-a.akamaihd.net
+- bcovlive.io
+- bcsecure01-a.akamaihd.net
+- bcvp0rtal.com
+- boltdns.net
+- brightcove.com
+- brightcove.imgix.net
+- brightcove.net
+- brightcove.services
+- brightcovecdn.com
+- videojs.com
+- zencdn.net
+- zencoder.com

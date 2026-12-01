@@ -1,0 +1,22 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/CEB/CEB.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/CEB/CEB.list
+# 说明: 光大银行
+# 规则数: 15
+# 目标: CEB
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/CEB/CEB.list
+domain_suffix_set:
+- cebbank.com
+- ceblease.com
+- eb-ind.com
+- ebasset.com
+- ebchina.com
+- ebchinaintl.com
+- ebf.com.cn
+- ebfcn.com
+- ebfortune.com
+- ebscn-am.com
+- ebscn.com
+- ebtrust.com
+- everbright.com
+- secec.com
+- sunlife-everbright.com

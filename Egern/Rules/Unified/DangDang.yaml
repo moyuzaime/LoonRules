@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: DangDang
+# 合并来源: blackmatrix7/ios_rule_script DangDang
+# 说明: 当当
+# 规则数: 2
+# 目标: DangDang
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/DangDang.list
+domain_suffix_set:
+- dangdang.com
+- ddimg.cn

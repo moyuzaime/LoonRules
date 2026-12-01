@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: ATTWatchTV
+# 合并来源: blackmatrix7/ios_rule_script ATTWatchTV
+# 规则数: 6
+# 目标: ATTWatchTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ATTWatchTV.list
+domain_suffix_set:
+- att.tv
+- atttvnow.com
+- attwatchtv.com
+- directv.com
+- dtvce.com
+- nettyinternet.com

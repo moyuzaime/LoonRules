@@ -1,0 +1,15 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/EHGallery/EHGallery.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/EHGallery/EHGallery.list
+# 规则数: 7
+# 目标: EHGallery
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/EHGallery/EHGallery.list
+no_resolve: true
+domain_suffix_set:
+- e-hentai.org
+- ehgt.org
+- ehwiki.org
+- exhentai.org
+- hath.network
+- hentaiverse.org
+ip_cidr_set:
+- 178.175.128.0/21

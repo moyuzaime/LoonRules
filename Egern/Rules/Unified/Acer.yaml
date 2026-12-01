@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Acer
+# 合并来源: blackmatrix7/ios_rule_script Acer
+# 规则数: 5
+# 目标: Acer
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Acer.list
+domain_suffix_set:
+- acer-group.com
+- acer.com
+- acer.com.cn
+- founderpc.cn
+- founderpc.com

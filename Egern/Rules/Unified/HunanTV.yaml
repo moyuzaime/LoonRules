@@ -1,0 +1,16 @@
+# 统一规则库 | 分类: HunanTV
+# 合并来源: blackmatrix7/ios_rule_script HunanTV
+# 说明: 湖南TV
+# 规则数: 8
+# 目标: HunanTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/HunanTV.list
+domain_suffix_set:
+- hifuntv.com
+- hitv.com
+- hunaniptv.com
+- hunantv.com
+- imgo.tv
+- mgtv.com
+- tazai.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,MGTV*

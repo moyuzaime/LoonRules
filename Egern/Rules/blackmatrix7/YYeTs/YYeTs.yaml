@@ -1,0 +1,28 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/YYeTs/YYeTs.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YYeTs/YYeTs.list
+# 说明: 人人影视
+# 规则数: 21
+# 目标: YYeTs
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/YYeTs/YYeTs.list
+domain_suffix_set:
+- got001.com
+- got002.com
+- jstucdn.com
+- p4pfile.com
+- playcvn.com
+- rrys.tv
+- rrys2019.com
+- rrys2020.com
+- rrysapp.com
+- yyets.com
+- zimuzu.com
+- zimuzu.io
+- zimuzu.tv
+- zmz001.com
+- zmz002.com
+- zmz003.com
+- zmz004.com
+- zmz2019.com
+- zmzapi.com
+- zmzapi.net
+- zmzfile.com

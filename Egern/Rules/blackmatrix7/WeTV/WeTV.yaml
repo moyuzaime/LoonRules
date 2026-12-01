@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/WeTV/WeTV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WeTV/WeTV.list
+# 规则数: 8
+# 目标: WeTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/WeTV/WeTV.list
+no_resolve: true
+domain_set:
+- wetv.qq.com
+domain_suffix_set:
+- iflix-images.akamaized.net
+- iflix.com
+- vv.video.qq.com
+- wetv.vip
+- wetvinfo.com
+ip_cidr_set:
+- 150.109.28.51/32
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,WeTV*

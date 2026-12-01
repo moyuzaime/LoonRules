@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: Dynu
+# 合并来源: blackmatrix7/ios_rule_script Dynu
+# 规则数: 3
+# 目标: Dynu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Dynu.list
+domain_suffix_set:
+- dynu.com
+- dynu.net
+- freeddns.org

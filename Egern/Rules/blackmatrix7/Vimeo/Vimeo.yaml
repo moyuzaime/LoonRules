@@ -1,0 +1,22 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Vimeo/Vimeo.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Vimeo/Vimeo.list
+# 规则数: 16
+# 目标: Vimeo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Vimeo/Vimeo.list
+domain_suffix_set:
+- livestream.com
+- vhx.tv
+- vhxqa1.com
+- vhxqa2.com
+- vhxqa3.com
+- vhxqa4.com
+- vhxqa6.com
+- vimeo-staging.com
+- vimeo-staging2.com
+- vimeo.com
+- vimeo.fr
+- vimeobusiness.com
+- vimeocdn.com
+- vimeogoods.com
+- vimeoondemand.com
+- vimeostatus.com

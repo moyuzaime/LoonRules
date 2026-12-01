@@ -1,0 +1,20 @@
+# 统一规则库 | 分类: Douyu
+# 合并来源: blackmatrix7/ios_rule_script Douyu
+# 说明: 斗鱼
+# 规则数: 13
+# 目标: Douyu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Douyu.list
+domain_suffix_set:
+- bytefcdnrd.com
+- douyu.com
+- douyu.tv
+- douyuba.cn
+- douyucdn.cn
+- douyucdn2.cn
+- douyupcdn.cn
+- douyuscdn.com
+- douyutv.com
+- doyonoc.com
+- edgesrv.com
+- guguyuyin.com
+- oywtv.com

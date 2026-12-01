@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: Gucci
+# 合并来源: blackmatrix7/ios_rule_script Gucci
+# 规则数: 6
+# 目标: Gucci
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Gucci.list
+domain_suffix_set:
+- chimeforchange.org
+- gucci.cn
+- gucci.com
+- guccimuseo.com
+- guccitimeless.com
+- regiongold.com

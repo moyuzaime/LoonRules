@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: LiTV
+# 合并来源: blackmatrix7/ios_rule_script LiTV
+# 规则数: 2
+# 目标: LiTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/LiTV.list
+domain_set:
+- litvfreemobile-hichannel.cdn.hinet.net
+domain_suffix_set:
+- litv.tv

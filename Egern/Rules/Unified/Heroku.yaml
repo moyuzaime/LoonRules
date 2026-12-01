@@ -1,0 +1,18 @@
+# 统一规则库 | 分类: Heroku
+# 合并来源: blackmatrix7/ios_rule_script Heroku
+# 规则数: 12
+# 目标: Heroku
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Heroku.list
+domain_suffix_set:
+- codei.sh
+- codeish.co
+- codeish.io
+- heroku-app.com
+- heroku-charge.com
+- heroku.co
+- heroku.com
+- heroku.me
+- herokuapp.com
+- herokucdn.com
+- herokucharge.com
+- herokussl.com

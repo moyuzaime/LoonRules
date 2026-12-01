@@ -1,0 +1,28 @@
+# 统一规则库 | 分类: CSDN
+# 合并来源: blackmatrix7/ios_rule_script CSDN
+# 规则数: 22
+# 目标: CSDN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/CSDN.list
+domain_suffix_set:
+- codechina.net
+- csdn.com
+- csdn.net
+- csdn.net.cn
+- csdnimg.cn
+- csto.com
+- datasea.cn
+- gitbook.cn
+- gitchat.cn
+- gitcode.com
+- gitcode.net
+- iteye.com
+- kaifayun.com
+- linuxpower.com.cn
+- powerlinux.com.cn
+- programmer.com.cn
+- programmer.net.cn
+- qualcomm-challenge.com
+- tinymind.cn
+- tinymind.com
+- tinymind.com.cn
+- topcto50.com

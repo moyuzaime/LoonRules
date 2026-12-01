@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/MicrosoftEdge/MicrosoftEdge.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/MicrosoftEdge/MicrosoftEdge.list
+# 规则数: 4
+# 目标: MicrosoftEdge
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/MicrosoftEdge/MicrosoftEdge.list
+domain_set:
+- edge.activity.windows.com
+- edge.microsoft.com
+- iecvlist.microsoft.com
+- msedge.api.cdp.microsoft.com

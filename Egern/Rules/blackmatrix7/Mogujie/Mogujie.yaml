@@ -1,0 +1,17 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Mogujie/Mogujie.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Mogujie/Mogujie.list
+# 说明: 蘑菇街
+# 规则数: 10
+# 目标: Mogujie
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Mogujie/Mogujie.list
+domain_suffix_set:
+- juangua.com
+- linkeye.net
+- meili-inc.com
+- mogu.com
+- mogucdn.com
+- mogujie.com
+- mogujielive.com
+- styledata.cn
+- uniny.com
+- xdgogogo.com

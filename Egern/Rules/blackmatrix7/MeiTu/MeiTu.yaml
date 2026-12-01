@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/MeiTu/MeiTu.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/MeiTu/MeiTu.list
+# 说明: 美图
+# 规则数: 4
+# 目标: MeiTu
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/MeiTu/MeiTu.list
+domain_suffix_set:
+- meipai.com
+- meitu.com
+- meitudata.com
+- meitustat.com

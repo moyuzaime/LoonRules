@@ -1,0 +1,8 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Gitee/Gitee.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Gitee/Gitee.list
+# 规则数: 2
+# 目标: Gitee
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Gitee/Gitee.list
+domain_suffix_set:
+- gitee.com
+- gitee.io

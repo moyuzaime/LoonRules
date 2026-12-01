@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Teams/Teams.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Teams/Teams.list
+# 规则数: 4
+# 目标: Teams
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Teams/Teams.list
+domain_set:
+- teams.events.data.microsoft.com
+domain_suffix_set:
+- teams.cdn.live.net
+- teams.live.com
+- teams.microsoft.com

@@ -1,0 +1,8 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/MOOV/MOOV.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/MOOV/MOOV.list
+# 规则数: 2
+# 目标: MOOV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/MOOV/MOOV.list
+domain_suffix_set:
+- moov.hk
+- mtg.now.com

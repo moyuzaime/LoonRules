@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Jetbrains/Jetbrains.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Jetbrains/Jetbrains.list
+# 规则数: 14
+# 目标: Jetbrains
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Jetbrains/Jetbrains.list
+domain_suffix_set:
+- datalore.io
+- grazie.ai
+- intellij.com
+- intellij.net
+- intellij.org
+- jetbrains.ai
+- jetbrains.com
+- jetbrains.io
+- jetbrains.net
+- jetbrains.org
+- jetbrains.space
+- jetbrains.team
+- kotlinconf.com
+- kotlinlang.org

@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: Akamai
+# 合并来源: blackmatrix7/ios_rule_script Akamai
+# 规则数: 6
+# 目标: Akamai
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Akamai.list
+domain_suffix_set:
+- akamai.com
+- akamai.net
+- akamaiedge.net
+- akamaihd.net
+- akamaistream.net
+- akamaized.net

@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Atlassian
+# 合并来源: blackmatrix7/ios_rule_script Atlassian
+# 规则数: 5
+# 目标: Atlassian
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Atlassian.list
+domain_suffix_set:
+- atlassian.com
+- bitbucket.org
+- statuspage.io
+- trello.com
+- trellocdn.com

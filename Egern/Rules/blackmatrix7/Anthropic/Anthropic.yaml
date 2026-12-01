@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Anthropic/Anthropic.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Anthropic/Anthropic.list
+# 规则数: 3
+# 目标: Anthropic
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Anthropic/Anthropic.list
+domain_set:
+- servd-anthropic-website.b-cdn.net
+domain_suffix_set:
+- anthropic.com
+- claude.ai

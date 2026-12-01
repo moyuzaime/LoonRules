@@ -1,0 +1,15 @@
+# 统一规则库 | 分类: Logitech
+# 合并来源: blackmatrix7/ios_rule_script Logitech
+# 规则数: 9
+# 目标: Logitech
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Logitech.list
+domain_suffix_set:
+- logi.com
+- logicool.co.jp
+- logicoolg.com
+- logitech.biz
+- logitech.com
+- logitech.fr
+- logitechg.com
+- logitechg.fr
+- worldsfastestgamer.net

@@ -1,0 +1,8 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AppLovin/AppLovin.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AppLovin/AppLovin.list
+# 规则数: 2
+# 目标: AppLovin
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AppLovin/AppLovin.list
+domain_suffix_set:
+- applovin.com
+- applvn.com

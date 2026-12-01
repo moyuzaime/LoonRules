@@ -1,0 +1,18 @@
+# 统一规则库 | 分类: WanMeiShiJie
+# 合并来源: blackmatrix7/ios_rule_script WanMeiShiJie
+# 说明: 完美世界
+# 规则数: 11
+# 目标: WanMeiShiJie
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/WanMeiShiJie.list
+domain_suffix_set:
+- counter-strike.cn
+- counter-strike.com.cn
+- csgo.com.cn
+- laohu.com
+- pwrdoverseagame.com
+- pwrdoverseas.com
+- wanmei.com
+- wanmei.net
+- wmupd.com
+- wmupd.com.cn
+- wmwm.com

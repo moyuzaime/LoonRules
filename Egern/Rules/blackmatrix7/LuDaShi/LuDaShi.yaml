@@ -1,0 +1,24 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/LuDaShi/LuDaShi.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/LuDaShi/LuDaShi.list
+# 说明: 鲁大师
+# 规则数: 17
+# 目标: LuDaShi
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/LuDaShi/LuDaShi.list
+domain_suffix_set:
+- birdpaper.cn
+- dualspace.com
+- dualspacetech.com
+- easyclean.fun
+- kejids.cn
+- kejids.com
+- ludan.cn
+- ludashi.cn
+- ludashi.com
+- monidashi.cn
+- monidashi.com.cn
+- superlitetech.com
+- taojike.cn
+- xiaoluerhuo.com
+- xiaoluhaohuo.com
+- xiaoluyouxuan.com
+- youhua.com

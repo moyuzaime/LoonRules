@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/FindMy/FindMy.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/FindMy/FindMy.list
+# 说明: 查找
+# 规则数: 3
+# 目标: FindMy
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/FindMy/FindMy.list
+domain_set:
+- fmfmobile.icloud.com
+- fmipmobile.icloud.com
+- statici.icloud.com

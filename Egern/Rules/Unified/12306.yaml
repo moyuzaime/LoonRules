@@ -1,0 +1,21 @@
+# 统一规则库 | 分类: 12306
+# 合并来源: blackmatrix7/ios_rule_script 12306
+# 规则数: 15
+# 目标: 12306
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/12306.list
+domain_suffix_set:
+- 12306.cn
+- 95306.cn
+- 95572.com
+- china-railway.com.cn
+- china-ric.com
+- crct.com
+- cre.cn
+- crecc.com.cn
+- creip.cn
+- crscl.com.cn
+- gzrailway.com.cn
+- nntlj.com
+- peoplerail.com
+- rails.cn
+- tdpress.com

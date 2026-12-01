@@ -1,0 +1,7 @@
+# 统一规则库 | 分类: Ubisoft
+# 合并来源: blackmatrix7/ios_rule_script Ubisoft
+# 规则数: 1
+# 目标: Ubisoft
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Ubisoft.list
+domain_set:
+- uplaypc-s-ubisoft.cdn.ubi.com

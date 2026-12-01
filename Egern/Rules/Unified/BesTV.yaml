@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: BesTV
+# 合并来源: blackmatrix7/ios_rule_script BesTV
+# 规则数: 7
+# 目标: BesTV
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/BesTV.list
+domain_suffix_set:
+- bbtv.cn
+- bestv.com.cn
+- bestvcdn.cn
+- bestvcdn.com
+- bestvcdn.com.cn
+- bestvcdn.net
+- smgbb.cn

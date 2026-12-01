@@ -1,0 +1,15 @@
+# 统一规则库 | 分类: TongCheng
+# 合并来源: blackmatrix7/ios_rule_script TongCheng
+# 说明: 同程
+# 规则数: 8
+# 目标: TongCheng
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/TongCheng.list
+domain_suffix_set:
+- 17u.cn
+- 17u.net
+- 17usoft.com
+- 17usoft.net
+- 40017.cn
+- elong.com
+- elongstatic.com
+- ly.com

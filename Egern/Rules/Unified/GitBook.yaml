@@ -1,0 +1,9 @@
+# 统一规则库 | 分类: GitBook
+# 合并来源: blackmatrix7/ios_rule_script GitBook
+# 规则数: 3
+# 目标: GitBook
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/GitBook.list
+domain_suffix_set:
+- gitbook.com
+- gitbook.io
+- gitbook.zendesk.com

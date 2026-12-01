@@ -1,0 +1,23 @@
+# 统一规则库 | 分类: GovCN
+# 合并来源: blackmatrix7/ios_rule_script GovCN
+# 说明: GovernmentCN
+# 规则数: 16
+# 目标: GovCN
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/GovCN.list
+domain_suffix_set:
+- 91huayi.cn
+- 91huayi.com
+- 91huayi.net
+- gov.cn
+- heart301.cn
+- henancme.net
+- huayi.cn
+- huayiweibo.com
+- huayiyuan.com
+- robot301.net
+- roboticsurg301.net
+- scncrc.com
+- shiyanma.org.cn
+- sqpx.org
+- wsglw.com
+- wsglw.net

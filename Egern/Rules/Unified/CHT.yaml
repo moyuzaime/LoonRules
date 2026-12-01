@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: CHT
+# 合并来源: blackmatrix7/ios_rule_script CHT
+# 规则数: 7
+# 目标: CHT
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/CHT.list
+domain_suffix_set:
+- cht.com.tw
+- chtf.org.tw
+- emome.net
+- gtlsca.nat.gov.tw
+- hinet.net
+- litv.tv
+- xuite.net

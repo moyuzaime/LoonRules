@@ -1,0 +1,12 @@
+# 统一规则库 | 分类: YiZhiBo
+# 合并来源: blackmatrix7/ios_rule_script YiZhiBo
+# 说明: 易直播
+# 规则数: 5
+# 目标: YiZhiBo
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/YiZhiBo.list
+domain_suffix_set:
+- hifengli.com
+- liexiulive.com
+- sndks.com
+- yizhibo.com
+- yzbo.tv

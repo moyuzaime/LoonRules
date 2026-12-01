@@ -1,0 +1,17 @@
+# 统一规则库 | 分类: Mogujie
+# 合并来源: blackmatrix7/ios_rule_script Mogujie
+# 说明: 蘑菇街
+# 规则数: 10
+# 目标: Mogujie
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Mogujie.list
+domain_suffix_set:
+- juangua.com
+- linkeye.net
+- meili-inc.com
+- mogu.com
+- mogucdn.com
+- mogujie.com
+- mogujielive.com
+- styledata.cn
+- uniny.com
+- xdgogogo.com

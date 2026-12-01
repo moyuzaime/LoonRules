@@ -1,0 +1,40 @@
+# 统一规则库 | 分类: Qobuz
+# 合并来源: blackmatrix7/ios_rule_script Qobuz
+# 规则数: 35
+# 目标: Qobuz
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Qobuz.list
+domain_suffix_set:
+- cobeuz.fr
+- cobuz.fr
+- cobuzz.fr
+- kobuz.fr
+- qobuz.at
+- qobuz.be
+- qobuz.biz
+- qobuz.ca
+- qobuz.ch
+- qobuz.co.uk
+- qobuz.com
+- qobuz.de
+- qobuz.eu
+- qobuz.fi
+- qobuz.fr
+- qobuz.gr
+- qobuz.hk
+- qobuz.info
+- qobuz.it
+- qobuz.lt
+- qobuz.lu
+- qobuz.net
+- qobuz.org
+- qobuz.pl
+- qobuz.ro
+- qobuz.se
+- qobuz.tv
+- qobuz.us
+- quobuz.com
+- quobuz.fr
+- static-qobuz.com
+ip_cidr_set:
+- 52.211.1.180/32
+- 99.81.97.56/32

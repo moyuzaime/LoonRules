@@ -1,0 +1,15 @@
+# 来源: QuixoticHeart/rule-set@ruleset/loon/mytvsuper.list
+# 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/mytvsuper.list
+# 说明: MyTV SUPER 在线视频点播服务平台
+# 规则数: 6
+# 目标: mytvsuper
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/mytvsuper.list
+domain_set:
+- mytvsuperlimited.hb.omtrdc.net
+- mytvsuperlimited.sc.omtrdc.net
+domain_suffix_set:
+- mytvsuper.com
+- tvb.com
+domain_keyword_set:
+- nowtv100
+- rthklive

@@ -1,0 +1,8 @@
+# 统一规则库 | 分类: AiQiCha
+# 合并来源: blackmatrix7/ios_rule_script AiQiCha
+# 说明: 爱企查
+# 规则数: 1
+# 目标: AiQiCha
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/AiQiCha.list
+domain_suffix_set:
+- aiqicha.baidu.com

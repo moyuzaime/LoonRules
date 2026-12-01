@@ -1,0 +1,10 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/AOL/AOL.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AOL/AOL.list
+# 规则数: 4
+# 目标: AOL
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/AOL/AOL.list
+domain_suffix_set:
+- aol.ca
+- aol.co.uk
+- aol.com
+- aolnews.com

@@ -1,0 +1,23 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/UnionPay/UnionPay.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/UnionPay/UnionPay.list
+# 说明: 中国银联
+# 规则数: 16
+# 目标: UnionPay
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/UnionPay/UnionPay.list
+domain_suffix_set:
+- 95516.com
+- 95516.net
+- airepay.net
+- chinapay.cn
+- chinapay.com
+- chinapayhongkong.com
+- chinaunionpay.com
+- chinaunionpay.com.cn
+- chinaunionpay.net
+- cup.com.cn
+- cup62.cn
+- unionpay.com
+- unionpay.net
+- unionpayintl.cn
+- unionpayintl.com
+- unionpaysecure.com

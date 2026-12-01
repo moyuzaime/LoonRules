@@ -1,0 +1,11 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Hearthstone/Hearthstone.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Hearthstone/Hearthstone.list
+# 规则数: 4
+# 目标: Hearthstone
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Hearthstone/Hearthstone.list
+no_resolve: true
+ip_cidr_set:
+- 182.162.132.1/32
+- 185.60.112.157/32
+- 185.60.112.158/32
+- 24.105.30.129/32

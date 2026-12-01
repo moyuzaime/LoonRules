@@ -1,0 +1,18 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Heroku/Heroku.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Heroku/Heroku.list
+# 规则数: 12
+# 目标: Heroku
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Heroku/Heroku.list
+domain_suffix_set:
+- codei.sh
+- codeish.co
+- codeish.io
+- heroku-app.com
+- heroku-charge.com
+- heroku.co
+- heroku.com
+- heroku.me
+- herokuapp.com
+- herokucdn.com
+- herokucharge.com
+- herokussl.com

@@ -1,0 +1,13 @@
+# 统一规则库 | 分类: ALJazeera
+# 合并来源: blackmatrix7/ios_rule_script ALJazeera
+# 规则数: 7
+# 目标: ALJazeera
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ALJazeera.list
+domain_suffix_set:
+- ajplus.net
+- aljazeera.com
+- aljazeera.net
+- palestineremix.com
+- sarajevopodopsadom.com
+- srebrenica360.com
+- syhacked.com

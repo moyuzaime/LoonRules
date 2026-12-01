@@ -1,0 +1,11 @@
+# 统一规则库 | 分类: Instagram
+# 合并来源: blackmatrix7/ios_rule_script Instagram
+# 规则数: 4
+# 目标: Instagram
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/Instagram.list
+domain_suffix_set:
+- cdninstagram.com
+- instagr.am
+- instagram.com
+domain_keyword_set:
+- instagram

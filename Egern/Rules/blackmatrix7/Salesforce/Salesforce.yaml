@@ -1,0 +1,19 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Salesforce/Salesforce.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Salesforce/Salesforce.list
+# 规则数: 13
+# 目标: Salesforce
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Salesforce/Salesforce.list
+domain_suffix_set:
+- force.com
+- heroku.com
+- herokuapp.com
+- herokucdn.com
+- mulesoft.com
+- salesforce.com
+- salesforce.org
+- salesforceliveagent.com
+- sfdcdigital.com
+- sfdcstatic.com
+- tableau.com
+- trailblazer.me
+- trailhead.com

@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/JianGuoYun/JianGuoYun.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/JianGuoYun/JianGuoYun.list
+# 说明: 坚果云
+# 规则数: 5
+# 目标: JianGuoYun
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/JianGuoYun/JianGuoYun.list
+domain_suffix_set:
+- gdfgq.club
+- jianguopuzi.com
+- jianguoyun.com
+- nutstore.net
+- nutstorehq.com

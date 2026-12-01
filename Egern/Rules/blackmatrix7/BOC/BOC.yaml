@@ -1,0 +1,29 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/BOC/BOC.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/BOC/BOC.list
+# 说明: 中国银行
+# 规则数: 22
+# 目标: BOC
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/BOC/BOC.list
+domain_suffix_set:
+- bank-of-china.com
+- bankofchina.com
+- boc.cn
+- bocamchina.com
+- bocaviation.com
+- boccfc.cc
+- boccfc.cn
+- bocfullertonbank.com
+- bocgi.com
+- bocgins.com
+- bochk.com
+- bochkonline.com
+- bocichina.cn
+- bocichina.com
+- bocichina.com.cn
+- bocifunds.cn
+- bocifunds.com
+- bocifunds.com.cn
+- bocigroup.com
+- bocim.com
+- bocservices.com.cn
+- ftcwifi.com

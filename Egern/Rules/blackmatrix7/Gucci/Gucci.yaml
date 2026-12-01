@@ -1,0 +1,12 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Gucci/Gucci.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Gucci/Gucci.list
+# 规则数: 6
+# 目标: Gucci
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Gucci/Gucci.list
+domain_suffix_set:
+- chimeforchange.org
+- gucci.cn
+- gucci.com
+- guccimuseo.com
+- guccitimeless.com
+- regiongold.com

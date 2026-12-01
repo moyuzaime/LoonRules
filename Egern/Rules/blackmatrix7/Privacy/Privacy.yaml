@@ -1,0 +1,29 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Privacy/Privacy.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Privacy/Privacy.list
+# 说明: 隐私保护
+# 规则数: 20
+# 目标: Privacy
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Privacy/Privacy.list
+no_resolve: true
+domain_keyword_set:
+- analytics.
+- app-analytics
+- app-log.
+- applog.
+- fzlm
+- ios-log.
+- ioslog.
+- pc-log.
+- pclog.
+ip_cidr_set:
+- 0.0.0.1/32
+- 109.123.233.251/32
+- 157.148.47.204/32
+- 185.193.38.148/32
+- 219.143.187.136/32
+- 34.215.155.61/32
+- 35.194.26.233/32
+- 35.239.57.233/32
+- 44.228.85.26/32
+- 45.32.105.134/32
+- 77.162.125.199/32

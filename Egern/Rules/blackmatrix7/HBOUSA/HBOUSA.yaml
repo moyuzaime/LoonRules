@@ -1,0 +1,20 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/HBOUSA/HBOUSA.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/HBOUSA/HBOUSA.list
+# 说明: HBO(美国)
+# 规则数: 11
+# 目标: HBOUSA
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/HBOUSA/HBOUSA.list
+domain_set:
+- wmff.warnermediacdn.com
+domain_suffix_set:
+- cinemax.com
+- discomax.com
+- h264.io
+- hbomax.com
+- hbomaxcdn.com
+- hbomaxdash.s.llnwi.net
+- hbonow.com
+- max.com
+- maxgo.com
+# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
+# [未转换] USER-AGENT,HBOMAX*

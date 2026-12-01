@@ -1,0 +1,26 @@
+# 来源: blackmatrix7/ios_rule_script rule/Loon/Wikimedia/Wikimedia.list
+# 上游: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Wikimedia/Wikimedia.list
+# 规则数: 20
+# 目标: Wikimedia
+# 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Wikimedia/Wikimedia.list
+domain_suffix_set:
+- mediawiki.org
+- toolforge.org
+- w.wiki
+- wikibooks.org
+- wikidata.org
+- wikileaks.org
+- wikimedia.org
+- wikimediacloud.org
+- wikimediafoundation.org
+- wikinews.org
+- wikipedia.com
+- wikipedia.org
+- wikiquote.org
+- wikisource.org
+- wikiversity.org
+- wikivoyage.org
+- wiktionary.org
+- wmcloud.org
+- wmflabs.org
+- wmfusercontent.org
