@@ -852,7 +852,7 @@ def build_index(qx: dict, bmx: dict, unified: dict, totals: dict) -> str:
         url = raw_url(repo, branch, item["path"])
         origins = "、".join(item["origins"])
         lines.append(
-            f"| {index} | `{item['name']}` | {item['rules']} | {origins} | [导入]({import_link(url)}) |"
+            f"| {index} | [{item['name']}](Unified/{item['name']}.list) | {item['rules']} | {origins} | [导入]({import_link(url)}) |"
         )
 
     lines += [
