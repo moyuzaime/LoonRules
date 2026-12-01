@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: games
 # 合并来源: QuixoticHeart/rule-set games
 # 说明: 游戏平台、游戏下载规则列表
-# 规则数: 1052
+# 规则数: 1053
 # 目标: games
 DOMAIN,a.ppy.sh
 # 目标: games
@@ -1524,6 +1524,8 @@ DOMAIN-SUFFIX,sledgehammergames.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 # 目标: games
 DOMAIN-SUFFIX,snk-corp.info
+# 目标: games
+DOMAIN-SUFFIX,snkesports.com
 # 目标: games
 DOMAIN-SUFFIX,snkplaymore.info
 # 目标: games

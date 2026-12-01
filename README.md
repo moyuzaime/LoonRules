@@ -53,6 +53,7 @@
 | [Custom/Proxy.list](Custom/Proxy.list) | 自定义代理域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FProxy.list) |
 | [Custom/Reject.list](Custom/Reject.list) | 自定义拦截域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FReject.list) |
 | [Custom/ExactDomain.list](Custom/ExactDomain.list) | 精确域名匹配示例与模板 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FExactDomain.list) |
+| [Custom/EHentai.list](Custom/EHentai.list) | E-Hentai / ExHentai：主站、图片资源、H@H、Wiki、Tracker | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FEHentai.list) |
 | [Custom/18comic.list](Custom/18comic.list) | 禁漫天堂：按域名关键字匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2F18comic.list) |
 | [Custom/Picacomic.list](Custom/Picacomic.list) | 哔咔：按域名关键字匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FPicacomic.list) |
 | [Custom/Baozimh.list](Custom/Baozimh.list) | 包子漫画：精确域名匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FBaozimh.list) |
