@@ -59,6 +59,6 @@
 node test/unicom-mini-replay.smoke.mjs
 ```
 
-覆盖：小程序请求捕获、被动解析、原样重放、重放失败回落、有 App 凭据时不重放、凭据过期、开关关闭、3 样式 × 4 尺寸渲染。最近一次结果见仓库根目录 [README.md](../README.md#测试)。
+覆盖：小程序请求捕获、被动解析、原样重放、重放失败回落、有 App 凭据时不重放、凭据过期、开关关闭、3 样式 × 4 尺寸渲染。最近一次结果见 [docs/EGERN_MODULES.md](../docs/EGERN_MODULES.md#测试)。
 
 > 改动约定：直接提交 `main`；每次改动会在模块 YAML 的 `description` 里写入「更新时间」，模块页可见。

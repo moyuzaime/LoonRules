@@ -10,6 +10,13 @@
 
 > 点击跳转需要 iOS 设备已安装对应 App；策略/行为在导入后按你的配置指定。
 
+**目录**
+
+- [Custom（自用规则）](#custom自用规则)（11 个）
+- [Rules/Unified（统一库）](#rulesunified统一库)（712 个）
+- [Rules/blackmatrix7（来源二镜像）](#rulesblackmatrix7来源二镜像)（815 个）
+- [Rules/QuixoticHeart（来源一镜像）](#rulesquixoticheart来源一镜像)（52 个）
+
 ## Custom（自用规则）
 
 | 序号 | 说明 | 目录 | Loon 规则 | 目录 | Egern 规则 |

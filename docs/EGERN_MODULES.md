@@ -84,6 +84,8 @@
 │   └── ChinaBroadnet_Widget.js   # 广电脚本
 ├── test/
 │   └── unicom-mini-replay.smoke.mjs  # 联通小程序抓取/重放冒烟测试
+├── Egern/                         # 由 Loon 规则转换的 Egern 规则集（loon2egern.py 生成）
+├── RULES_COMPARISON.md            # 全部规则 Loon/Egern 对照表
 ├── Custom/  Rules/  Plugins/  docs/  scripts/  # Loon 规则与仓库公共目录
 └── README.md                     # ProxyRules 总览（Loon + Egern）
 ```

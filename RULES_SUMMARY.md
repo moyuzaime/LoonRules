@@ -1,8 +1,10 @@
 # ProxyRules · Loon 规则梳理说明
 
-> 项目名 ProxyRules；仓库：`moyuzaime/LoonRules` — 面向 Loon 的自定义域名远程规则集仓库。
+> 项目名 ProxyRules；仓库：`moyuzaime/LoonRules` — 面向 Loon 与 Egern 的规则与模块仓库
+> （本文件梳理 Loon 侧；Egern 侧见 [docs/EGERN_RULES.md](docs/EGERN_RULES.md) 与
+> [docs/EGERN_MODULES.md](docs/EGERN_MODULES.md)，双平台对照见 [RULES_COMPARISON.md](RULES_COMPARISON.md)）。
 > 2026-12-01 起已并入原 moyuzaime/egern 的 Egern 模块（`ChinaUnicom/`、`ChinaBroadnet/`、`test/`），
-> 双仓库完整提交历史保留；Egern 部分见仓库根 [README.md](README.md) 与 [docs/EGERN_MODULES.md](docs/EGERN_MODULES.md)。
+> 双仓库完整提交历史保留。
 > 核心定位：`Custom/` 只维护自定义域名规则；第三方 Loon 规则以独立目录 `Rules/` 自动镜像，
 > 不混入 `Custom/`，也不包含任何订阅 Token / 私有配置 / 证书 / 密码。
 
@@ -11,6 +13,7 @@
 ```
 ProxyRules/
 ├── README.md                      # 使用说明与维护约定（Loon + Egern）
+├── RULES_COMPARISON.md            # 全部规则 Loon/Egern 对照表（点击直达导入）
 ├── ChinaUnicom/                   # Egern 中国联通小组件模块（YAML + 脚本）
 ├── ChinaBroadnet/                 # Egern 中国广电小组件模块（YAML + 脚本）
 ├── test/                          # Egern 模块冒烟测试
@@ -26,10 +29,17 @@ ProxyRules/
 │   ├── Proxy.list                 # 代理模板（注释状态）
 │   ├── Reject.list                # 拦截模板（注释状态）
 │   └── ExactDomain.list           # 精确匹配模板（注释状态）
-└── Plugins/AdBlock/               # 去广告插件
-    ├── huangguo-ad.plugin         # 插件主配置
-    ├── huangguo-response.js       # 黄果网页去广告脚本
-    └── 2048ai-request.js          # 2048AI 接口去广告脚本
+├── Rules/                         # 第三方 Loon 规则（每日自动同步）
+│   ├── QuixoticHeart/             # 来源一镜像（约 52 个）
+│   ├── blackmatrix7/              # 来源二镜像（689 分类 / 815 个 .list）
+│   ├── Unified/                   # 统一库（712 类）
+│   └── INDEX.md                   # 索引 + 一键导入
+├── Egern/                         # Egern 规则集（loon2egern.py 从 Loon 转换）
+│   ├── Custom/  Rules/            # 与 Loon 侧一一对应（同名 .list → .yaml）
+│   └── Rules/INDEX.md             # Egern 索引 + 转换报告
+├── Plugins/AdBlock/               # 去广告插件
+├── docs/                          # EGERN_RULES / EGERN_MODULES / THIRD_PARTY_RULES
+└── scripts/                       # sync.py / loon2egern.py / gen_comparison.py
 ```
 
 ## 2. 已启用的规则（共 7 个文件、57 条规则）
@@ -43,6 +53,9 @@ ProxyRules/
 | `Custom/Mangacopy.list` | 拷贝漫画，精确域名匹配 | 共 13 条 `DOMAIN` 精确匹配（mangacopy / copy20 / copy2000 / 2026copy / copy3000 / copy4000 / copy5000 的 api 与 www 变体） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FMangacopy.list) |
 | `Custom/Manga1234.list` | 漫画1234网，后缀+精确混合匹配 | 共 3 条：`DOMAIN-SUFFIX,wmh1234.com`（apex / www / m / cdn）+ `DOMAIN,wmh1234.wszwhg.net`（图片 CDN 站点子域）+ `DOMAIN,reader.hqread.cc`（在线阅读器） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FManga1234.list) |
 | `Custom/EHentai.list` | E-Hentai / ExHentai：主站、图片资源、H@H、Wiki、Tracker | 共 6 条 `DOMAIN-SUFFIX`（e-hentai.org / exhentai.org / ehgt.org / hath.network / ehwiki.org / ehtracker.org） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FEHentai.list) |
+
+> Egern 版本：上表每个文件的同名 `.yaml` 在 `Egern/Custom/`（由 `scripts/loon2egern.py` 转换），
+> 点击直达 Egern 添加规则集的链接见 [RULES_COMPARISON.md](RULES_COMPARISON.md)。
 
 要点：
 - 前两个文件使用 `DOMAIN-KEYWORD`，匹配范围更广（只要域名里含该关键字就命中）。
@@ -135,6 +148,8 @@ MITM 需要的域名：`huangguo.video`、`huangguoai.com`、`2048ai.vip`。
 
 - 定时：GitHub Actions `.github/workflows/sync-loon-rules.yml`，每天 08:00（北京时间）。
 - 脚本：`scripts/sync.py`（仅标准库），内容无变化时不产生提交。
+- 同一任务还会运行 `scripts/loon2egern.py`（生成 `Egern/` 转换版）与
+  `scripts/gen_comparison.py`（更新 `RULES_COMPARISON.md`），三部分一并提交；见 [docs/EGERN_RULES.md](docs/EGERN_RULES.md)。
 - 注释：每条规则上方有 `# 目标: <分类>`，文件头有 `# 说明: <中文描述>`；可在 `CONFIG["annotation"]` 中关闭或改为 section 模式。
 - 细节：见 [docs/THIRD_PARTY_RULES.md](docs/THIRD_PARTY_RULES.md)。
 - 注意：来源一为 GPL-3.0 且声明「禁止转载/发布至中国大陆地区」，对外分发前请自行评估合规性。

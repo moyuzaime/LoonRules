@@ -108,8 +108,13 @@ DOMAIN,abematv.akamaized.net
 | 工作流 | [.github/workflows/sync-loon-rules.yml](../.github/workflows/sync-loon-rules.yml) |
 | 频率 | `cron: "0 0 * * *"`（UTC）= 每天 **08:00（北京时间）** |
 | 手动触发 | Actions → Sync Loon rules → Run workflow（可选 `dry_run`） |
-| 提交方式 | `github-actions[bot]` 直接提交到当前分支，内容无变化则跳过 |
+| 提交方式 | `github-actions[bot]` 直接提交到当前分支；仅当 `Rules/`、`Egern/` 或 `RULES_COMPARISON.md` 有内容变化时提交，无变化跳过 |
 | 并发 | 同一组串行执行，不会两个任务同时写 |
+
+每次任务按顺序执行：`scripts/sync.py` 同步 Loon 规则 → `scripts/loon2egern.py`
+把全部规则转换为 Egern 版本（`Egern/`，见 [docs/EGERN_RULES.md](EGERN_RULES.md)）→
+`scripts/gen_comparison.py` 更新双平台对照表 [RULES_COMPARISON.md](../RULES_COMPARISON.md)；
+两个转换脚本输出确定性（不写时间戳），规则无变化时不产生 diff。
 
 选 08:00 的原因：来源一每天 07:30（北京时间）自动构建，08:00 抓取能拿到当天最新结果。
 
@@ -137,7 +142,7 @@ python scripts/sync.py --repo-root . --limit 3
 
 ## 6. 在 Loon 中使用
 
-1. 打开 [Rules/INDEX.md](INDEX.md)，每个分类都有「一键导入」链接（Loon 通用链接）。
+1. 打开 [Rules/INDEX.md](../Rules/INDEX.md)，每个分类都有「一键导入」链接（Loon 通用链接）。
 2. 也可以把 raw 地址直接加进「远程规则订阅」，例如：
 
    ```text

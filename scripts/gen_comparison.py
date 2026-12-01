@@ -55,6 +55,13 @@ GROUP_TITLES = {
 }
 
 
+def gh_slug(heading):
+    """按 GitHub 规则把标题转成锚点 slug。"""
+    h = heading.strip().lower()
+    h = re.sub(r"[^\w\u4e00-\u9fff\- ]", "", h)
+    return re.sub(r" ", "-", h)
+
+
 def header_field(path, field):
     """读取 .list 文件头注释中 `# field: value` 的值（只取第一个）。"""
     try:
@@ -128,6 +135,12 @@ def main():
         f.write("- 本表由 [scripts/gen_comparison.py](scripts/gen_comparison.py) 生成并随每日同步更新；")
         f.write("格式/映射见 [docs/EGERN_RULES.md](docs/EGERN_RULES.md)。\n\n")
         f.write("> 点击跳转需要 iOS 设备已安装对应 App；策略/行为在导入后按你的配置指定。\n\n")
+
+        f.write("**目录**\n\n")
+        for loon_group, _egern_group, rows in sections:
+            title = GROUP_TITLES.get(loon_group, loon_group)
+            f.write("- [%s](#%s)（%d 个）\n" % (title, gh_slug(title), len(rows)))
+        f.write("\n")
 
         for loon_group, egern_group, rows in sections:
             f.write("## %s\n\n" % GROUP_TITLES.get(loon_group, loon_group))
