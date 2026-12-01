@@ -25,7 +25,7 @@ IP 规则带 ",no-resolve" 且全文件一致时输出 no_resolve: true（文件
 不支持的类型（IP-ASN / USER-AGENT / PROCESS-NAME / URL-REGEX）原样保留为 YAML
 注释（# [未转换] ...）并计入报告。
 逐条 "# 目标:" 注释为生成元数据，不写入输出；文件头注释保留。
-无任何生效规则的文件（模板）跳过。
+仅含注释的模板文件也输出（保留注释示例，无生效规则）；完全空文件跳过。
 """
 
 import os
@@ -178,9 +178,12 @@ def convert_file(src, dst, stats):
         stats["out"][k] = stats["out"].get(k, 0) + len(sets[k])
 
     total_rules = sum(len(sets[k]) for k in KEY_ORDER)
-    if total_rules == 0 and not unsupported_lines:
+    if total_rules == 0 and not unsupported_lines and not header:
         stats["skipped_empty"].append(os.path.relpath(src, stats["root"]))
         return False
+    if total_rules == 0 and not unsupported_lines:
+        # 仅注释的模板文件：也输出（保留注释示例，无生效规则）
+        stats["templates"].append(os.path.relpath(src, stats["root"]))
 
     # no_resolve：仅当文件含 IP 规则且全部带 no-resolve 时输出文件级开关
     emit_no_resolve = ip_lines > 0 and ip_no_resolve == ip_lines
@@ -225,6 +228,7 @@ def main():
         "unsupported": {},
         "unsupported_files": {},
         "skipped_empty": [],
+        "templates": [],
         "mixed_no_resolve": [],
         "no_resolve_files": 0,
         "dedup": {},
@@ -297,7 +301,8 @@ def write_report(root, stats, elapsed):
         f.write("# Loon → Egern 转换报告（自动生成）\n\n")
         f.write("生成时间：%s（本地）\n\n" % time.strftime("%Y-%m-%d %H:%M"))
         f.write("- 转换文件数：%d\n" % stats["converted"])
-        f.write("- 跳过（无生效规则的模板）：%d\n\n" % len(stats["skipped_empty"]))
+        f.write("- 仅注释模板（无生效规则，仍输出）：%d\n" % len(stats["templates"]))
+        f.write("- 跳过（完全空文件）：%d\n\n" % len(stats["skipped_empty"]))
         f.write("## 类型映射统计（源规则条数）\n\n")
         f.write("| Loon 类型 | 条数 | egern 集合键 |\n|---|---|---|\n")
         order = list(TYPE_MAP.values()) + ["UNSUPPORTED"]
@@ -322,7 +327,10 @@ def write_report(root, stats, elapsed):
             f.write("  - %s：%d 条，涉及 %d 个文件（如 %s）\n"
                     % (t, stats["unsupported"].get(t, 0), len(set(files)),
                        sorted(set(files))[0] if files else "-"))
-        f.write("\n- 跳过的空模板文件：\n\n")
+        f.write("\n- 仅注释模板文件（保留注释示例，无生效规则，可直接在其上填写 egern 规则）：\n\n")
+        for p in stats["templates"]:
+            f.write("  - %s\n" % p)
+        f.write("\n- 跳过的完全空文件：\n\n")
         for p in stats["skipped_empty"]:
             f.write("  - %s\n" % p)
         f.write("\n耗时 %.1f 秒。\n" % elapsed)

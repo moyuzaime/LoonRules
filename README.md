@@ -133,6 +133,8 @@ https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Custom/Direct.list
 3. 新增规则前确认域名归属及匹配范围，避免使用过宽的后缀。
 4. 修改后先在 Loon 中更新订阅并检查请求记录，再作为稳定规则发布。
 5. 本仓库中的规则应仅包含明确需要自定义的域名，不复制私人配置。
+6. 新增或修改 `Custom/` 自用规则后运行 `python scripts/loon2egern.py`，Loon（`.list`）与
+   Egern（`.yaml`）两个版本一并生成、一并提交。
 
 **Egern 模块**
 

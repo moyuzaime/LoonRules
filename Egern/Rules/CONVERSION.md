@@ -1,9 +1,10 @@
 # Loon → Egern 转换报告（自动生成）
 
-生成时间：2026-12-01 19:56（本地）
+生成时间：2026-12-01 20:14（本地）
 
-- 转换文件数：1586
-- 跳过（无生效规则的模板）：4
+- 转换文件数：1590
+- 仅注释模板（无生效规则，仍输出）：4
+- 跳过（完全空文件）：0
 
 ## 类型映射统计（源规则条数）
 
@@ -250,11 +251,14 @@
   - URL-REGEX：119 条，涉及 20 个文件（如 Rules\Unified\Advertising.list）
   - USER-AGENT：1838 条，涉及 200 个文件（如 Rules\Unified\AbemaTV.list）
 
-- 跳过的空模板文件：
+- 仅注释模板文件（保留注释示例，无生效规则，可直接在其上填写 egern 规则）：
 
   - Custom\Direct.list
   - Custom\ExactDomain.list
   - Custom\Proxy.list
   - Custom\Reject.list
 
-耗时 15.4 秒。
+- 跳过的完全空文件：
+
+
+耗时 14.7 秒。

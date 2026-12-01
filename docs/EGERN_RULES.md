@@ -15,7 +15,8 @@ Loon 侧文件仍是唯一的数据源，`Egern/` 是生成产物（与 `Rules/`
 
 - 索引与订阅入口：[Egern/Rules/INDEX.md](../Egern/Rules/INDEX.md)（自动生成，含全部 Unified 分类的 Raw URL）
 - 转换报告：[Egern/Rules/CONVERSION.md](../Egern/Rules/CONVERSION.md)（类型映射统计、未支持规则、去重与 no-resolve 说明，自动生成）
-- 无生效规则的文件（`Custom/` 下的 4 个注释模板 Direct/Proxy/Reject/ExactDomain）不生成输出。
+- `Custom/` 下仅含注释的模板（Direct/Proxy/Reject/ExactDomain）同样输出：生成的文件只有注释、
+  无生效规则，可直接在其上按 egern 集合键填写自己的规则。
 
 ## 规则集格式（Egern YAML）
 
@@ -83,10 +84,10 @@ https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/A
 
 ## 维护
 
-Loon 规则变化（含每天 08:00 的自动同步）后，重新生成一次：
+Loon 规则变化（含 `Custom/` 自用规则的新增/修改与每天 08:00 的自动同步）后，重新生成一次：
 
 ```bash
 python scripts/loon2egern.py
 ```
 
-脚本幂等、仅标准库；改动 Loon 规则后建议按此流程同步 `Egern/` 并一起提交。
+脚本幂等、仅标准库；自用规则约定 Loon 与 Egern 两个版本一并生成、一并提交。
