@@ -80,7 +80,9 @@ https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/A
 ```
 
 在 egern 配置的规则段中把该 URL 加为 `rule_set` 项，策略/行为在引用处按你的既有配置写法指定。
-完整清单与全部 URL 见 [Egern/Rules/INDEX.md](../Egern/Rules/INDEX.md)。
+完整清单与全部 URL 见 [Egern/Rules/INDEX.md](../Egern/Rules/INDEX.md)；
+全部规则的 Loon / Egern 双版本对照与「点击直达对应 App」链接见
+[RULES_COMPARISON.md](../RULES_COMPARISON.md)（由 `scripts/gen_comparison.py` 生成，随每日同步更新）。
 
 ## 维护
 

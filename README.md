@@ -19,6 +19,7 @@
 | Egern | [ChinaUnicom/](ChinaUnicom/) | 中国联通小组件模块（YAML + Widget 脚本） |
 | Egern | [ChinaBroadnet/](ChinaBroadnet/) | 中国广电小组件模块（YAML + Widget 脚本） |
 | Egern | [Egern/Rules/](Egern/Rules/)、[Egern/Custom/](Egern/Custom/) | 由 Loon 规则转换的 Egern 规则集（脚本生成，见 [Egern/Rules/INDEX.md](Egern/Rules/INDEX.md)） |
+| 公共 | [RULES_COMPARISON.md](RULES_COMPARISON.md) | 全部规则的 Loon / Egern 对照表（六列，规则名点击直达对应 App 导入） |
 | 公共 | [docs/](docs/)、[scripts/](scripts/)、[test/](test/)、.github/ | 文档、同步脚本、冒烟测试、CI 工作流 |
 
 ## Egern 模块
