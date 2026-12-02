@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ai
 # 合并来源: QuixoticHeart/rule-set ai
 # 说明: AI 规则集合
-# 规则数: 260
+# 规则数: 264
 # 目标: ai
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 # 目标: ai
@@ -115,11 +115,15 @@ DOMAIN-SUFFIX,ai.azure.com
 # 目标: ai
 DOMAIN-SUFFIX,ai.com
 # 目标: ai
+DOMAIN-SUFFIX,ai.meta.com
+# 目标: ai
 DOMAIN-SUFFIX,ai.studio
 # 目标: ai
 DOMAIN-SUFFIX,aicode.googleapis.com
 # 目标: ai
 DOMAIN-SUFFIX,aida.googleapis.com
+# 目标: ai
+DOMAIN-SUFFIX,aidemos.meta.com
 # 目标: ai
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 # 目标: ai
@@ -367,6 +371,8 @@ DOMAIN-SUFFIX,livekit.cloud
 # 目标: ai
 DOMAIN-SUFFIX,liveperson.net
 # 目标: ai
+DOMAIN-SUFFIX,llama.com
+# 目标: ai
 DOMAIN-SUFFIX,lmstudio.ai
 # 目标: ai
 DOMAIN-SUFFIX,lovart.ai
@@ -488,6 +494,8 @@ DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 # 目标: ai
 DOMAIN-SUFFIX,typesafe.ai
+# 目标: ai
+DOMAIN-SUFFIX,vibes.ai
 # 目标: ai
 DOMAIN-SUFFIX,windsurf.build
 # 目标: ai

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30462
+# 规则数: 30464
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -3180,6 +3180,8 @@ DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 # 目标: proxy
 DOMAIN-SUFFIX,alibabacloud.com.tw
+# 目标: proxy
+DOMAIN-SUFFIX,alibabacloudsso.com
 # 目标: proxy
 DOMAIN-SUFFIX,alicejapan.co.jp
 # 目标: proxy
@@ -46726,6 +46728,8 @@ DOMAIN-SUFFIX,sing-box.app
 DOMAIN-SUFFIX,sing4.lat
 # 目标: proxy
 DOMAIN-SUFFIX,sing68.com
+# 目标: proxy
+DOMAIN-SUFFIX,singaporeair.com
 # 目标: proxy
 DOMAIN-SUFFIX,singaporepools.com.sg
 # 目标: proxy

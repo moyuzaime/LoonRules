@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30462
+# 规则数: 30464
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -1602,6 +1602,7 @@ domain_suffix_set:
 - alibabacloud.com.my
 - alibabacloud.com.sg
 - alibabacloud.com.tw
+- alibabacloudsso.com
 - alicejapan.co.jp
 - alicloud.com
 - aliengu.com
@@ -23375,6 +23376,7 @@ domain_suffix_set:
 - sing-box.app
 - sing4.lat
 - sing68.com
+- singaporeair.com
 - singaporepools.com.sg
 - singfortibet.com
 - singlelogin.app

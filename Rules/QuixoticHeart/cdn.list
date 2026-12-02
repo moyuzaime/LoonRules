@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cdn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6829
+# 规则数: 6832
 # 目标: cdn
 DOMAIN,0x0.st
 # 目标: cdn
@@ -3247,6 +3247,8 @@ DOMAIN,download.cnet.com
 # 目标: cdn
 DOMAIN,download.cpuid.com
 # 目标: cdn
+DOMAIN,download.cue.im
+# 目标: cdn
 DOMAIN,download.cypress.io
 # 目标: cdn
 DOMAIN,download.delta.chat
@@ -3630,6 +3632,8 @@ DOMAIN,fesdk.nexon.com
 DOMAIN,fiddle.fastly.dev
 # 目标: cdn
 DOMAIN,fiddle.jshell.net
+# 目标: cdn
+DOMAIN,file-paa.zoom.us
 # 目标: cdn
 DOMAIN,file.ahu.moe
 # 目标: cdn
@@ -4842,6 +4846,8 @@ DOMAIN,img.atwiki.jp
 DOMAIN,img.badgesize.io
 # 目标: cdn
 DOMAIN,img.biguz.net
+# 目标: cdn
+DOMAIN,img.cf.47news.jp
 # 目标: cdn
 DOMAIN,img.clerk.com
 # 目标: cdn

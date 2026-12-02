@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 260
+# 规则数: 264
 # 目标: ai
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/ai.list
 domain_set:
@@ -62,9 +62,11 @@ domain_suffix_set:
 - agentclientprotocol.com
 - ai.azure.com
 - ai.com
+- ai.meta.com
 - ai.studio
 - aicode.googleapis.com
 - aida.googleapis.com
+- aidemos.meta.com
 - aisandbox-pa.googleapis.com
 - aistudio.google.com
 - ant.dev
@@ -188,6 +190,7 @@ domain_suffix_set:
 - langchain.com
 - livekit.cloud
 - liveperson.net
+- llama.com
 - lmstudio.ai
 - lovart.ai
 - lpsnmedia.net
@@ -249,6 +252,7 @@ domain_suffix_set:
 - trae.ai
 - tripo3d.ai
 - typesafe.ai
+- vibes.ai
 - windsurf.build
 - windsurf.com
 - x.ai

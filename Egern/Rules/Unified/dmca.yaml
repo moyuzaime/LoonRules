@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1405
+# 规则数: 1404
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/dmca.list
 no_resolve: true
@@ -61,6 +61,7 @@ domain_set:
 - tracker.dump.cl
 - tracker.fansub.id
 - tracker.fatkhoala.org
+- tracker.fnix.net
 - tracker.gcrenwp.top
 - tracker.gcrreen.xyz
 - tracker.hismz.cn
@@ -94,12 +95,10 @@ domain_set:
 - tracker.torrentbytes.net
 - tracker.trancetraffic.com
 - tracker.tritan.gg
-- tracker.tryhackx.org
 - tracker.tvgc.win
 - tracker.webtorrent.dev
 - tracker.xiaoduola.xyz
 - tracker.yemekyedim.com
-- tracker.yume-hatsuyuki.moe
 - tracker.zond.org
 - ttk2.nbaonlineservice.com
 - uabits.today
@@ -726,7 +725,6 @@ domain_suffix_set:
 - tr.abiir.top
 - tr.back.re
 - tr.bangumi.moe
-- tr.burnabyhighstar.com
 - tr.cili001.com
 - tr.fuuko.net
 - tr.greenhat.be
@@ -828,7 +826,6 @@ domain_suffix_set:
 - tracker.fixr.pro
 - tracker.flashtorrents.org
 - tracker.flatuslifir.is
-- tracker.fnix.net
 - tracker.foreverpirates.co
 - tracker.fortu.io
 - tracker.freddit.nl
@@ -959,6 +956,7 @@ domain_suffix_set:
 - tracker.trackton.ga
 - tracker.transfur.org
 - tracker.tricitytorrents.com
+- tracker.tryhackx.org
 - tracker.tvunderground.org.ru
 - tracker.uw0.xyz
 - tracker.v6speed.org
@@ -981,6 +979,7 @@ domain_suffix_set:
 - tracker.ygsub.com
 - tracker.yify-torrents.com
 - tracker.yoshi210.com
+- tracker.yume-hatsuyuki.moe
 - tracker.zemoj.com
 - tracker.zerobytes.xyz
 - tracker.zooki.xyz

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30125
+# 规则数: 30127
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 no_resolve: true
@@ -1596,6 +1596,7 @@ domain_suffix_set:
 - alibabacloud.com.my
 - alibabacloud.com.sg
 - alibabacloud.com.tw
+- alibabacloudsso.com
 - alicejapan.co.jp
 - alicloud.com
 - aliengu.com
@@ -23369,6 +23370,7 @@ domain_suffix_set:
 - sing-box.app
 - sing4.lat
 - sing68.com
+- singaporeair.com
 - singaporepools.com.sg
 - singfortibet.com
 - singlelogin.app

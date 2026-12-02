@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1405
+# 规则数: 1404
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -113,6 +113,8 @@ DOMAIN,tracker.fansub.id
 # 目标: dmca
 DOMAIN,tracker.fatkhoala.org
 # 目标: dmca
+DOMAIN,tracker.fnix.net
+# 目标: dmca
 DOMAIN,tracker.gcrenwp.top
 # 目标: dmca
 DOMAIN,tracker.gcrreen.xyz
@@ -179,8 +181,6 @@ DOMAIN,tracker.trancetraffic.com
 # 目标: dmca
 DOMAIN,tracker.tritan.gg
 # 目标: dmca
-DOMAIN,tracker.tryhackx.org
-# 目标: dmca
 DOMAIN,tracker.tvgc.win
 # 目标: dmca
 DOMAIN,tracker.webtorrent.dev
@@ -188,8 +188,6 @@ DOMAIN,tracker.webtorrent.dev
 DOMAIN,tracker.xiaoduola.xyz
 # 目标: dmca
 DOMAIN,tracker.yemekyedim.com
-# 目标: dmca
-DOMAIN,tracker.yume-hatsuyuki.moe
 # 目标: dmca
 DOMAIN,tracker.zond.org
 # 目标: dmca
@@ -1441,8 +1439,6 @@ DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
 # 目标: dmca
-DOMAIN-SUFFIX,tr.burnabyhighstar.com
-# 目标: dmca
 DOMAIN-SUFFIX,tr.cili001.com
 # 目标: dmca
 DOMAIN-SUFFIX,tr.fuuko.net
@@ -1644,8 +1640,6 @@ DOMAIN-SUFFIX,tracker.fixr.pro
 DOMAIN-SUFFIX,tracker.flashtorrents.org
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.flatuslifir.is
-# 目标: dmca
-DOMAIN-SUFFIX,tracker.fnix.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.foreverpirates.co
 # 目标: dmca
@@ -1907,6 +1901,8 @@ DOMAIN-SUFFIX,tracker.transfur.org
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.tricitytorrents.com
 # 目标: dmca
+DOMAIN-SUFFIX,tracker.tryhackx.org
+# 目标: dmca
 DOMAIN-SUFFIX,tracker.tvunderground.org.ru
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.uw0.xyz
@@ -1950,6 +1946,8 @@ DOMAIN-SUFFIX,tracker.ygsub.com
 DOMAIN-SUFFIX,tracker.yify-torrents.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.yoshi210.com
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.yume-hatsuyuki.moe
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.zemoj.com
 # 目标: dmca

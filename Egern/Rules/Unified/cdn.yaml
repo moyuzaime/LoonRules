@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cdn
 # 合并来源: QuixoticHeart/rule-set cdn
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6829
+# 规则数: 6832
 # 目标: cdn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/cdn.list
 domain_set:
@@ -1627,6 +1627,7 @@ domain_set:
 - download.clashverge.dev
 - download.cnet.com
 - download.cpuid.com
+- download.cue.im
 - download.cypress.io
 - download.delta.chat
 - download.dlsite.com
@@ -1819,6 +1820,7 @@ domain_set:
 - fesdk.nexon.com
 - fiddle.fastly.dev
 - fiddle.jshell.net
+- file-paa.zoom.us
 - file.ahu.moe
 - file.chobit.cc
 - file.izanm.org
@@ -2425,6 +2427,7 @@ domain_set:
 - img.atwiki.jp
 - img.badgesize.io
 - img.biguz.net
+- img.cf.47news.jp
 - img.clerk.com
 - img.community.ui.com
 - img.connatix.com
