@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30127
+# 规则数: 30130
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 no_resolve: true
@@ -20210,6 +20210,7 @@ domain_suffix_set:
 - paywb.com
 - paywb.ru
 - payypal.com
+- payzonaecom.com
 - pbabes.com
 - pbjar1205.pro
 - pbs.org
@@ -26855,6 +26856,7 @@ domain_suffix_set:
 - viber.co
 - viber.com
 - viber.me
+- vibes.ai
 - vica.info
 - vice.com
 - victimsofcommunism.org
@@ -29252,6 +29254,7 @@ domain_suffix_set:
 - yb-payment.ru
 - yccdn.ru
 - yclients.com
+- yclients.ru
 - ycombinator.com
 - ydb.tech
 - ydn.com.tw

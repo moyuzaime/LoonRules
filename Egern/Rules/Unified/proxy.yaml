@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30464
+# 规则数: 30467
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -20216,6 +20216,7 @@ domain_suffix_set:
 - paywb.com
 - paywb.ru
 - payypal.com
+- payzonaecom.com
 - pbabes.com
 - pbjar1205.pro
 - pbs.org
@@ -26861,6 +26862,7 @@ domain_suffix_set:
 - viber.co
 - viber.com
 - viber.me
+- vibes.ai
 - vica.info
 - vice.com
 - victimsofcommunism.org
@@ -29258,6 +29260,7 @@ domain_suffix_set:
 - yb-payment.ru
 - yccdn.ru
 - yclients.com
+- yclients.ru
 - ycombinator.com
 - ydb.tech
 - ydn.com.tw

@@ -664,8 +664,8 @@
 | 648 | `ZhuanZhuan` | 4 | blackmatrix7/ios_rule_script ZhuanZhuan | [ZhuanZhuan.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/ZhuanZhuan.yaml) |
 | 649 | `Zoho` | 13 | blackmatrix7/ios_rule_script Zoho | [Zoho.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/Zoho.yaml) |
 | 650 | `abema` | 21 | QuixoticHeart/rule-set abema; blackmatrix7/ios_rule_script Abema | [abema.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/abema.yaml) |
-| 651 | `adrules` | 220635 | QuixoticHeart/rule-set adrules | [adrules.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/adrules.yaml) |
-| 652 | `ai` | 264 | QuixoticHeart/rule-set ai | [ai.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/ai.yaml) |
+| 651 | `adrules` | 220974 | QuixoticHeart/rule-set adrules | [adrules.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/adrules.yaml) |
+| 652 | `ai` | 265 | QuixoticHeart/rule-set ai | [ai.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/ai.yaml) |
 | 653 | `aiXcoder` | 2 | blackmatrix7/ios_rule_script aiXcoder | [aiXcoder.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/aiXcoder.yaml) |
 | 654 | `apns` | 13 | QuixoticHeart/rule-set apns | [apns.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/apns.yaml) |
 | 655 | `apple-cn` | 170 | QuixoticHeart/rule-set apple-cn | [apple-cn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/apple-cn.yaml) |
@@ -675,9 +675,9 @@
 | 659 | `bahamut` | 8 | QuixoticHeart/rule-set bahamut; blackmatrix7/ios_rule_script Bahamut | [bahamut.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/bahamut.yaml) |
 | 660 | `bilibili` | 128 | QuixoticHeart/rule-set bilibili; blackmatrix7/ios_rule_script BiliBili | [bilibili.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/bilibili.yaml) |
 | 661 | `cdn` | 6832 | QuixoticHeart/rule-set cdn | [cdn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cdn.yaml) |
-| 662 | `cn` | 107783 | QuixoticHeart/rule-set cn | [cn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cn.yaml) |
-| 663 | `cncidr-resolve` | 18450 | QuixoticHeart/rule-set cncidr-resolve | [cncidr-resolve.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cncidr-resolve.yaml) |
-| 664 | `cncidr` | 18450 | QuixoticHeart/rule-set cncidr | [cncidr.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cncidr.yaml) |
+| 662 | `cn` | 107687 | QuixoticHeart/rule-set cn | [cn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cn.yaml) |
+| 663 | `cncidr-resolve` | 18676 | QuixoticHeart/rule-set cncidr-resolve | [cncidr-resolve.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cncidr-resolve.yaml) |
+| 664 | `cncidr` | 18676 | QuixoticHeart/rule-set cncidr | [cncidr.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cncidr.yaml) |
 | 665 | `crypto` | 418 | QuixoticHeart/rule-set crypto; blackmatrix7/ios_rule_script Crypto | [crypto.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/crypto.yaml) |
 | 666 | `dazn` | 21 | QuixoticHeart/rule-set dazn; blackmatrix7/ios_rule_script DAZN | [dazn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/dazn.yaml) |
 | 667 | `disney` | 234 | QuixoticHeart/rule-set disney; blackmatrix7/ios_rule_script Disney | [disney.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/disney.yaml) |
@@ -692,7 +692,7 @@
 | 676 | `games` | 1053 | QuixoticHeart/rule-set games | [games.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/games.yaml) |
 | 677 | `gfw` | 7531 | QuixoticHeart/rule-set gfw | [gfw.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/gfw.yaml) |
 | 678 | `gits` | 78 | QuixoticHeart/rule-set gits | [gits.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/gits.yaml) |
-| 679 | `google` | 7823 | QuixoticHeart/rule-set google; blackmatrix7/ios_rule_script Google | [google.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/google.yaml) |
+| 679 | `google` | 7696 | QuixoticHeart/rule-set google; blackmatrix7/ios_rule_script Google | [google.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/google.yaml) |
 | 680 | `googlefcm` | 41 | QuixoticHeart/rule-set googlefcm; blackmatrix7/ios_rule_script GoogleFCM | [googlefcm.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/googlefcm.yaml) |
 | 681 | `hbo` | 89 | QuixoticHeart/rule-set hbo; blackmatrix7/ios_rule_script HBO | [hbo.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/hbo.yaml) |
 | 682 | `httpdns` | 101 | QuixoticHeart/rule-set httpdns | [httpdns.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/httpdns.yaml) |
@@ -715,14 +715,14 @@
 | 699 | `paypal` | 247 | QuixoticHeart/rule-set paypal; blackmatrix7/ios_rule_script PayPal | [paypal.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/paypal.yaml) |
 | 700 | `primevideo` | 31 | QuixoticHeart/rule-set primevideo; blackmatrix7/ios_rule_script PrimeVideo | [primevideo.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/primevideo.yaml) |
 | 701 | `private` | 162 | QuixoticHeart/rule-set private | [private.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/private.yaml) |
-| 702 | `proxy` | 30351 | QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy | [proxy.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/proxy.yaml) |
+| 702 | `proxy` | 30354 | QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy | [proxy.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/proxy.yaml) |
 | 703 | `socialmedia-cn` | 60 | QuixoticHeart/rule-set socialmedia-cn | [socialmedia-cn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/socialmedia-cn.yaml) |
 | 704 | `socialmedia` | 851 | QuixoticHeart/rule-set socialmedia | [socialmedia.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/socialmedia.yaml) |
 | 705 | `speedtest` | 9649 | QuixoticHeart/rule-set speedtest; blackmatrix7/ios_rule_script Speedtest | [speedtest.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/speedtest.yaml) |
 | 706 | `spotify` | 33 | QuixoticHeart/rule-set spotify; blackmatrix7/ios_rule_script Spotify | [spotify.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/spotify.yaml) |
 | 707 | `talkatone` | 17 | QuixoticHeart/rule-set talkatone | [talkatone.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/talkatone.yaml) |
 | 708 | `tiktok` | 126 | QuixoticHeart/rule-set tiktok; blackmatrix7/ios_rule_script TikTok | [tiktok.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/tiktok.yaml) |
-| 709 | `tld-proxy` | 829 | QuixoticHeart/rule-set tld-proxy | [tld-proxy.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/tld-proxy.yaml) |
+| 709 | `tld-proxy` | 817 | QuixoticHeart/rule-set tld-proxy | [tld-proxy.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/tld-proxy.yaml) |
 | 710 | `twitch` | 49 | QuixoticHeart/rule-set twitch; blackmatrix7/ios_rule_script Twitch | [twitch.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/twitch.yaml) |
 | 711 | `youtube` | 184 | QuixoticHeart/rule-set youtube; blackmatrix7/ios_rule_script YouTube | [youtube.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/youtube.yaml) |
 | 712 | `zhanqi` | 1 | blackmatrix7/ios_rule_script zhanqi | [zhanqi.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/zhanqi.yaml) |

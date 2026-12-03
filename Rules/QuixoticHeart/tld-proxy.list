@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/tld-proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/tld-proxy.list
 # 说明: 国外需要代理的顶级域名
-# 规则数: 829
+# 规则数: 817
 # 目标: tld-proxy
 DOMAIN-SUFFIX,aaa
 # 目标: tld-proxy
@@ -166,8 +166,6 @@ DOMAIN-SUFFIX,bd
 DOMAIN-SUFFIX,be
 # 目标: tld-proxy
 DOMAIN-SUFFIX,beats
-# 目标: tld-proxy
-DOMAIN-SUFFIX,bentley
 # 目标: tld-proxy
 DOMAIN-SUFFIX,berlin
 # 目标: tld-proxy
@@ -335,8 +333,6 @@ DOMAIN-SUFFIX,cymru
 # 目标: tld-proxy
 DOMAIN-SUFFIX,cz
 # 目标: tld-proxy
-DOMAIN-SUFFIX,dabur
-# 目标: tld-proxy
 DOMAIN-SUFFIX,dad
 # 目标: tld-proxy
 DOMAIN-SUFFIX,dating
@@ -380,8 +376,6 @@ DOMAIN-SUFFIX,domains
 DOMAIN-SUFFIX,dtv
 # 目标: tld-proxy
 DOMAIN-SUFFIX,dubai
-# 目标: tld-proxy
-DOMAIN-SUFFIX,dunlop
 # 目标: tld-proxy
 DOMAIN-SUFFIX,dupont
 # 目标: tld-proxy
@@ -577,8 +571,6 @@ DOMAIN-SUFFIX,hdfc
 # 目标: tld-proxy
 DOMAIN-SUFFIX,hdfcbank
 # 目标: tld-proxy
-DOMAIN-SUFFIX,helsinki
-# 目标: tld-proxy
 DOMAIN-SUFFIX,hermes
 # 目标: tld-proxy
 DOMAIN-SUFFIX,hisamitsu
@@ -701,8 +693,6 @@ DOMAIN-SUFFIX,jp
 # 目标: tld-proxy
 DOMAIN-SUFFIX,jprs
 # 目标: tld-proxy
-DOMAIN-SUFFIX,juniper
-# 目标: tld-proxy
 DOMAIN-SUFFIX,kddi
 # 目标: tld-proxy
 DOMAIN-SUFFIX,ke
@@ -761,8 +751,6 @@ DOMAIN-SUFFIX,lamborghini
 # 目标: tld-proxy
 DOMAIN-SUFFIX,lamer
 # 目标: tld-proxy
-DOMAIN-SUFFIX,lancaster
-# 目标: tld-proxy
 DOMAIN-SUFFIX,landrover
 # 目标: tld-proxy
 DOMAIN-SUFFIX,lanxess
@@ -794,8 +782,6 @@ DOMAIN-SUFFIX,lidl
 DOMAIN-SUFFIX,lilly
 # 目标: tld-proxy
 DOMAIN-SUFFIX,lincoln
-# 目标: tld-proxy
-DOMAIN-SUFFIX,lipsy
 # 目标: tld-proxy
 DOMAIN-SUFFIX,lk
 # 目标: tld-proxy
@@ -926,8 +912,6 @@ DOMAIN-SUFFIX,na
 DOMAIN-SUFFIX,nab
 # 目标: tld-proxy
 DOMAIN-SUFFIX,nagoya
-# 目标: tld-proxy
-DOMAIN-SUFFIX,natura
 # 目标: tld-proxy
 DOMAIN-SUFFIX,nba
 # 目标: tld-proxy
@@ -1073,8 +1057,6 @@ DOMAIN-SUFFIX,porn
 # 目标: tld-proxy
 DOMAIN-SUFFIX,pr
 # 目标: tld-proxy
-DOMAIN-SUFFIX,pramerica
-# 目标: tld-proxy
 DOMAIN-SUFFIX,praxi
 # 目标: tld-proxy
 DOMAIN-SUFFIX,prof
@@ -1098,8 +1080,6 @@ DOMAIN-SUFFIX,qa
 DOMAIN-SUFFIX,quebec
 # 目标: tld-proxy
 DOMAIN-SUFFIX,re
-# 目标: tld-proxy
-DOMAIN-SUFFIX,redstone
 # 目标: tld-proxy
 DOMAIN-SUFFIX,redumbrella
 # 目标: tld-proxy
@@ -1198,8 +1178,6 @@ DOMAIN-SUFFIX,sh
 DOMAIN-SUFFIX,shangrila
 # 目标: tld-proxy
 DOMAIN-SUFFIX,sharp
-# 目标: tld-proxy
-DOMAIN-SUFFIX,shaw
 # 目标: tld-proxy
 DOMAIN-SUFFIX,shell
 # 目标: tld-proxy
@@ -1442,8 +1420,6 @@ DOMAIN-SUFFIX,windows
 DOMAIN-SUFFIX,wine
 # 目标: tld-proxy
 DOMAIN-SUFFIX,wme
-# 目标: tld-proxy
-DOMAIN-SUFFIX,wolterskluwer
 # 目标: tld-proxy
 DOMAIN-SUFFIX,woodside
 # 目标: tld-proxy

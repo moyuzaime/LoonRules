@@ -83,8 +83,6 @@ DOMAIN,torrents.artixlinux.org
 # 目标: dmca
 DOMAIN,torrents.tmtime.dev
 # 目标: dmca
-DOMAIN,tr.abir.ga
-# 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
 DOMAIN,tr.qfruiti.in
@@ -112,8 +110,6 @@ DOMAIN,tracker.dump.cl
 DOMAIN,tracker.fansub.id
 # 目标: dmca
 DOMAIN,tracker.fatkhoala.org
-# 目标: dmca
-DOMAIN,tracker.fnix.net
 # 目标: dmca
 DOMAIN,tracker.gcrenwp.top
 # 目标: dmca
@@ -1435,9 +1431,13 @@ DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
 # 目标: dmca
+DOMAIN-SUFFIX,tr.abir.ga
+# 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
+# 目标: dmca
+DOMAIN-SUFFIX,tr.burnabyhighstar.com
 # 目标: dmca
 DOMAIN-SUFFIX,tr.cili001.com
 # 目标: dmca
@@ -1641,6 +1641,8 @@ DOMAIN-SUFFIX,tracker.flashtorrents.org
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.flatuslifir.is
 # 目标: dmca
+DOMAIN-SUFFIX,tracker.fnix.net
+# 目标: dmca
 DOMAIN-SUFFIX,tracker.foreverpirates.co
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.fortu.io
@@ -1690,8 +1692,6 @@ DOMAIN-SUFFIX,tracker.iriseden.fr
 DOMAIN-SUFFIX,tracker.istole.it
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.ixuexi.click
-# 目标: dmca
-DOMAIN-SUFFIX,tracker.jdx3.org
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.jordan.im
 # 目标: dmca

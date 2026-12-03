@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cn.list
 # 说明: 中国大陆域名
-# 规则数: 107783
+# 规则数: 107687
 # 目标: cn
 DOMAIN-SUFFIX,0.xn--czrs0t
 # 目标: cn
@@ -334,8 +334,6 @@ DOMAIN-SUFFIX,01d55251a10241.beer
 DOMAIN-SUFFIX,01dou.com
 # 目标: cn
 DOMAIN-SUFFIX,01f438bf710301.beer
-# 目标: cn
-DOMAIN-SUFFIX,01ffa63e710261.beer
 # 目标: cn
 DOMAIN-SUFFIX,01home.com
 # 目标: cn
@@ -752,8 +750,6 @@ DOMAIN-SUFFIX,03241119.xyz
 DOMAIN-SUFFIX,03256.xin
 # 目标: cn
 DOMAIN-SUFFIX,0328.com
-# 目标: cn
-DOMAIN-SUFFIX,032ab0b0a10292.beer
 # 目标: cn
 DOMAIN-SUFFIX,033.com
 # 目标: cn
@@ -1771,8 +1767,6 @@ DOMAIN-SUFFIX,09b3045664731d42.com
 # 目标: cn
 DOMAIN-SUFFIX,09e12x16370.xin
 # 目标: cn
-DOMAIN-SUFFIX,09ea354bd9542ba7.com
-# 目标: cn
 DOMAIN-SUFFIX,09game.com
 # 目标: cn
 DOMAIN-SUFFIX,09izf.com
@@ -2310,8 +2304,6 @@ DOMAIN-SUFFIX,100tv.com
 DOMAIN-SUFFIX,100txy.com
 # 目标: cn
 DOMAIN-SUFFIX,100vr.com
-# 目标: cn
-DOMAIN-SUFFIX,100web.store
 # 目标: cn
 DOMAIN-SUFFIX,100weidu.com
 # 目标: cn
@@ -3135,8 +3127,6 @@ DOMAIN-SUFFIX,128456.com
 # 目标: cn
 DOMAIN-SUFFIX,1288.tv
 # 目标: cn
-DOMAIN-SUFFIX,128d3a16610271.beer
-# 目标: cn
 DOMAIN-SUFFIX,128qd.com
 # 目标: cn
 DOMAIN-SUFFIX,128sy.com
@@ -3511,6 +3501,8 @@ DOMAIN-SUFFIX,15sn.com
 # 目标: cn
 DOMAIN-SUFFIX,15tianqi.com
 # 目标: cn
+DOMAIN-SUFFIX,15tqj.com
+# 目标: cn
 DOMAIN-SUFFIX,15tqw.com
 # 目标: cn
 DOMAIN-SUFFIX,15wkd6i45lq3.com
@@ -3810,8 +3802,6 @@ DOMAIN-SUFFIX,16sucai.com
 DOMAIN-SUFFIX,16type.com
 # 目标: cn
 DOMAIN-SUFFIX,16tz.com
-# 目标: cn
-DOMAIN-SUFFIX,16wl.cc
 # 目标: cn
 DOMAIN-SUFFIX,16xx8.com
 # 目标: cn
@@ -4658,8 +4648,6 @@ DOMAIN-SUFFIX,19799.com
 DOMAIN-SUFFIX,198274.com
 # 目标: cn
 DOMAIN-SUFFIX,198358.com
-# 目标: cn
-DOMAIN-SUFFIX,19840423.com
 # 目标: cn
 DOMAIN-SUFFIX,198434.com
 # 目标: cn
@@ -6161,8 +6149,6 @@ DOMAIN-SUFFIX,29wjns.com
 # 目标: cn
 DOMAIN-SUFFIX,29xf.com
 # 目标: cn
-DOMAIN-SUFFIX,2a965464310251.beer
-# 目标: cn
 DOMAIN-SUFFIX,2agi.net
 # 目标: cn
 DOMAIN-SUFFIX,2ai2.com
@@ -6260,8 +6246,6 @@ DOMAIN-SUFFIX,2f.com
 DOMAIN-SUFFIX,2f24ad2dc10261.beer
 # 目标: cn
 DOMAIN-SUFFIX,2fa.vip
-# 目标: cn
-DOMAIN-SUFFIX,2fda37d4c10292.beer
 # 目标: cn
 DOMAIN-SUFFIX,2gdt.com
 # 目标: cn
@@ -6478,8 +6462,6 @@ DOMAIN-SUFFIX,301mba.com
 DOMAIN-SUFFIX,301pk.com
 # 目标: cn
 DOMAIN-SUFFIX,3023.com
-# 目标: cn
-DOMAIN-SUFFIX,30583a8b910261.beer
 # 目标: cn
 DOMAIN-SUFFIX,306t.com
 # 目标: cn
@@ -6980,8 +6962,6 @@ DOMAIN-SUFFIX,33trip.com
 DOMAIN-SUFFIX,33yq.com
 # 目标: cn
 DOMAIN-SUFFIX,34.com
-# 目标: cn
-DOMAIN-SUFFIX,3419e2cbf10261.beer
 # 目标: cn
 DOMAIN-SUFFIX,342200.com
 # 目标: cn
@@ -7957,8 +7937,6 @@ DOMAIN-SUFFIX,3939339.com
 # 目标: cn
 DOMAIN-SUFFIX,3949006e510272.beer
 # 目标: cn
-DOMAIN-SUFFIX,39507037133f.icu
-# 目标: cn
 DOMAIN-SUFFIX,39655.com
 # 目标: cn
 DOMAIN-SUFFIX,3975.com
@@ -8042,8 +8020,6 @@ DOMAIN-SUFFIX,3apz.com
 DOMAIN-SUFFIX,3avox.com
 # 目标: cn
 DOMAIN-SUFFIX,3b13795054e3ac5a.com
-# 目标: cn
-DOMAIN-SUFFIX,3b1aj.info
 # 目标: cn
 DOMAIN-SUFFIX,3b1bm3f.shop
 # 目标: cn
@@ -8179,15 +8155,11 @@ DOMAIN-SUFFIX,3e38c7206c1beb1a.com
 # 目标: cn
 DOMAIN-SUFFIX,3e5da509e10271.beer
 # 目标: cn
-DOMAIN-SUFFIX,3ec933de211031.beer
-# 目标: cn
 DOMAIN-SUFFIX,3echemical.com
 # 目标: cn
 DOMAIN-SUFFIX,3edns.com
 # 目标: cn
 DOMAIN-SUFFIX,3edu.net
-# 目标: cn
-DOMAIN-SUFFIX,3efda91b710311.beer
 # 目标: cn
 DOMAIN-SUFFIX,3elife.net
 # 目标: cn
@@ -8679,8 +8651,6 @@ DOMAIN-SUFFIX,413xkyd.com
 # 目标: cn
 DOMAIN-SUFFIX,416548ebbf96c1b9.com
 # 目标: cn
-DOMAIN-SUFFIX,41739b0aa10301.beer
-# 目标: cn
 DOMAIN-SUFFIX,417628.org
 # 目标: cn
 DOMAIN-SUFFIX,4177.com
@@ -9001,8 +8971,6 @@ DOMAIN-SUFFIX,478bc6c1c10301.beer
 # 目标: cn
 DOMAIN-SUFFIX,47964154c11021.beer
 # 目标: cn
-DOMAIN-SUFFIX,479d8573510301.beer
-# 目标: cn
 DOMAIN-SUFFIX,47daili.com
 # 目标: cn
 DOMAIN-SUFFIX,47gs.com
@@ -9140,8 +9108,6 @@ DOMAIN-SUFFIX,4cnzz.com
 DOMAIN-SUFFIX,4cun.com
 # 目标: cn
 DOMAIN-SUFFIX,4d2bc4d7311031.beer
-# 目标: cn
-DOMAIN-SUFFIX,4d458710811011.beer
 # 目标: cn
 DOMAIN-SUFFIX,4d64c7aff11031.beer
 # 目标: cn
@@ -12179,8 +12145,6 @@ DOMAIN-SUFFIX,5a1eacf0110241.beer
 # 目标: cn
 DOMAIN-SUFFIX,5a8.org
 # 目标: cn
-DOMAIN-SUFFIX,5a828d12510272.beer
-# 目标: cn
 DOMAIN-SUFFIX,5a8878b99c8f9160.com
 # 目标: cn
 DOMAIN-SUFFIX,5a8a3d1d111021.beer
@@ -12412,8 +12376,6 @@ DOMAIN-SUFFIX,5iidea.com
 DOMAIN-SUFFIX,5ijk.net
 # 目标: cn
 DOMAIN-SUFFIX,5ikang.com
-# 目标: cn
-DOMAIN-SUFFIX,5iliao.com
 # 目标: cn
 DOMAIN-SUFFIX,5ilr.com
 # 目标: cn
@@ -13299,8 +13261,6 @@ DOMAIN-SUFFIX,67.com
 # 目标: cn
 DOMAIN-SUFFIX,67017.com
 # 目标: cn
-DOMAIN-SUFFIX,670e13a8f11042.beer
-# 目标: cn
 DOMAIN-SUFFIX,6711.com
 # 目标: cn
 DOMAIN-SUFFIX,6711img.com
@@ -13558,8 +13518,6 @@ DOMAIN-SUFFIX,6dan.com
 DOMAIN-SUFFIX,6dbx.com
 # 目标: cn
 DOMAIN-SUFFIX,6dcg.com
-# 目标: cn
-DOMAIN-SUFFIX,6de7eb04410311.beer
 # 目标: cn
 DOMAIN-SUFFIX,6dfefa7039812445.com
 # 目标: cn
@@ -14493,8 +14451,6 @@ DOMAIN-SUFFIX,79999.net
 # 目标: cn
 DOMAIN-SUFFIX,79abc.com
 # 目标: cn
-DOMAIN-SUFFIX,79bb57f37108d1b9.com
-# 目标: cn
 DOMAIN-SUFFIX,79f9bf9e410292.beer
 # 目标: cn
 DOMAIN-SUFFIX,79tao.com
@@ -14550,8 +14506,6 @@ DOMAIN-SUFFIX,7d5y.com
 DOMAIN-SUFFIX,7d604703e1023.beer
 # 目标: cn
 DOMAIN-SUFFIX,7dah8.com
-# 目标: cn
-DOMAIN-SUFFIX,7dc0d8dad10281.beer
 # 目标: cn
 DOMAIN-SUFFIX,7dc20a92cc1da04d.com
 # 目标: cn
@@ -14881,15 +14835,11 @@ DOMAIN-SUFFIX,805481.com
 # 目标: cn
 DOMAIN-SUFFIX,80585.com
 # 目标: cn
-DOMAIN-SUFFIX,805a8702410281.beer
-# 目标: cn
 DOMAIN-SUFFIX,8065f8f0f10261.beer
 # 目标: cn
 DOMAIN-SUFFIX,807.com
 # 目标: cn
 DOMAIN-SUFFIX,807d286522a4a453.com
-# 目标: cn
-DOMAIN-SUFFIX,807df2a0610272.beer
 # 目标: cn
 DOMAIN-SUFFIX,80800.vip
 # 目标: cn
@@ -15091,8 +15041,6 @@ DOMAIN-SUFFIX,822644.com
 # 目标: cn
 DOMAIN-SUFFIX,8228.tv
 # 目标: cn
-DOMAIN-SUFFIX,823238fa910271.beer
-# 目标: cn
 DOMAIN-SUFFIX,82335966.com
 # 目标: cn
 DOMAIN-SUFFIX,8254ce48211021.beer
@@ -15122,8 +15070,6 @@ DOMAIN-SUFFIX,82920.com
 DOMAIN-SUFFIX,8295099d311031.beer
 # 目标: cn
 DOMAIN-SUFFIX,82987977.com
-# 目标: cn
-DOMAIN-SUFFIX,82d5d0e4f10291.beer
 # 目标: cn
 DOMAIN-SUFFIX,82e0dd98d1edbbb1.com
 # 目标: cn
@@ -15495,8 +15441,6 @@ DOMAIN-SUFFIX,8822304.com
 # 目标: cn
 DOMAIN-SUFFIX,88239001.com
 # 目标: cn
-DOMAIN-SUFFIX,8825.com
-# 目标: cn
 DOMAIN-SUFFIX,88303887.com
 # 目标: cn
 DOMAIN-SUFFIX,8831398.com
@@ -15608,8 +15552,6 @@ DOMAIN-SUFFIX,88996api.cloud
 DOMAIN-SUFFIX,8899yyy.vip
 # 目标: cn
 DOMAIN-SUFFIX,889d9745511021.beer
-# 目标: cn
-DOMAIN-SUFFIX,88adb49761022.beer
 # 目标: cn
 DOMAIN-SUFFIX,88bank.com
 # 目标: cn
@@ -16639,8 +16581,6 @@ DOMAIN-SUFFIX,939397.vet
 # 目标: cn
 DOMAIN-SUFFIX,93966.com
 # 目标: cn
-DOMAIN-SUFFIX,93e8209f610272.beer
-# 目标: cn
 DOMAIN-SUFFIX,93eu.com
 # 目标: cn
 DOMAIN-SUFFIX,93fbf3a7f10281.beer
@@ -17280,8 +17220,6 @@ DOMAIN-SUFFIX,991kang.com
 DOMAIN-SUFFIX,991quka.com
 # 目标: cn
 DOMAIN-SUFFIX,9928.tv
-# 目标: cn
-DOMAIN-SUFFIX,99357b59811012.beer
 # 目标: cn
 DOMAIN-SUFFIX,9939.com
 # 目标: cn
@@ -18214,8 +18152,6 @@ DOMAIN-SUFFIX,abe-sz.com
 DOMAIN-SUFFIX,abe-tech.com
 # 目标: cn
 DOMAIN-SUFFIX,abeacon.com
-# 目标: cn
-DOMAIN-SUFFIX,abef6142010291.beer
 # 目标: cn
 DOMAIN-SUFFIX,abesmoke.com
 # 目标: cn
@@ -19860,6 +19796,8 @@ DOMAIN-SUFFIX,aibookba.com
 DOMAIN-SUFFIX,aibreeno.com
 # 目标: cn
 DOMAIN-SUFFIX,aibrm.com
+# 目标: cn
+DOMAIN-SUFFIX,aibsd.com
 # 目标: cn
 DOMAIN-SUFFIX,aibwz.asia
 # 目标: cn
@@ -25357,8 +25295,6 @@ DOMAIN-SUFFIX,axhimalayancc.com
 # 目标: cn
 DOMAIN-SUFFIX,axiang.com
 # 目标: cn
-DOMAIN-SUFFIX,axiba66.com
-# 目标: cn
 DOMAIN-SUFFIX,axilone-shunhua.com
 # 目标: cn
 DOMAIN-SUFFIX,axinsur.com
@@ -25619,8 +25555,6 @@ DOMAIN-SUFFIX,b.biz
 # 目标: cn
 DOMAIN-SUFFIX,b01.net
 # 目标: cn
-DOMAIN-SUFFIX,b041e427810281.beer
-# 目标: cn
 DOMAIN-SUFFIX,b07cceaf011012.beer
 # 目标: cn
 DOMAIN-SUFFIX,b08.com
@@ -25638,8 +25572,6 @@ DOMAIN-SUFFIX,b230756fa1114.beer
 DOMAIN-SUFFIX,b262a49751023.beer
 # 目标: cn
 DOMAIN-SUFFIX,b287f400810291.beer
-# 目标: cn
-DOMAIN-SUFFIX,b29f45a5b10271.beer
 # 目标: cn
 DOMAIN-SUFFIX,b2b-builder.com
 # 目标: cn
@@ -25757,8 +25689,6 @@ DOMAIN-SUFFIX,b93a0ccdfcd1d26c.com
 # 目标: cn
 DOMAIN-SUFFIX,b93df4bea4666064.com
 # 目标: cn
-DOMAIN-SUFFIX,b963aae3c10272.beer
-# 目标: cn
 DOMAIN-SUFFIX,b9a3e87f01023.beer
 # 目标: cn
 DOMAIN-SUFFIX,b9ad.com
@@ -25782,8 +25712,6 @@ DOMAIN-SUFFIX,baae91ac810311.beer
 DOMAIN-SUFFIX,baalchina.net
 # 目标: cn
 DOMAIN-SUFFIX,baba-blog.com
-# 目标: cn
-DOMAIN-SUFFIX,baba12.com
 # 目标: cn
 DOMAIN-SUFFIX,bababian.com
 # 目标: cn
@@ -25908,8 +25836,6 @@ DOMAIN-SUFFIX,bafangjuhe.com
 DOMAIN-SUFFIX,bafangwy.com
 # 目标: cn
 DOMAIN-SUFFIX,baful.net
-# 目标: cn
-DOMAIN-SUFFIX,bagb2b.com
 # 目标: cn
 DOMAIN-SUFFIX,bagevent.com
 # 目标: cn
@@ -28565,8 +28491,6 @@ DOMAIN-SUFFIX,bengbufan.com
 # 目标: cn
 DOMAIN-SUFFIX,bengden.com
 # 目标: cn
-DOMAIN-SUFFIX,bengfa.biz
-# 目标: cn
 DOMAIN-SUFFIX,benghuai.com
 # 目标: cn
 DOMAIN-SUFFIX,bengku.com
@@ -28792,8 +28716,6 @@ DOMAIN-SUFFIX,bestgo.com
 DOMAIN-SUFFIX,besthairextensions.com
 # 目标: cn
 DOMAIN-SUFFIX,besthub.tech
-# 目标: cn
-DOMAIN-SUFFIX,besticity.com
 # 目标: cn
 DOMAIN-SUFFIX,bestincapi.com
 # 目标: cn
@@ -31203,8 +31125,6 @@ DOMAIN-SUFFIX,bjsgzgs.com
 # 目标: cn
 DOMAIN-SUFFIX,bjshaet.com
 # 目标: cn
-DOMAIN-SUFFIX,bjshdjy.com
-# 目标: cn
 DOMAIN-SUFFIX,bjsheng.com
 # 目标: cn
 DOMAIN-SUFFIX,bjshgzzxh.com
@@ -33437,8 +33357,6 @@ DOMAIN-SUFFIX,bttiantang.cc
 # 目标: cn
 DOMAIN-SUFFIX,bttiantang.com
 # 目标: cn
-DOMAIN-SUFFIX,btttg.com
-# 目标: cn
 DOMAIN-SUFFIX,bttzy.com
 # 目标: cn
 DOMAIN-SUFFIX,btv.org
@@ -33977,8 +33895,6 @@ DOMAIN-SUFFIX,bygamesdk.com
 # 目标: cn
 DOMAIN-SUFFIX,bygpu.com
 # 目标: cn
-DOMAIN-SUFFIX,bygqlsj.xyz
-# 目标: cn
 DOMAIN-SUFFIX,byguitar.com
 # 目标: cn
 DOMAIN-SUFFIX,bygw.net
@@ -34464,8 +34380,6 @@ DOMAIN-SUFFIX,c-ame.com
 DOMAIN-SUFFIX,c-banner.com
 # 目标: cn
 DOMAIN-SUFFIX,c-c.com
-# 目标: cn
-DOMAIN-SUFFIX,c-canyin.com
 # 目标: cn
 DOMAIN-SUFFIX,c-china.com
 # 目标: cn
@@ -36013,8 +35927,6 @@ DOMAIN-SUFFIX,ccawz.com
 # 目标: cn
 DOMAIN-SUFFIX,ccb.com
 # 目标: cn
-DOMAIN-SUFFIX,ccbb6be551024.beer
-# 目标: cn
 DOMAIN-SUFFIX,ccbcos.com
 # 目标: cn
 DOMAIN-SUFFIX,ccbec-shenzhen.com
@@ -36660,8 +36572,6 @@ DOMAIN-SUFFIX,ccwcw.com
 DOMAIN-SUFFIX,ccwcyw.com
 # 目标: cn
 DOMAIN-SUFFIX,ccwhz.com
-# 目标: cn
-DOMAIN-SUFFIX,ccwifi.cc
 # 目标: cn
 DOMAIN-SUFFIX,ccwl.net
 # 目标: cn
@@ -40790,8 +40700,6 @@ DOMAIN-SUFFIX,chinaeve.com
 DOMAIN-SUFFIX,chinaexpo365.com
 # 目标: cn
 DOMAIN-SUFFIX,chinaexpressair.com
-# 目标: cn
-DOMAIN-SUFFIX,chinafa.org
 # 目标: cn
 DOMAIN-SUFFIX,chinafangxing.com
 # 目标: cn
@@ -47195,8 +47103,6 @@ DOMAIN-SUFFIX,coodesker.com
 # 目标: cn
 DOMAIN-SUFFIX,coodir.com
 # 目标: cn
-DOMAIN-SUFFIX,coodove.com
-# 目标: cn
 DOMAIN-SUFFIX,coofandy.com
 # 目标: cn
 DOMAIN-SUFFIX,coofans.com
@@ -51523,8 +51429,6 @@ DOMAIN-SUFFIX,d65d6.com
 # 目标: cn
 DOMAIN-SUFFIX,d6861213910261.beer
 # 目标: cn
-DOMAIN-SUFFIX,d7585a05210281.beer
-# 目标: cn
 DOMAIN-SUFFIX,d777.com
 # 目标: cn
 DOMAIN-SUFFIX,d7e29629277.luxe
@@ -52345,8 +52249,6 @@ DOMAIN-SUFFIX,danmo.com
 # 目标: cn
 DOMAIN-SUFFIX,danmofun.com
 # 目标: cn
-DOMAIN-SUFFIX,danmoshui.com
-# 目标: cn
 DOMAIN-SUFFIX,danmu.com
 # 目标: cn
 DOMAIN-SUFFIX,danniao.com
@@ -53122,8 +53024,6 @@ DOMAIN-SUFFIX,dbankcloud.com
 DOMAIN-SUFFIX,dbankedge.asia
 # 目标: cn
 DOMAIN-SUFFIX,dbankedge.net
-# 目标: cn
-DOMAIN-SUFFIX,dbanote.com
 # 目标: cn
 DOMAIN-SUFFIX,dbaobao.com
 # 目标: cn
@@ -58279,8 +58179,6 @@ DOMAIN-SUFFIX,dudong.com
 # 目标: cn
 DOMAIN-SUFFIX,dudongsheji.com
 # 目标: cn
-DOMAIN-SUFFIX,duduaa.com
-# 目标: cn
 DOMAIN-SUFFIX,dudubashi.com
 # 目标: cn
 DOMAIN-SUFFIX,dudujb.com
@@ -59651,8 +59549,6 @@ DOMAIN-SUFFIX,e77b0ff1f10241.beer
 # 目标: cn
 DOMAIN-SUFFIX,e7890.com
 # 目标: cn
-DOMAIN-SUFFIX,e7ba7566e10291.beer
-# 目标: cn
 DOMAIN-SUFFIX,e7cc97fab56d13b6.com
 # 目标: cn
 DOMAIN-SUFFIX,e7cn.net
@@ -59670,8 +59566,6 @@ DOMAIN-SUFFIX,e7wan.com
 DOMAIN-SUFFIX,e7wei.com
 # 目标: cn
 DOMAIN-SUFFIX,e7z.net
-# 目标: cn
-DOMAIN-SUFFIX,e8034d5ac1022.beer
 # 目标: cn
 DOMAIN-SUFFIX,e80bf18e978d9e37.com
 # 目标: cn
@@ -60130,8 +60024,6 @@ DOMAIN-SUFFIX,ebaoquan.org
 DOMAIN-SUFFIX,ebaotech.com
 # 目标: cn
 DOMAIN-SUFFIX,ebasset.com
-# 目标: cn
-DOMAIN-SUFFIX,ebbcb476210291.beer
 # 目标: cn
 DOMAIN-SUFFIX,ebchina.com
 # 目标: cn
@@ -63769,8 +63661,6 @@ DOMAIN-SUFFIX,f3322.net
 # 目标: cn
 DOMAIN-SUFFIX,f3322.org
 # 目标: cn
-DOMAIN-SUFFIX,f33eb245b1022.beer
-# 目标: cn
 DOMAIN-SUFFIX,f397350c0958109e.com
 # 目标: cn
 DOMAIN-SUFFIX,f40ca6aa911042.beer
@@ -63810,8 +63700,6 @@ DOMAIN-SUFFIX,f5gh.com
 DOMAIN-SUFFIX,f5sd.com
 # 目标: cn
 DOMAIN-SUFFIX,f5yx.com
-# 目标: cn
-DOMAIN-SUFFIX,f69a662cb11031.beer
 # 目标: cn
 DOMAIN-SUFFIX,f6c62f7ab11031.beer
 # 目标: cn
@@ -66316,8 +66204,6 @@ DOMAIN-SUFFIX,fishing-sinkers.com
 DOMAIN-SUFFIX,fishingjoy.com
 # 目标: cn
 DOMAIN-SUFFIX,fishingmarkets.com
-# 目标: cn
-DOMAIN-SUFFIX,fishings.biz
 # 目标: cn
 DOMAIN-SUFFIX,fishlee.net
 # 目标: cn
@@ -73757,8 +73643,6 @@ DOMAIN-SUFFIX,gogocn.com
 # 目标: cn
 DOMAIN-SUFFIX,gogofly.com
 # 目标: cn
-DOMAIN-SUFFIX,gogolinux.com
-# 目标: cn
 DOMAIN-SUFFIX,gogooffer.com
 # 目标: cn
 DOMAIN-SUFFIX,gogoqq.com
@@ -77005,8 +76889,6 @@ DOMAIN-SUFFIX,gxcskj.com
 # 目标: cn
 DOMAIN-SUFFIX,gxcsmed.com
 # 目标: cn
-DOMAIN-SUFFIX,gxcsmx.com
-# 目标: cn
 DOMAIN-SUFFIX,gxcsycj.com
 # 目标: cn
 DOMAIN-SUFFIX,gxcsypm.com
@@ -79264,8 +79146,6 @@ DOMAIN-SUFFIX,gxty.ltd
 DOMAIN-SUFFIX,gxtydt.com
 # 目标: cn
 DOMAIN-SUFFIX,gxtydzqy.com
-# 目标: cn
-DOMAIN-SUFFIX,gxtyjc.com
 # 目标: cn
 DOMAIN-SUFFIX,gxtykj.com
 # 目标: cn
@@ -82040,6 +81920,8 @@ DOMAIN-SUFFIX,haishun.com
 DOMAIN-SUFFIX,haishuokj.com
 # 目标: cn
 DOMAIN-SUFFIX,haishuu.com
+# 目标: cn
+DOMAIN-SUFFIX,haita.tv
 # 目标: cn
 DOMAIN-SUFFIX,haitaibrowser.com
 # 目标: cn
@@ -84947,8 +84829,6 @@ DOMAIN-SUFFIX,hebbr.com
 # 目标: cn
 DOMAIN-SUFFIX,hebca.com
 # 目标: cn
-DOMAIN-SUFFIX,hebcar.com
-# 目标: cn
 DOMAIN-SUFFIX,hebecc.com
 # 目标: cn
 DOMAIN-SUFFIX,hebeeb.com
@@ -85404,6 +85284,8 @@ DOMAIN-SUFFIX,hellogithub.com
 DOMAIN-SUFFIX,hellogitlab.com
 # 目标: cn
 DOMAIN-SUFFIX,helloglobal.com
+# 目标: cn
+DOMAIN-SUFFIX,hellogroup.com
 # 目标: cn
 DOMAIN-SUFFIX,hellogroup.vip
 # 目标: cn
@@ -86991,8 +86873,6 @@ DOMAIN-SUFFIX,hiocloud.com
 # 目标: cn
 DOMAIN-SUFFIX,hiofd.com
 # 目标: cn
-DOMAIN-SUFFIX,hiosu.com
-# 目标: cn
 DOMAIN-SUFFIX,hiparking.com
 # 目标: cn
 DOMAIN-SUFFIX,hipc123.com
@@ -88204,8 +88084,6 @@ DOMAIN-SUFFIX,hnlbdl.com
 DOMAIN-SUFFIX,hnlens.com
 # 目标: cn
 DOMAIN-SUFFIX,hnliangku.com
-# 目标: cn
-DOMAIN-SUFFIX,hnlipu.com
 # 目标: cn
 DOMAIN-SUFFIX,hnlshm.com
 # 目标: cn
@@ -99551,8 +99429,6 @@ DOMAIN-SUFFIX,itensoft.com
 # 目标: cn
 DOMAIN-SUFFIX,iter168.com
 # 目标: cn
-DOMAIN-SUFFIX,itest.info
-# 目标: cn
 DOMAIN-SUFFIX,itetc.org
 # 目标: cn
 DOMAIN-SUFFIX,itexamprep.com
@@ -100204,8 +100080,6 @@ DOMAIN-SUFFIX,iydsj.com
 DOMAIN-SUFFIX,iydu.net
 # 目标: cn
 DOMAIN-SUFFIX,iyemao.cc
-# 目标: cn
-DOMAIN-SUFFIX,iyeren.com
 # 目标: cn
 DOMAIN-SUFFIX,iyiji.com
 # 目标: cn
@@ -102537,8 +102411,6 @@ DOMAIN-SUFFIX,jiaoyuangroup.com
 # 目标: cn
 DOMAIN-SUFFIX,jiaoyumao.com
 # 目标: cn
-DOMAIN-SUFFIX,jiaoyundiandongmen.com
-# 目标: cn
 DOMAIN-SUFFIX,jiaoyunw.com
 # 目标: cn
 DOMAIN-SUFFIX,jiaoyuwo.com
@@ -102572,8 +102444,6 @@ DOMAIN-SUFFIX,jiashejianyan.com
 DOMAIN-SUFFIX,jiashengguangdian.com
 # 目标: cn
 DOMAIN-SUFFIX,jiashida5618.com
-# 目标: cn
-DOMAIN-SUFFIX,jiashiguoji168.com
 # 目标: cn
 DOMAIN-SUFFIX,jiashuangkuaizi.com
 # 目标: cn
@@ -108692,6 +108562,8 @@ DOMAIN-SUFFIX,jxiaolan.com
 DOMAIN-SUFFIX,jxic.com
 # 目标: cn
 DOMAIN-SUFFIX,jximage.com
+# 目标: cn
+DOMAIN-SUFFIX,jxinplay.com
 # 目标: cn
 DOMAIN-SUFFIX,jxjatv.com
 # 目标: cn
@@ -116614,8 +116486,6 @@ DOMAIN-SUFFIX,lhgz.net
 DOMAIN-SUFFIX,lhhy.net
 # 目标: cn
 DOMAIN-SUFFIX,lhihg.com
-# 目标: cn
-DOMAIN-SUFFIX,lhjol.com
 # 目标: cn
 DOMAIN-SUFFIX,lhjy.net
 # 目标: cn
@@ -125557,8 +125427,6 @@ DOMAIN-SUFFIX,miao15777790078.com
 # 目标: cn
 DOMAIN-SUFFIX,miaobe.com
 # 目标: cn
-DOMAIN-SUFFIX,miaobige.com
-# 目标: cn
 DOMAIN-SUFFIX,miaoche.com
 # 目标: cn
 DOMAIN-SUFFIX,miaocode.com
@@ -125700,8 +125568,6 @@ DOMAIN-SUFFIX,michoi.com
 DOMAIN-SUFFIX,michong.com
 # 目标: cn
 DOMAIN-SUFFIX,michplay.com
-# 目标: cn
-DOMAIN-SUFFIX,miclle.com
 # 目标: cn
 DOMAIN-SUFFIX,micode.net
 # 目标: cn
@@ -127350,6 +127216,8 @@ DOMAIN-SUFFIX,mocache.com
 DOMAIN-SUFFIX,mocafilm.com
 # 目标: cn
 DOMAIN-SUFFIX,mocartoon.com
+# 目标: cn
+DOMAIN-SUFFIX,mocdn.net
 # 目标: cn
 DOMAIN-SUFFIX,mochafengbao.com
 # 目标: cn
@@ -129533,8 +129401,6 @@ DOMAIN-SUFFIX,myouth.net
 # 目标: cn
 DOMAIN-SUFFIX,myp17.com
 # 目标: cn
-DOMAIN-SUFFIX,myp2pch.net
-# 目标: cn
 DOMAIN-SUFFIX,mypaas.com
 # 目标: cn
 DOMAIN-SUFFIX,myparallelstory.com
@@ -131222,8 +131088,6 @@ DOMAIN-SUFFIX,netianshannu.com
 DOMAIN-SUFFIX,netiler.com
 # 目标: cn
 DOMAIN-SUFFIX,netinfi.net
-# 目标: cn
-DOMAIN-SUFFIX,netingcn.com
 # 目标: cn
 DOMAIN-SUFFIX,netitest.com
 # 目标: cn
@@ -134443,8 +134307,6 @@ DOMAIN-SUFFIX,nowxz.com
 # 目标: cn
 DOMAIN-SUFFIX,noxgroup.com
 # 目标: cn
-DOMAIN-SUFFIX,noxpadelsale.com
-# 目标: cn
 DOMAIN-SUFFIX,noxxxx.com
 # 目标: cn
 DOMAIN-SUFFIX,noyes88.com
@@ -134670,6 +134532,8 @@ DOMAIN-SUFFIX,nswyun.com
 DOMAIN-SUFFIX,nswzs.com
 # 目标: cn
 DOMAIN-SUFFIX,nsxdns.com
+# 目标: cn
+DOMAIN-SUFFIX,nsxdns.net
 # 目标: cn
 DOMAIN-SUFFIX,nsxww.com
 # 目标: cn
@@ -135700,8 +135564,6 @@ DOMAIN-SUFFIX,oildigital.com
 DOMAIN-SUFFIX,oilepay.com
 # 目标: cn
 DOMAIN-SUFFIX,oilmooc.com
-# 目标: cn
-DOMAIN-SUFFIX,oinbag.com
 # 目标: cn
 DOMAIN-SUFFIX,oincp.com
 # 目标: cn
@@ -137016,8 +136878,6 @@ DOMAIN-SUFFIX,ouchengzl.com
 DOMAIN-SUFFIX,oucode.com
 # 目标: cn
 DOMAIN-SUFFIX,oudapay.com
-# 目标: cn
-DOMAIN-SUFFIX,oudas.tech
 # 目标: cn
 DOMAIN-SUFFIX,oudianyun.com
 # 目标: cn
@@ -141513,8 +141373,6 @@ DOMAIN-SUFFIX,putonsoft.com
 # 目标: cn
 DOMAIN-SUFFIX,putop.net
 # 目标: cn
-DOMAIN-SUFFIX,puusa.net
-# 目标: cn
 DOMAIN-SUFFIX,puwenlong.com
 # 目标: cn
 DOMAIN-SUFFIX,puworld.com
@@ -141910,8 +141768,6 @@ DOMAIN-SUFFIX,qbdgame.com
 DOMAIN-SUFFIX,qbgxl.com
 # 目标: cn
 DOMAIN-SUFFIX,qbide.com
-# 目标: cn
-DOMAIN-SUFFIX,qbihui.com
 # 目标: cn
 DOMAIN-SUFFIX,qbitai.com
 # 目标: cn
@@ -144807,8 +144663,6 @@ DOMAIN-SUFFIX,qq163.cc
 # 目标: cn
 DOMAIN-SUFFIX,qq163.com
 # 目标: cn
-DOMAIN-SUFFIX,qq190.com
-# 目标: cn
 DOMAIN-SUFFIX,qq190.net
 # 目标: cn
 DOMAIN-SUFFIX,qq260.com
@@ -145054,8 +144908,6 @@ DOMAIN-SUFFIX,qqwebapp.com
 DOMAIN-SUFFIX,qqwiki.com
 # 目标: cn
 DOMAIN-SUFFIX,qqwinner.com
-# 目标: cn
-DOMAIN-SUFFIX,qqwjx.com
 # 目标: cn
 DOMAIN-SUFFIX,qqwmba.net
 # 目标: cn
@@ -146662,8 +146514,6 @@ DOMAIN-SUFFIX,qykh2009.com
 DOMAIN-SUFFIX,qykjedu.com
 # 目标: cn
 DOMAIN-SUFFIX,qymdb.com
-# 目标: cn
-DOMAIN-SUFFIX,qymgc.com
 # 目标: cn
 DOMAIN-SUFFIX,qyrb.com
 # 目标: cn
@@ -149219,6 +149069,8 @@ DOMAIN-SUFFIX,rotorgroup.com
 # 目标: cn
 DOMAIN-SUFFIX,rouding.com
 # 目标: cn
+DOMAIN-SUFFIX,roudns.com
+# 目标: cn
 DOMAIN-SUFFIX,rouexdmv.com
 # 目标: cn
 DOMAIN-SUFFIX,roujiaosuo.com
@@ -149366,8 +149218,6 @@ DOMAIN-SUFFIX,rrxf.online
 DOMAIN-SUFFIX,rrxiu.cc
 # 目标: cn
 DOMAIN-SUFFIX,rrxiu.me
-# 目标: cn
-DOMAIN-SUFFIX,rrxiu.net
 # 目标: cn
 DOMAIN-SUFFIX,rrzu.com
 # 目标: cn
@@ -153893,8 +153743,6 @@ DOMAIN-SUFFIX,sfair.com
 # 目标: cn
 DOMAIN-SUFFIX,sfata.com
 # 目标: cn
-DOMAIN-SUFFIX,sfb-100.com
-# 目标: cn
 DOMAIN-SUFFIX,sfbest.com
 # 目标: cn
 DOMAIN-SUFFIX,sfbuy.com
@@ -156068,8 +155916,6 @@ DOMAIN-SUFFIX,shhella.com
 DOMAIN-SUFFIX,shhenghesh.com
 # 目标: cn
 DOMAIN-SUFFIX,shheywow.com
-# 目标: cn
-DOMAIN-SUFFIX,shhezhenzszy.com
 # 目标: cn
 DOMAIN-SUFFIX,shhic.com
 # 目标: cn
@@ -158771,8 +158617,6 @@ DOMAIN-SUFFIX,siloon.com
 # 目标: cn
 DOMAIN-SUFFIX,silucar.com
 # 目标: cn
-DOMAIN-SUFFIX,siludao.com
-# 目标: cn
 DOMAIN-SUFFIX,siluecai.com
 # 目标: cn
 DOMAIN-SUFFIX,siluke.cc
@@ -159760,8 +159604,6 @@ DOMAIN-SUFFIX,sjwt.net
 DOMAIN-SUFFIX,sjwtlm.com
 # 目标: cn
 DOMAIN-SUFFIX,sjwx.info
-# 目标: cn
-DOMAIN-SUFFIX,sjxinxiwang.com
 # 目标: cn
 DOMAIN-SUFFIX,sjxqn.com
 # 目标: cn
@@ -161960,8 +161802,6 @@ DOMAIN-SUFFIX,spcn-webfront.skypixel.com
 DOMAIN-SUFFIX,spcywang.com
 # 目标: cn
 DOMAIN-SUFFIX,spdbh5.com
-# 目标: cn
-DOMAIN-SUFFIX,spdbuser.com
 # 目标: cn
 DOMAIN-SUFFIX,spdcat.com
 # 目标: cn
@@ -168801,8 +168641,6 @@ DOMAIN-SUFFIX,tcy365.net
 # 目标: cn
 DOMAIN-SUFFIX,tcyad.com
 # 目标: cn
-DOMAIN-SUFFIX,tcyfw.com
-# 目标: cn
 DOMAIN-SUFFIX,tcylgslb.com
 # 目标: cn
 DOMAIN-SUFFIX,tczj.net
@@ -173731,8 +173569,6 @@ DOMAIN-SUFFIX,tre528.com
 # 目标: cn
 DOMAIN-SUFFIX,treatgut.com
 # 目标: cn
-DOMAIN-SUFFIX,treazr.store
-# 目标: cn
 DOMAIN-SUFFIX,treehousesub.com
 # 目标: cn
 DOMAIN-SUFFIX,treesir.pub
@@ -174142,8 +173978,6 @@ DOMAIN-SUFFIX,tsinghuaic.com
 DOMAIN-SUFFIX,tsinghuajournals.com
 # 目标: cn
 DOMAIN-SUFFIX,tsinghuan.com
-# 目标: cn
-DOMAIN-SUFFIX,tsinghuawoman.com
 # 目标: cn
 DOMAIN-SUFFIX,tsinghuawuxigz.net
 # 目标: cn
@@ -176995,8 +176829,6 @@ DOMAIN-SUFFIX,unn114.com
 # 目标: cn
 DOMAIN-SUFFIX,unncahs.net
 # 目标: cn
-DOMAIN-SUFFIX,unnnnn.com
-# 目标: cn
 DOMAIN-SUFFIX,unogenius.com
 # 目标: cn
 DOMAIN-SUFFIX,unomedicalgroup.com
@@ -177408,8 +177240,6 @@ DOMAIN-SUFFIX,usidt.com
 DOMAIN-SUFFIX,using.club
 # 目标: cn
 DOMAIN-SUFFIX,usingwin.com
-# 目标: cn
-DOMAIN-SUFFIX,usitour.com
 # 目标: cn
 DOMAIN-SUFFIX,usitrip.com
 # 目标: cn
@@ -178862,8 +178692,6 @@ DOMAIN-SUFFIX,vipshop.com
 DOMAIN-SUFFIX,vipshopyao.com
 # 目标: cn
 DOMAIN-SUFFIX,vipshou.com
-# 目标: cn
-DOMAIN-SUFFIX,vipsinaapp.com
 # 目标: cn
 DOMAIN-SUFFIX,vipskill.com
 # 目标: cn
@@ -180614,8 +180442,6 @@ DOMAIN-SUFFIX,wangchujiang.com
 DOMAIN-SUFFIX,wangchunsheng.com
 # 目标: cn
 DOMAIN-SUFFIX,wangcms.com
-# 目标: cn
-DOMAIN-SUFFIX,wangdafeed.com
 # 目标: cn
 DOMAIN-SUFFIX,wangdahn.com
 # 目标: cn
@@ -184769,8 +184595,6 @@ DOMAIN-SUFFIX,winvk.com
 # 目标: cn
 DOMAIN-SUFFIX,winvod.com
 # 目标: cn
-DOMAIN-SUFFIX,winvvv.com
-# 目标: cn
 DOMAIN-SUFFIX,winwebmail.com
 # 目标: cn
 DOMAIN-SUFFIX,winwin-co.com
@@ -185228,8 +185052,6 @@ DOMAIN-SUFFIX,wlnh.net
 DOMAIN-SUFFIX,wlnjsb.com
 # 目标: cn
 DOMAIN-SUFFIX,wlnmp.com
-# 目标: cn
-DOMAIN-SUFFIX,wlnnosu.xyz
 # 目标: cn
 DOMAIN-SUFFIX,wlol.com
 # 目标: cn
@@ -191320,8 +191142,6 @@ DOMAIN-SUFFIX,xilvlaw.com
 DOMAIN-SUFFIX,xima.tv
 # 目标: cn
 DOMAIN-SUFFIX,ximalaya.com
-# 目标: cn
-DOMAIN-SUFFIX,ximalaya.men
 # 目标: cn
 DOMAIN-SUFFIX,ximalaya.tv
 # 目标: cn
@@ -197981,8 +197801,6 @@ DOMAIN-SUFFIX,ydce.com
 # 目标: cn
 DOMAIN-SUFFIX,ydcloud.cc
 # 目标: cn
-DOMAIN-SUFFIX,yddlgw.com
-# 目标: cn
 DOMAIN-SUFFIX,yddsha2.com
 # 目标: cn
 DOMAIN-SUFFIX,yddtiyu.com
@@ -199592,8 +199410,6 @@ DOMAIN-SUFFIX,yiminw.com
 DOMAIN-SUFFIX,yiminyy.com
 # 目标: cn
 DOMAIN-SUFFIX,yimisoft.com
-# 目标: cn
-DOMAIN-SUFFIX,yimitongxue.com
 # 目标: cn
 DOMAIN-SUFFIX,yimiyisu.com
 # 目标: cn
@@ -206581,8 +206397,6 @@ DOMAIN-SUFFIX,zbhouse.com
 # 目标: cn
 DOMAIN-SUFFIX,zbii.com
 # 目标: cn
-DOMAIN-SUFFIX,zbinfo.net
-# 目标: cn
 DOMAIN-SUFFIX,zbintel.com
 # 目标: cn
 DOMAIN-SUFFIX,zbird.com
@@ -208074,8 +207888,6 @@ DOMAIN-SUFFIX,zhaiba.com
 DOMAIN-SUFFIX,zhaibao.vip
 # 目标: cn
 DOMAIN-SUFFIX,zhaibian.com
-# 目标: cn
-DOMAIN-SUFFIX,zhaidou.com
 # 目标: cn
 DOMAIN-SUFFIX,zhaihai.com
 # 目标: cn
@@ -210946,8 +210758,6 @@ DOMAIN-SUFFIX,zhycn.com
 DOMAIN-SUFFIX,zhyczx.com
 # 目标: cn
 DOMAIN-SUFFIX,zhyd.me
-# 目标: cn
-DOMAIN-SUFFIX,zhyg.org
 # 目标: cn
 DOMAIN-SUFFIX,zhyi828.com
 # 目标: cn
@@ -215012,8 +214822,6 @@ DOMAIN-SUFFIX,zykj0668.com
 DOMAIN-SUFFIX,zykjct.com
 # 目标: cn
 DOMAIN-SUFFIX,zykjgame.com
-# 目标: cn
-DOMAIN-SUFFIX,zykjnet.com
 # 目标: cn
 DOMAIN-SUFFIX,zykpic.com
 # 目标: cn

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30127
+# 规则数: 30130
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -40409,6 +40409,8 @@ DOMAIN-SUFFIX,paywb.ru
 # 目标: proxy
 DOMAIN-SUFFIX,payypal.com
 # 目标: proxy
+DOMAIN-SUFFIX,payzonaecom.com
+# 目标: proxy
 DOMAIN-SUFFIX,pbabes.com
 # 目标: proxy
 DOMAIN-SUFFIX,pbjar1205.pro
@@ -53699,6 +53701,8 @@ DOMAIN-SUFFIX,viber.com
 # 目标: proxy
 DOMAIN-SUFFIX,viber.me
 # 目标: proxy
+DOMAIN-SUFFIX,vibes.ai
+# 目标: proxy
 DOMAIN-SUFFIX,vica.info
 # 目标: proxy
 DOMAIN-SUFFIX,vice.com
@@ -58492,6 +58496,8 @@ DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 # 目标: proxy
 DOMAIN-SUFFIX,yclients.com
+# 目标: proxy
+DOMAIN-SUFFIX,yclients.ru
 # 目标: proxy
 DOMAIN-SUFFIX,ycombinator.com
 # 目标: proxy
