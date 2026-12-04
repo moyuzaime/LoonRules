@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30467
+# 规则数: 30470
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -21535,6 +21535,7 @@ domain_suffix_set:
 - qgadmin.qatp1.net
 - qgadmin.qcpp1.net
 - qgadmin.qpdp1.net
+- qgcmz.com
 - qgirl.com.tw
 - qhigh.com
 - qi-gong.me
@@ -27600,6 +27601,7 @@ domain_suffix_set:
 - waffle1999.com
 - wahas.com
 - waifu2x.net
+- waifulabs.com
 - waigaobu.com
 - waikeung.org
 - wailaike.net
@@ -28672,6 +28674,7 @@ domain_suffix_set:
 - xn--ruq8a011kt6y.xn--hxt814e
 - xn--sgt856gbjl.cc
 - xn--sjqr38j.com
+- xn--tiq30f9x7a5ym3tz.com
 - xn--tkry91n.com
 - xn--u2u927b.com
 - xn--ubt498knmf.com

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1404
+# 规则数: 1405
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/dmca.list
 no_resolve: true
@@ -46,6 +46,7 @@ domain_set:
 - torrentclub.space
 - torrents.artixlinux.org
 - torrents.tmtime.dev
+- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
@@ -60,6 +61,7 @@ domain_set:
 - tracker.dump.cl
 - tracker.fansub.id
 - tracker.fatkhoala.org
+- tracker.flatuslifir.is
 - tracker.gcrenwp.top
 - tracker.gcrreen.xyz
 - tracker.hismz.cn
@@ -86,7 +88,6 @@ domain_set:
 - tracker.segso.net
 - tracker.sharebro.in
 - tracker.sigterm.xyz
-- tracker.startwork.cv
 - tracker.t-1.org
 - tracker.tallpenguin.org
 - tracker.thinelephant.org
@@ -94,8 +95,10 @@ domain_set:
 - tracker.trancetraffic.com
 - tracker.tritan.gg
 - tracker.tvgc.win
+- tracker.waaa.moe
 - tracker.webtorrent.dev
 - tracker.xiaoduola.xyz
+- tracker.xn--djrq4gl4hvoi.top
 - tracker.yemekyedim.com
 - tracker.zond.org
 - ttk2.nbaonlineservice.com
@@ -721,7 +724,6 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
-- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.burnabyhighstar.com
@@ -825,7 +827,6 @@ domain_suffix_set:
 - tracker.filetracker.pl
 - tracker.fixr.pro
 - tracker.flashtorrents.org
-- tracker.flatuslifir.is
 - tracker.fnix.net
 - tracker.foreverpirates.co
 - tracker.fortu.io
@@ -852,6 +853,7 @@ domain_suffix_set:
 - tracker.iriseden.fr
 - tracker.istole.it
 - tracker.ixuexi.click
+- tracker.jdx3.org
 - tracker.jordan.im
 - tracker.justseed.it
 - tracker.k.vu
@@ -926,6 +928,7 @@ domain_suffix_set:
 - tracker.skyts.cn
 - tracker.skyts.net
 - tracker.sloppyta.co
+- tracker.startwork.cv
 - tracker.supertracker.net
 - tracker.swateam.org.uk
 - tracker.t-rb.org
@@ -966,7 +969,6 @@ domain_suffix_set:
 - tracker.videodrugproject.com
 - tracker.vivancos.eu
 - tracker.vulnix.sh
-- tracker.waaa.moe
 - tracker.wildkat.net
 - tracker.willy.pro
 - tracker.windsormetalbattery.com
@@ -974,7 +976,6 @@ domain_suffix_set:
 - tracker.xdvdz.com
 - tracker.xfsub.com
 - tracker.xku.tv
-- tracker.xn--djrq4gl4hvoi.top
 - tracker.y34r.net
 - tracker.ygsub.com
 - tracker.yify-torrents.com

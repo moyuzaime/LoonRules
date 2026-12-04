@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1404
+# 规则数: 1405
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -83,6 +83,8 @@ DOMAIN,torrents.artixlinux.org
 # 目标: dmca
 DOMAIN,torrents.tmtime.dev
 # 目标: dmca
+DOMAIN,tr.abir.ga
+# 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
 DOMAIN,tr.qfruiti.in
@@ -110,6 +112,8 @@ DOMAIN,tracker.dump.cl
 DOMAIN,tracker.fansub.id
 # 目标: dmca
 DOMAIN,tracker.fatkhoala.org
+# 目标: dmca
+DOMAIN,tracker.flatuslifir.is
 # 目标: dmca
 DOMAIN,tracker.gcrenwp.top
 # 目标: dmca
@@ -163,8 +167,6 @@ DOMAIN,tracker.sharebro.in
 # 目标: dmca
 DOMAIN,tracker.sigterm.xyz
 # 目标: dmca
-DOMAIN,tracker.startwork.cv
-# 目标: dmca
 DOMAIN,tracker.t-1.org
 # 目标: dmca
 DOMAIN,tracker.tallpenguin.org
@@ -179,9 +181,13 @@ DOMAIN,tracker.tritan.gg
 # 目标: dmca
 DOMAIN,tracker.tvgc.win
 # 目标: dmca
+DOMAIN,tracker.waaa.moe
+# 目标: dmca
 DOMAIN,tracker.webtorrent.dev
 # 目标: dmca
 DOMAIN,tracker.xiaoduola.xyz
+# 目标: dmca
+DOMAIN,tracker.xn--djrq4gl4hvoi.top
 # 目标: dmca
 DOMAIN,tracker.yemekyedim.com
 # 目标: dmca
@@ -1431,8 +1437,6 @@ DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
 # 目标: dmca
-DOMAIN-SUFFIX,tr.abir.ga
-# 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
@@ -1639,8 +1643,6 @@ DOMAIN-SUFFIX,tracker.fixr.pro
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.flashtorrents.org
 # 目标: dmca
-DOMAIN-SUFFIX,tracker.flatuslifir.is
-# 目标: dmca
 DOMAIN-SUFFIX,tracker.fnix.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.foreverpirates.co
@@ -1692,6 +1694,8 @@ DOMAIN-SUFFIX,tracker.iriseden.fr
 DOMAIN-SUFFIX,tracker.istole.it
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.ixuexi.click
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.jdx3.org
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.jordan.im
 # 目标: dmca
@@ -1841,6 +1845,8 @@ DOMAIN-SUFFIX,tracker.skyts.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.sloppyta.co
 # 目标: dmca
+DOMAIN-SUFFIX,tracker.startwork.cv
+# 目标: dmca
 DOMAIN-SUFFIX,tracker.supertracker.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.swateam.org.uk
@@ -1921,8 +1927,6 @@ DOMAIN-SUFFIX,tracker.vivancos.eu
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.vulnix.sh
 # 目标: dmca
-DOMAIN-SUFFIX,tracker.waaa.moe
-# 目标: dmca
 DOMAIN-SUFFIX,tracker.wildkat.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.willy.pro
@@ -1936,8 +1940,6 @@ DOMAIN-SUFFIX,tracker.xdvdz.com
 DOMAIN-SUFFIX,tracker.xfsub.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.xku.tv
-# 目标: dmca
-DOMAIN-SUFFIX,tracker.xn--djrq4gl4hvoi.top
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.y34r.net
 # 目标: dmca

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30130
+# 规则数: 30133
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 no_resolve: true
@@ -21529,6 +21529,7 @@ domain_suffix_set:
 - qgadmin.qatp1.net
 - qgadmin.qcpp1.net
 - qgadmin.qpdp1.net
+- qgcmz.com
 - qgirl.com.tw
 - qhigh.com
 - qi-gong.me
@@ -27594,6 +27595,7 @@ domain_suffix_set:
 - waffle1999.com
 - wahas.com
 - waifu2x.net
+- waifulabs.com
 - waigaobu.com
 - waikeung.org
 - wailaike.net
@@ -28666,6 +28668,7 @@ domain_suffix_set:
 - xn--ruq8a011kt6y.xn--hxt814e
 - xn--sgt856gbjl.cc
 - xn--sjqr38j.com
+- xn--tiq30f9x7a5ym3tz.com
 - xn--tkry91n.com
 - xn--u2u927b.com
 - xn--ubt498knmf.com

@@ -188,13 +188,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/disney.list"
     },
     {
-      "bytes": 64845,
+      "bytes": 64870,
       "filename": "",
       "kind": "rules",
       "name": "dmca",
       "path": "Rules/QuixoticHeart/dmca.list",
-      "rules": 1404,
-      "sha256": "6d3600fc21bb78a514fb59b8c1ca84a7762af6123dbb5d437b0be18de14c671e",
+      "rules": 1405,
+      "sha256": "eb73ba2383ce94e8214aa27588299a1a19eb8f2557c30a5ce1af47fe031455ac",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list"
     },
@@ -265,13 +265,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/games.list"
     },
     {
-      "bytes": 311106,
+      "bytes": 311239,
       "filename": "",
       "kind": "rules",
       "name": "gfw",
       "path": "Rules/QuixoticHeart/gfw.list",
-      "rules": 7531,
-      "sha256": "7fbba16558f370c30813c730a65b36c6c5fbee21adb723e0fe495d6a7613fdc2",
+      "rules": 7534,
+      "sha256": "0caed781dca36d09c7b71960cd141f5c39ab4ffa89ba6a7b58aba80430defaa8",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/gfw.list"
     },
@@ -463,13 +463,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/private.list"
     },
     {
-      "bytes": 1338929,
+      "bytes": 1339068,
       "filename": "",
       "kind": "rules",
       "name": "proxy",
       "path": "Rules/QuixoticHeart/proxy.list",
-      "rules": 30130,
-      "sha256": "81f885eb1947e1ac8c070dde4dff306464dcd059ad6118fe74e2776d2e0e7bae",
+      "rules": 30133,
+      "sha256": "718bc90700be32f1ea97456c2a19091e092068c277222b0ec8b0348d3f372bef",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list"
     },
@@ -15575,8 +15575,8 @@
         "QuixoticHeart/rule-set dmca"
       ],
       "path": "Rules/Unified/dmca.list",
-      "rules": 1404,
-      "sha256": "c870a81726494954bbec9d631b8d2f904eb29303991e8b44cd06931e712eb119"
+      "rules": 1405,
+      "sha256": "b282a87adb96008f6a624fceda75e0b4398cbce6c076eb551c26fc0f89cd01f1"
     },
     {
       "name": "dmm",
@@ -15658,8 +15658,8 @@
         "QuixoticHeart/rule-set gfw"
       ],
       "path": "Rules/Unified/gfw.list",
-      "rules": 7531,
-      "sha256": "8fe144720811682144df27fe02ed1e89852c2789f5849de1dc481b8ea2fb2b76"
+      "rules": 7534,
+      "sha256": "d40b9c30386a992d4d2ab24fa06cb54b5415cdb5ed5d10e8bd2c5620f8a764c3"
     },
     {
       "name": "gits",
@@ -15895,8 +15895,8 @@
         "blackmatrix7/ios_rule_script Proxy"
       ],
       "path": "Rules/Unified/proxy.list",
-      "rules": 30467,
-      "sha256": "66a1c78cd14d9006fd516242fba82497f85d4bb09aaa5e19c4a03b269ea4b92a"
+      "rules": 30470,
+      "sha256": "347e4f67f59a51ce517133475f255e68073e61158410586d4ffa44280c66b557"
     },
     {
       "name": "socialmedia-cn",
