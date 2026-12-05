@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cdn
 # 合并来源: QuixoticHeart/rule-set cdn
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6832
+# 规则数: 6833
 # 目标: cdn
 DOMAIN,0x0.st
 # 目标: cdn
@@ -3088,6 +3088,8 @@ DOMAIN,dev.visualwebsiteoptimizer.com
 DOMAIN,devicons.railway.com
 # 目标: cdn
 DOMAIN,devnull.perfops.net
+# 目标: cdn
+DOMAIN,digitalassets.tesla.com
 # 目标: cdn
 DOMAIN,digitalhub.fifa.com
 # 目标: cdn

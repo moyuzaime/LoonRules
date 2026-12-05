@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cdn
 # 合并来源: QuixoticHeart/rule-set cdn
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6832
+# 规则数: 6833
 # 目标: cdn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/cdn.list
 domain_set:
@@ -1548,6 +1548,7 @@ domain_set:
 - dev.visualwebsiteoptimizer.com
 - devicons.railway.com
 - devnull.perfops.net
+- digitalassets.tesla.com
 - digitalhub.fifa.com
 - dims.apnews.com
 - directory.fsf.org

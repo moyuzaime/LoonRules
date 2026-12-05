@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: speedtest
 # 合并来源: QuixoticHeart/rule-set speedtest; blackmatrix7/ios_rule_script Speedtest
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9652
+# 规则数: 9659
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/speedtest.list
 domain_set:
@@ -660,6 +660,7 @@ domain_set:
 - durand.sonicpcs.com
 - durban.spdtst.saix.net
 - durres.albtelecom.al
+- dus-rtr1.guwin.us
 - dus.wsqm.telekom-dienste.de
 - dzerghinsk.com
 - dzerghinsk.com.ua
@@ -1023,6 +1024,7 @@ domain_set:
 - i-c-n.ru
 - i3D.net
 - iad-eqx10-ookla-1.99.network
+- iad-rtr1.guwin.us
 - iad2sp1.qtsdatacenters.com
 - ibok.glogowek.net
 - icase.com.br
@@ -1158,6 +1160,7 @@ domain_set:
 - itest.nubenet.com.ar
 - iw-net.com.br
 - ixcsoft.grtelecom.net.br
+- ixr01.ams.guwin.us
 - izm1speedtest.turktelekom.com.tr
 - izmit-speed.tbtnet.com.tr
 - j416dy.dip.jp
@@ -1431,6 +1434,7 @@ domain_set:
 - logspt.conectinfo.net.br
 - lon-hex-speedtest.cloudconnx.net
 - lon-ix1-tptest1.31173.se
+- lon-rtr1.guwin.us
 - lon.as214402.net
 - los-angeles-speedtest.reliablesite.net
 - lotus.cpe.rmutt.ac.th
@@ -5446,6 +5450,7 @@ domain_set:
 - speedtest.dakshbroadband.com
 - speedtest.dal.hivelocity.net
 - speedtest.dal1.nitelusa.net
+- speedtest.dallas.xiber.net
 - speedtest.dashcloudly.com
 - speedtest.datafex.com.tr
 - speedtest.dataspindle.com
@@ -5942,6 +5947,7 @@ domain_set:
 - speedtest.northernaccess.de
 - speedtest.norwoodlight.com
 - speedtest.novateldigital.com
+- speedtest.novatelekom.com.tr
 - speedtest.nrbn.ca
 - speedtest.nrflvaaa.metronetinc.com
 - speedtest.nsxt.eu
@@ -9061,6 +9067,7 @@ domain_set:
 - warp.cronon.net
 - warsaw.netia.pl
 - warylex.dynamic-dns.net
+- waw-rtr1.guwin.us
 - waw1.t-mobile.pl
 - waw2.t-mobile.pl
 - waw3.t-mobile.pl

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9651
+# 规则数: 9658
 # 目标: speedtest
 DOMAIN,07internet.ro
 # 目标: speedtest
@@ -1313,6 +1313,8 @@ DOMAIN,durban.spdtst.saix.net
 # 目标: speedtest
 DOMAIN,durres.albtelecom.al
 # 目标: speedtest
+DOMAIN,dus-rtr1.guwin.us
+# 目标: speedtest
 DOMAIN,dus.wsqm.telekom-dienste.de
 # 目标: speedtest
 DOMAIN,dzerghinsk.com
@@ -2039,6 +2041,8 @@ DOMAIN,i3D.net
 # 目标: speedtest
 DOMAIN,iad-eqx10-ookla-1.99.network
 # 目标: speedtest
+DOMAIN,iad-rtr1.guwin.us
+# 目标: speedtest
 DOMAIN,iad2sp1.qtsdatacenters.com
 # 目标: speedtest
 DOMAIN,ibok.glogowek.net
@@ -2308,6 +2312,8 @@ DOMAIN,itest.nubenet.com.ar
 DOMAIN,iw-net.com.br
 # 目标: speedtest
 DOMAIN,ixcsoft.grtelecom.net.br
+# 目标: speedtest
+DOMAIN,ixr01.ams.guwin.us
 # 目标: speedtest
 DOMAIN,izm1speedtest.turktelekom.com.tr
 # 目标: speedtest
@@ -2854,6 +2860,8 @@ DOMAIN,logspt.conectinfo.net.br
 DOMAIN,lon-hex-speedtest.cloudconnx.net
 # 目标: speedtest
 DOMAIN,lon-ix1-tptest1.31173.se
+# 目标: speedtest
+DOMAIN,lon-rtr1.guwin.us
 # 目标: speedtest
 DOMAIN,lon.as214402.net
 # 目标: speedtest
@@ -10885,6 +10893,8 @@ DOMAIN,speedtest.dal.hivelocity.net
 # 目标: speedtest
 DOMAIN,speedtest.dal1.nitelusa.net
 # 目标: speedtest
+DOMAIN,speedtest.dallas.xiber.net
+# 目标: speedtest
 DOMAIN,speedtest.dashcloudly.com
 # 目标: speedtest
 DOMAIN,speedtest.datafex.com.tr
@@ -11876,6 +11886,8 @@ DOMAIN,speedtest.northernaccess.de
 DOMAIN,speedtest.norwoodlight.com
 # 目标: speedtest
 DOMAIN,speedtest.novateldigital.com
+# 目标: speedtest
+DOMAIN,speedtest.novatelekom.com.tr
 # 目标: speedtest
 DOMAIN,speedtest.nrbn.ca
 # 目标: speedtest
@@ -18114,6 +18126,8 @@ DOMAIN,warp.cronon.net
 DOMAIN,warsaw.netia.pl
 # 目标: speedtest
 DOMAIN,warylex.dynamic-dns.net
+# 目标: speedtest
+DOMAIN,waw-rtr1.guwin.us
 # 目标: speedtest
 DOMAIN,waw1.t-mobile.pl
 # 目标: speedtest

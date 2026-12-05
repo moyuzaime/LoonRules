@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30133
+# 规则数: 30139
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 no_resolve: true
@@ -5251,6 +5251,9 @@ domain_suffix_set:
 - bybit.biz
 - bybit.cloud
 - bybit.com
+- bybit.eu
+- bybit.kz
+- bybit.org
 - bybitglobal.com
 - bycbe.com
 - bycsi.com
@@ -19637,6 +19640,7 @@ domain_suffix_set:
 - opac-project.eu
 - openai.com
 - openai.org
+- openaimerge.com
 - openallweb.com
 - openamt.com
 - openapiplatform.com
@@ -22734,6 +22738,7 @@ domain_suffix_set:
 - seapuff.com
 - search.com
 - search.xxx
+- searchgpt.com
 - searchlightpictures.com
 - searchtruth.com
 - searx.me
@@ -28285,6 +28290,7 @@ domain_suffix_set:
 - wsjplus.com
 - wsjshop.com
 - wsjwine.com
+- wsot2022.com
 - wtbn.org
 - wtfpass.com
 - wtfpeople.com

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/crypto.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/crypto.list
 # 说明: 加密货币相关规则
-# 规则数: 421
+# 规则数: 427
 # 目标: crypto
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/crypto.list
 domain_set:
@@ -127,6 +127,9 @@ domain_suffix_set:
 - bybit.biz
 - bybit.cloud
 - bybit.com
+- bybit.eu
+- bybit.kz
+- bybit.org
 - bybitglobal.com
 - bycbe.com
 - bycsi.com
@@ -219,6 +222,8 @@ domain_suffix_set:
 - f2pool.com
 - fantom.foundation
 - fantom.network
+- ffbbbdc6d3c353211fe2ba39c9f744cd.com
+- ffe390afd658c19dcbf707e0597b846d.de
 - fiat24.com
 - filecoin.io
 - flare.network
@@ -408,6 +413,7 @@ domain_suffix_set:
 - wisekey.com
 - wisekey.com.hk
 - wmtransfer.com
+- wsot2022.com
 - wynd.network
 - wyndlabs.ai
 - xhpjc6-cdn-settings.appsflyersdk.com

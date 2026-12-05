@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 265
+# 规则数: 269
 # 目标: ai
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/ai.list
 domain_set:
@@ -43,6 +43,8 @@ domain_set:
 - notebooklm-pa.googleapis.com
 - notebooklm.googleapis.com
 - o1158394.ingest.us.sentry.io
+- o207216.ingest.sentry.io
+- o207216.ingest.us.sentry.io
 - o33249.ingest.sentry.io
 - o33249.ingest.us.sentry.io
 - openai.qualtrics.com
@@ -225,6 +227,7 @@ domain_suffix_set:
 - openai.com.cdn.cloudflare.net
 - openai.org
 - openaiapi-site.azureedge.net
+- openaimerge.com
 - openart.ai
 - openclaw.ai
 - opencode.ai
@@ -240,6 +243,7 @@ domain_suffix_set:
 - proactivebackend-pa.googleapis.com
 - qoder.com
 - robinfrontend-pa.googleapis.com
+- searchgpt.com
 - sider.ai
 - smoot.apple.com
 - sora.com

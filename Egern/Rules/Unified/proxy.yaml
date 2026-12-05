@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30470
+# 规则数: 30476
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -5257,6 +5257,9 @@ domain_suffix_set:
 - bybit.biz
 - bybit.cloud
 - bybit.com
+- bybit.eu
+- bybit.kz
+- bybit.org
 - bybitglobal.com
 - bycbe.com
 - bycsi.com
@@ -19643,6 +19646,7 @@ domain_suffix_set:
 - opac-project.eu
 - openai.com
 - openai.org
+- openaimerge.com
 - openallweb.com
 - openamt.com
 - openapiplatform.com
@@ -22740,6 +22744,7 @@ domain_suffix_set:
 - seapuff.com
 - search.com
 - search.xxx
+- searchgpt.com
 - searchlightpictures.com
 - searchtruth.com
 - searx.me
@@ -28291,6 +28296,7 @@ domain_suffix_set:
 - wsjplus.com
 - wsjshop.com
 - wsjwine.com
+- wsot2022.com
 - wtbn.org
 - wtfpass.com
 - wtfpeople.com

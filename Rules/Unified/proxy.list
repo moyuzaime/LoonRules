@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30470
+# 规则数: 30476
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -10490,6 +10490,12 @@ DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 # 目标: proxy
 DOMAIN-SUFFIX,bybit.com
+# 目标: proxy
+DOMAIN-SUFFIX,bybit.eu
+# 目标: proxy
+DOMAIN-SUFFIX,bybit.kz
+# 目标: proxy
+DOMAIN-SUFFIX,bybit.org
 # 目标: proxy
 DOMAIN-SUFFIX,bybitglobal.com
 # 目标: proxy
@@ -39263,6 +39269,8 @@ DOMAIN-SUFFIX,openai.com
 # 目标: proxy
 DOMAIN-SUFFIX,openai.org
 # 目标: proxy
+DOMAIN-SUFFIX,openaimerge.com
+# 目标: proxy
 DOMAIN-SUFFIX,openallweb.com
 # 目标: proxy
 DOMAIN-SUFFIX,openamt.com
@@ -45456,6 +45464,8 @@ DOMAIN-SUFFIX,seapuff.com
 DOMAIN-SUFFIX,search.com
 # 目标: proxy
 DOMAIN-SUFFIX,search.xxx
+# 目标: proxy
+DOMAIN-SUFFIX,searchgpt.com
 # 目标: proxy
 DOMAIN-SUFFIX,searchlightpictures.com
 # 目标: proxy
@@ -56558,6 +56568,8 @@ DOMAIN-SUFFIX,wsjplus.com
 DOMAIN-SUFFIX,wsjshop.com
 # 目标: proxy
 DOMAIN-SUFFIX,wsjwine.com
+# 目标: proxy
+DOMAIN-SUFFIX,wsot2022.com
 # 目标: proxy
 DOMAIN-SUFFIX,wtbn.org
 # 目标: proxy
