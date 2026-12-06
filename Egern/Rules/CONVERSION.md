@@ -10,12 +10,12 @@
 
 | Loon 类型 | 条数 | egern 集合键 |
 |---|---|---|
-| DOMAIN | 150789 | `domain_set` |
-| DOMAIN-SUFFIX | 3340265 | `domain_suffix_set` |
+| DOMAIN | 150803 | `domain_set` |
+| DOMAIN-SUFFIX | 3340975 | `domain_suffix_set` |
 | DOMAIN-KEYWORD | 3483 | `domain_keyword_set` |
 | DOMAIN-WILDCARD | 896 | `domain_wildcard_set` |
 | DOMAIN-REGEX | 0 | `domain_regex_set` |
-| IP-CIDR | 585823 | `ip_cidr_set` |
+| IP-CIDR | 585735 | `ip_cidr_set` |
 | IP-ASN | 4088 | 不支持，保留为注释 |
 | PROCESS-NAME | 306 | 不支持，保留为注释 |
 | URL-REGEX | 119 | 不支持，保留为注释 |
@@ -28,113 +28,113 @@
 - `no-resolve` 与非 `no-resolve` IP 规则混用的文件（216 个）省略该开关，即 egern 中这些规则会执行 DNS 解析后匹配（匹配面比 Loon 略宽）：
 
   - Rules/QuixoticHeart/cncidr-resolve.list
-  - Rules/blackmatrix7/AdobeActivation/AdobeActivation_Resolve.list
-  - Rules/blackmatrix7/DNS/DNS_Resolve.list
-  - Rules/blackmatrix7/iQIYIIntl/iQIYIIntl_Resolve.list
-  - Rules/blackmatrix7/Spotify/Spotify_Resolve.list
-  - Rules/blackmatrix7/PrivateTracker/PrivateTracker_Resolve.list
-  - Rules/blackmatrix7/Alibaba/Alibaba_Resolve.list
-  - Rules/blackmatrix7/KugouKuwo/KugouKuwo_Resolve.list
-  - Rules/blackmatrix7/HeroesoftheStorm/HeroesoftheStorm_Resolve.list
-  - Rules/blackmatrix7/ByteDance/ByteDance_Resolve.list
-  - Rules/blackmatrix7/China/China_Resolve.list
-  - Rules/blackmatrix7/IPTVOther/IPTVOther_Resolve.list
-  - Rules/blackmatrix7/ChinaTest/ChinaTest_Resolve.list
-  - Rules/blackmatrix7/TelegramNL/TelegramNL_Resolve.list
-  - Rules/blackmatrix7/Privacy/Privacy_Resolve.list
-  - Rules/blackmatrix7/ChinaMaxNoMedia/ChinaMaxNoMedia_Resolve.list
   - Rules/blackmatrix7/Twitch/Twitch_Resolve.list
-  - Rules/blackmatrix7/Whatsapp/Whatsapp_Resolve.list
-  - Rules/blackmatrix7/TencentVideo/TencentVideo_Resolve.list
-  - Rules/blackmatrix7/iQIYI/iQIYI_Resolve.list
-  - Rules/blackmatrix7/PotatoChat/PotatoChat_Resolve.list
-  - Rules/blackmatrix7/Tencent/Tencent_Resolve.list
+  - Rules/blackmatrix7/Hearthstone/Hearthstone_Resolve.list
+  - Rules/blackmatrix7/AdvertisingTest/AdvertisingTest_Resolve.list
+  - Rules/blackmatrix7/GoogleFCM/GoogleFCM_Resolve.list
+  - Rules/blackmatrix7/ZhihuAds/ZhihuAds_Resolve.list
+  - Rules/blackmatrix7/Opera/Opera_Resolve.list
+  - Rules/blackmatrix7/Cloudflare/Cloudflare_Resolve.list
+  - Rules/blackmatrix7/Hijacking/Hijacking_Resolve.list
+  - Rules/blackmatrix7/Zhihu/Zhihu_Resolve.list
   - Rules/blackmatrix7/LG/LG_Resolve.list
+  - Rules/blackmatrix7/Spotify/Spotify_Resolve.list
+  - Rules/blackmatrix7/MEGA/MEGA_Resolve.list
+  - Rules/blackmatrix7/IPTVMainland/IPTVMainland_Resolve.list
+  - Rules/blackmatrix7/Qobuz/Qobuz_Resolve.list
+  - Rules/blackmatrix7/ChinaDNS/ChinaDNS_Resolve.list
+  - Rules/blackmatrix7/Nintendo/Nintendo_Resolve.list
+  - Rules/blackmatrix7/Line/Line_Resolve.list
+  - Rules/blackmatrix7/AdobeActivation/AdobeActivation_Resolve.list
+  - Rules/blackmatrix7/Youku/Youku_Resolve.list
+  - Rules/blackmatrix7/WorldofWarcraft/WorldofWarcraft_Resolve.list
+  - Rules/blackmatrix7/Netflix/Netflix_Resolve.list
+  - Rules/blackmatrix7/ChinaTest/ChinaTest_Resolve.list
+  - Rules/blackmatrix7/AdvertisingLite/AdvertisingLite_Resolve.list
+  - Rules/blackmatrix7/ChinaMobile/ChinaMobile_Resolve.list
+  - Rules/blackmatrix7/YouTube/YouTube_Resolve.list
+  - Rules/blackmatrix7/NetEase/NetEase_Resolve.list
+  - Rules/blackmatrix7/TelegramSG/TelegramSG_Resolve.list
+  - Rules/blackmatrix7/Game/Game_Resolve.list
+  - Rules/blackmatrix7/Game/Nikke/Nikke_Resolve.list
+  - Rules/blackmatrix7/Copilot/Copilot_Resolve.list
+  - Rules/blackmatrix7/BiliBili/BiliBili_Resolve.list
+  - Rules/blackmatrix7/Facebook/Facebook_Resolve.list
+  - Rules/blackmatrix7/PotatoChat/PotatoChat_Resolve.list
+  - Rules/blackmatrix7/ChinaNoMedia/ChinaNoMedia_Resolve.list
+  - Rules/blackmatrix7/Google/Google_Resolve.list
+  - Rules/blackmatrix7/China/China_Resolve.list
+  - Rules/blackmatrix7/STUN/STUN_Resolve.list
+  - Rules/blackmatrix7/AsianMedia/AsianMedia_Resolve.list
+  - Rules/blackmatrix7/Whatsapp/Whatsapp_Resolve.list
+  - Rules/blackmatrix7/AmazonIP/AmazonIP_Resolve.list
+  - Rules/blackmatrix7/XiaoMi/XiaoMi_Resolve.list
+  - Rules/blackmatrix7/Apple/Apple_Resolve.list
+  - Rules/blackmatrix7/Proxy/Proxy_Resolve.list
+  - Rules/blackmatrix7/Twitter/Twitter_Resolve.list
+  - Rules/blackmatrix7/DNS/DNS_Resolve.list
+  - Rules/blackmatrix7/ProxyLite/ProxyLite_Resolve.list
   - Rules/blackmatrix7/Amazon/Amazon_Resolve.list
+  - Rules/blackmatrix7/DMM/DMM_Resolve.list
+  - Rules/blackmatrix7/TelegramUS/TelegramUS_Resolve.list
+  - Rules/blackmatrix7/ChinaIPsBGP/ChinaIPsBGP_Resolve.list
+  - Rules/blackmatrix7/ChinaUnicom/ChinaUnicom_Resolve.list
+  - Rules/blackmatrix7/KugouKuwo/KugouKuwo_Resolve.list
+  - Rules/blackmatrix7/ChinaMedia/ChinaMedia_Resolve.list
+  - Rules/blackmatrix7/Cloud/AmazonCloud/AmazonCloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/NeteaseCloud/NeteaseCloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/HuaweiCloud/HuaweiCloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/AkamaiCloud/AkamaiCloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/360Cloud/360Cloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/TencentCloud/TencentCloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/KingsoftCloud/KingsoftCloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/JingDongCloud/JingDongCloud_Resolve.list
+  - Rules/blackmatrix7/Cloud/HiNet/HiNet_Resolve.list
+  - Rules/blackmatrix7/Cloud/CloudCN/CloudCN_Resolve.list
+  - Rules/blackmatrix7/Cloud/CloudGlobal/CloudGlobal_Resolve.list
+  - Rules/blackmatrix7/Cloud/BaiduCloud/BaiduCloud_Resolve.list
+  - Rules/blackmatrix7/DiabloIII/DiabloIII_Resolve.list
+  - Rules/blackmatrix7/KuangShi/KuangShi_Resolve.list
+  - Rules/blackmatrix7/TelegramNL/TelegramNL_Resolve.list
+  - Rules/blackmatrix7/Steam/Steam_Resolve.list
   - Rules/blackmatrix7/ChinaMax/ChinaMax_No_IPv6_Resolve.list
   - Rules/blackmatrix7/ChinaMax/ChinaMax_Resolve.list
+  - Rules/blackmatrix7/StarCraftII/StarCraftII_Resolve.list
+  - Rules/blackmatrix7/NaSDDNS/NaSDDNS_Resolve.list
+  - Rules/blackmatrix7/WeTV/WeTV_Resolve.list
+  - Rules/blackmatrix7/Alibaba/Alibaba_Resolve.list
   - Rules/blackmatrix7/Supercell/Supercell_Resolve.list
+  - Rules/blackmatrix7/NetEaseMusic/NetEaseMusic_Resolve.list
+  - Rules/blackmatrix7/Tencent/Tencent_Resolve.list
+  - Rules/blackmatrix7/Privacy/Privacy_Resolve.list
+  - Rules/blackmatrix7/KakaoTalk/KakaoTalk_Resolve.list
+  - Rules/blackmatrix7/JOOX/JOOX_Resolve.list
+  - Rules/blackmatrix7/TeamViewer/TeamViewer_Resolve.list
+  - Rules/blackmatrix7/Telegram/Telegram_Resolve.list
+  - Rules/blackmatrix7/Yandex/Yandex_Resolve.list
+  - Rules/blackmatrix7/ClubhouseIP/ClubhouseIP_Resolve.list
+  - Rules/blackmatrix7/HeroesoftheStorm/HeroesoftheStorm_Resolve.list
+  - Rules/blackmatrix7/ByteDance/ByteDance_Resolve.list
+  - Rules/blackmatrix7/iQIYIIntl/iQIYIIntl_Resolve.list
+  - Rules/blackmatrix7/Global/Global_Resolve.list
   - Rules/blackmatrix7/GlobalMedia/GlobalMedia_Resolve.list
-  - Rules/blackmatrix7/TelegramUS/TelegramUS_Resolve.list
-  - Rules/blackmatrix7/Zhihu/Zhihu_Resolve.list
-  - Rules/blackmatrix7/ChinaNoMedia/ChinaNoMedia_Resolve.list
-  - Rules/blackmatrix7/ChinaDNS/ChinaDNS_Resolve.list
-  - Rules/blackmatrix7/ProxyLite/ProxyLite_Resolve.list
+  - Rules/blackmatrix7/Advertising/Advertising_Resolve.list
+  - Rules/blackmatrix7/ChinaMaxNoMedia/ChinaMaxNoMedia_Resolve.list
+  - Rules/blackmatrix7/PrivateTracker/PrivateTracker_Resolve.list
+  - Rules/blackmatrix7/Naver/Naver_Resolve.list
+  - Rules/blackmatrix7/EHGallery/EHGallery_Resolve.list
+  - Rules/blackmatrix7/BlockHttpDNS/BlockHttpDNS_Resolve.list
+  - Rules/blackmatrix7/Blizzard/Blizzard_Resolve.list
   - Rules/blackmatrix7/ChinaIPs/ChinaIPs_No_IPv6_Resolve.list
   - Rules/blackmatrix7/ChinaIPs/ChinaIPs_Resolve.list
   - Rules/blackmatrix7/ChinaIPs/ChinaIPsTest/ChinaIPsTest_No_IPv6_Resolve.list
   - Rules/blackmatrix7/ChinaIPs/ChinaIPsTest/ChinaIPsTest_Resolve.list
-  - Rules/blackmatrix7/ZhihuAds/ZhihuAds_Resolve.list
-  - Rules/blackmatrix7/Opera/Opera_Resolve.list
-  - Rules/blackmatrix7/Nintendo/Nintendo_Resolve.list
-  - Rules/blackmatrix7/ChinaUnicom/ChinaUnicom_Resolve.list
-  - Rules/blackmatrix7/Telegram/Telegram_Resolve.list
-  - Rules/blackmatrix7/KakaoTalk/KakaoTalk_Resolve.list
-  - Rules/blackmatrix7/StarCraftII/StarCraftII_Resolve.list
-  - Rules/blackmatrix7/Cloudflare/Cloudflare_Resolve.list
-  - Rules/blackmatrix7/Hijacking/Hijacking_Resolve.list
-  - Rules/blackmatrix7/Naver/Naver_Resolve.list
-  - Rules/blackmatrix7/TeamViewer/TeamViewer_Resolve.list
-  - Rules/blackmatrix7/Google/Google_Resolve.list
-  - Rules/blackmatrix7/YouTube/YouTube_Resolve.list
-  - Rules/blackmatrix7/GoogleFCM/GoogleFCM_Resolve.list
-  - Rules/blackmatrix7/JOOX/JOOX_Resolve.list
-  - Rules/blackmatrix7/DiabloIII/DiabloIII_Resolve.list
-  - Rules/blackmatrix7/AsianMedia/AsianMedia_Resolve.list
-  - Rules/blackmatrix7/Blizzard/Blizzard_Resolve.list
-  - Rules/blackmatrix7/WeTV/WeTV_Resolve.list
-  - Rules/blackmatrix7/AdvertisingTest/AdvertisingTest_Resolve.list
-  - Rules/blackmatrix7/Netflix/Netflix_Resolve.list
-  - Rules/blackmatrix7/ChinaIPsBGP/ChinaIPsBGP_Resolve.list
-  - Rules/blackmatrix7/IPTVMainland/IPTVMainland_Resolve.list
-  - Rules/blackmatrix7/EHGallery/EHGallery_Resolve.list
-  - Rules/blackmatrix7/Copilot/Copilot_Resolve.list
-  - Rules/blackmatrix7/KuangShi/KuangShi_Resolve.list
-  - Rules/blackmatrix7/BiliBili/BiliBili_Resolve.list
-  - Rules/blackmatrix7/Global/Global_Resolve.list
-  - Rules/blackmatrix7/Line/Line_Resolve.list
-  - Rules/blackmatrix7/Cloud/KingsoftCloud/KingsoftCloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/BaiduCloud/BaiduCloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/360Cloud/360Cloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/HuaweiCloud/HuaweiCloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/CloudCN/CloudCN_Resolve.list
-  - Rules/blackmatrix7/Cloud/NeteaseCloud/NeteaseCloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/CloudGlobal/CloudGlobal_Resolve.list
-  - Rules/blackmatrix7/Cloud/TencentCloud/TencentCloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/AmazonCloud/AmazonCloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/AkamaiCloud/AkamaiCloud_Resolve.list
-  - Rules/blackmatrix7/Cloud/HiNet/HiNet_Resolve.list
-  - Rules/blackmatrix7/Cloud/JingDongCloud/JingDongCloud_Resolve.list
-  - Rules/blackmatrix7/Game/Game_Resolve.list
-  - Rules/blackmatrix7/Game/Nikke/Nikke_Resolve.list
-  - Rules/blackmatrix7/WorldofWarcraft/WorldofWarcraft_Resolve.list
-  - Rules/blackmatrix7/ClubhouseIP/ClubhouseIP_Resolve.list
-  - Rules/blackmatrix7/AmazonIP/AmazonIP_Resolve.list
-  - Rules/blackmatrix7/XiaoMi/XiaoMi_Resolve.list
-  - Rules/blackmatrix7/OpenAI/OpenAI_Resolve.list
-  - Rules/blackmatrix7/Qobuz/Qobuz_Resolve.list
-  - Rules/blackmatrix7/Hearthstone/Hearthstone_Resolve.list
-  - Rules/blackmatrix7/Steam/Steam_Resolve.list
-  - Rules/blackmatrix7/Overwatch/Overwatch_Resolve.list
-  - Rules/blackmatrix7/Proxy/Proxy_Resolve.list
-  - Rules/blackmatrix7/AdvertisingLite/AdvertisingLite_Resolve.list
-  - Rules/blackmatrix7/STUN/STUN_Resolve.list
-  - Rules/blackmatrix7/Yandex/Yandex_Resolve.list
-  - Rules/blackmatrix7/NetEase/NetEase_Resolve.list
-  - Rules/blackmatrix7/MEGA/MEGA_Resolve.list
-  - Rules/blackmatrix7/BlockHttpDNS/BlockHttpDNS_Resolve.list
+  - Rules/blackmatrix7/IPTVOther/IPTVOther_Resolve.list
   - Rules/blackmatrix7/Lan/Lan_Resolve.list
-  - Rules/blackmatrix7/Twitter/Twitter_Resolve.list
-  - Rules/blackmatrix7/Youku/Youku_Resolve.list
-  - Rules/blackmatrix7/NaSDDNS/NaSDDNS_Resolve.list
-  - Rules/blackmatrix7/DMM/DMM_Resolve.list
-  - Rules/blackmatrix7/TelegramSG/TelegramSG_Resolve.list
-  - Rules/blackmatrix7/Apple/Apple_Resolve.list
-  - Rules/blackmatrix7/Facebook/Facebook_Resolve.list
-  - Rules/blackmatrix7/ChinaMobile/ChinaMobile_Resolve.list
-  - Rules/blackmatrix7/NetEaseMusic/NetEaseMusic_Resolve.list
-  - Rules/blackmatrix7/ChinaMedia/ChinaMedia_Resolve.list
-  - Rules/blackmatrix7/Advertising/Advertising_Resolve.list
+  - Rules/blackmatrix7/TencentVideo/TencentVideo_Resolve.list
+  - Rules/blackmatrix7/iQIYI/iQIYI_Resolve.list
+  - Rules/blackmatrix7/OpenAI/OpenAI_Resolve.list
+  - Rules/blackmatrix7/Overwatch/Overwatch_Resolve.list
   - Rules/Unified/360Cloud.list
   - Rules/Unified/AdobeActivation.list
   - Rules/Unified/Advertising.list

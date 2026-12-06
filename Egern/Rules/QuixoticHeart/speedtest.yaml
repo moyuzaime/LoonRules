@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9658
+# 规则数: 9661
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/speedtest.list
 domain_set:
@@ -382,6 +382,7 @@ domain_set:
 - cdn.rochut.com
 - cdn.ziffstatic.com
 - cebu.smart.com.ph
+- cellular-st.pttnz.com
 - cemka.org
 - central.pandaconect.net
 - centralfm.com.br
@@ -835,6 +836,7 @@ domain_set:
 - gibfibrespeed.com
 - gigabeam.bhaukaalbaba.com
 - gigafast.net.br
+- gigagpon.giganet.com.tr
 - giganetesmejor.com
 - giganetsul.ddns.net
 - gigenet.tstt.net.tt
@@ -1982,6 +1984,7 @@ domain_set:
 - ny2-speedtest.tier.net
 - ny3-speedtest.tier.net
 - nyc.ookla.towerstream.net
+- nyc.speedtest.flavius.cloud
 - nyc.st.clubspeed.me
 - nyc01.screenshot.download
 - nyc1-speedtest.webnx.com

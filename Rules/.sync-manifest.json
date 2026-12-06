@@ -12,13 +12,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/abema.list"
     },
     {
-      "bytes": 11737385,
+      "bytes": 11755468,
       "filename": "",
       "kind": "rules",
       "name": "adrules",
       "path": "Rules/QuixoticHeart/adrules.list",
-      "rules": 221410,
-      "sha256": "e07cce6587dbb3b869ad7162bb2d5c9cf05c6e30f1915351bbf5bb7085740f73",
+      "rules": 221762,
+      "sha256": "abc429656db9f0dda6d0642bfe2080b17fa9a0ea51bc5948ff3235d493bee94f",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/adrules.list"
     },
@@ -111,13 +111,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/bilibili.list"
     },
     {
-      "bytes": 293218,
+      "bytes": 293374,
       "filename": "",
       "kind": "rules",
       "name": "cdn",
       "path": "Rules/QuixoticHeart/cdn.list",
-      "rules": 6833,
-      "sha256": "3ecde5ee6a565c3d89fa03f7e0d374b5b6eebe0d8151120d609d4579d6d0a8c9",
+      "rules": 6837,
+      "sha256": "2848f7e2a32e00052450b3476449a1949b77c5b619917df481cac1ecb9a403ce",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list"
     },
@@ -133,24 +133,24 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cn.list"
     },
     {
-      "bytes": 970920,
+      "bytes": 969855,
       "filename": "",
       "kind": "rules",
       "name": "cncidr-resolve",
       "path": "Rules/QuixoticHeart/cncidr-resolve.list",
-      "rules": 18678,
-      "sha256": "e2d11d482732a34a9bd82920cfb5b7d5e65523a1b4caf92c500d514ba656fe8f",
+      "rules": 18656,
+      "sha256": "4d9383399936401407faddeb6e61f50c2934b723f823c21905a9dbeeafe722f7",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cncidr-resolve.list"
     },
     {
-      "bytes": 1026914,
+      "bytes": 1025783,
       "filename": "",
       "kind": "rules",
       "name": "cncidr",
       "path": "Rules/QuixoticHeart/cncidr.list",
-      "rules": 18678,
-      "sha256": "1efc913ae3352ae819db4685959a08a1bb7fae77497da0101312a79a1543ab9b",
+      "rules": 18656,
+      "sha256": "401f4959a04d52bd52b4ea6ccb8c8f8d69f662cbb90f2ac6f15837ab527eb4a6",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cncidr.list"
     },
@@ -188,13 +188,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/disney.list"
     },
     {
-      "bytes": 64877,
+      "bytes": 65019,
       "filename": "",
       "kind": "rules",
       "name": "dmca",
       "path": "Rules/QuixoticHeart/dmca.list",
-      "rules": 1405,
-      "sha256": "7a7db909aa512bb77938dacb75779b267753ff8e52e600d3065e2973bb2e2a3b",
+      "rules": 1408,
+      "sha256": "197f6e520410fc8f8b5dfc6d505fedc3c259060fb3926bcc96299d411b7b2fe1",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list"
     },
@@ -496,13 +496,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/socialmedia.list"
     },
     {
-      "bytes": 480193,
+      "bytes": 480348,
       "filename": "",
       "kind": "rules",
       "name": "speedtest",
       "path": "Rules/QuixoticHeart/speedtest.list",
-      "rules": 9658,
-      "sha256": "07c13910dce6b2d665cd8258235a3ae8c685994bc6b542f4b6dc6b8c186b18da",
+      "rules": 9661,
+      "sha256": "b777d9a41a602b277d0ab43670f095ece88ee048109961004380b82bd54ae2f0",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list"
     },
@@ -15414,8 +15414,8 @@
         "QuixoticHeart/rule-set adrules"
       ],
       "path": "Rules/Unified/adrules.list",
-      "rules": 221410,
-      "sha256": "10f39dcbdd77d6fad65006e0f9a5ceef169697fe803dcf45454b613207d1788f"
+      "rules": 221762,
+      "sha256": "6564795616aaa6e237e238d3b23a98870036a1251d176fcc3abe654cc7a1ceb0"
     },
     {
       "name": "ai",
@@ -15509,8 +15509,8 @@
         "QuixoticHeart/rule-set cdn"
       ],
       "path": "Rules/Unified/cdn.list",
-      "rules": 6833,
-      "sha256": "14861ecb0c401499911d4ea987d337d31c9f3c937467b677a57bfa4eb6d52822"
+      "rules": 6837,
+      "sha256": "1ce248a02b9ed7f8e834cb895eed16d6b433c9a4baa78c00981889021f0ca6d2"
     },
     {
       "name": "cn",
@@ -15527,8 +15527,8 @@
         "QuixoticHeart/rule-set cncidr-resolve"
       ],
       "path": "Rules/Unified/cncidr-resolve.list",
-      "rules": 18678,
-      "sha256": "c4dfcd62d9adc147e48519cdeb0e826b265e6bf58c8a4ce2bbc0e873ebfb7afe"
+      "rules": 18656,
+      "sha256": "a2739e8e3fb21ff393ad9136a793b73043cdbb22eee72744ad14899939026ea2"
     },
     {
       "name": "cncidr",
@@ -15536,8 +15536,8 @@
         "QuixoticHeart/rule-set cncidr"
       ],
       "path": "Rules/Unified/cncidr.list",
-      "rules": 18678,
-      "sha256": "ad155701d23330ad7751f054e2ea715b6d10bc53e31eaabb57d8e285f180010c"
+      "rules": 18656,
+      "sha256": "4c491236c03fe1fccc3fabae940817ef06934819f32d8ccc67130268d5d4f803"
     },
     {
       "name": "crypto",
@@ -15575,8 +15575,8 @@
         "QuixoticHeart/rule-set dmca"
       ],
       "path": "Rules/Unified/dmca.list",
-      "rules": 1405,
-      "sha256": "ed4ce8e8d2c3978ec5680fbd54ecbcff8741077cb3d71f263f738ad397a7f429"
+      "rules": 1408,
+      "sha256": "629373c638d1388a5a53357d2de4d4a5caf6fb5d00f8c3ca5ed49e1abd93fc0e"
     },
     {
       "name": "dmm",
@@ -15923,8 +15923,8 @@
         "blackmatrix7/ios_rule_script Speedtest"
       ],
       "path": "Rules/Unified/speedtest.list",
-      "rules": 9659,
-      "sha256": "30a31f8ab43c605f65a8c16a3ac8d21401376b96d6c4bfe32a3495ec850cfe8d"
+      "rules": 9662,
+      "sha256": "82953509c332eed37f16d178cf82be50745d664e91a89f6e909588adc6a38b5c"
     },
     {
       "name": "spotify",

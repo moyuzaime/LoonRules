@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cdn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6833
+# 规则数: 6837
 # 目标: cdn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/cdn.list
 domain_set:
@@ -422,6 +422,7 @@ domain_set:
 - aus5.mozilla.org
 - auth.split.io
 - autoupdate.termius.com
+- avatar.erome.com
 - avatar.freepik.com
 - avatar.stefanjudis.com
 - avatar.tangled.sh
@@ -2300,6 +2301,7 @@ domain_set:
 - images.applegamingwiki.com
 - images.arigatotravel.com
 - images.axios.com
+- images.barrons.com
 - images.bfmtv.com
 - images.blackmagicdesign.com
 - images.blockscan.com
@@ -3708,6 +3710,7 @@ domain_set:
 - resizing.flixster.com
 - resource-accel.fs.com
 - resource.akashic.coe.nicovideo.jp
+- resource.flomoapp.com
 - resource.fs.com
 - resource.logitech.com
 - resource.logitechg.com
@@ -3822,6 +3825,7 @@ domain_set:
 - s4.anilist.co
 - s4.freebeacon.com
 - s4.itho.me
+- s53.erome.com
 - s8.maxstream.org
 - safebrowsing.brave.com
 - safebrowsing.google.com

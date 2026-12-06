@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1405
+# 规则数: 1408
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -83,13 +83,13 @@ DOMAIN,torrents.artixlinux.org
 # 目标: dmca
 DOMAIN,torrents.tmtime.dev
 # 目标: dmca
-DOMAIN,tr.abir.ga
-# 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
 DOMAIN,tr.qfruiti.in
 # 目标: dmca
 DOMAIN,tr.zukizuki.org
+# 目标: dmca
+DOMAIN,tr3.ysagin.top
 # 目标: dmca
 DOMAIN,tracker.1h.is
 # 目标: dmca
@@ -113,7 +113,7 @@ DOMAIN,tracker.fansub.id
 # 目标: dmca
 DOMAIN,tracker.fatkhoala.org
 # 目标: dmca
-DOMAIN,tracker.gcrenwp.top
+DOMAIN,tracker.flatuslifir.is
 # 目标: dmca
 DOMAIN,tracker.gcrreen.xyz
 # 目标: dmca
@@ -1309,6 +1309,8 @@ DOMAIN-SUFFIX,springsunday.net
 # 目标: dmca
 DOMAIN-SUFFIX,stairs.lat
 # 目标: dmca
+DOMAIN-SUFFIX,static.nyap2p.com
+# 目标: dmca
 DOMAIN-SUFFIX,storage.groupees.com
 # 目标: dmca
 DOMAIN-SUFFIX,su-data.com
@@ -1435,6 +1437,8 @@ DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
 # 目标: dmca
+DOMAIN-SUFFIX,tr.abir.ga
+# 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
@@ -1462,8 +1466,6 @@ DOMAIN-SUFFIX,tr.torland.ga
 DOMAIN-SUFFIX,tr.zhina.org
 # 目标: dmca
 DOMAIN-SUFFIX,tr2.ysagin.top
-# 目标: dmca
-DOMAIN-SUFFIX,tr3.ysagin.top
 # 目标: dmca
 DOMAIN-SUFFIX,tr4ck3r.duckdns.org
 # 目标: dmca
@@ -1625,6 +1627,8 @@ DOMAIN-SUFFIX,tracker.fastcast.nz
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.fastdownload.xyz
 # 目标: dmca
+DOMAIN-SUFFIX,tracker.fastpeer.top
+# 目标: dmca
 DOMAIN-SUFFIX,tracker.fdn.fr
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.filemail.com
@@ -1641,8 +1645,6 @@ DOMAIN-SUFFIX,tracker.fixr.pro
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.flashtorrents.org
 # 目标: dmca
-DOMAIN-SUFFIX,tracker.flatuslifir.is
-# 目标: dmca
 DOMAIN-SUFFIX,tracker.fnix.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.foreverpirates.co
@@ -1654,6 +1656,8 @@ DOMAIN-SUFFIX,tracker.freddit.nl
 DOMAIN-SUFFIX,tracker.frozen-layer.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.gaytorrent.ru
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.gcrenwp.top
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.gcvchp.com
 # 目标: dmca
@@ -2022,6 +2026,8 @@ DOMAIN-SUFFIX,trun.tom.ru
 DOMAIN-SUFFIX,tube.privacytools.io
 # 目标: dmca
 DOMAIN-SUFFIX,tvnihon.com
+# 目标: dmca
+DOMAIN-SUFFIX,tycho.sytes.net
 # 目标: dmca
 DOMAIN-SUFFIX,u.wwwww.wtf
 # 目标: dmca

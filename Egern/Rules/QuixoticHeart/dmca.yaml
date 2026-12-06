@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1405
+# 规则数: 1408
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/dmca.list
 no_resolve: true
@@ -46,10 +46,10 @@ domain_set:
 - torrentclub.space
 - torrents.artixlinux.org
 - torrents.tmtime.dev
-- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
+- tr3.ysagin.top
 - tracker.1h.is
 - tracker.anibt.net
 - tracker.aruku.ovh
@@ -61,7 +61,7 @@ domain_set:
 - tracker.dump.cl
 - tracker.fansub.id
 - tracker.fatkhoala.org
-- tracker.gcrenwp.top
+- tracker.flatuslifir.is
 - tracker.gcrreen.xyz
 - tracker.hismz.cn
 - tracker.iperson.xyz
@@ -660,6 +660,7 @@ domain_suffix_set:
 - sportscult.org
 - springsunday.net
 - stairs.lat
+- static.nyap2p.com
 - storage.groupees.com
 - su-data.com
 - sub4all.org
@@ -723,6 +724,7 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
+- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.burnabyhighstar.com
@@ -737,7 +739,6 @@ domain_suffix_set:
 - tr.torland.ga
 - tr.zhina.org
 - tr2.ysagin.top
-- tr3.ysagin.top
 - tr4ck3r.duckdns.org
 - track3r.site
 - tracker-2.msm8916.com
@@ -818,6 +819,7 @@ domain_suffix_set:
 - tracker.farted.net
 - tracker.fastcast.nz
 - tracker.fastdownload.xyz
+- tracker.fastpeer.top
 - tracker.fdn.fr
 - tracker.filemail.com
 - tracker.fileparadise.in
@@ -826,13 +828,13 @@ domain_suffix_set:
 - tracker.filetracker.pl
 - tracker.fixr.pro
 - tracker.flashtorrents.org
-- tracker.flatuslifir.is
 - tracker.fnix.net
 - tracker.foreverpirates.co
 - tracker.fortu.io
 - tracker.freddit.nl
 - tracker.frozen-layer.net
 - tracker.gaytorrent.ru
+- tracker.gcrenwp.top
 - tracker.gcvchp.com
 - tracker.gigatorrents.ws
 - tracker.glotorrents.com
@@ -1017,6 +1019,7 @@ domain_suffix_set:
 - trun.tom.ru
 - tube.privacytools.io
 - tvnihon.com
+- tycho.sytes.net
 - u.wwwww.wtf
 - u2.dmhy.org
 - u4.trakx.nibba.trade
