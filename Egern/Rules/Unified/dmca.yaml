@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1408
+# 规则数: 1409
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/dmca.list
 no_resolve: true
@@ -49,7 +49,6 @@ domain_set:
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
-- tr3.ysagin.top
 - tracker.1h.is
 - tracker.anibt.net
 - tracker.aruku.ovh
@@ -727,6 +726,7 @@ domain_suffix_set:
 - tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
+- tr.btube3.com
 - tr.burnabyhighstar.com
 - tr.cili001.com
 - tr.fuuko.net
@@ -739,6 +739,7 @@ domain_suffix_set:
 - tr.torland.ga
 - tr.zhina.org
 - tr2.ysagin.top
+- tr3.ysagin.top
 - tr4ck3r.duckdns.org
 - track3r.site
 - tracker-2.msm8916.com

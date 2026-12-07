@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1408
+# 规则数: 1409
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -88,8 +88,6 @@ DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 # 目标: dmca
 DOMAIN,tr.zukizuki.org
-# 目标: dmca
-DOMAIN,tr3.ysagin.top
 # 目标: dmca
 DOMAIN,tracker.1h.is
 # 目标: dmca
@@ -1443,6 +1441,8 @@ DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
 # 目标: dmca
+DOMAIN-SUFFIX,tr.btube3.com
+# 目标: dmca
 DOMAIN-SUFFIX,tr.burnabyhighstar.com
 # 目标: dmca
 DOMAIN-SUFFIX,tr.cili001.com
@@ -1466,6 +1466,8 @@ DOMAIN-SUFFIX,tr.torland.ga
 DOMAIN-SUFFIX,tr.zhina.org
 # 目标: dmca
 DOMAIN-SUFFIX,tr2.ysagin.top
+# 目标: dmca
+DOMAIN-SUFFIX,tr3.ysagin.top
 # 目标: dmca
 DOMAIN-SUFFIX,tr4ck3r.duckdns.org
 # 目标: dmca
