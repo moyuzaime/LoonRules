@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cncidr-resolve.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cncidr-resolve.list
 # 说明: 中国大陆 IP 地址去除 no-resolve 参数
-# 规则数: 18657
+# 规则数: 18653
 # 目标: cncidr-resolve
 IP-CIDR,1.0.1.0/24
 # 目标: cncidr-resolve
@@ -11704,14 +11704,6 @@ IP-CIDR,204.79.135.24/32
 IP-CIDR,205.198.19.0/24
 # 目标: cncidr-resolve
 IP-CIDR,206.109.70.0/23
-# 目标: cncidr-resolve
-IP-CIDR,207.57.167.0/24
-# 目标: cncidr-resolve
-IP-CIDR,207.57.168.0/24
-# 目标: cncidr-resolve
-IP-CIDR,207.57.174.0/24
-# 目标: cncidr-resolve
-IP-CIDR,207.57.182.0/24
 # 目标: cncidr-resolve
 IP-CIDR,210.12.0.0/15
 # 目标: cncidr-resolve

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cdn
 # 合并来源: QuixoticHeart/rule-set cdn
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6837
+# 规则数: 6838
 # 目标: cdn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/cdn.list
 domain_set:
@@ -1847,6 +1847,7 @@ domain_set:
 - files.stripe.com
 - files.svc.ui.com
 - files.thehackernews.com
+- files.vmpal.com
 - files.writefreely.org
 - files.yande.re
 - files2.freedownloadmanager.org

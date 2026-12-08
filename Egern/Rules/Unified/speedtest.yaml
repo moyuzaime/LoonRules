@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: speedtest
 # 合并来源: QuixoticHeart/rule-set speedtest; blackmatrix7/ios_rule_script Speedtest
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9662
+# 规则数: 9665
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/speedtest.list
 domain_set:
@@ -1513,6 +1513,7 @@ domain_set:
 - mc-building.ca
 - mc.ariacraft.net
 - mc.lundbergsit.se
+- mci-rtr1.guwin.us
 - mci.broadwave.com
 - mco.testepower.com.br
 - mcp1.smartisp.com.br
@@ -2161,6 +2162,7 @@ domain_set:
 - ookla.radishnetworks.net
 - ookla.rbn.gr
 - ookla.securehost.com
+- ookla.services.proxad.net
 - ookla.sh.com.tr
 - ookla.siditelecom-isp.com.br
 - ookla.skyband.mw
@@ -7306,6 +7308,7 @@ domain_set:
 - st02.fynncloud.net
 - st02.mtnsat.net
 - st02.mynet.it
+- st02.speedtest.techminds.ca
 - st04.mtnsat.net
 - st04.mynet.it
 - st06.mynet.it

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cncidr-resolve.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cncidr-resolve.list
 # 说明: 中国大陆 IP 地址去除 no-resolve 参数
-# 规则数: 18657
+# 规则数: 18653
 # 目标: cncidr-resolve
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/cncidr-resolve.list
 ip_cidr_set:
@@ -5856,10 +5856,6 @@ ip_cidr_set:
 - 204.79.135.24/32
 - 205.198.19.0/24
 - 206.109.70.0/23
-- 207.57.167.0/24
-- 207.57.168.0/24
-- 207.57.174.0/24
-- 207.57.182.0/24
 - 210.12.0.0/15
 - 210.14.112.0/20
 - 210.14.128.0/17
