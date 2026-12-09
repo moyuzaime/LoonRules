@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1409
+# 规则数: 1410
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/dmca.list
 no_resolve: true
@@ -33,6 +33,7 @@ domain_set:
 - retracker.local
 - retracker.seven-sky.net
 - retracker.x2k.ru
+- retracker01-msk-virt.corbina.net
 - shahidrazi.online
 - share.hkg-fansub.info
 - t.btcland.xyz
@@ -46,10 +47,10 @@ domain_set:
 - torrentclub.space
 - torrents.artixlinux.org
 - torrents.tmtime.dev
+- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
-- tr3.ysagin.top
 - tracker.1h.is
 - tracker.anibt.net
 - tracker.aruku.ovh
@@ -317,6 +318,7 @@ domain_suffix_set:
 - dxdhd.com
 - eastgame.org
 - eddie4.nl
+- edgev.duckdns.org
 - edu.uifr.ru
 - ehtracker.org
 - eliastre100.fr
@@ -621,7 +623,6 @@ domain_suffix_set:
 - retracker.spb.ru
 - retracker.telecom.by
 - retracker.telecom.kz
-- retracker01-msk-virt.corbina.net
 - rousi.zip
 - rt.msk-server.ga
 - rt.tace.ru
@@ -723,7 +724,6 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
-- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.btube3.com
@@ -739,6 +739,7 @@ domain_suffix_set:
 - tr.torland.ga
 - tr.zhina.org
 - tr2.ysagin.top
+- tr3.ysagin.top
 - tr4ck3r.duckdns.org
 - track3r.site
 - tracker-2.msm8916.com

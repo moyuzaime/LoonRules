@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cncidr-resolve.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cncidr-resolve.list
 # 说明: 中国大陆 IP 地址去除 no-resolve 参数
-# 规则数: 18653
+# 规则数: 18648
 # 目标: cncidr-resolve
 IP-CIDR,1.0.1.0/24
 # 目标: cncidr-resolve
@@ -8377,8 +8377,6 @@ IP-CIDR,176.126.105.0/24
 # 目标: cncidr-resolve
 IP-CIDR,178.219.5.0/24
 # 目标: cncidr-resolve
-IP-CIDR,178.236.38.0/23
-# 目标: cncidr-resolve
 IP-CIDR,178.248.72.0/24
 # 目标: cncidr-resolve
 IP-CIDR,180.129.128.0/17
@@ -14211,8 +14209,6 @@ IP-CIDR,77.216.50.0/23
 # 目标: cncidr-resolve
 IP-CIDR,78.105.182.0/23
 # 目标: cncidr-resolve
-IP-CIDR,79.133.176.0/24
-# 目标: cncidr-resolve
 IP-CIDR,79.175.67.0/24
 # 目标: cncidr-resolve
 IP-CIDR,79.180.180.0/24
@@ -14298,8 +14294,6 @@ IP-CIDR,93.183.18.0/24
 IP-CIDR,94.118.188.0/23
 # 目标: cncidr-resolve
 IP-CIDR,94.191.0.0/17
-# 目标: cncidr-resolve
-IP-CIDR,95.82.8.0/23
 # 目标: cncidr-resolve
 IP-CIDR6,2001:250::/30
 # 目标: cncidr-resolve
@@ -34077,8 +34071,6 @@ IP-CIDR6,2a06:35c6::/31
 # 目标: cncidr-resolve
 IP-CIDR6,2a06:9801:15e3::/48
 # 目标: cncidr-resolve
-IP-CIDR6,2a06:9801:20::/48
-# 目标: cncidr-resolve
 IP-CIDR6,2a06:9801:2ba::/48
 # 目标: cncidr-resolve
 IP-CIDR6,2a06:9801:f95::/48
@@ -36471,8 +36463,6 @@ IP-CIDR6,2a0f:1cc5:3210::/44
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:3222::/48
 # 目标: cncidr-resolve
-IP-CIDR6,2a0f:1cc5:3500::/47
-# 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:3502::/48
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:3700::/43
@@ -36492,6 +36482,8 @@ IP-CIDR6,2a0f:1cc5:45ff::/48
 IP-CIDR6,2a0f:1cc5:4600::/39
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:49f0::/48
+# 目标: cncidr-resolve
+IP-CIDR6,2a0f:1cc5:57e0::/44
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:57fa::/47
 # 目标: cncidr-resolve
@@ -36526,8 +36518,6 @@ IP-CIDR6,2a0f:1cc5:f08::/47
 IP-CIDR6,2a0f:1cc5:f10::/48
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:f12::/47
-# 目标: cncidr-resolve
-IP-CIDR6,2a0f:1cc5:f14::/48
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:fff::/48
 # 目标: cncidr-resolve
