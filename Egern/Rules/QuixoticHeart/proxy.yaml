@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30139
+# 规则数: 30144
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 no_resolve: true
@@ -109,6 +109,9 @@ domain_set:
 - store.ui.com.cn
 - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 - tesla-cdn.thron.com
+- time.chu.nrc.ca
+- time.smg.gov.mo
+- time.ufe.cz
 - translomatic.foxfortmobile.com
 - ubisoft.siteintercept.qualtrics.com
 - ut1-time.colorado.edu
@@ -21674,6 +21677,8 @@ domain_suffix_set:
 - qwant.de
 - qwant.fr
 - qwant.it
+- qwen.ai
+- qwenlm.ai
 - qx.net
 - qxbbs.org
 - qysg.cc

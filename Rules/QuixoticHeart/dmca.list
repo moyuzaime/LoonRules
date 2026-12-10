@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1410
+# 规则数: 1409
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -57,8 +57,6 @@ DOMAIN,retracker.seven-sky.net
 # 目标: dmca
 DOMAIN,retracker.x2k.ru
 # 目标: dmca
-DOMAIN,retracker01-msk-virt.corbina.net
-# 目标: dmca
 DOMAIN,shahidrazi.online
 # 目标: dmca
 DOMAIN,share.hkg-fansub.info
@@ -92,6 +90,8 @@ DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 # 目标: dmca
 DOMAIN,tr.zukizuki.org
+# 目标: dmca
+DOMAIN,tr3.ysagin.top
 # 目标: dmca
 DOMAIN,tracker.1h.is
 # 目标: dmca
@@ -184,8 +184,6 @@ DOMAIN,tracker.waaa.moe
 DOMAIN,tracker.webtorrent.dev
 # 目标: dmca
 DOMAIN,tracker.xiaoduola.xyz
-# 目标: dmca
-DOMAIN,tracker.xn--djrq4gl4hvoi.top
 # 目标: dmca
 DOMAIN,tracker.yemekyedim.com
 # 目标: dmca
@@ -624,8 +622,6 @@ DOMAIN-SUFFIX,dxdhd.com
 DOMAIN-SUFFIX,eastgame.org
 # 目标: dmca
 DOMAIN-SUFFIX,eddie4.nl
-# 目标: dmca
-DOMAIN-SUFFIX,edgev.duckdns.org
 # 目标: dmca
 DOMAIN-SUFFIX,edu.uifr.ru
 # 目标: dmca
@@ -1235,6 +1231,8 @@ DOMAIN-SUFFIX,retracker.telecom.by
 # 目标: dmca
 DOMAIN-SUFFIX,retracker.telecom.kz
 # 目标: dmca
+DOMAIN-SUFFIX,retracker01-msk-virt.corbina.net
+# 目标: dmca
 DOMAIN-SUFFIX,rousi.zip
 # 目标: dmca
 DOMAIN-SUFFIX,rt.msk-server.ga
@@ -1466,8 +1464,6 @@ DOMAIN-SUFFIX,tr.torland.ga
 DOMAIN-SUFFIX,tr.zhina.org
 # 目标: dmca
 DOMAIN-SUFFIX,tr2.ysagin.top
-# 目标: dmca
-DOMAIN-SUFFIX,tr3.ysagin.top
 # 目标: dmca
 DOMAIN-SUFFIX,tr4ck3r.duckdns.org
 # 目标: dmca
@@ -1948,6 +1944,8 @@ DOMAIN-SUFFIX,tracker.xdvdz.com
 DOMAIN-SUFFIX,tracker.xfsub.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.xku.tv
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.xn--djrq4gl4hvoi.top
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.y34r.net
 # 目标: dmca

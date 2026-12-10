@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9682
+# 规则数: 9691
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/speedtest.list
 domain_set:
@@ -2053,6 +2053,7 @@ domain_set:
 - ookla-ita.asanet.tec.br
 - ookla-ks.mercuryfiber.com
 - ookla-lax.extentit.com
+- ookla-lhr.as36231.net
 - ookla-llw.skyband.mw
 - ookla-london.briantbroadband.com
 - ookla-london01.tropicalgames.net
@@ -7316,7 +7317,9 @@ domain_set:
 - st04.mynet.it
 - st05.speedtest.techminds.ca
 - st06.mynet.it
+- st06.speedtest.techminds.ca
 - st07.speedtest.techminds.ca
+- st08.speedtest.techminds.ca
 - st09.speedtest.techminds.ca
 - st1-cy.ghofi.com
 - st1-lax.panaops.com
@@ -7468,6 +7471,7 @@ domain_set:
 - st1.zain.sd
 - st1.zamix.com.br
 - st10.tele2.kz
+- st11.speedtest.techminds.ca
 - st11.tele2.kz
 - st12.speedtest.techminds.ca
 - st12.tele2.kz
@@ -7480,6 +7484,7 @@ domain_set:
 - st16.tele2.kz
 - st17.speedtest.techminds.ca
 - st17.tele2.kz
+- st18.speedtest.techminds.ca
 - st18.tele2.kz
 - st1alguazas.borecom.com
 - st1laplata.personal.com.ar
@@ -7526,8 +7531,11 @@ domain_set:
 - st24.speedtest.techminds.ca
 - st24.tele2.kz
 - st25.tele2.kz
+- st26.speedtest.techminds.ca
 - st26.tele2.kz
+- st27.speedtest.techminds.ca
 - st27.tele2.kz
+- st28.speedtest.techminds.ca
 - st28.tele2.kz
 - st29.tele2.kz
 - st2a.les.net
@@ -7546,6 +7554,7 @@ domain_set:
 - st3.wcta.net
 - st3.wificanarias.com
 - st30.tele2.kz
+- st31.speedtest.techminds.ca
 - st31.tele2.kz
 - st32.speedtest.techminds.ca
 - st32.tele2.kz

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30476
+# 规则数: 30481
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -208,6 +208,12 @@ DOMAIN,store.ui.com.cn
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 # 目标: proxy
 DOMAIN,tesla-cdn.thron.com
+# 目标: proxy
+DOMAIN,time.chu.nrc.ca
+# 目标: proxy
+DOMAIN,time.smg.gov.mo
+# 目标: proxy
+DOMAIN,time.ufe.cz
 # 目标: proxy
 DOMAIN,translomatic.foxfortmobile.com
 # 目标: proxy
@@ -43336,6 +43342,10 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 # 目标: proxy
 DOMAIN-SUFFIX,qwant.it
+# 目标: proxy
+DOMAIN-SUFFIX,qwen.ai
+# 目标: proxy
+DOMAIN-SUFFIX,qwenlm.ai
 # 目标: proxy
 DOMAIN-SUFFIX,qx.net
 # 目标: proxy

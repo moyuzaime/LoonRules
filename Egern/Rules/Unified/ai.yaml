@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ai
 # 合并来源: QuixoticHeart/rule-set ai
 # 说明: AI 规则集合
-# 规则数: 269
+# 规则数: 271
 # 目标: ai
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ai.list
 domain_set:
@@ -242,6 +242,8 @@ domain_suffix_set:
 - pplx.ai
 - proactivebackend-pa.googleapis.com
 - qoder.com
+- qwen.ai
+- qwenlm.ai
 - robinfrontend-pa.googleapis.com
 - searchgpt.com
 - sider.ai

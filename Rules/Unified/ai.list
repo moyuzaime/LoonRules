@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ai
 # 合并来源: QuixoticHeart/rule-set ai
 # 说明: AI 规则集合
-# 规则数: 269
+# 规则数: 271
 # 目标: ai
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 # 目标: ai
@@ -474,6 +474,10 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 # 目标: ai
 DOMAIN-SUFFIX,qoder.com
+# 目标: ai
+DOMAIN-SUFFIX,qwen.ai
+# 目标: ai
+DOMAIN-SUFFIX,qwenlm.ai
 # 目标: ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 # 目标: ai

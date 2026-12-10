@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: google
 # 合并来源: QuixoticHeart/rule-set google; blackmatrix7/ios_rule_script Google
 # 说明: Google 谷歌服务
-# 规则数: 7709
+# 规则数: 7602
 # 目标: google
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 # 目标: google
@@ -1777,6 +1777,8 @@ IP-CIDR,1.179.112.0/21,no-resolve
 # 目标: google
 IP-CIDR,102.204.125.0/24,no-resolve
 # 目标: google
+IP-CIDR,102.66.249.0/24,no-resolve
+# 目标: google
 IP-CIDR,102.69.148.0/24,no-resolve
 # 目标: google
 IP-CIDR,103.10.108.0/24,no-resolve
@@ -3353,7 +3355,23 @@ IP-CIDR,136.49.173.244/30,no-resolve
 # 目标: google
 IP-CIDR,136.49.173.248/29,no-resolve
 # 目标: google
-IP-CIDR,136.49.174.0/23,no-resolve
+IP-CIDR,136.49.174.0/24,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.0/26,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.128/25,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.64/28,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.80/31,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.83/32,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.84/30,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.88/29,no-resolve
+# 目标: google
+IP-CIDR,136.49.175.96/27,no-resolve
 # 目标: google
 IP-CIDR,136.49.176.0/23,no-resolve
 # 目标: google
@@ -3723,7 +3741,19 @@ IP-CIDR,136.49.53.104/29,no-resolve
 # 目标: google
 IP-CIDR,136.49.53.112/28,no-resolve
 # 目标: google
-IP-CIDR,136.49.53.128/25,no-resolve
+IP-CIDR,136.49.53.128/26,no-resolve
+# 目标: google
+IP-CIDR,136.49.53.192/28,no-resolve
+# 目标: google
+IP-CIDR,136.49.53.208/32,no-resolve
+# 目标: google
+IP-CIDR,136.49.53.210/31,no-resolve
+# 目标: google
+IP-CIDR,136.49.53.212/30,no-resolve
+# 目标: google
+IP-CIDR,136.49.53.216/29,no-resolve
+# 目标: google
+IP-CIDR,136.49.53.224/27,no-resolve
 # 目标: google
 IP-CIDR,136.49.53.64/27,no-resolve
 # 目标: google
@@ -3891,7 +3921,23 @@ IP-CIDR,136.49.97.0/24,no-resolve
 # 目标: google
 IP-CIDR,136.49.98.0/23,no-resolve
 # 目标: google
-IP-CIDR,136.50.0.0/23,no-resolve
+IP-CIDR,136.50.0.0/24,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.0/25,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.128/26,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.192/27,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.224/31,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.226/32,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.228/30,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.232/29,no-resolve
+# 目标: google
+IP-CIDR,136.50.1.240/28,no-resolve
 # 目标: google
 IP-CIDR,136.50.100.0/23,no-resolve
 # 目标: google
@@ -4435,25 +4481,7 @@ IP-CIDR,136.50.3.192/26,no-resolve
 # 目标: google
 IP-CIDR,136.50.30.0/23,no-resolve
 # 目标: google
-IP-CIDR,136.50.32.0/23,no-resolve
-# 目标: google
-IP-CIDR,136.50.34.0/24,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.0/26,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.100/30,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.104/29,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.112/28,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.128/25,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.64/27,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.97/32,no-resolve
-# 目标: google
-IP-CIDR,136.50.35.98/31,no-resolve
+IP-CIDR,136.50.32.0/22,no-resolve
 # 目标: google
 IP-CIDR,136.50.36.0/28,no-resolve
 # 目标: google
@@ -5705,7 +5733,27 @@ IP-CIDR,136.60.205.0/24,no-resolve
 # 目标: google
 IP-CIDR,136.60.206.0/23,no-resolve
 # 目标: google
-IP-CIDR,136.60.208.0/21,no-resolve
+IP-CIDR,136.60.208.0/23,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.0/27,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.128/25,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.32/28,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.48/29,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.56/30,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.60/31,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.63/32,no-resolve
+# 目标: google
+IP-CIDR,136.60.210.64/26,no-resolve
+# 目标: google
+IP-CIDR,136.60.211.0/24,no-resolve
+# 目标: google
+IP-CIDR,136.60.212.0/22,no-resolve
 # 目标: google
 IP-CIDR,136.60.216.0/23,no-resolve
 # 目标: google
@@ -6185,23 +6233,7 @@ IP-CIDR,136.62.158.0/23,no-resolve
 # 目标: google
 IP-CIDR,136.62.16.0/20,no-resolve
 # 目标: google
-IP-CIDR,136.62.160.0/24,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.0/25,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.128/30,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.133/32,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.134/31,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.136/29,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.144/28,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.160/27,no-resolve
-# 目标: google
-IP-CIDR,136.62.161.192/26,no-resolve
+IP-CIDR,136.62.160.0/23,no-resolve
 # 目标: google
 IP-CIDR,136.62.162.0/28,no-resolve
 # 目标: google
@@ -6727,6 +6759,8 @@ IP-CIDR,159.254.144.0/21,no-resolve
 # 目标: google
 IP-CIDR,16.216.88.0/23,no-resolve
 # 目标: google
+IP-CIDR,16.216.94.0/23,no-resolve
+# 目标: google
 IP-CIDR,160.79.106.0/24,no-resolve
 # 目标: google
 IP-CIDR,161.223.186.0/24,no-resolve
@@ -6842,6 +6876,10 @@ IP-CIDR,167.103.236.0/24,no-resolve
 IP-CIDR,167.176.114.0/23,no-resolve
 # 目标: google
 IP-CIDR,167.176.116.0/24,no-resolve
+# 目标: google
+IP-CIDR,167.204.224.0/24,no-resolve
+# 目标: google
+IP-CIDR,167.204.227.0/24,no-resolve
 # 目标: google
 IP-CIDR,167.254.176.0/22,no-resolve
 # 目标: google
@@ -7121,6 +7159,8 @@ IP-CIDR,193.186.4.0/24,no-resolve
 # 目标: google
 IP-CIDR,193.194.134.0/24,no-resolve
 # 目标: google
+IP-CIDR,193.235.78.0/24,no-resolve
+# 目标: google
 IP-CIDR,193.3.183.0/24,no-resolve
 # 目标: google
 IP-CIDR,193.39.108.0/23,no-resolve
@@ -7285,8 +7325,6 @@ IP-CIDR,205.142.22.0/23,no-resolve
 # 目标: google
 IP-CIDR,205.210.31.0/24,no-resolve
 # 目标: google
-IP-CIDR,206.109.100.0/23,no-resolve
-# 目标: google
 IP-CIDR,206.109.199.0/24,no-resolve
 # 目标: google
 IP-CIDR,206.109.96.0/22,no-resolve
@@ -7306,6 +7344,8 @@ IP-CIDR,207.175.0.0/16,no-resolve
 IP-CIDR,207.180.33.0/24,no-resolve
 # 目标: google
 IP-CIDR,207.223.160.0/20,no-resolve
+# 目标: google
+IP-CIDR,208.104.202.0/24,no-resolve
 # 目标: google
 IP-CIDR,208.112.128.0/22,no-resolve
 # 目标: google
@@ -7673,6 +7713,8 @@ IP-CIDR,67.219.246.0/23,no-resolve
 # 目标: google
 IP-CIDR,67.219.250.0/24,no-resolve
 # 目标: google
+IP-CIDR,69.1.208.0/21,no-resolve
+# 目标: google
 IP-CIDR,69.25.208.0/23,no-resolve
 # 目标: google
 IP-CIDR,69.48.216.0/24,no-resolve
@@ -7740,6 +7782,8 @@ IP-CIDR,75.125.192.0/19,no-resolve
 IP-CIDR,75.125.224.0/23,no-resolve
 # 目标: google
 IP-CIDR,75.125.226.0/24,no-resolve
+# 目标: google
+IP-CIDR,75.125.232.0/24,no-resolve
 # 目标: google
 IP-CIDR,75.125.236.0/22,no-resolve
 # 目标: google
@@ -7887,7 +7931,7 @@ IP-CIDR6,2604:ca00:f000::/48,no-resolve
 # 目标: google
 IP-CIDR6,2604:ca00:f016::/47,no-resolve
 # 目标: google
-IP-CIDR6,2604:ca00:f024::/47,no-resolve
+IP-CIDR6,2604:ca00:f024::/48,no-resolve
 # 目标: google
 IP-CIDR6,2604:ca00:f027::/48,no-resolve
 # 目标: google
@@ -7911,6 +7955,8 @@ IP-CIDR6,2605:3e40:200::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:3e40:2::/48,no-resolve
 # 目标: google
+IP-CIDR6,2605:3e40:300::/48,no-resolve
+# 目标: google
 IP-CIDR6,2605:3e40::/47,no-resolve
 # 目标: google
 IP-CIDR6,2605:a600::/32,no-resolve
@@ -7921,7 +7967,85 @@ IP-CIDR6,2605:a601:1200::/41,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:1280::/42,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:12c0::/43,no-resolve
+IP-CIDR6,2605:a601:12c0::/46,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c4::/48,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:4000::/51,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:6000::/52,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7000::/53,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7801::/64,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7802::/63,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7804::/62,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7808::/61,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7810::/60,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7820::/59,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7840::/58,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7880::/57,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7900::/56,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7a00::/55,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:7c00::/54,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5:8000::/49,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c5::/50,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c6::/47,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12c8::/45,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d0::/48,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4000::/53,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4800::/54,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4c00::/55,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4e00::/56,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f01::/64,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f02::/63,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f04::/62,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f08::/61,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f10::/60,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f20::/59,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f40::/58,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:4f80::/57,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:5000::/52,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:6000::/51,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1:8000::/49,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d1::/50,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d2::/47,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d4::/46,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:12d8::/45,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:12e0::/44,no-resolve
 # 目标: google
@@ -8099,41 +8223,7 @@ IP-CIDR6,2605:a601:2000::/35,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:4000::/34,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:8000::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:8000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9000::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9800::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9c00::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9e00::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f01::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f02::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f04::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f08::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f10::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f20::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f40::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:9f80::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:a000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8001:c000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:8002::/47,no-resolve
+IP-CIDR6,2605:a601:8000::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:8004::/47,no-resolve
 # 目标: google
@@ -9081,41 +9171,7 @@ IP-CIDR6,2605:a601:81aa::/47,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:81ac::/46,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:81b0:1000::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1200::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1301::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1302::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1304::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1308::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1310::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1320::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1340::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1380::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1400::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:1800::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:2000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:4000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0:8000::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b0::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b1::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81b2::/47,no-resolve
+IP-CIDR6,2605:a601:81b0::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:81b4::/47,no-resolve
 # 目标: google
@@ -9445,41 +9501,7 @@ IP-CIDR6,2605:a601:81ec::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:81f0::/45,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:81f8::/47,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2000::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2801::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2802::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2804::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2808::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2810::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2820::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2840::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2880::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2900::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2a00::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:2c00::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:3000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:4000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa:8000::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fa::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:81fb::/48,no-resolve
+IP-CIDR6,2605:a601:81f8::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:81fc::/48,no-resolve
 # 目标: google
@@ -9891,43 +9913,7 @@ IP-CIDR6,2605:a601:9537:dc00::/54,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:9537:e000::/51,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:9538:4000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:6000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7000::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7800::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7c00::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d01::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d02::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d04::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d08::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d10::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d20::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d40::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7d80::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:7e00::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538:8000::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9538::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9539::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:953a::/47,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:953c::/46,no-resolve
+IP-CIDR6,2605:a601:9538::/45,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:9540::/42,no-resolve
 # 目标: google
@@ -9937,43 +9923,7 @@ IP-CIDR6,2605:a601:9600::/39,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:9800::/39,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:9a00::/46,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:8000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a000::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a400::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a501::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a502::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a504::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a508::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a510::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a520::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a540::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a580::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a600::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:a800::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:b000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a04:c000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a05::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:9a06::/47,no-resolve
+IP-CIDR6,2605:a601:9a00::/45,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:9a08::/48,no-resolve
 # 目标: google
@@ -10521,47 +10471,7 @@ IP-CIDR6,2605:a601::/36,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a000::/42,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:a040::/45,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a048::/47,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04a::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:4000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:6000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7000::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7400::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7601::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7602::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7604::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7608::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7610::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7620::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7640::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7680::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7700::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:7800::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b:8000::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04b::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a04c::/46,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a050::/44,no-resolve
+IP-CIDR6,2605:a601:a040::/43,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a060::/48,no-resolve
 # 目标: google
@@ -10631,43 +10541,7 @@ IP-CIDR6,2605:a601:a064::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a068::/45,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:a070::/46,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a074::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:8000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9000::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9800::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9901::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9902::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9904::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9908::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9910::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9920::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9940::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9980::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9a00::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:9c00::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:a000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a075:c000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a076::/47,no-resolve
+IP-CIDR6,2605:a601:a070::/45,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a078::/46,no-resolve
 # 目标: google
@@ -11429,41 +11303,7 @@ IP-CIDR6,2605:a601:a3c1::/48,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a3c2::/47,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:a3c4::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:8000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9000::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9800::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9c00::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d01::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d02::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d04::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d08::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d10::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d20::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d40::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9d80::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:9e00::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:a000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c5:c000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a3c6::/47,no-resolve
+IP-CIDR6,2605:a601:a3c4::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a3c8::/48,no-resolve
 # 目标: google
@@ -12349,47 +12189,7 @@ IP-CIDR6,2605:a601:a5b7::/48,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a5b8::/45,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:a5c0::/44,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d0::/46,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d4::/47,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:2000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3000::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3101::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3102::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3104::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3108::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3110::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3120::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3140::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3180::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3200::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3400::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:3800::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:4000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6:8000::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d6::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d7::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a5d8::/45,no-resolve
+IP-CIDR6,2605:a601:a5c0::/43,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a5e0::/44,no-resolve
 # 目标: google
@@ -12593,7 +12393,43 @@ IP-CIDR6,2605:a601:a73a::/47,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a73c::/46,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:a740::/45,no-resolve
+IP-CIDR6,2605:a601:a740::/46,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a744::/47,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8000::/53,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8800::/56,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8901::/64,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8902::/63,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8904::/62,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8908::/61,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8910::/60,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8920::/59,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8940::/58,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8980::/57,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8a00::/55,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:8c00::/54,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:9000::/52,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746::/49,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:a000::/51,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a746:c000::/50,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:a747::/48,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a748::/46,no-resolve
 # 目标: google
@@ -13759,41 +13595,7 @@ IP-CIDR6,2605:a601:a9ab:d800::/53,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a9ab:e000::/51,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:a9ac::/47,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9ae::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:8000::/50,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:c000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:e000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:f000::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:f800::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc01::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc02::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc04::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc08::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc10::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc20::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc40::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fc80::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fd00::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:a9af:fe00::/55,no-resolve
+IP-CIDR6,2605:a601:a9ac::/46,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a9b0::/47,no-resolve
 # 目标: google
@@ -14231,7 +14033,47 @@ IP-CIDR6,2605:a601:a9fd:f000::/52,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:a9fe::/47,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:aa00::/43,no-resolve
+IP-CIDR6,2605:a601:aa00::/45,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa08::/46,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0c::/47,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0e::/48,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4000::/54,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4400::/55,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4601::/64,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4602::/63,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4604::/62,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4608::/61,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4610::/60,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4620::/59,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4640::/58,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4680::/57,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4700::/56,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:4800::/53,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:5000::/52,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:6000::/51,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f:8000::/49,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa0f::/50,no-resolve
+# 目标: google
+IP-CIDR6,2605:a601:aa10::/44,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:aa20::/45,no-resolve
 # 目标: google
@@ -14849,73 +14691,13 @@ IP-CIDR6,2605:a601:aacc:3000::/52,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:aacc:4000::/50,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:aacc:8000::/51,no-resolve
+IP-CIDR6,2605:a601:aacc:8000::/49,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:aacc::/51,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:aacc:a000::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a400::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a501::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a502::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a504::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a508::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a510::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a520::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a540::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a580::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a600::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:a800::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:b000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacc:c000::/50,no-resolve
-# 目标: google
 IP-CIDR6,2605:a601:aacd::/48,no-resolve
 # 目标: google
-IP-CIDR6,2605:a601:aace::/48,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:8000::/52,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9000::/54,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9400::/56,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9501::/64,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9502::/63,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9504::/62,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9508::/61,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9510::/60,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9520::/59,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9540::/58,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9580::/57,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9600::/55,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:9800::/53,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf::/49,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:a000::/51,no-resolve
-# 目标: google
-IP-CIDR6,2605:a601:aacf:c000::/50,no-resolve
+IP-CIDR6,2605:a601:aace::/47,no-resolve
 # 目标: google
 IP-CIDR6,2605:a601:aad0::/45,no-resolve
 # 目标: google
@@ -15315,6 +15097,8 @@ IP-CIDR6,2a00:79e0::/31,no-resolve
 # 目标: google
 IP-CIDR6,2a03:ace0::/32,no-resolve
 # 目标: google
+IP-CIDR6,2a04:2284:1100::/40,no-resolve
+# 目标: google
 IP-CIDR6,2a04:7200::/29,no-resolve
 # 目标: google
 IP-CIDR6,2a05:6340:200::/48,no-resolve
@@ -15328,6 +15112,8 @@ IP-CIDR6,2a07:8241::/36,no-resolve
 IP-CIDR6,2a07:8247:ab1e::/48,no-resolve
 # 目标: google
 IP-CIDR6,2a0a:7a80:100::/48,no-resolve
+# 目标: google
+IP-CIDR6,2a0a:7a80:400::/48,no-resolve
 # 目标: google
 IP-CIDR6,2a0a:7a80::/46,no-resolve
 # 目标: google

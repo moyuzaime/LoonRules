@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1410
+# 规则数: 1409
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/dmca.list
 no_resolve: true
@@ -33,7 +33,6 @@ domain_set:
 - retracker.local
 - retracker.seven-sky.net
 - retracker.x2k.ru
-- retracker01-msk-virt.corbina.net
 - shahidrazi.online
 - share.hkg-fansub.info
 - t.btcland.xyz
@@ -51,6 +50,7 @@ domain_set:
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
+- tr3.ysagin.top
 - tracker.1h.is
 - tracker.anibt.net
 - tracker.aruku.ovh
@@ -97,7 +97,6 @@ domain_set:
 - tracker.waaa.moe
 - tracker.webtorrent.dev
 - tracker.xiaoduola.xyz
-- tracker.xn--djrq4gl4hvoi.top
 - tracker.yemekyedim.com
 - tracker.zond.org
 - ttk2.nbaonlineservice.com
@@ -318,7 +317,6 @@ domain_suffix_set:
 - dxdhd.com
 - eastgame.org
 - eddie4.nl
-- edgev.duckdns.org
 - edu.uifr.ru
 - ehtracker.org
 - eliastre100.fr
@@ -623,6 +621,7 @@ domain_suffix_set:
 - retracker.spb.ru
 - retracker.telecom.by
 - retracker.telecom.kz
+- retracker01-msk-virt.corbina.net
 - rousi.zip
 - rt.msk-server.ga
 - rt.tace.ru
@@ -739,7 +738,6 @@ domain_suffix_set:
 - tr.torland.ga
 - tr.zhina.org
 - tr2.ysagin.top
-- tr3.ysagin.top
 - tr4ck3r.duckdns.org
 - track3r.site
 - tracker-2.msm8916.com
@@ -980,6 +978,7 @@ domain_suffix_set:
 - tracker.xdvdz.com
 - tracker.xfsub.com
 - tracker.xku.tv
+- tracker.xn--djrq4gl4hvoi.top
 - tracker.y34r.net
 - tracker.ygsub.com
 - tracker.yify-torrents.com

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: speedtest
 # 合并来源: QuixoticHeart/rule-set speedtest; blackmatrix7/ios_rule_script Speedtest
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9683
+# 规则数: 9692
 # 目标: speedtest
 DOMAIN,07internet.ro
 # 目标: speedtest
@@ -4098,6 +4098,8 @@ DOMAIN,ookla-ita.asanet.tec.br
 DOMAIN,ookla-ks.mercuryfiber.com
 # 目标: speedtest
 DOMAIN,ookla-lax.extentit.com
+# 目标: speedtest
+DOMAIN,ookla-lhr.as36231.net
 # 目标: speedtest
 DOMAIN,ookla-llw.skyband.mw
 # 目标: speedtest
@@ -14625,7 +14627,11 @@ DOMAIN,st05.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st06.mynet.it
 # 目标: speedtest
+DOMAIN,st06.speedtest.techminds.ca
+# 目标: speedtest
 DOMAIN,st07.speedtest.techminds.ca
+# 目标: speedtest
+DOMAIN,st08.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st09.speedtest.techminds.ca
 # 目标: speedtest
@@ -14929,6 +14935,8 @@ DOMAIN,st1.zamix.com.br
 # 目标: speedtest
 DOMAIN,st10.tele2.kz
 # 目标: speedtest
+DOMAIN,st11.speedtest.techminds.ca
+# 目标: speedtest
 DOMAIN,st11.tele2.kz
 # 目标: speedtest
 DOMAIN,st12.speedtest.techminds.ca
@@ -14952,6 +14960,8 @@ DOMAIN,st16.tele2.kz
 DOMAIN,st17.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st17.tele2.kz
+# 目标: speedtest
+DOMAIN,st18.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st18.tele2.kz
 # 目标: speedtest
@@ -15045,9 +15055,15 @@ DOMAIN,st24.tele2.kz
 # 目标: speedtest
 DOMAIN,st25.tele2.kz
 # 目标: speedtest
+DOMAIN,st26.speedtest.techminds.ca
+# 目标: speedtest
 DOMAIN,st26.tele2.kz
 # 目标: speedtest
+DOMAIN,st27.speedtest.techminds.ca
+# 目标: speedtest
 DOMAIN,st27.tele2.kz
+# 目标: speedtest
+DOMAIN,st28.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st28.tele2.kz
 # 目标: speedtest
@@ -15084,6 +15100,8 @@ DOMAIN,st3.wcta.net
 DOMAIN,st3.wificanarias.com
 # 目标: speedtest
 DOMAIN,st30.tele2.kz
+# 目标: speedtest
+DOMAIN,st31.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st31.tele2.kz
 # 目标: speedtest
