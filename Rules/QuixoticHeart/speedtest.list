@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9691
+# 规则数: 9693
 # 目标: speedtest
 DOMAIN,07internet.ro
 # 目标: speedtest
@@ -11603,6 +11603,8 @@ DOMAIN,speedtest.lorscheid-edv.de
 # 目标: speedtest
 DOMAIN,speedtest.lrecok.net
 # 目标: speedtest
+DOMAIN,speedtest.lsan.ca.ogital.ai
+# 目标: speedtest
 DOMAIN,speedtest.lsvl.cooptel.ca
 # 目标: speedtest
 DOMAIN,speedtest.lucas.company
@@ -15128,6 +15130,8 @@ DOMAIN,st36.tele2.kz
 DOMAIN,st37.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st37.tele2.kz
+# 目标: speedtest
+DOMAIN,st38.speedtest.techminds.ca
 # 目标: speedtest
 DOMAIN,st38.tele2.kz
 # 目标: speedtest

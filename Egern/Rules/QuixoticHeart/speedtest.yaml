@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9691
+# 规则数: 9693
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/speedtest.list
 domain_set:
@@ -5805,6 +5805,7 @@ domain_set:
 - speedtest.longlines.com
 - speedtest.lorscheid-edv.de
 - speedtest.lrecok.net
+- speedtest.lsan.ca.ogital.ai
 - speedtest.lsvl.cooptel.ca
 - speedtest.lucas.company
 - speedtest.lumianetwork.it
@@ -7568,6 +7569,7 @@ domain_set:
 - st36.tele2.kz
 - st37.speedtest.techminds.ca
 - st37.tele2.kz
+- st38.speedtest.techminds.ca
 - st38.tele2.kz
 - st39.tele2.kz
 - st4.aashiweb.in

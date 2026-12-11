@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cncidr.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cncidr.list
 # 说明: 中国大陆 IP 地址
-# 规则数: 18650
+# 规则数: 18651
 # 目标: cncidr
 IP-CIDR,1.0.1.0/24,no-resolve
 # 目标: cncidr
@@ -7940,6 +7940,8 @@ IP-CIDR,163.5.166.0/24,no-resolve
 IP-CIDR,163.5.53.0/24,no-resolve
 # 目标: cncidr
 IP-CIDR,163.5.79.0/24,no-resolve
+# 目标: cncidr
+IP-CIDR,163.52.246.0/23,no-resolve
 # 目标: cncidr
 IP-CIDR,163.52.28.0/23,no-resolve
 # 目标: cncidr

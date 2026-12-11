@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cncidr
 # 合并来源: QuixoticHeart/rule-set cncidr
 # 说明: 中国大陆 IP 地址
-# 规则数: 18650
+# 规则数: 18651
 # 目标: cncidr
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/cncidr.list
 no_resolve: true
@@ -3975,6 +3975,7 @@ ip_cidr_set:
 - 163.5.166.0/24
 - 163.5.53.0/24
 - 163.5.79.0/24
+- 163.52.246.0/23
 - 163.52.28.0/23
 - 163.53.0.0/20
 - 163.53.128.0/21

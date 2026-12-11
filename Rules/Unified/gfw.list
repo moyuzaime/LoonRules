@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: gfw
 # 合并来源: QuixoticHeart/rule-set gfw
 # 说明: 被 GFW 屏蔽的域名列表
-# 规则数: 7534
+# 规则数: 7536
 # 目标: gfw
 DOMAIN,api.waqi.info
 # 目标: gfw
@@ -1905,6 +1905,8 @@ DOMAIN-SUFFIX,busytrade.com
 # 目标: gfw
 DOMAIN-SUFFIX,buugaa.com
 # 目标: gfw
+DOMAIN-SUFFIX,buygpt.pro
+# 目标: gfw
 DOMAIN-SUFFIX,buzzhand.com
 # 目标: gfw
 DOMAIN-SUFFIX,buzzhand.net
@@ -2674,6 +2676,8 @@ DOMAIN-SUFFIX,codeskulptor.org
 DOMAIN-SUFFIX,cofacts.tw
 # 目标: gfw
 DOMAIN-SUFFIX,coffeemanga.to
+# 目标: gfw
+DOMAIN-SUFFIX,cohere.com
 # 目标: gfw
 DOMAIN-SUFFIX,coin2co.in
 # 目标: gfw

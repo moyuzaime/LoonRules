@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: gfw
 # 合并来源: QuixoticHeart/rule-set gfw
 # 说明: 被 GFW 屏蔽的域名列表
-# 规则数: 7534
+# 规则数: 7536
 # 目标: gfw
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/gfw.list
 no_resolve: true
@@ -958,6 +958,7 @@ domain_suffix_set:
 - busu.org
 - busytrade.com
 - buugaa.com
+- buygpt.pro
 - buzzhand.com
 - buzzhand.net
 - buzzorange.com
@@ -1343,6 +1344,7 @@ domain_suffix_set:
 - codeskulptor.org
 - cofacts.tw
 - coffeemanga.to
+- cohere.com
 - coin2co.in
 - coinbase.com
 - coinbene.com

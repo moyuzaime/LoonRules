@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30144
+# 规则数: 30145
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 no_resolve: true
@@ -5207,6 +5207,7 @@ domain_suffix_set:
 - buydrdrebeatbox.com
 - buyee.jp
 - buyfast-paysmart.net
+- buygpt.pro
 - buyingfacebooklikes.com
 - buyitnow.com
 - buyitnow.net
