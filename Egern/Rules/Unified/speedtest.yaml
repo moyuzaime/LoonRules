@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: speedtest
 # 合并来源: QuixoticHeart/rule-set speedtest; blackmatrix7/ios_rule_script Speedtest
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9694
+# 规则数: 9695
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/speedtest.list
 domain_set:
@@ -5399,6 +5399,7 @@ domain_set:
 - speedtest.chi.gigenet.com
 - speedtest.chi.sharktech.net
 - speedtest.chi1.nitelusa.net
+- speedtest.chicago.xiber.net
 - speedtest.chickasawphone.net
 - speedtest.chie.fdcservers.net
 - speedtest.chisholmbb.com

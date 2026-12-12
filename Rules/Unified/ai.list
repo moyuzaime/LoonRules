@@ -1,13 +1,21 @@
 # 统一规则库 | 分类: ai
 # 合并来源: QuixoticHeart/rule-set ai
 # 说明: AI 规则集合
-# 规则数: 271
+# 规则数: 279
 # 目标: ai
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 # 目标: ai
 DOMAIN,ai.google.dev
 # 目标: ai
+DOMAIN,aicode.clients.google.com
+# 目标: ai
+DOMAIN,aicode.clients6.google.com
+# 目标: ai
+DOMAIN,alkalicore-pa.clients.google.com
+# 目标: ai
 DOMAIN,alkalicore-pa.clients6.google.com
+# 目标: ai
+DOMAIN,alkalimakersuite-pa.clients.google.com
 # 目标: ai
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 # 目标: ai
@@ -18,6 +26,8 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,antigravity-pa.googleapis.com
 # 目标: ai
 DOMAIN,antigravity.googleapis.com
+# 目标: ai
+DOMAIN,antigravity.static.usercontent.goog
 # 目标: ai
 DOMAIN,api.github.com
 # 目标: ai
@@ -109,6 +119,8 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 # 目标: ai
 DOMAIN,sydney.bing.com
 # 目标: ai
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+# 目标: ai
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 # 目标: ai
 DOMAIN,www.bing.com
@@ -142,6 +154,8 @@ DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,antigravity-unleash.goog
 # 目标: ai
 DOMAIN-SUFFIX,antigravity.google
+# 目标: ai
+DOMAIN-SUFFIX,antigravity.google.com
 # 目标: ai
 DOMAIN-SUFFIX,antspace.dev
 # 目标: ai
@@ -476,6 +490,8 @@ DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
 # 目标: ai
 DOMAIN-SUFFIX,qwen.ai
+# 目标: ai
+DOMAIN-SUFFIX,qwen.com
 # 目标: ai
 DOMAIN-SUFFIX,qwenlm.ai
 # 目标: ai

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: speedtest
 # 合并来源: QuixoticHeart/rule-set speedtest; blackmatrix7/ios_rule_script Speedtest
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9694
+# 规则数: 9695
 # 目标: speedtest
 DOMAIN,07internet.ro
 # 目标: speedtest
@@ -10790,6 +10790,8 @@ DOMAIN,speedtest.chi.gigenet.com
 DOMAIN,speedtest.chi.sharktech.net
 # 目标: speedtest
 DOMAIN,speedtest.chi1.nitelusa.net
+# 目标: speedtest
+DOMAIN,speedtest.chicago.xiber.net
 # 目标: speedtest
 DOMAIN,speedtest.chickasawphone.net
 # 目标: speedtest

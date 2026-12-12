@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cncidr-resolve
 # 合并来源: QuixoticHeart/rule-set cncidr-resolve
 # 说明: 中国大陆 IP 地址去除 no-resolve 参数
-# 规则数: 18651
+# 规则数: 18652
 # 目标: cncidr-resolve
 IP-CIDR,1.0.1.0/24
 # 目标: cncidr-resolve
@@ -7500,6 +7500,8 @@ IP-CIDR,156.107.179.0/24
 IP-CIDR,156.107.181.0/24
 # 目标: cncidr-resolve
 IP-CIDR,156.154.62.0/23
+# 目标: cncidr-resolve
+IP-CIDR,156.224.128.0/19
 # 目标: cncidr-resolve
 IP-CIDR,156.232.10.0/23
 # 目标: cncidr-resolve
