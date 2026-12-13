@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30482
+# 规则数: 30483
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -43346,6 +43346,8 @@ DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 # 目标: proxy
 DOMAIN-SUFFIX,qwen.ai
+# 目标: proxy
+DOMAIN-SUFFIX,qwen.com
 # 目标: proxy
 DOMAIN-SUFFIX,qwenlm.ai
 # 目标: proxy
