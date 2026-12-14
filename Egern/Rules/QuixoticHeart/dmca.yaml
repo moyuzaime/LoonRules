@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1406
+# 规则数: 1408
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/dmca.list
 no_resolve: true
@@ -49,7 +49,9 @@ domain_set:
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
+- tr3.ysagin.top
 - tracker.1h.is
+- tracker.alt.cx
 - tracker.anibt.net
 - tracker.aruku.ovh
 - tracker.auctor.tv
@@ -315,6 +317,7 @@ domain_suffix_set:
 - dxdhd.com
 - eastgame.org
 - eddie4.nl
+- edgev.duckdns.org
 - edu.uifr.ru
 - ehtracker.org
 - eliastre100.fr
@@ -736,7 +739,6 @@ domain_suffix_set:
 - tr.torland.ga
 - tr.zhina.org
 - tr2.ysagin.top
-- tr3.ysagin.top
 - tr4ck3r.duckdns.org
 - track3r.site
 - tracker-2.msm8916.com
@@ -753,7 +755,6 @@ domain_suffix_set:
 - tracker.acgsou.com
 - tracker.aletorrenty.pl
 - tracker.ali213.net
-- tracker.alt.cx
 - tracker.altrosky.nl
 - tracker.anime-miako.to
 - tracker.anonwebz.xyz
@@ -867,6 +868,7 @@ domain_suffix_set:
 - tracker.leechers-paradise.org
 - tracker.lelux.fi
 - tracker.lilithraws.cf
+- tracker.linvk.com
 - tracker.loadbt.com
 - tracker.marshyonline.net
 - tracker.martlet.tk

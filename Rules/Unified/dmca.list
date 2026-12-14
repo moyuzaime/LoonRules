@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1406
+# 规则数: 1408
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -89,7 +89,11 @@ DOMAIN,tr.qfruiti.in
 # 目标: dmca
 DOMAIN,tr.zukizuki.org
 # 目标: dmca
+DOMAIN,tr3.ysagin.top
+# 目标: dmca
 DOMAIN,tracker.1h.is
+# 目标: dmca
+DOMAIN,tracker.alt.cx
 # 目标: dmca
 DOMAIN,tracker.anibt.net
 # 目标: dmca
@@ -618,6 +622,8 @@ DOMAIN-SUFFIX,dxdhd.com
 DOMAIN-SUFFIX,eastgame.org
 # 目标: dmca
 DOMAIN-SUFFIX,eddie4.nl
+# 目标: dmca
+DOMAIN-SUFFIX,edgev.duckdns.org
 # 目标: dmca
 DOMAIN-SUFFIX,edu.uifr.ru
 # 目标: dmca
@@ -1461,8 +1467,6 @@ DOMAIN-SUFFIX,tr.zhina.org
 # 目标: dmca
 DOMAIN-SUFFIX,tr2.ysagin.top
 # 目标: dmca
-DOMAIN-SUFFIX,tr3.ysagin.top
-# 目标: dmca
 DOMAIN-SUFFIX,tr4ck3r.duckdns.org
 # 目标: dmca
 DOMAIN-SUFFIX,track3r.site
@@ -1494,8 +1498,6 @@ DOMAIN-SUFFIX,tracker.acgsou.com
 DOMAIN-SUFFIX,tracker.aletorrenty.pl
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.ali213.net
-# 目标: dmca
-DOMAIN-SUFFIX,tracker.alt.cx
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.altrosky.nl
 # 目标: dmca
@@ -1722,6 +1724,8 @@ DOMAIN-SUFFIX,tracker.leechers-paradise.org
 DOMAIN-SUFFIX,tracker.lelux.fi
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.lilithraws.cf
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.linvk.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.loadbt.com
 # 目标: dmca
