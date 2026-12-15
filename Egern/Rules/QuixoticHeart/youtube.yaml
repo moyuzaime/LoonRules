@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/youtube.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/youtube.list
 # 说明: YouTube 视频网站
-# 规则数: 184
+# 规则数: 185
 # 目标: youtube
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/youtube.list
 no_resolve: true
@@ -18,6 +18,7 @@ domain_suffix_set:
 - withyoutube.com
 - youtu.be
 - youtube
+- youtube-3rd-party.com
 - youtube-nocookie.com
 - youtube-ui.l.google.com
 - youtube.ae

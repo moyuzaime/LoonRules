@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: youtube
 # 合并来源: QuixoticHeart/rule-set youtube; blackmatrix7/ios_rule_script YouTube
 # 说明: YouTube 视频网站
-# 规则数: 194
+# 规则数: 195
 # 目标: youtube
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/youtube.list
 domain_set:
@@ -17,6 +17,7 @@ domain_suffix_set:
 - withyoutube.com
 - youtu.be
 - youtube
+- youtube-3rd-party.com
 - youtube-nocookie.com
 - youtube-ui.l.google.com
 - youtube.ae

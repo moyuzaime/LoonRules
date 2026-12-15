@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/google.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/google.list
 # 说明: Google 谷歌服务
-# 规则数: 7571
+# 规则数: 7574
 # 目标: google
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/google.list
 no_resolve: true
@@ -206,6 +206,7 @@ domain_suffix_set:
 - doubleclick-cn.net
 - doubleclick.cn
 - doubleclick.com
+- doubleclick.ne.jp
 - doubleclick.net
 - episodic.com
 - fastlane.ci
@@ -225,6 +226,7 @@ domain_suffix_set:
 - froogle.com
 - fuchsia.dev
 - g-tun.com
+- g.ai
 - g.cn
 - g.co
 - g.dev
@@ -720,6 +722,7 @@ domain_suffix_set:
 - xplr.co
 - youtu.be
 - youtube
+- youtube-3rd-party.com
 - youtube-nocookie.com
 - youtube.ae
 - youtube.al

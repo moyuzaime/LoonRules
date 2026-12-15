@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: google
 # 合并来源: QuixoticHeart/rule-set google; blackmatrix7/ios_rule_script Google
 # 说明: Google 谷歌服务
-# 规则数: 7602
+# 规则数: 7605
 # 目标: google
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 # 目标: google
@@ -401,6 +401,8 @@ DOMAIN-SUFFIX,doubleclick.cn
 # 目标: google
 DOMAIN-SUFFIX,doubleclick.com
 # 目标: google
+DOMAIN-SUFFIX,doubleclick.ne.jp
+# 目标: google
 DOMAIN-SUFFIX,doubleclick.net
 # 目标: google
 DOMAIN-SUFFIX,episodic.com
@@ -438,6 +440,8 @@ DOMAIN-SUFFIX,froogle.com
 DOMAIN-SUFFIX,fuchsia.dev
 # 目标: google
 DOMAIN-SUFFIX,g-tun.com
+# 目标: google
+DOMAIN-SUFFIX,g.ai
 # 目标: google
 DOMAIN-SUFFIX,g.cn
 # 目标: google
@@ -1428,6 +1432,8 @@ DOMAIN-SUFFIX,xplr.co
 DOMAIN-SUFFIX,youtu.be
 # 目标: google
 DOMAIN-SUFFIX,youtube
+# 目标: google
+DOMAIN-SUFFIX,youtube-3rd-party.com
 # 目标: google
 DOMAIN-SUFFIX,youtube-nocookie.com
 # 目标: google

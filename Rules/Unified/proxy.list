@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30483
+# 规则数: 30487
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -3132,6 +3132,8 @@ DOMAIN-SUFFIX,alexlur.org
 DOMAIN-SUFFIX,alfa.me
 # 目标: proxy
 DOMAIN-SUFFIX,alfabank.ru
+# 目标: proxy
+DOMAIN-SUFFIX,alfabank.sale
 # 目标: proxy
 DOMAIN-SUFFIX,alfabank.st
 # 目标: proxy
@@ -14048,6 +14050,8 @@ DOMAIN-SUFFIX,data-tscbank.ru
 DOMAIN-SUFFIX,data-vocabulary.org
 # 目标: proxy
 DOMAIN-SUFFIX,data.com
+# 目标: proxy
+DOMAIN-SUFFIX,data.flurry.com
 # 目标: proxy
 DOMAIN-SUFFIX,data18.com
 # 目标: proxy
@@ -49217,6 +49221,8 @@ DOMAIN-SUFFIX,t-pulse.ru
 # 目标: proxy
 DOMAIN-SUFFIX,t-splines.com
 # 目标: proxy
+DOMAIN-SUFFIX,t-static-wv.ru
+# 目标: proxy
 DOMAIN-SUFFIX,t-static.ru
 # 目标: proxy
 DOMAIN-SUFFIX,t-stekovka.ru
@@ -49506,6 +49512,8 @@ DOMAIN-SUFFIX,taylorfrancis.com
 DOMAIN-SUFFIX,tb-esim.ru
 # 目标: proxy
 DOMAIN-SUFFIX,tb.pro
+# 目标: proxy
+DOMAIN-SUFFIX,tb.ru
 # 目标: proxy
 DOMAIN-SUFFIX,tbank-online.com
 # 目标: proxy

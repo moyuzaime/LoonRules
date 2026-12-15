@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 279
+# 规则数: 280
 # 目标: ai
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 # 目标: ai
@@ -522,6 +522,8 @@ DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 # 目标: ai
 DOMAIN-SUFFIX,typesafe.ai
+# 目标: ai
+DOMAIN-SUFFIX,undetectable.ai
 # 目标: ai
 DOMAIN-SUFFIX,vibes.ai
 # 目标: ai
