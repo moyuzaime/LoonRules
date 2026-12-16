@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: speedtest
 # 合并来源: QuixoticHeart/rule-set speedtest; blackmatrix7/ios_rule_script Speedtest
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9697
+# 规则数: 9698
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/speedtest.list
 domain_set:
@@ -5868,6 +5868,7 @@ domain_set:
 - speedtest.mixam.com.br
 - speedtest.mnetplus.in
 - speedtest.mobtelecom.com.br
+- speedtest.moklav.co.jp
 - speedtest.mornington.ca
 - speedtest.moscow.gldn.net
 - speedtest.mosline.ru

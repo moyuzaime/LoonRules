@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 30150
+# 规则数: 30157
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 no_resolve: true
@@ -25453,6 +25453,7 @@ domain_suffix_set:
 - timestalks.com
 - timeweb.cloud
 - timeweb.com
+- timeweb.org
 - timeweb.tech
 - timewebcloud.kz
 - timi1.me
@@ -26024,6 +26025,8 @@ domain_suffix_set:
 - tw.iqiyi.com
 - tw.weibo.com
 - tw01.org
+- tw1.ru
+- tw1.su
 - tw985.com
 - twaitter.com
 - twapperkeeper.com
@@ -26034,6 +26037,7 @@ domain_suffix_set:
 - twbbs.org
 - twbbs.tw
 - twblogger.com
+- twc1.net
 - twca.com.tw
 - twcomix.com
 - twcstorage.ru
@@ -26347,6 +26351,7 @@ domain_suffix_set:
 - underhentai.net
 - underlords.com
 - underwoodammo.com
+- undetectable.ai
 - unext-info.jp
 - unext.co.jp
 - unext.jp
@@ -27835,6 +27840,7 @@ domain_suffix_set:
 - website.new
 - websitepulse.com
 - websnapr.com
+- webtm.ru
 - webtoons.com
 - webtoonscorp.com
 - webtype.com
@@ -29461,6 +29467,7 @@ domain_suffix_set:
 - youtrack.cloud
 - youtrannytube.com
 - youtu.be
+- youtube-3rd-party.com
 - youtube-nocookie.com
 - youtube.ae
 - youtube.al

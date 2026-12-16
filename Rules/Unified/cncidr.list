@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cncidr
 # 合并来源: QuixoticHeart/rule-set cncidr
 # 说明: 中国大陆 IP 地址
-# 规则数: 18648
+# 规则数: 18660
 # 目标: cncidr
 IP-CIDR,1.0.1.0/24,no-resolve
 # 目标: cncidr
@@ -31569,7 +31569,25 @@ IP-CIDR6,2406:840:e200::/39,no-resolve
 # 目标: cncidr
 IP-CIDR6,2406:840:e400::/38,no-resolve
 # 目标: cncidr
-IP-CIDR6,2406:840:e800::/38,no-resolve
+IP-CIDR6,2406:840:e800::/39,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:ea00::/40,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb00::/46,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb04::/47,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb06::/48,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb08::/45,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb10::/44,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb20::/43,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb40::/42,no-resolve
+# 目标: cncidr
+IP-CIDR6,2406:840:eb80::/41,no-resolve
 # 目标: cncidr
 IP-CIDR6,2406:840:ec00::/39,no-resolve
 # 目标: cncidr
@@ -36163,6 +36181,8 @@ IP-CIDR6,2a0a:2840::/29,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0a:2d03::/32,no-resolve
 # 目标: cncidr
+IP-CIDR6,2a0a:37c3::/32,no-resolve
+# 目标: cncidr
 IP-CIDR6,2a0a:6040:d626::/48,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0a:8f40:9::/48,no-resolve
@@ -36433,8 +36453,6 @@ IP-CIDR6,2a0f:1cc5:1600::/44,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:170::/44,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a0f:1cc5:1c01::/48,no-resolve
-# 目标: cncidr
 IP-CIDR6,2a0f:1cc5:1c02::/48,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:1c20::/48,no-resolve
@@ -36481,13 +36499,15 @@ IP-CIDR6,2a0f:1cc5:57d0::/44,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:57e0::/44,no-resolve
 # 目标: cncidr
+IP-CIDR6,2a0f:1cc5:57f9::/48,no-resolve
+# 目标: cncidr
 IP-CIDR6,2a0f:1cc5:57fa::/47,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:57fc::/47,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:57ff::/48,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a0f:1cc5:5800::/47,no-resolve
+IP-CIDR6,2a0f:1cc5:5801::/48,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:601::/48,no-resolve
 # 目标: cncidr
@@ -36507,7 +36527,11 @@ IP-CIDR6,2a0f:1cc5:6c0::/42,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:d00::/48,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a0f:1cc5:f00::/45,no-resolve
+IP-CIDR6,2a0f:1cc5:f00::/47,no-resolve
+# 目标: cncidr
+IP-CIDR6,2a0f:1cc5:f02::/48,no-resolve
+# 目标: cncidr
+IP-CIDR6,2a0f:1cc5:f04::/46,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:1cc5:f08::/47,no-resolve
 # 目标: cncidr
@@ -36565,7 +36589,11 @@ IP-CIDR6,2a0f:31c6::/32,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:4684::/30,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a0f:6280:1400::/41,no-resolve
+IP-CIDR6,2a0f:6280:1400::/42,no-resolve
+# 目标: cncidr
+IP-CIDR6,2a0f:6280:1450::/44,no-resolve
+# 目标: cncidr
+IP-CIDR6,2a0f:6280:1460::/43,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:6280:1480::/44,no-resolve
 # 目标: cncidr
@@ -36581,7 +36609,7 @@ IP-CIDR6,2a0f:6284:4c20::/44,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:6284:4c30::/48,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a0f:6284:4c40::/43,no-resolve
+IP-CIDR6,2a0f:6284:4c40::/44,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a0f:6284:4c60::/44,no-resolve
 # 目标: cncidr
@@ -36628,6 +36656,8 @@ IP-CIDR6,2a12:cb41:c00::/40,no-resolve
 IP-CIDR6,2a12:cb46:6000::/38,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a12:cb46:6400::/43,no-resolve
+# 目标: cncidr
+IP-CIDR6,2a12:cb46:6500::/44,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a12:cb47:ffff::/48,no-resolve
 # 目标: cncidr
@@ -37197,8 +37227,6 @@ IP-CIDR6,2a14:67c2:520::/48,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a14:67c3:1100::/47,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a14:67c3:1102::/48,no-resolve
-# 目标: cncidr
 IP-CIDR6,2a14:67c3:190::/47,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a14:67c3:192::/48,no-resolve
@@ -37239,8 +37267,6 @@ IP-CIDR6,2a14:7583:e900::/48,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a14:7583:efe7::/48,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a14:7583:f411::/48,no-resolve
-# 目标: cncidr
 IP-CIDR6,2a14:7583:f4f4::/48,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a14:7583:f701::/48,no-resolve
@@ -37277,9 +37303,7 @@ IP-CIDR6,2a14:7586:6115::/48,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a14:7586:6118::/47,no-resolve
 # 目标: cncidr
-IP-CIDR6,2a14:7586:6220::/47,no-resolve
-# 目标: cncidr
-IP-CIDR6,2a14:7586:6222::/48,no-resolve
+IP-CIDR6,2a14:7586:6220::/46,no-resolve
 # 目标: cncidr
 IP-CIDR6,2a14:7dc0:512::/48,no-resolve
 # 目标: cncidr

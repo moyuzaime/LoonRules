@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30487
+# 规则数: 30494
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -25459,6 +25459,7 @@ domain_suffix_set:
 - timestalks.com
 - timeweb.cloud
 - timeweb.com
+- timeweb.org
 - timeweb.tech
 - timewebcloud.kz
 - timi1.me
@@ -26030,6 +26031,8 @@ domain_suffix_set:
 - tw.iqiyi.com
 - tw.weibo.com
 - tw01.org
+- tw1.ru
+- tw1.su
 - tw985.com
 - twaitter.com
 - twapperkeeper.com
@@ -26040,6 +26043,7 @@ domain_suffix_set:
 - twbbs.org
 - twbbs.tw
 - twblogger.com
+- twc1.net
 - twca.com.tw
 - twcomix.com
 - twcstorage.ru
@@ -26353,6 +26357,7 @@ domain_suffix_set:
 - underhentai.net
 - underlords.com
 - underwoodammo.com
+- undetectable.ai
 - unext-info.jp
 - unext.co.jp
 - unext.jp
@@ -27841,6 +27846,7 @@ domain_suffix_set:
 - website.new
 - websitepulse.com
 - websnapr.com
+- webtm.ru
 - webtoons.com
 - webtoonscorp.com
 - webtype.com
@@ -29467,6 +29473,7 @@ domain_suffix_set:
 - youtrack.cloud
 - youtrannytube.com
 - youtu.be
+- youtube-3rd-party.com
 - youtube-nocookie.com
 - youtube.ae
 - youtube.al

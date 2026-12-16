@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30487
+# 规则数: 30494
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -50895,6 +50895,8 @@ DOMAIN-SUFFIX,timeweb.cloud
 # 目标: proxy
 DOMAIN-SUFFIX,timeweb.com
 # 目标: proxy
+DOMAIN-SUFFIX,timeweb.org
+# 目标: proxy
 DOMAIN-SUFFIX,timeweb.tech
 # 目标: proxy
 DOMAIN-SUFFIX,timewebcloud.kz
@@ -52037,6 +52039,10 @@ DOMAIN-SUFFIX,tw.weibo.com
 # 目标: proxy
 DOMAIN-SUFFIX,tw01.org
 # 目标: proxy
+DOMAIN-SUFFIX,tw1.ru
+# 目标: proxy
+DOMAIN-SUFFIX,tw1.su
+# 目标: proxy
 DOMAIN-SUFFIX,tw985.com
 # 目标: proxy
 DOMAIN-SUFFIX,twaitter.com
@@ -52056,6 +52062,8 @@ DOMAIN-SUFFIX,twbbs.org
 DOMAIN-SUFFIX,twbbs.tw
 # 目标: proxy
 DOMAIN-SUFFIX,twblogger.com
+# 目标: proxy
+DOMAIN-SUFFIX,twc1.net
 # 目标: proxy
 DOMAIN-SUFFIX,twca.com.tw
 # 目标: proxy
@@ -52682,6 +52690,8 @@ DOMAIN-SUFFIX,underhentai.net
 DOMAIN-SUFFIX,underlords.com
 # 目标: proxy
 DOMAIN-SUFFIX,underwoodammo.com
+# 目标: proxy
+DOMAIN-SUFFIX,undetectable.ai
 # 目标: proxy
 DOMAIN-SUFFIX,unext-info.jp
 # 目标: proxy
@@ -55658,6 +55668,8 @@ DOMAIN-SUFFIX,website.new
 DOMAIN-SUFFIX,websitepulse.com
 # 目标: proxy
 DOMAIN-SUFFIX,websnapr.com
+# 目标: proxy
+DOMAIN-SUFFIX,webtm.ru
 # 目标: proxy
 DOMAIN-SUFFIX,webtoons.com
 # 目标: proxy
@@ -58910,6 +58922,8 @@ DOMAIN-SUFFIX,youtrack.cloud
 DOMAIN-SUFFIX,youtrannytube.com
 # 目标: proxy
 DOMAIN-SUFFIX,youtu.be
+# 目标: proxy
+DOMAIN-SUFFIX,youtube-3rd-party.com
 # 目标: proxy
 DOMAIN-SUFFIX,youtube-nocookie.com
 # 目标: proxy
