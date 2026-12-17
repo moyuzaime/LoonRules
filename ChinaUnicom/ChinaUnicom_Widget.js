@@ -1,5 +1,5 @@
 /**
- * 中国联通小组件｜完整移植中国广电正式版 UI（保留现有数据接口）
+ * 中国联通小组件｜流量、话费与语音余量
  *
  * 微信小程序抓取诊断：
  * 1. 在微信打开中国联通小程序并进入流量查询
@@ -584,24 +584,6 @@ async function handleCapture(ctx) {
     if (planLike) notifyDiagnostic('凭据未变化');
   }
 }
-const C = {
-  // 低饱和环境渐变 + 统一中性色玻璃；主题色只用于图标、关键数字和进度。
-  fee: '#E28A16',
-  flow: '#079ACB',
-  voice: '#8B5CF6',
-  // 文本色随系统外观自动切换，避免深色模式下深色文字落在深色玻璃上。
-  txt: { light: '#172B45', dark: '#F3F7FC' },
-  sub: { light: '#586D84', dark: '#B8C7D8' },
-  title: '#0F9F91',
-  cyan: '#22B8CF',
-  violet: '#9B7BFF',
-  pink: '#EC6FA7',
-  green: '#27A879',
-  glass: { light: '#FFFFFFD9', dark: '#263D55D9' },
-  glassBorder: { light: '#FFFFFF70', dark: '#FFFFFF25' },
-  glassShadow: { light: '#64748B06', dark: '#00000000' },
-};
-
 
 function formatDuration(ms) {
   if (!Number.isFinite(ms) || ms < 0) return '刚刚';
@@ -861,582 +843,10 @@ async function loadData(ctx) {
     return { data: readCache(), configured: true, error: e, fromCache: true };
   }
 }
-function fontSize(size) {
-  if (typeof size === 'number') {
-    if (size <= 8) return 9;
-    if (size <= 10) return 10;
-    if (size <= 13) return 12;
-    if (size <= 19) return 16;
-    return 24;
-  }
-
-  const named = {
-    caption2: 9,
-    caption1: 10,
-    footnote: 12,
-    body: 16,
-    title3: 20,
-    title2: 22,
-    title: 24,
-  };
-  return named[size] || 12;
-}
-
-function t(text, size, weight, color, extra) {
-  return Object.assign({
-    type: 'text',
-    text: String(text),
-    font: { size: fontSize(size), weight: weight || 'regular' },
-    textColor: color || C.txt,
-    maxLines: 1,
-    minScale: 0.6,
-  }, extra || {});
-}
-
-const NO_COLOR = { light: '#00000000', dark: '#00000000' };
-
-function glass(children, extra) {
-  // 所有尺寸共用单一外层玻璃；此 helper 只负责透明布局，不再绘制内层卡片。
-  // 透明值只作为默认值：调用方显式传入的样式仍然生效（原实现会写死覆盖）。
-  return Object.assign({
-    type: 'stack',
-    direction: 'column',
-    gap: 6,
-    padding: [8, 10],
-    borderRadius: 16,
-    backgroundColor: NO_COLOR,
-    borderWidth: 0,
-    borderColor: NO_COLOR,
-    shadowRadius: 0,
-    children,
-  }, extra || {});
-}
-
-function gaugeSvg(pct, color, w) {
-  const stroke = 11;
-  const r = (w - stroke) / 2;
-  const cx = w / 2;
-  const cy = w / 2;
-  const h = w / 2 + stroke / 2;
-  const p = Math.max(0, Math.min(1, Number(pct) || 0));
-
-  const pt = a => [
-    (cx - r * Math.cos(a)).toFixed(2),
-    (cy - r * Math.sin(a)).toFixed(2),
-  ];
-
-  const [x0, y0] = pt(0);
-  const [x1, y1] = pt(Math.PI);
-  const [xp, yp] = pt(Math.PI * p);
-
-  let body =
-    `<path d='M ${x0} ${y0} A ${r} ${r} 0 0 1 ${x1} ${y1}' fill='none' stroke='${color}' stroke-opacity='0.18' stroke-width='${stroke}' stroke-linecap='round'/>`;
-
-  if (p > 0.005) {
-    body +=
-      `<path d='M ${x0} ${y0} A ${r} ${r} 0 0 1 ${xp} ${yp}' fill='none' stroke='${color}' stroke-width='${stroke}' stroke-linecap='round'/>`;
-  }
-
-  return 'data:image/svg+xml,' +
-    encodeURIComponent(
-      `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} ${h}'>${body}</svg>`
-    );
-}
-
-function flowStatus(pct) {
-  if (pct == null || !Number.isFinite(Number(pct))) {
-    return { color: C.flow, label: '套餐用量' };
-  }
-  const p = Number(pct);
-  if (p >= 0.9) return { color: '#C4475B', label: '用量偏高' };
-  if (p >= 0.7) return { color: C.fee, label: '注意余量' };
-  // 用量正常与「无使用率数据」统一用蓝色，避免同一仪表盘出现两种主色
-  return { color: C.flow, label: '用量正常' };
-}
-
-function trendStrip(ds) {
-  const today = todayFlowUsage(ds.history);
-  const used = today.value == null ? null : formatFlow(today.value);
-  return glass([
-    {
-      type: 'stack',
-      direction: 'row',
-      alignItems: 'center',
-      gap: 6,
-      children: [
-        ...(used
-          ? [{
-              type: 'image',
-              src: historySvg(today.history, C.flow, 100, 30),
-              width: 72,
-              height: 22,
-            }]
-          : []),
-        {
-          type: 'stack',
-          direction: 'column',
-          alignItems: 'start',
-          gap: 1,
-          flex: 1,
-          children: [
-            t('今日流量使用', 9, 'semibold', C.txt),
-            t(today.label, 8, 'medium', C.sub, { minScale: 0.65 }),
-          ],
-        },
-        ...(used ? [t(used.number + ' ' + used.unit, 9, 'bold', C.flow, { minScale: 0.7 })] : []),
-      ],
-    },
-  ], {
-    height: 42,
-    padding: [5, 8],
-    borderRadius: 13,
-    gap: 0,
-  });
-}
-
-function historySvg(history, color, w, h) {
-  const vals = (history || []).map(x => Number(x.flowKB)).filter(Number.isFinite).slice(-12);
-  const baseline = h - 2;
-  const empty = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} ${h}'><path d='M 2 ${baseline} H ${w-2}' stroke='${color}' stroke-opacity='.22' stroke-width='1.5' stroke-linecap='round' stroke-dasharray='3 4'/></svg>`;
-  if (!vals.length) return 'data:image/svg+xml,' + encodeURIComponent(empty);
-
-  const max = Math.max(1, ...vals);
-  const padX = Math.min(3, w * 0.025);
-  const gap = Math.max(2, Math.min(5, w * 0.035));
-  const count = vals.length;
-  const barW = Math.max(2, (w - padX * 2 - gap * (count - 1)) / count);
-  const usableH = h - 5;
-  const bars = vals.map((v, i) => {
-    const bh = Math.max(2, (Math.max(0, v) / max) * usableH);
-    const x = padX + i * (barW + gap);
-    const y = baseline - bh;
-    const opacity = i === count - 1 ? 1 : 0.48 + 0.42 * ((i + 1) / count);
-    return `<rect x='${x.toFixed(1)}' y='${y.toFixed(1)}' width='${barW.toFixed(1)}' height='${bh.toFixed(1)}' rx='${Math.min(2, barW / 2).toFixed(1)}' fill='${color}' fill-opacity='${opacity.toFixed(2)}'/>`;
-  }).join('');
-  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} ${h}'><path d='M 1 ${baseline} H ${w-1}' stroke='${color}' stroke-opacity='.12' stroke-width='1'/>${bars}</svg>`;
-  return 'data:image/svg+xml,' + encodeURIComponent(svg);
-}
-
-function heroFlowCard(ds, cardHeight, cardFlex, isMedium) {
-  const remain = ds.flow.number + ' ' + ds.flow.unit;
-  const total = ds.plan && ds.plan.total != null ? formatFlow(ds.plan.total) : null;
-  const used = ds.plan && ds.plan.used != null ? formatFlow(ds.plan.used) : null;
-  const compactFlowDetail = !cardHeight
-    ? '总量 ' + (total ? total.number + ' ' + total.unit : '--') + ' · 已用 ' + (used ? used.number + ' ' + used.unit : '--') +
-      (ds.directional && ds.directional.remain
-        ? ' · 定向 ' + ds.directional.remain.number + ' ' + ds.directional.remain.unit
-        : '')
-    : '';
-  const p = ds.plan && ds.plan.percent != null ? ds.plan.percent : null;
-  const flowStyle = flowStatus(p);
-  const flowContent = isMedium
-    ? {
-        // 中号：左侧显示剩余数值和套餐详情，右侧显示缩小的半圆仪表盘。
-        type: 'stack',
-        direction: 'row',
-        alignItems: 'center',
-        gap: 6,
-        children: [
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'start',
-            gap: 2,
-            flex: 1,
-            children: [
-              t(remain, cardHeight ? 22 : 19, 'bold', C.txt, { minScale: 0.55 }),
-              t(compactFlowDetail || '当前剩余', 8, 'medium', C.sub, { minScale: 0.45 }),
-            ],
-          },
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'center',
-            gap: 0,
-            children: [
-              {
-                type: 'image',
-                src: gaugeSvg(p != null ? p : 0, flowStyle.color, 68),
-                width: 44,
-                height: 24,
-              },
-              t(p != null ? Math.round(p * 100) + '% 已用' : '—', 8, 'bold', flowStyle.color),
-            ],
-          },
-        ],
-      }
-    : {
-        type: 'stack',
-        direction: 'row',
-        alignItems: 'center',
-        gap: 12,
-        children: [
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'center',
-            gap: -2,
-            children: [
-              {
-                type: 'image',
-                src: gaugeSvg(p != null ? p : 0, flowStyle.color, 86),
-                width: 64,
-                height: 34,
-              },
-              t(p != null ? Math.round(p * 100) + '% 已用' : '—', 10, 'bold', flowStyle.color),
-            ],
-          },
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'start',
-            gap: 1,
-            flex: 1,
-            children: [
-              t(remain, cardHeight ? 23 : 20, 'bold', C.txt, { minScale: 0.55 }),
-              t('当前剩余', 9, 'medium', C.sub),
-              ...(!cardHeight ? [t(compactFlowDetail, 8, 'medium', C.sub, { minScale: 0.45 })] : []),
-            ],
-          },
-        ],
-      };
-  return glass([
-    {
-      type: 'stack',
-      direction: 'row',
-      alignItems: 'center',
-      gap: 6,
-      children: [
-        {
-          type: 'image',
-          src: 'sf-symbol:chart.pie.fill',
-          width: 13,
-          height: 13,
-          color: C.flow,
-        },
-        t(ds.packageName || '流量主卡', 10, 'semibold', C.txt),
-        { type: 'spacer' },
-        t(p != null ? Math.round((1 - p) * 100) + '% 剩余' : '实时套餐', 9, 'semibold', flowStyle.color),
-      ],
-    },
-    flowContent,
-  ], {
-    width: 0,
-    flex: cardFlex || 1,
-    ...(cardHeight ? { height: cardHeight, maxWidth: 360 } : {}),
-    padding: [8, 10],
-    borderRadius: 18,
-    gap: 4,
-    shadowColor: { light: '#52677A18', dark: '#00000028' },
-    shadowRadius: 0,
-    shadowOffset: { x: 0, y: 0 },
-  });
-}
-
-// 统一页头副标题：缓存/更新时间 + 凭据保持 + 凭据待更新（三种样式共用）
-// 缓存过期时尽快重渲染（2 分钟），新鲜数据维持 15 分钟
 function nextRefreshAfter(ds) {
   const delay = ds && ds.stale ? 2 * 60 * 1000 : 15 * 60 * 1000;
   return new Date(Date.now() + delay).toISOString();
 }
-
-function headerMeta(ds) {
-  const staleView = Boolean(ds.stale);
-  const ageMs = ds.updatedAt ? Date.now() - Number(ds.updatedAt) : null;
-  const when = staleView
-    ? '缓存 ' + (ageMs != null ? ageText(ageMs) + '前' : fmtTime(ds.updatedAt))
-    : '更新 ' + fmtTime(ds.updatedAt);
-  const dur = ds.captureDuration ? ' · 凭据保持 ' + ds.captureDuration : '';
-  const auth = ds.authFailed ? ' · 凭据待更新' : '';
-  return {
-    text: when + dur + auth,
-    expired: staleView && ageMs != null && ageMs > 24 * 60 * 60 * 1000,
-  };
-}
-
-function buildHeader(title, ds, opts) {
-  const o = opts || {};
-  const meta = headerMeta(ds);
-  const iconSize = o.iconSize || 13;
-  const titleSize = o.titleSize || 'footnote';
-  const metaEl = t(meta.text, o.metaSize || 9, 'medium', meta.expired ? C.fee : C.sub, { minScale: o.minScale || 0.55 });
-  const titleRow = {
-    type: 'stack',
-    direction: 'row',
-    alignItems: 'center',
-    gap: 5,
-    children: [
-      { type: 'image', src: 'sf-symbol:antenna.radiowaves.left.and.right', width: iconSize, height: iconSize, color: C.flow },
-      t(title, titleSize, 'semibold', C.txt),
-    ],
-  };
-  if (o.twoLine) {
-    return { type: 'stack', direction: 'column', alignItems: 'start', gap: 2, children: [titleRow, metaEl] };
-  }
-  return {
-    type: 'stack',
-    direction: 'row',
-    alignItems: 'center',
-    gap: 5,
-    children: [
-      { type: 'image', src: 'sf-symbol:antenna.radiowaves.left.and.right', width: iconSize, height: iconSize, color: C.flow },
-      t(title, titleSize, 'semibold', C.txt),
-      { type: 'spacer' },
-      metaEl,
-    ],
-  };
-}
-
-function header(title, ds, fromCache, mediumInset) {
-  const built = buildHeader(title, ds, { iconSize: 13, titleSize: 'footnote', metaSize: 9, minScale: 0.6 });
-  return mediumInset ? Object.assign(built, { padding: [4, 6] }) : built;
-}
-
-function buildSmall(title, ds, fromCache) {
-  const p = ds.plan && ds.plan.percent != null ? ds.plan.percent : null;
-  const flowStyle = flowStatus(p);
-  const remain = ds.flow.number + ' ' + ds.flow.unit;
-  const usedFlow = ds.plan && ds.plan.used != null ? formatFlow(ds.plan.used) : null;
-  const totalFlow = ds.plan && ds.plan.total != null ? formatFlow(ds.plan.total) : null;
-  const used = usedFlow ? usedFlow.number + ' ' + usedFlow.unit : '--';
-  const total = totalFlow ? totalFlow.number + ' ' + totalFlow.unit : '--';
-
-  return {
-    type: 'widget',
-    padding: [13, 13],
-    gap: 6,
-    backgroundColor: '#00000000',
-    refreshAfter: nextRefreshAfter(ds),
-    children: [
-      buildHeader(title, ds, { iconSize: 12, titleSize: 12, metaSize: 7.5, twoLine: true }),
-
-      {
-        type: 'stack',
-        direction: 'row',
-        alignItems: 'center',
-        gap: 4,
-        flex: 1,
-        children: [
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'start',
-            gap: 2,
-            flex: 1,
-            children: [
-              t(ds.packageName || (ds.flow && ds.flow.title) || '剩余流量', 9, 'medium', C.sub),
-              {
-                type: 'stack',
-                direction: 'row',
-                alignItems: 'end',
-                gap: 2,
-                children: [
-                  t(ds.flow.number, 23, 'bold', C.txt, { minScale: 0.35 }),
-                  t(ds.flow.unit, 9, 'semibold', C.sub, { minScale: 0.7 }),
-                ],
-              },
-              {
-                type: 'stack',
-                direction: 'column',
-                alignItems: 'start',
-                gap: 2,
-                children: [
-                  t(
-                    ds.plan && ds.plan.used != null
-                      ? '已用 ' + used
-                      : '已用量待确认',
-                    8,
-                    'semibold',
-                    flowStyle.color,
-                    { minScale: 0.65 }
-                  ),
-                  t(
-                    ds.plan && ds.plan.total != null
-                      ? '总量 ' + total
-                      : (ds.plan && ds.plan.remain != null
-                        ? '余量 ' + formatFlow(ds.plan.remain).number + ' ' + formatFlow(ds.plan.remain).unit
-                        : '总量待确认'),
-                    8,
-                    'medium',
-                    C.sub,
-                    { minScale: 0.45 }
-                  ),
-                ],
-              },
-            ],
-          },
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'center',
-            gap: -2,
-            children: [
-              {
-                type: 'image',
-                src: gaugeSvg(p, flowStyle.color, 78),
-                width: 44,
-                height: 27,
-              },
-              t(
-                p != null ? Math.round(p * 100) + '% 已用' : '套餐',
-                8,
-                'bold',
-                flowStyle.color
-              ),
-              t(
-                (() => {
-                  const today = todayFlowUsage(ds.history);
-                  return today.value != null
-                    ? '今日 ' + formatFlow(today.value).number + formatFlow(today.value).unit
-                    : '今日采集中';
-                })(),
-                8,
-                'medium',
-                C.sub,
-                { minScale: 0.6 }
-              ),
-            ],
-          },
-        ],
-      },
-
-      {
-        type: 'stack',
-        direction: 'row',
-        gap: 5,
-        children: [
-          glass([
-            { type: 'stack', direction: 'row', alignItems: 'center', gap: 3, children: [
-              { type: 'image', src: 'sf-symbol:phone.fill', width: 10, height: 10, color: C.voice },
-              t('剩余语音', 8, 'medium', C.sub),
-            ]},
-            { type: 'stack', direction: 'row', alignItems: 'end', gap: 2, children: [
-              t(ds.voice.number === '--' ? '暂无' : ds.voice.number, 18, 'bold', C.txt, { minScale: 0.4 }),
-              t(ds.voice.number === '--' ? '' : '分钟', 8, 'semibold', C.sub),
-            ]},
-          ], { width: 0, flex: 1, height: 48, padding: [7, 7], gap: 4, borderRadius: 15 }),
-          glass([
-            { type: 'stack', direction: 'row', alignItems: 'center', gap: 3, children: [
-              { type: 'image', src: 'sf-symbol:yensign.circle.fill', width: 10, height: 10, color: C.fee },
-              t(ds.account && ds.account.balance != null ? '账户余额' : '剩余话费', 8, 'medium', C.sub),
-            ]},
-            { type: 'stack', direction: 'row', alignItems: 'end', gap: 2, children: [
-              t('¥', 10, 'semibold', C.fee),
-              t(ds.fee.number, 18, 'bold', C.txt, { minScale: 0.4 }),
-              ...(ds.account && ds.account.monthCost != null
-                ? [t('本月 ' + Number(ds.account.monthCost).toFixed(2), 7, 'medium', C.sub, { minScale: 0.5 })]
-                : []),
-            ]},
-          ], { width: 0, flex: 1, height: 48, padding: [7, 7], gap: 4, borderRadius: 15 }),
-        ],
-      }
-    ],
-  };
-}
-
-function buildMedium(title, ds, fromCache) {
-  // 中号内容增加内缩留白，避免标题与信息区贴近玻璃卡片边缘。
-  const compactFee = glass([
-    {
-      type: 'stack',
-      direction: 'row',
-      alignItems: 'center',
-      gap: 4,
-      children: [
-        {
-          type: 'image',
-          src: 'sf-symbol:yensign.circle.fill',
-          width: 10,
-          height: 10,
-          color: C.fee,
-        },
-        t(ds.account && ds.account.balance != null ? '余额' : '话费', 9, 'medium', C.sub),
-        { type: 'spacer' },
-        {
-          type: 'stack',
-          direction: 'column',
-          alignItems: 'end',
-          gap: 0,
-          children: [
-            t('¥' + ds.fee.number, 15, 'bold', C.txt, { minScale: 0.6 }),
-            ...(ds.account && ds.account.monthCost != null
-              ? [t('本月 ' + Number(ds.account.monthCost).toFixed(2), 7, 'medium', C.sub, { minScale: 0.5 })]
-              : []),
-          ],
-        },
-      ],
-    },
-  ], {
-    flex: 1,
-    padding: [6, 8],
-    gap: 1,
-    borderRadius: 14,
-    justifyContent: 'center',
-  });
-
-  const compactVoice = glass([
-    {
-      type: 'stack',
-      direction: 'row',
-      alignItems: 'center',
-      gap: 4,
-      children: [
-        {
-          type: 'image',
-          src: 'sf-symbol:phone.fill',
-          width: 10,
-          height: 10,
-          color: C.voice,
-        },
-        t('语音', 9, 'medium', C.sub),
-        { type: 'spacer' },
-        t(ds.voice.number, 15, 'bold', C.txt, { minScale: 0.6 }),
-        t('分', 8, 'semibold', C.sub),
-      ],
-    },
-
-  ], {
-    flex: 1,
-    padding: [6, 8],
-    gap: 1,
-    borderRadius: 14,
-  });
-
-  const row = {
-    type: 'stack',
-    direction: 'row',
-    alignItems: 'center',
-    gap: 5,
-    children: [
-      heroFlowCard(ds, null, null, true),
-      {
-        type: 'stack',
-        direction: 'column',
-        alignItems: 'center',
-        gap: 5,
-        width: 100,
-        children: [
-          compactFee,
-          compactVoice,
-        ],
-      },
-    ],
-  };
-
-  return {
-    type: 'widget',
-    padding: [12, 14],
-    gap: 6,
-    backgroundColor: { light: '#F4F7FB', dark: '#161B22' },
-    refreshAfter: nextRefreshAfter(ds),
-    children: [
-      header(title, ds, fromCache, true),
-      row,
-      trendStrip(ds),
-    ],
-  };
-}
-
 
 function todayFlowUsage(history) {
   const now = new Date();
@@ -1475,313 +885,407 @@ function todayFlowUsage(history) {
   };
 }
 
+function daysInMonthLeft() {
+  const now = new Date();
+  const last = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
+  return Math.max(1, last - now.getDate() + 1);
+}
 
-function buildLarge(title, ds, fromCache) {
-  const staleView = Boolean(ds.stale);
-  const ageMs = ds.updatedAt ? Date.now() - Number(ds.updatedAt) : null;
-  const expired = staleView && ageMs != null && ageMs > 24 * 60 * 60 * 1000;
+function ringsSvg(items, size) {
+  const cx = size / 2;
+  const cy = size / 2;
+  let svg = '<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 ' + size + ' ' + size + '\'>';
+  // 以最大描边为准留边，避免最外圈被 viewBox 裁掉
+  let maxStroke = 8;
+  for (const it of items) maxStroke = Math.max(maxStroke, it.stroke || 8);
+  let r = size / 2 - maxStroke / 2 - 1;
+  for (const it of items) {
+    const stroke = it.stroke || 8;
+    const c = 2 * Math.PI * r;
+    const p = Math.max(0, Math.min(1, Number(it.pct) || 0));
+    svg += '<circle cx=\'' + cx + '\' cy=\'' + cy + '\' r=\'' + r.toFixed(1) + '\' fill=\'none\' stroke=\'' + it.color +
+      '\' stroke-opacity=\'0.16\' stroke-width=\'' + stroke + '\'/>';
+    if (p > 0.001) {
+      svg += '<circle cx=\'' + cx + '\' cy=\'' + cy + '\' r=\'' + r.toFixed(1) + '\' fill=\'none\' stroke=\'' + it.color +
+        '\' stroke-width=\'' + stroke + '\' stroke-linecap=\'round\' stroke-dasharray=\'' + (c * p).toFixed(1) + ' ' + c.toFixed(1) +
+        '\' transform=\'rotate(-90 ' + cx + ' ' + cy + ')\'/>';
+    }
+    r -= stroke + 3;
+  }
+  svg += '</svg>';
+  return 'data:image/svg+xml,' + encodeURIComponent(svg);
+}
+
+const BRAND = { tint: '#ED5754', ink: { light: '#BE343C', dark: '#FF918B' } };
+
+// 两个模块均以单文件安装，以下布局只依赖统一的套餐数据和本模块的主题色。
+const C = {
+  text: { light: '#192336', dark: '#F5F8FF' },
+  sub: { light: '#536074', dark: '#B9C6D9' },
+  track: { light: '#53688726', dark: '#D3E3FF29' },
+  fee: '#D98B31',
+  voice: '#18A383',
+  extra: '#8873E6',
+  warn: { light: '#AC391E', dark: '#FF997F' },
+};
+
+function t(value, size, weight = 'medium', color = C.text, extra = {}) {
+  return {
+    type: 'text', text: String(value), font: { size, weight }, textColor: color,
+    maxLines: 1, minScale: 0.72, ...extra,
+  };
+}
+
+function row(children, gap = 4, extra = {}) {
+  return { type: 'stack', direction: 'row', alignItems: 'center', gap, children, ...extra };
+}
+
+function column(children, gap = 4, extra = {}) {
+  return { type: 'stack', direction: 'column', alignItems: 'start', gap, children, ...extra };
+}
+
+function icon(name, color, size = 12) {
+  return { type: 'image', src: 'sf-symbol:' + name, width: size, height: size, color };
+}
+
+function spacer() {
+  return { type: 'spacer' };
+}
+
+function inset(y, x) {
+  return [y, x, y, x];
+}
+
+function ratio(value) {
+  if (value == null || !Number.isFinite(Number(value))) return null;
+  return Math.max(0, Math.min(1, Number(value)));
+}
+
+function percent(value) {
+  if (value > 0 && value < 0.005) return '<1%';
+  return Math.round(value * 100) + '%';
+}
+
+function flowText(kb) {
+  if (kb === 0) return '0 B';
+  const f = formatFlow(kb);
+  return f.number + ' ' + f.unit;
+}
+
+function metric(label, symbol, color, value, unit, fraction = null) {
+  const missing = value == null || ['', '--', 'NaN', 'null', 'undefined'].includes(String(value));
+  return {
+    label, symbol, color, value: missing ? '—' : String(value),
+    unit: missing ? '' : unit, fraction: missing ? null : fraction,
+  };
+}
+
+function displayData(ds) {
   const plan = ds.plan || {};
-  const total = plan.total != null ? formatFlow(plan.total) : null;
-  const usedFlow = plan.used != null ? formatFlow(plan.used) : null;
-  const remain = plan.remain != null ? formatFlow(plan.remain) : null;
-  const voicePct = plan.voicePercent != null
-    ? Math.max(0, Math.min(1, Number(plan.voicePercent)))
-    : null;
-  const voiceUsed = plan.voiceUsed != null ? formatVoice(plan.voiceUsed) : null;
-  const voiceTotal = plan.voiceTotal != null ? formatVoice(plan.voiceTotal) : null;
-  const p = plan.percent != null ? Math.max(0, Math.min(1, Number(plan.percent))) : null;
-  const flowStyle = flowStatus(p);
   const today = todayFlowUsage(ds.history);
-  const todayUsed = today.value == null ? null : formatFlow(today.value);
+  const used = today.value == null ? null : formatFlow(today.value);
+  const usedFraction = plan.used == null && plan.total > 0 && plan.remain != null
+    ? ratio(1 - plan.remain / plan.total) : ratio(plan.percent);
+  const voiceFraction = plan.voiceTotal > 0 && ds.voice.number != null && ds.voice.number !== '--'
+    ? ratio(Number(ds.voice.number) / plan.voiceTotal) : null;
+  const flowLabel = ['通用流量', '定向流量'].includes(ds.flow.title) ? ds.flow.title : '剩余流量';
+  const flow = metric(flowLabel, 'antenna.radiowaves.left.and.right', BRAND.tint,
+    ds.flow.number, ds.flow.unit, usedFraction == null ? null : 1 - usedFraction);
+  const fee = metric(ds.account && ds.account.balance != null ? '账户余额' : '剩余话费',
+    'yensign.circle.fill', C.fee, ds.fee.number, '元');
+  const voice = metric('剩余语音', 'phone.fill', C.voice, ds.voice.number, '分', voiceFraction);
+  const daily = metric('今日已用', 'chart.bar.fill', C.extra, used ? used.number : '采集中', used ? used.unit : '');
+  const dir = ds.directional && ds.directional.remain;
+  const directional = dir && flowLabel !== '定向流量'
+    ? metric('定向流量', 'arrow.triangle.branch', C.extra, dir.number, dir.unit, ratio(ds.directionalPct)) : null;
+  const allowance = plan.remain != null ? flowText(plan.remain / daysInMonthLeft()) : null;
+  const details = [];
+  if (plan.used != null) details.push('已用 ' + flowText(plan.used));
+  if (plan.total != null) details.push('共 ' + flowText(plan.total));
+  const name = String(ds.packageName || '');
+  const packageName = name.length > 12 ? name.slice(0, 11) + '…' : name;
+  return { ds, plan, today, flow, fee, voice, daily, directional, allowance, details, packageName };
+}
 
-  // 大号组件内部只排版内容，不创建子卡片；玻璃背景由 liquidGlassWidget 统一提供。
+function header(title, ds, small, large) {
+  const time = Number(ds.updatedAt);
+  const age = time > 0 ? Math.max(0, Date.now() - time) : null;
+  const expired = ds.stale && age != null && age > 86400000;
+  let status = age == null ? '暂无时间' : (small ? '' : '更新 ') + fmtTime(time);
+  if (ds.stale) {
+    status = '缓存';
+    if (age != null) {
+      const ago = age < 60000 ? '刚刚' : ageText(age) + '前';
+      status += ' ' + (small && !expired ? fmtTime(time) : ago);
+    }
+  }
+  if (expired) status = small ? '已过期' : '数据已过期 · ' + status;
+  if (ds.authFailed) status = small ? '凭据失效' : '凭据待更新 · ' + status;
+  else if (!small && ds.captureDuration && !expired) status += '  ·  凭据保持 ' + ds.captureDuration;
+  return row([
+    icon('cellularbars', BRAND.tint, large ? 17 : 14),
+    t(title, large ? 15 : 12, 'semibold'),
+    spacer(),
+    t(status, small ? 10 : 11, 'medium', expired || ds.authFailed ? C.warn : C.sub),
+  ]);
+}
+
+function label(item, size) {
+  return row([icon(item.symbol, item.color, size), t(item.label, size, 'medium', C.sub)], 3);
+}
+
+function amount(item, size, unitSize) {
+  const color = Number(item.value) < 0 ? C.warn : C.text;
+  const children = [t(item.value, size, 'bold', color, { minScale: 0.55 })];
+  if (item.unit) children.push(t(item.unit, unitSize, 'semibold', C.sub));
+  return row(children, 3, { alignItems: 'end' });
+}
+
+// 只展示真实余量。未知时不画轨道，确实为零时保留空轨道。
+function progress(item, height) {
+  const p = item.fraction;
+  const parts = [];
+  if (p > 0) parts.push(row([], 0, {
+    flex: p, height, borderRadius: height, backgroundColor: p <= 0.1 ? C.warn : item.color,
+  }));
+  if (p < 1) parts.push(row([], 0, { flex: 1 - p, height }));
+  return row(parts, 0, { height, borderRadius: height, backgroundColor: C.track });
+}
+
+function hero(data, small, large) {
+  const { flow, details, directional, ds } = data;
+  const p = flow.fraction;
+  const line = [t(flow.label, small ? 10 : 12, 'semibold', C.sub)];
+  if (large && data.packageName) line.push(t('· ' + data.packageName, 11, 'medium', C.sub));
+  line.push(spacer());
+  if (p != null) line.push(t(percent(p), small ? 10 : 12, 'semibold', p <= 0.1 ? C.warn : BRAND.ink));
+  const children = [row(line), amount(flow, small ? 25 : large ? 34 : directional ? 26 : 30, large ? 16 : 12)];
+  if (p != null) children.push(progress(flow, large ? 6 : 5));
+  const summary = details.slice();
+  if (large && ds.otherUsedMB != null) summary.push('其他已用 ' + flowText(ds.otherUsedMB * 1024));
+  if (!small && summary.length) children.push(t(summary.join('  ·  '), large ? 12 : 10, 'medium', C.sub));
+  if (!small && directional) {
+    let detail = '定向剩余 ' + directional.value + ' ' + directional.unit;
+    const used = ds.directional.used;
+    if (large && used) detail += '  ·  已用 ' + used.number + ' ' + used.unit;
+    children.push(t(detail, large ? 11 : 10, 'medium', C.sub));
+  }
+  return column(children, large ? 4 : 2, { flex: 1 });
+}
+
+function metricLine(item, size, small = false) {
+  return row([
+    icon(item.symbol, item.color, small ? 10 : 12),
+    t(small ? item.label : item.label.slice(-2), small ? 10 : 11, 'medium', C.sub),
+    spacer(), amount(item, size, small ? 9 : 10),
+  ], 3);
+}
+
+function pair(items, large) {
+  return row(items.map(item => column([
+    label(item, large ? 12 : 10), amount(item, large ? 22 : 15, large ? 12 : 9),
+  ], 2, { flex: 1 })), large ? 16 : 7);
+}
+
+function classic(data, small, large) {
+  const { fee, voice } = data;
+  if (small) return [
+    row([hero(data, true, false)], 0, { flex: 1 }),
+    pair([fee, voice], false),
+    row([t('今日已用', 10, 'medium', C.sub), spacer(), todayText(data, 10)]),
+  ];
+  if (large) return [
+    row([hero(data, false, true)], 0, { flex: 1 }),
+    pair([fee, voice], true),
+  ];
+  const info = column([metricLine(fee, 16), metricLine(voice, 16)], 12, { width: 110 });
+  return [row([hero(data, false, large), info], 14, { flex: 1 })];
+}
+
+function tile(item, small, large) {
+  const children = [label(item, small ? 9 : large ? 12 : 10),
+    amount(item, small ? 14 : large ? 21 : 16, small ? 9 : 10)];
+  if (!small) children.push(item.fraction == null ? row([], 0, { height: 4 }) : progress(item, 4));
+  return column(children, small ? 3 : 5, {
+    flex: 1, padding: small ? inset(7, 4) : large ? inset(6, 12) : inset(9, 5),
+    alignItems: large ? 'start' : 'center',
+    borderRadius: small ? 10 : 13, backgroundColor: { light: item.color + '13', dark: item.color + '22' },
+  });
+}
+
+function dashboard(data, small, large) {
+  const { flow, fee, daily, directional, voice } = data;
+  const items = [flow, fee, small ? daily : directional || daily, voice];
+  const tiles = items.map(item => tile(item, small, large));
+  const group = cells => row(cells, small ? 5 : 7, { flex: 1 });
+  if (small || large) return [group(tiles.slice(0, 2)), group(tiles.slice(2))];
+  return [group(tiles)];
+}
+
+function ios(data, small, large) {
+  const { flow, fee, voice, directional } = data;
+  const items = [flow, small ? null : directional, voice].filter(item => item && item.fraction != null);
+  const size = small ? 48 : large ? (data.wide ? 104 : 86) : 70;
+  const rings = items.length ? {
+    type: 'image', width: size, height: size,
+    src: ringsSvg(items.map(item => ({
+      pct: item.fraction, color: item.color, stroke: small ? 5 : large ? 8 : 7,
+    })), size),
+  } : null;
+  if (small) {
+    const main = column([t(flow.label, 10, 'medium', C.sub), amount(flow, rings ? 19 : 24, 10)], 2, { flex: 1 });
+    return [
+      row(rings ? [rings, main] : [main], 7, { flex: 1 }),
+      metricLine(fee, 13, true), metricLine(voice, 13, true),
+      row([t('今日已用', 10, 'medium', C.sub), spacer(), todayText(data, 10)]),
+    ];
+  }
+  const lines = [flow, directional, voice, fee].filter(Boolean).map(item => {
+    const content = [label(item, large ? 12 : 11), spacer(), amount(item, large ? 17 : 14, large ? 11 : 10)];
+    if (rings) content.push(column(item.fraction == null ? [] : [
+      t(percent(item.fraction), large ? 12 : 10, 'semibold', C.sub),
+    ], 0, { width: large ? 32 : 29, alignItems: 'end' }));
+    return row(content);
+  });
+  const list = column(lines, large ? 11 : lines.length === 4 ? 3 : 8, { flex: 1 });
+  return [row(rings ? [rings, list] : [list], large ? 12 : 10, { flex: 1 })];
+}
+
+// 时间轴按实际采样间隔绘制。只有当天的累计用量点才能作为曲线数据。
+function trendImage(points, width, height) {
+  const start = Number(points[0].ts);
+  const span = Math.max(1, Number(points[points.length - 1].ts) - start);
+  const max = Math.max(1, ...points.map(point => point.flowKB));
+  const bottom = height - 3;
+  const coords = points.map(point => [
+    (3 + (width - 6) * (point.ts - start) / span).toFixed(1),
+    (bottom - point.flowKB / max * (height - 6)).toFixed(1),
+  ]);
+  const path = 'M' + coords.map(pair => pair.join(' ')).join(' L');
+  const end = coords[coords.length - 1];
+  const color = BRAND.tint;
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${width} ${height}'>
+    <path d='${path} L${end[0]} ${bottom} H3 Z' fill='${color}' fill-opacity='.11'/>
+    <path d='${path}' stroke='${color}' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/>
+    <circle cx='${end[0]}' cy='${end[1]}' r='2.8' fill='${color}'/>
+  </svg>`;
+  return { type: 'image', width, height, src: 'data:image/svg+xml,' + encodeURIComponent(svg) };
+}
+
+function todayText(data, size) {
+  const value = data.today.value;
+  return t(value == null ? '采集中' : flowText(value), size, 'semibold', value == null ? C.sub : BRAND.ink);
+}
+
+function trend(data, large, wide, hasTodayTile) {
+  const { today, allowance, plan } = data;
+  const enough = plan.remain != null && today.value > 0 ? Math.floor(plan.remain / today.value) : null;
+  const forecast = enough == null ? '' : enough < 1 ? '预计不足 1 天' : '预计可用 ' + enough + ' 天';
+  const chart = today.value != null && today.history.length > 1
+    ? trendImage(today.history, large ? (wide ? 266 : 248) : 48, large ? (wide ? 80 : 32) : 18) : null;
+  const budget = allowance ? '日均可用 ' + allowance : '';
+  if (!large) {
+    const parts = hasTodayTile ? [] : [t('今日', 10, 'medium', C.sub), todayText(data, 11)];
+    if (chart) parts.push(chart);
+    else if (hasTodayTile) parts.push(t('等待今日采样', 10, 'medium', C.sub));
+    parts.push(spacer());
+    if (hasTodayTile && forecast) parts.push(t(forecast, 10, 'medium', C.sub));
+    if (budget) parts.push(t(budget, 10, 'medium', C.sub));
+    return row(parts, 4);
+  }
+  const headline = [icon('chart.xyaxis.line', BRAND.tint), t('今日用量趋势', 12, 'semibold'), spacer()];
+  if (!hasTodayTile) headline.push(todayText(data, 14));
+  const children = [row(headline)];
+  if (chart) children.push(row([spacer(), chart, spacer()], 0));
+  else children.push(t('等待下一次余量采样', 11, 'medium', C.sub));
+  const notes = [t(budget || '根据余量变化估算', 11, 'medium', C.sub), spacer()];
+  if (forecast) notes.push(t(forecast, 11, 'medium', enough < 1 ? C.warn : C.sub));
+  children.push(row(notes));
+  return column(children, wide ? 12 : 5, wide ? { flex: 1 } : {});
+}
+
+function detailRows(data, style) {
+  const { ds, details, plan } = data;
+  const rows = [];
+  const packageInfo = [];
+  if (style !== 'classic') {
+    if (data.packageName) packageInfo.push(data.packageName);
+    packageInfo.push(...details);
+    if (ds.otherUsedMB != null) packageInfo.push('其他已用 ' + flowText(ds.otherUsedMB * 1024));
+  }
+  if (packageInfo.length) rows.push(t(packageInfo.join('  ·  '), 11, 'medium', C.sub));
+  const account = ds.account || {};
+  const info = [];
+  if (account.monthCost != null) info.push(t('本月消费 ¥' + Number(account.monthCost).toFixed(2), 11, 'medium', C.sub));
+  if (ds.smsRemain != null) info.push(t('短信剩 ' + ds.smsRemain + ' 条', 11, 'medium', C.sub));
+  else if (plan.voiceTotal != null) info.push(t('语音共 ' + formatVoice(plan.voiceTotal) + ' 分', 11, 'medium', C.sub));
+  if (Number(account.owed) > 0) info.push(t('欠费 ¥' + Number(account.owed).toFixed(2), 11, 'semibold', C.warn));
+  if (info.length) rows.push(row(info, 12));
+  return rows;
+}
+
+function homeWidget(title, ds, family, style) {
+  const wide = family === 'systemExtraLarge';
+  const large = wide || family === 'systemLarge';
+  const small = !large && family !== 'systemMedium';
+  const data = { ...displayData(ds), wide };
+  const body = style === 'dash' ? dashboard(data, small, large)
+    : style === 'ios' ? ios(data, small, large) : classic(data, small, large);
+  const children = [header(title, ds, small, large)];
+  if (small) children.push(...body);
+  else {
+    const chart = trend(data, large, wide, style === 'dash' && !data.directional);
+    const details = large ? detailRows(data, style) : [];
+    if (wide) {
+      // 左栏在横向布局中按内容定高，避免子行在没有指定高度时被压缩。
+      for (const line of body) delete line.flex;
+      children.push(row([column([...body, ...details], 14, { flex: 1 }), chart], 26, { flex: 1 }));
+    } else {
+      children.push(...body, ...details, chart);
+    }
+  }
   return {
-    type: 'widget',
-    padding: [16, 17],
-    gap: 9,
-    backgroundColor: '#00000000',
-    refreshAfter: nextRefreshAfter(ds),
-    children: [
-      header(title, ds, fromCache),
-      {
-        type: 'stack',
-        direction: 'row',
-        alignItems: 'center',
-        gap: 12,
-        height: 112,
-        children: [
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'start',
-            justifyContent: 'center',
-            gap: 7,
-            flex: 1.25,
-            children: [
-              {
-                type: 'stack',
-                direction: 'row',
-                alignItems: 'center',
-                gap: 5,
-                children: [
-                  { type: 'image', src: 'sf-symbol:chart.pie.fill', width: 13, height: 13, color: C.flow },
-                  t(ds.packageName || (ds.flow && ds.flow.title) || '剩余流量', 10, 'semibold', C.sub),
-                  { type: 'spacer' },
-                  t(p != null ? Math.round((1 - p) * 100) + '% 剩余' : '套餐流量', 9, 'semibold', flowStyle.color),
-                ],
-              },
-              {
-                type: 'stack',
-                direction: 'row',
-                alignItems: 'end',
-                gap: 3,
-                children: [
-                  t(ds.flow.number, 29, 'bold', C.txt, { minScale: 0.45 }),
-                  t(ds.flow.unit, 11, 'semibold', C.sub),
-                ],
-              },
-              {
-                type: 'stack',
-                direction: 'row',
-                gap: 4,
-                height: 5,
-                children: [
-                  {
-                    type: 'stack',
-                    flex: p == null ? 1 : Math.max(0.03, p),
-                    backgroundColor: flowStyle.color,
-                    borderRadius: 4,
-                    children: [],
-                  },
-                  {
-                    type: 'stack',
-                    flex: p == null ? 0.001 : Math.max(0.03, 1 - p),
-                    backgroundColor: { light: '#7890A52B', dark: '#FFFFFF2B' },
-                    borderRadius: 4,
-                    children: [],
-                  },
-                ],
-              },
-              t('总量 ' + (total ? total.number + ' ' + total.unit : '--') +
-                '  ·  已用 ' + (usedFlow ? usedFlow.number + ' ' + usedFlow.unit : '--') +
-                (ds.otherUsedMB != null
-                  ? '  ·  其他 ' + formatFlow(ds.otherUsedMB * 1024).number + ' ' + formatFlow(ds.otherUsedMB * 1024).unit
-                  : ''), 9, 'medium', C.sub, { minScale: 0.55 }),
-              ...(ds.directional && (ds.directional.remain || ds.directional.used)
-                ? [t('定向流量 ' + (ds.directional.remain ? '剩余 ' + ds.directional.remain.number + ' ' + ds.directional.remain.unit : '') +
-                    (ds.directional.used ? (ds.directional.remain ? ' · ' : '') + '已用 ' + ds.directional.used.number + ' ' + ds.directional.used.unit : ''), 8, 'medium', C.sub, { minScale: 0.6 })]
-                : []),
-            ],
-          },
-          {
-            type: 'stack',
-            direction: 'column',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: 0,
-            width: 90,
-            children: [
-              { type: 'image', src: gaugeSvg(p, flowStyle.color, 110), width: 76, height: 40 },
-              t(p != null ? Math.round(p * 100) + '% 已用' : '用量统计', 9, 'bold', flowStyle.color),
-            ],
-          },
-        ],
-      },
-      {
-        type: 'stack',
-        direction: 'row',
-        alignItems: 'center',
-        gap: 10,
-        padding: [8, 0],
-        children: [
-          {
-            type: 'stack',
-            direction: 'column',
-            gap: 4,
-            flex: 1,
-            children: [
-              { type: 'stack', direction: 'row', alignItems: 'center', gap: 4, children: [
-                { type: 'image', src: 'sf-symbol:yensign.circle.fill', width: 12, height: 12, color: C.fee },
-                t(ds.account && ds.account.balance != null ? '账户余额' : '剩余话费', 10, 'medium', C.sub),
-              ]},
-              { type: 'stack', direction: 'row', alignItems: 'end', gap: 2, children: [
-                t('¥' + ds.fee.number, 21, 'bold', C.txt, { minScale: 0.5 }),
-                t('元', 9, 'medium', C.sub),
-              ]},
-              ...(ds.account && ds.account.monthCost != null
-                ? [t('本月 ¥' + Number(ds.account.monthCost).toFixed(2), 8, 'medium', C.sub, { minScale: 0.6 })]
-                : []),
-            ],
-          },
-          {
-            type: 'stack',
-            direction: 'column',
-            gap: 4,
-            flex: 1,
-            children: [
-              { type: 'stack', direction: 'row', alignItems: 'center', gap: 4, children: [
-                { type: 'image', src: 'sf-symbol:phone.fill', width: 12, height: 12, color: C.voice },
-                t('剩余语音', 10, 'medium', C.sub),
-              ]},
-              { type: 'stack', direction: 'row', alignItems: 'end', gap: 2, children: [
-                t(ds.voice.number === '--' ? '暂无' : ds.voice.number, 21, 'bold', C.txt, { minScale: 0.5 }),
-                t(ds.voice.number === '--' ? '' : '分钟', 9, 'medium', C.sub),
-              ]},
-              ...(voiceUsed != null && voiceTotal != null
-                ? [t('已用 ' + voiceUsed + ' / ' + voiceTotal + ' 分钟', 8, 'medium', C.sub, { minScale: 0.55 })]
-                : (ds.smsRemain != null
-                    ? [t('短信 ' + ds.smsRemain + ' 条', 8, 'medium', C.sub, { minScale: 0.55 })]
-                    : [])),
-            ],
-          },
-        ],
-      },
-      {
-        type: 'stack',
-        direction: 'column',
-        gap: 5,
-        padding: [7, 0, 0, 0],
-        children: [
-          {
-            type: 'stack',
-            direction: 'row',
-            alignItems: 'center',
-            gap: 4,
-            children: [
-              { type: 'image', src: 'sf-symbol:chart.bar.fill', width: 10, height: 10, color: C.flow },
-              t('今日流量使用', 10, 'semibold', C.txt),
-              { type: 'spacer' },
-              ...(todayUsed ? [t(todayUsed.number + ' ' + todayUsed.unit, 10, 'bold', C.flow)] : []),
-            ],
-          },
-          ...(todayUsed
-            ? [{
-                type: 'image',
-                src: historySvg(today.history.map(x => ({ flowKB: x.flowKB })), C.flow, 270, 38),
-                width: 270,
-                height: 38,
-              }]
-            : []),
-          t(today.label, 8, 'medium', C.sub),
-          {
-            type: 'stack',
-            direction: 'row',
-            alignItems: 'center',
-            gap: 4,
-            children: [
-              { type: 'image', src: 'sf-symbol:clock', width: 9, height: 9, color: C.sub },
-              t(staleView ? '缓存 ' + (ageMs != null ? ageText(ageMs) + '前' : '') : '实时数据', 8, 'medium', expired ? C.fee : C.sub),
-              { type: 'spacer' },
-              t(expired ? '数据已过期' : (ds.captureDuration ? '凭据已保持 ' + ds.captureDuration : ''), 8, 'medium', expired ? C.fee : C.sub),
-            ],
-          },
-          ...(ds.account && ds.account.owed != null && Number(ds.account.owed) > 0
-            ? [t('欠费 ¥' + Number(ds.account.owed).toFixed(2), 8, 'semibold', C.fee)]
-            : []),
-        ],
-      },
-    ],
+    type: 'widget', backgroundColor: '#00000000', refreshAfter: nextRefreshAfter(ds),
+    padding: small ? inset(9, 11) : large ? inset(14, 16) : inset(9, 13),
+    gap: small ? 4 : large ? 8 : 5, children,
   };
 }
 
-function buildLock(title, ds, family) {
-  const dur = ds.captureDuration ? ' · 保持' + ds.captureDuration : '';
+function buildLock(ds, family) {
+  const { flow, fee, voice } = displayData(ds);
+  const balance = fee.unit ? '¥' + fee.value : fee.value;
+  const traffic = flow.value + flow.unit;
+  const minutes = voice.value + voice.unit;
+  const widget = { type: 'widget', refreshAfter: new Date(Date.now() + 15 * 60000).toISOString() };
   if (family === 'accessoryInline') {
-    return {
-      type: 'widget',
-
-      refreshAfter: new Date(Date.now() + 15 * 60 * 1000).toISOString(),
-      children: [
-        {
-          type: 'text',
-          text: `¥${ds.fee.number} · ${ds.flow.number}${ds.flow.unit} · ${ds.voice.number}分${dur}`,
-          maxLines: 1,
-          minScale: 0.6,
-        },
-      ],
-    };
+    widget.children = [t([traffic, balance, minutes].join(' · '), 12)];
+  } else if (family === 'accessoryCircular') {
+    widget.children = [spacer(), column([
+      icon(flow.symbol, BRAND.tint, 11), t(flow.value, 15, 'bold', C.text, { minScale: 0.55 }),
+      t(flow.unit, 10, 'semibold', C.sub),
+    ], 0, { alignItems: 'center' }), spacer()];
+  } else {
+    widget.children = [
+      spacer(), row([icon(flow.symbol, BRAND.tint), t(traffic, 16, 'bold')]),
+      t('话费 ' + balance + '  ·  语音 ' + minutes, 11, 'medium', C.sub), spacer(),
+    ];
+    widget.gap = 3;
+    widget.padding = inset(3, 5);
   }
-
-  if (family === 'accessoryCircular') {
-    return {
-      type: 'widget',
-
-      refreshAfter: new Date(Date.now() + 15 * 60 * 1000).toISOString(),
-      padding: 7,
-      children: [
-        { type: 'spacer' },
-        {
-          type: 'stack',
-          direction: 'column',
-          alignItems: 'center',
-          gap: 0,
-          children: [
-            {
-              type: 'image',
-              src: 'sf-symbol:wifi',
-              width: 11,
-              height: 11,
-              color: C.flow,
-            },
-            t(ds.flow.number, 14, 'bold', C.txt, { minScale: 0.5 }),
-            t(ds.flow.unit, 8, 'regular', C.sub),
-          ],
-        },
-        { type: 'spacer' },
-      ],
-    };
-  }
-
-  return {
-    type: 'widget',
-
-    refreshAfter: new Date(Date.now() + 15 * 60 * 1000).toISOString(),
-    padding: [3, 5],
-    gap: 2,
-    children: [
-      t(`话费 ¥${ds.fee.number}`, 'footnote', 'bold', C.fee),
-      t(`流量 ${ds.flow.number}${ds.flow.unit} · 语音 ${ds.voice.number}分${dur}`, 'caption2', 'semibold', C.txt, {
-        minScale: 0.6,
-      }),
-    ],
-  };
-}
-
-function liquidGlassWidget(widget) {
-  if (!widget || widget.type !== 'widget') return widget;
-  // 透明模式下根节点完全透明，避免系统底色覆盖壁纸；内容仍按各自颜色绘制。
-  widget.backgroundColor = '#00000000';
-  delete widget.glassContentPadding;
   return widget;
 }
 
 function buildError(title, message) {
   return {
-    type: 'widget',
-
+    type: 'widget', backgroundColor: '#00000000', padding: 13, gap: 6,
     refreshAfter: new Date(Date.now() + 5 * 60 * 1000).toISOString(),
-    padding: 14,
-    gap: 6,
-    backgroundColor: '#00000000',
     children: [
-      t(title, 'footnote', 'semibold'),
-      { type: 'spacer' },
-      {
-        type: 'image',
-        src: 'sf-symbol:exclamationmark.triangle.fill',
-        width: 22,
-        height: 22,
-        color: C.fee,
-      },
-      t(message, 'caption1', 'medium', C.txt, {
-        maxLines: 4,
-        minScale: 0.7,
-      }),
-      { type: 'spacer' },
+      row([icon('cellularbars', BRAND.tint, 14), t(title, 13, 'semibold')]),
+      spacer(), icon('exclamationmark.circle.fill', C.warn, 20),
+      t(message, 12, 'medium', C.text, { maxLines: 4 }), spacer(),
     ],
   };
 }
-
 
 /* =========================================================
  * 微信小程序响应解析
@@ -1932,404 +1436,6 @@ async function handleMiniResponse(ctx) {
   applyMiniBody(ctx, reqUrl, body);
 }
 
-/* ============ 备选 UI：仪表盘版 / iOS 版（uiStyle = dash / ios） ============ */
-
-function daysInMonthLeft() {
-  const now = new Date();
-  const last = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
-  return Math.max(1, last - now.getDate() + 1);
-}
-
-function altHeader(title, ds, size, small) {
-  return buildHeader(title, ds, {
-    iconSize: size,
-    titleSize: size,
-    metaSize: small ? 7.5 : 8,
-    twoLine: Boolean(small),
-    minScale: 0.5,
-  });
-}
-
-// 多层同心圆环（iOS 版）；items: [{pct, color, stroke}]
-function ringsSvg(items, size) {
-  const cx = size / 2;
-  const cy = size / 2;
-  let svg = '<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 ' + size + ' ' + size + '\'>';
-  // 以最大描边为准留边，避免最外圈被 viewBox 裁掉
-  let maxStroke = 8;
-  for (const it of items) maxStroke = Math.max(maxStroke, it.stroke || 8);
-  let r = size / 2 - maxStroke / 2 - 1;
-  for (const it of items) {
-    const stroke = it.stroke || 8;
-    const c = 2 * Math.PI * r;
-    const p = Math.max(0, Math.min(1, Number(it.pct) || 0));
-    svg += '<circle cx=\'' + cx + '\' cy=\'' + cy + '\' r=\'' + r.toFixed(1) + '\' fill=\'none\' stroke=\'' + it.color +
-      '\' stroke-opacity=\'0.16\' stroke-width=\'' + stroke + '\'/>';
-    if (p > 0.001) {
-      svg += '<circle cx=\'' + cx + '\' cy=\'' + cy + '\' r=\'' + r.toFixed(1) + '\' fill=\'none\' stroke=\'' + it.color +
-        '\' stroke-width=\'' + stroke + '\' stroke-linecap=\'round\' stroke-dasharray=\'' + (c * p).toFixed(1) + ' ' + c.toFixed(1) +
-        '\' transform=\'rotate(-90 ' + cx + ' ' + cy + ')\'/>';
-    }
-    r -= stroke + 3;
-  }
-  svg += '</svg>';
-  return 'data:image/svg+xml,' + encodeURIComponent(svg);
-}
-
-function altGauge(pct, color, w) {
-  return {
-    type: 'image',
-    src: gaugeSvg(pct == null ? 0 : Math.max(0, Math.min(1, pct)), color, w),
-    width: w,
-    height: Math.round(w / 2) + 6,
-  };
-}
-
-function altStrip(ds, compact) {
-  const today = todayFlowUsage(ds.history);
-  const used = today.value == null ? null : formatFlow(today.value);
-  const daysLeft = daysInMonthLeft();
-  const remain = ds.plan && ds.plan.remain != null ? ds.plan.remain : null;
-  const avg = remain != null ? formatFlow(Math.round(remain / daysLeft)) : null;
-  const enough = remain != null && today.value ? Math.max(0, Math.floor(remain / today.value)) : null;
-  const children = [
-    { type: 'image', src: historySvg(today.history, C.flow, 90, 20), width: compact ? 38 : 54, height: 16 },
-    t('今日 ' + (used ? used.number + ' ' + used.unit : '—'), compact ? 7.5 : 8, 'medium', C.txt, { minScale: 0.55 }),
-  ];
-  children.push({ type: 'spacer' });
-  if (avg && !compact) children.push(t('日均 ' + avg.number + ' ' + avg.unit, 7.5, 'medium', C.sub, { minScale: 0.55 }));
-  if (enough != null) children.push(t('够用 ' + enough + ' 天 ✓', 7.5, 'semibold', C.green, { minScale: 0.55 }));
-  return {
-    type: 'stack',
-    direction: 'row',
-    alignItems: 'center',
-    gap: 6,
-    padding: [3, 8],
-    borderRadius: 11,
-    backgroundColor: { light: '#FFFFFF80', dark: '#1E2C3C55' },
-    children,
-  };
-}
-
-// 仪表盘版卡片（尺寸随布局档位变化）
-function altCard(opts) {
-  const gaugeW = opts.gaugeW || 40;
-  const valueSize = opts.valueSize || 13;
-  const labelSize = opts.labelSize || 7.5;
-  const pad = opts.pad || [6, 3];
-  const children = [
-    {
-      type: 'stack', direction: 'row', alignItems: 'center', gap: 2,
-      children: [
-        { type: 'image', src: opts.icon, width: 9, height: 9, color: opts.color },
-        t(opts.label, labelSize, 'medium', C.sub, { minScale: 0.55 }),
-      ],
-    },
-  ];
-  if (opts.pct != null) children.push(altGauge(opts.pct, opts.color, gaugeW));
-  children.push({
-    type: 'stack', direction: 'row', alignItems: 'end', gap: 1,
-    children: [t(opts.value, valueSize, 'bold', C.txt, { minScale: 0.45 })]
-      .concat(opts.unit ? [t(opts.unit, opts.unitSize || 7, 'medium', C.sub)] : []),
-  });
-  if (opts.sub) children.push(t(opts.sub, 6.5, 'medium', C.sub, { minScale: 0.55 }));
-  return {
-    type: 'stack', direction: 'column', alignItems: 'center', gap: 2,
-    flex: 1, padding: pad, borderRadius: 12,
-    backgroundColor: { light: '#FFFFFFB8', dark: '#1E2C3C7A' },
-    children,
-  };
-}
-
-// 大号仪表盘版：今日趋势区
-function dashboardLower(ds) {
-  const today = todayFlowUsage(ds.history);
-  const used = today.value == null ? null : formatFlow(today.value);
-  const daysLeft = daysInMonthLeft();
-  const remain = ds.plan && ds.plan.remain != null ? ds.plan.remain : null;
-  const avg = remain != null ? formatFlow(Math.round(remain / daysLeft)) : null;
-  const enough = remain != null && today.value ? Math.max(0, Math.floor(remain / today.value)) : null;
-  return {
-    type: 'stack', direction: 'column', gap: 4, padding: [7, 10], borderRadius: 12,
-    backgroundColor: { light: '#FFFFFF80', dark: '#1E2C3C55' },
-    children: [
-      {
-        type: 'stack', direction: 'row', alignItems: 'center', gap: 6,
-        children: [
-          { type: 'image', src: 'sf-symbol:chart.bar.fill', width: 10, height: 10, color: C.flow },
-          t('今日流量使用', 10, 'semibold', C.txt),
-          { type: 'spacer' },
-          t(used ? used.number + ' ' + used.unit : '采集中', 10, 'bold', C.flow),
-        ],
-      },
-      ...(used ? [{ type: 'image', src: historySvg(today.history, C.flow, 280, 46), width: 280, height: 46 }] : []),
-      {
-        type: 'stack', direction: 'row', alignItems: 'center', gap: 4,
-        children: [
-          t(avg ? '日均可用 ' + avg.number + ' ' + avg.unit : '今日数据采集中', 8, 'medium', C.sub, { minScale: 0.6 }),
-          { type: 'spacer' },
-          t(enough != null ? '预计够用 ' + enough + ' 天 ✓' : '', 8, 'semibold', C.green, { minScale: 0.6 }),
-        ],
-      },
-    ],
-  };
-}
-
-// 大号仪表盘版：账户条
-function dashAccount(ds) {
-  if (!ds.account || ds.account.balance == null) return null;
-  const children = [
-    { type: 'image', src: 'sf-symbol:yensign.circle.fill', width: 9, height: 9, color: C.fee },
-    t('账户余额 ¥' + Number(ds.account.balance).toFixed(2), 8, 'semibold', C.sub, { minScale: 0.6 }),
-    { type: 'spacer' },
-  ];
-  if (ds.account.monthCost != null) children.push(t('本月 ¥' + Number(ds.account.monthCost).toFixed(2), 8, 'medium', C.sub, { minScale: 0.6 }));
-  children.push(ds.account.owed != null && Number(ds.account.owed) > 0
-    ? t('欠费 ¥' + Number(ds.account.owed).toFixed(2), 8, 'semibold', C.fee)
-    : t('无欠费', 8, 'medium', C.sub));
-  return { type: 'stack', direction: 'row', alignItems: 'center', gap: 5, children };
-}
-
-function dashCards(ds, layout) {
-  const p = ds.plan && ds.plan.percent != null ? ds.plan.percent : null;
-  const remain = ds.plan && ds.plan.remain != null ? formatFlow(ds.plan.remain) : null;
-  const today = todayFlowUsage(ds.history);
-  const todayUsed = today.value == null ? null : formatFlow(today.value);
-  const daysLeft = daysInMonthLeft();
-  const remainRaw = ds.plan && ds.plan.remain != null ? ds.plan.remain : null;
-  const dailyAllow = remainRaw != null ? remainRaw / daysLeft : null;
-  const dailyPct = today.value && dailyAllow ? Math.max(0, Math.min(1, today.value / dailyAllow)) : null;
-  const voiceRemainPct = ds.plan && ds.plan.voiceTotal
-    ? Math.max(0, Math.min(1, (Number(ds.plan.voiceTotal) - Number(ds.plan.voiceUsed || 0)) / Number(ds.plan.voiceTotal)))
-    : null;
-
-  const size = {
-    gaugeW: layout === 'large' ? 56 : (layout === 'small' ? 24 : 40),
-    valueSize: layout === 'large' ? 18 : (layout === 'small' ? 11 : 13),
-    unitSize: layout === 'large' ? 8 : (layout === 'small' ? 6.5 : 7),
-    labelSize: layout === 'large' ? 9.5 : (layout === 'small' ? 6.8 : 7.5),
-    pad: layout === 'large' ? [10, 4] : (layout === 'small' ? [4, 2] : [6, 3]),
-  };
-
-  const feeCard = altCard(Object.assign({}, size, {
-    label: ds.fee.title || '剩余话费',
-    icon: 'sf-symbol:yensign.circle.fill',
-    color: C.fee,
-    value: '¥' + ds.fee.number,
-    pct: null,
-    sub: '本月剩 ' + daysLeft + ' 天',
-  }));
-  const flowCard = altCard(Object.assign({}, size, {
-    label: '剩余流量',
-    icon: 'sf-symbol:wifi',
-    color: C.flow,
-    value: remain ? remain.number : (ds.flow && ds.flow.number ? ds.flow.number : '--'),
-    unit: remain ? remain.unit : (ds.flow && ds.flow.number ? ds.flow.unit : ''),
-    pct: p != null ? 1 - Math.max(0, Math.min(1, p)) : 0,
-    sub: p != null ? Math.round((1 - Math.max(0, Math.min(1, p))) * 100) + '% 剩余' : '套餐用量',
-  }));
-  const dirCard = ds.directional && ds.directional.remain
-    ? altCard(Object.assign({}, size, {
-        label: '定向流量',
-        icon: 'sf-symbol:arrow.triangle.branch',
-        color: C.cyan,
-        value: ds.directional.remain.number,
-        unit: ds.directional.remain.unit,
-        pct: ds.directionalPct != null ? ds.directionalPct : 0,
-        sub: ds.directionalPct != null ? Math.round(ds.directionalPct * 100) + '% 剩余' : '剩余',
-      }))
-    : altCard(Object.assign({}, size, {
-        label: '今日流量',
-        icon: 'sf-symbol:chart.bar.fill',
-        color: C.cyan,
-        value: todayUsed ? todayUsed.number : '--',
-        unit: todayUsed ? todayUsed.unit : '',
-        pct: dailyPct != null ? dailyPct : 0,
-        sub: dailyAllow != null
-          ? '日均 ' + formatFlow(Math.round(dailyAllow)).number + ' ' + formatFlow(Math.round(dailyAllow)).unit
-          : '今日已用',
-      }));
-  const voiceCard = altCard(Object.assign({}, size, {
-    label: '剩余语音',
-    icon: 'sf-symbol:phone.fill',
-    color: C.green,
-    value: ds.voice.number,
-    unit: ds.voice.unit,
-    pct: voiceRemainPct != null ? voiceRemainPct : 0,
-    sub: ds.voice.number === '--' ? '暂无'
-      : (Number(ds.voice.number) === 0 ? '未包含'
-        : (voiceRemainPct != null ? Math.round(voiceRemainPct * 100) + '% 剩余' : '剩余')),
-  }));
-  return [feeCard, flowCard, dirCard, voiceCard];
-}
-
-function buildDash(family, title, ds) {
-  const small = family === 'systemSmall';
-  const large = family === 'systemLarge' || family === 'systemExtraLarge';
-  const layout = small ? 'small' : (large ? 'large' : 'medium');
-  const cards = dashCards(ds, layout);
-  let body;
-  if (small) {
-    body = [
-      { type: 'stack', direction: 'row', gap: 5, flex: 1, children: [cards[0], cards[1], cards[3]] },
-      altStrip(ds, true),
-    ];
-  } else if (large) {
-    body = [
-      { type: 'stack', direction: 'row', gap: 7, flex: 1, children: cards },
-      dashboardLower(ds),
-    ];
-  } else {
-    body = [
-      { type: 'stack', direction: 'row', gap: 6, children: cards },
-      altStrip(ds, false),
-    ];
-  }
-  return {
-    type: 'widget',
-
-    refreshAfter: nextRefreshAfter(ds),
-    padding: small ? [11, 12] : (large ? [14, 16] : [13, 14]),
-    gap: 7,
-    backgroundColor: '#00000000',
-    children: [altHeader(title, ds, 12, small), ...body],
-  };
-}
-
-function iosRow(label, icon, color, value, unit, pctText, opt) {
-  const o = opt || {};
-  const col = (w, align, child) => ({
-    type: 'stack', direction: 'column', alignItems: align, width: w,
-    children: [child],
-  });
-  const children = [
-    { type: 'image', src: icon, width: o.iconSize || 9, height: o.iconSize || 9, color },
-    col(o.labelW || 46, 'start', t(label, o.labelSize || 8, 'medium', C.sub, { minScale: 0.6 })),
-    { type: 'spacer' },
-    col(o.valueW || 56, 'end', t(value, o.valueSize || 11, 'bold', C.txt, { minScale: 0.45, textAlign: 'right' })),
-  ];
-  if (unit) children.push(col(o.unitW || 18, 'start', t(unit, o.unitSize || 7, 'medium', C.sub)));
-  if (pctText) children.push(col(o.pctW || 30, 'end', t(pctText, o.pctSize || 8, 'semibold', color, { minScale: 0.6, textAlign: 'right' })));
-  return { type: 'stack', direction: 'row', alignItems: 'center', gap: 3, children };
-}
-
-function buildIos(family, title, ds) {
-  const small = family === 'systemSmall';
-  const large = family === 'systemLarge' || family === 'systemExtraLarge';
-  const p = ds.plan && ds.plan.percent != null ? ds.plan.percent : null;
-  const remainPct = p != null ? Math.max(0, Math.min(1, 1 - p)) : null;
-  const voiceRemain = ds.plan && ds.plan.voiceRemain != null ? Number(ds.plan.voiceRemain) : null;
-  const voiceTotal = ds.plan && ds.plan.voiceTotal != null ? Number(ds.plan.voiceTotal) : null;
-  const voicePct = voiceRemain != null && voiceTotal ? Math.max(0, Math.min(1, voiceRemain / voiceTotal)) : null;
-
-  const ringItems = [];
-  const strokeMain = large ? 8 : (small ? 6 : 7);
-  const strokeSub = large ? 6 : (small ? 5 : 6);
-  if (remainPct != null) ringItems.push({ pct: remainPct, color: C.flow, stroke: strokeMain });
-  if (ds.directional && ds.directional.remain) {
-    ringItems.push({ pct: ds.directionalPct != null ? ds.directionalPct : 0, color: C.cyan, stroke: strokeSub });
-  }
-  if (voicePct != null) ringItems.push({ pct: voicePct, color: C.green, stroke: strokeSub });
-  if (!ringItems.length) ringItems.push({ pct: 0, color: C.flow, stroke: strokeMain });
-
-  const ringSize = small ? 56 : (large ? 72 : 68);
-
-  const feeBlock = {
-    type: 'stack', direction: 'column', alignItems: 'center', gap: 0,
-    children: [
-      t('剩余话费', 7, 'medium', C.sub, { minScale: 0.6 }),
-      {
-        type: 'stack', direction: 'row', alignItems: 'end', gap: 1,
-        children: [
-          t('¥' + ds.fee.number, 12, 'bold', C.txt, { minScale: 0.45 }),
-          t('元', 6.5, 'medium', C.sub),
-        ],
-      },
-    ],
-  };
-
-  const rowOpt = small
-    ? { labelSize: 7, valueSize: 10, unitSize: 6.5, iconSize: 8, labelW: 32, valueW: 40, unitW: 14 }
-    : (large
-      ? { labelSize: 10, valueSize: 17, unitSize: 8.5, pctSize: 10, iconSize: 11, labelW: 50, valueW: 72, unitW: 20, pctW: 32 }
-      : { labelSize: 9, valueSize: 13, unitSize: 7.5, pctSize: 9, iconSize: 10, labelW: 46, valueW: 64, unitW: 20, pctW: 34 });
-
-  const rows = [
-    iosRow('剩余话费', 'sf-symbol:yensign.circle.fill', C.fee, '¥' + ds.fee.number, '元', '', rowOpt),
-  ];
-  rows.push(iosRow('剩余流量', 'sf-symbol:wifi', C.flow, ds.flow.number, ds.flow.unit,
-    (!small && remainPct != null) ? Math.round(remainPct * 100) + '%' : '', rowOpt));
-  if (!small) {
-    if (ds.directional && ds.directional.remain) {
-      rows.push(iosRow('定向流量', 'sf-symbol:arrow.triangle.branch', C.cyan,
-        ds.directional.remain.number, ds.directional.remain.unit,
-        ds.directionalPct != null ? Math.round(ds.directionalPct * 100) + '%' : '', rowOpt));
-    } else if (ds.otherUsedMB != null) {
-      const other = formatFlow(Math.round(ds.otherUsedMB * 1024));
-      rows.push(iosRow('其他流量', 'sf-symbol:chart.pie.fill', C.cyan, other.number, other.unit, '已用', rowOpt));
-    }
-  }
-  rows.push(iosRow('剩余语音', 'sf-symbol:phone.fill', C.green, ds.voice.number, ds.voice.unit,
-    (!small && voicePct != null) ? Math.round(voicePct * 100) + '%' : '', rowOpt));
-
-  const ringCol = {
-    type: 'stack', direction: 'column', alignItems: 'center', gap: 1,
-    children: [
-      { type: 'image', src: ringsSvg(ringItems, ringSize), width: ringSize, height: ringSize },
-      ...(small ? [] : []),
-    ],
-  };
-
-  const account = null;
-  const today = todayFlowUsage(ds.history);
-  const todayUsed = today.value == null ? null : formatFlow(today.value);
-  const remainRaw = ds.plan && ds.plan.remain != null ? ds.plan.remain : null;
-  const enough = remainRaw != null && today.value ? Math.max(0, Math.floor(remainRaw / today.value)) : null;
-
-  const smallRight = {
-    type: 'stack', direction: 'column', gap: 3, flex: 1,
-    children: [
-      { type: 'image', src: historySvg(today.history, C.flow, 80, 18), width: 50, height: 14 },
-      t('今日 ' + (todayUsed ? todayUsed.number + ' ' + todayUsed.unit : '—'), 7.5, 'medium', C.txt, { minScale: 0.5 }),
-      t(enough != null ? '预计 ' + enough + ' 天 ✓' : '预计 —', 7.5, 'semibold', C.green, { minScale: 0.5 }),
-    ],
-  };
-
-  const body = small
-    ? [
-        {
-          type: 'stack', direction: 'row', alignItems: 'center', gap: 8,
-          children: [ringCol, smallRight],
-        },
-        { type: 'stack', direction: 'column', gap: 3, children: rows },
-      ]
-    : [
-        {
-          type: 'stack',
-          direction: 'row',
-          alignItems: 'center',
-          gap: large ? 14 : 10,
-          ...(large ? { flex: 1 } : {}),
-          children: [
-            ringCol,
-            { type: 'stack', direction: 'column', gap: large ? 10 : 7, flex: 1, children: rows },
-          ],
-        },
-        ...(large ? [dashboardLower(ds)] : [altStrip(ds, false)]),
-        ...(account ? [account] : []),
-      ];
-
-  return {
-    type: 'widget',
-
-    refreshAfter: nextRefreshAfter(ds),
-    padding: small ? [9, 11] : (large ? [14, 16] : [12, 14]),
-    gap: small ? 4 : 7,
-    backgroundColor: '#00000000',
-    children: [altHeader(title, ds, 12, small), ...body],
-  };
-}
-
 async function handleManualRefresh(ctx) {
   try {
     // 把缓存标记为过期，loadData 才会真正发起请求
@@ -2442,15 +1548,9 @@ async function handleWidget(ctx) {
   }
 
   const family = ctx.widgetFamily || 'systemSmall';
-  if (family.startsWith('accessory')) return buildLock(title, ds, family);
-  // 显示样式：classic = 当前样式，dash = 仪表盘版，ios = 圆环列表版
-  const uiStyle = String((ctx.env && ctx.env.cuUiStyle) || 'classic').toLowerCase();
-  if (uiStyle === 'dash' || uiStyle === 'ios') {
-    return uiStyle === 'dash' ? buildDash(family, title, ds) : buildIos(family, title, ds);
-  }
-  if (family === 'systemMedium') return liquidGlassWidget(buildMedium(title, ds, result.fromCache));
-  if (family === 'systemLarge' || family === 'systemExtraLarge') return liquidGlassWidget(buildLarge(title, ds, result.fromCache));
-  return liquidGlassWidget(buildSmall(title, ds, result.fromCache));
+  if (family.startsWith('accessory')) return buildLock(ds, family);
+  const style = String((ctx.env && ctx.env.cuUiStyle) || 'classic').toLowerCase();
+  return homeWidget(title, ds, family, style);
 }
 export default async function(ctx) {
   if (ctx && ctx.response) { await handleMiniResponse(ctx); return; }

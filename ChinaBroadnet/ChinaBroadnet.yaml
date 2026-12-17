@@ -1,5 +1,5 @@
 name: 中国广电小组件
-description: 打开中国广电 App、微信或支付宝小程序查询一次即可自动读取｜更新时间：2026-11-04 21:10（北京时间）
+description: 打开中国广电 App、微信或支付宝小程序查询一次即可自动读取｜更新时间：2026-12-17 18:13（北京时间）
 author: wuhuhuuuu
 icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/ChinaBroadcastNetwork.png
 
@@ -42,7 +42,7 @@ compat_arguments_schema:
       - 'false'
   cbUiStyle:
     name: 显示样式
-    description: classic = 当前样式；dash = 仪表盘版（四宫格卡片）；ios = iOS 风格（圆环 + 列表）
+    description: classic = 流量大字与余量条；dash = 四项指标卡片；ios = 余量圆环与明细列表
     default_value: 'classic'
     options:
       - classic

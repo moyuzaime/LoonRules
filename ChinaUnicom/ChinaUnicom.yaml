@@ -1,5 +1,5 @@
 name: 中国联通小组件
-description: 打开中国联通 App 余量页或微信「余量查询」页查询一次即可自动读取｜更新时间：2026-11-22 10:30（北京时间）
+description: 打开中国联通 App 余量页或微信「余量查询」页查询一次即可自动读取｜更新时间：2026-12-17 18:13（北京时间）
 author: iBL3ND
 homepage: https://github.com/moyuzaime/LoonRules/tree/main/ChinaUnicom
 icon: https://iili.io/nEuB6Jt.png
@@ -31,7 +31,7 @@ compat_arguments_schema:
       - 'false'
   cuUiStyle:
     name: 显示样式
-    description: classic = 当前样式；dash = 仪表盘版（四宫格卡片）；ios = iOS 风格（圆环 + 列表）
+    description: classic = 流量大字与余量条；dash = 四项指标卡片；ios = 余量圆环与明细列表
     default_value: 'classic'
     options:
       - classic
