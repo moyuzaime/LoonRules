@@ -16,7 +16,7 @@ Loon 侧文件仍是唯一的数据源，`Egern/` 是生成产物（与 `Rules/`
 - 索引与订阅入口：[Egern/Rules/INDEX.md](../Egern/Rules/INDEX.md)（自动生成，含全部 Unified 分类的 Raw URL）
 - 转换报告：[Egern/Rules/CONVERSION.md](../Egern/Rules/CONVERSION.md)（类型映射统计、未支持规则、去重与 no-resolve 说明，自动生成）
 - `Custom/` 下仅含注释的模板（Direct/Proxy/Reject/ExactDomain）同样输出：生成的文件只有注释、
-  无生效规则，可直接在其上按 egern 集合键填写自己的规则。
+  无生效规则。请在对应的 Loon 源文件中维护，避免生成时覆盖改动。
 
 ## 规则集格式（Egern YAML）
 
@@ -67,8 +67,8 @@ Egern 规则集无法表达以下 Loon 类型，转换时**原样保留**在输�
 ## 其他转换约定
 
 - 文件头注释（`# 统一规则库 | 分类…`、`# 合并来源…`、`# 说明…`、`# 规则数…`）原样保留为 YAML 注释。
-- 逐条 `# 目标:` 注释是 Loon 订阅端的生成元数据，不写入 egern 输出。
-- 同一集合内完全相同的值去重（例如 `IP-CIDR,x,no-resolve` 与 `IP-CIDR,x` 两个变体合并为一条，语义不变）。
+- 正文中的逐条目标注释会被跳过，首条目标注释作为文件头保留。
+- 同一集合内完全相同的值去重（例如 `IP-CIDR,x,no-resolve` 与 `IP-CIDR,x` 两个变体合并为一条，文件级解析开关按去重前的输入判断）。
 - 输出文件为 UTF-8、LF 行尾。
 
 ## 在 Egern 中使用
@@ -76,7 +76,7 @@ Egern 规则集无法表达以下 Loon 类型，转换时**原样保留**在输�
 按需要引用 Raw URL（与仓库内其他 `rule_set` 用法一致），例如统一库 Apple 分类：
 
 ```text
-https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/Apple.yaml
+https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/apple.yaml
 ```
 
 在 egern 配置的规则段中把该 URL 加为 `rule_set` 项，策略/行为在引用处按你的既有配置写法指定。
@@ -92,7 +92,7 @@ https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/A
 
 ```bash
 python scripts/loon2egern.py
+python scripts/gen_comparison.py
 ```
 
-脚本幂等、仅标准库、输出确定性（不写时间戳，重跑无变化不产生 diff）；
-自用规则约定 Loon 与 Egern 两个版本一并生成、一并提交。
+两个脚本按相对路径稳定排序，只替换内容发生变化的文件。删除或清空源文件后，转换器会清理对应目录下带有一致来源标记的旧 YAML，保留手写文件。

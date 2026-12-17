@@ -11,9 +11,7 @@
 | 来源一 | [QuixoticHeart/rule-set](https://github.com/QuixoticHeart/rule-set/tree/ruleset) | `ruleset` 分支 `loon/` 目录，约 52 个 `.list` | GPL-3.0 |
 | 来源二 | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Loon) | `master` 分支 `rule/Loon/` 下 **689 个分类 / 815 个 `.list`**（含 `Cloud`、`Game` 等分组目录里的子分类） | GPL-2.0 |
 
-实测（2026-11-26）：来源一 52 个文件 / 434,043 条规则；来源二 689 个分类 / 815 个文件 /
-282,715 条规则 + 1,330,757 条域名列表；统一库 712 个分类 / 2,026,453 条规则。
-加入逐条注释后 `Rules/` 约 198 MB（压缩后 git 包约 47 MB）。
+当前分类数和规则条数见 [Loon 索引概览](../Rules/INDEX.md#概览)，文件指纹见[同步清单](../Rules/.sync-manifest.json)。
 
 只提取 Loon 规则：来源一里 Surge / Clash / Shadowrocket / Quantumult X / Egern / sing-box 等
 目录一律忽略；来源二只取 `rule/Loon/`（其他工具的 `rule/` 子目录不处理）。
@@ -35,7 +33,7 @@ Rules/
 │           └── 360Cloud_Resolve.list
 ├── Unified/                          # 统一规则库：同名分类合并去重，来源一优先
 │   ├── abema.list
-│   └── Apple.list
+│   └── apple.list
 ├── INDEX.md                          # 自动生成的索引 + 一键导入链接
 ├── CONFLICTS.md                      # 去重统计、跨来源类型冲突、失败清单
 └── .sync-manifest.json               # 机器可读清单（路径/条数/字节/sha256/上游地址）
@@ -74,11 +72,11 @@ DOMAIN,abematv.akamaized.net
 
 ```text
 来源一：GitHub API 读取 ruleset 分支 loon/ 文件树
-        └─ API 失败 → 解析 ruleset 分支 README 里的 loon 链接
+        └─ API 失败 → 解析 README 里的 loon 链接，并复查已有文件
         └─ 逐个 raw 下载
 
 来源二：GitHub API 读取 rule/Loon 的 tree sha，再用 Git Trees API 递归列出全部 .list
-        └─ API 失败 → 读取 rule/Loon 顶层目录，按固定后缀逐个探测
+        └─ API 失败 → 读取 rule/Loon 顶层目录，按固定后缀探测并复查已有嵌套路径
         └─ 按 `<dir>/<stem>{,_Domain,_Resolve}.list` 归组后逐个 raw 下载
 ```
 
@@ -96,10 +94,10 @@ DOMAIN,abematv.akamaized.net
 - **统一库**：先来源一、后来源二逐条合入；重复项保留来源一
   （`CONFIG['unified']['priority']` 可调整）。
 - **类型冲突**：同一域名在两个来源里类型不同（如 `DOMAIN` 与 `DOMAIN-SUFFIX`）时，
-  统一库保留来源一的写法，并把冲突写入 `Rules/CONFLICTS.md`。
-- **防误删**：分类整体失败（三个文件都取不到或网络错误）、或失败超过 20% 时，
-  脚本中止且不写文件；`--limit` 调试模式也不做删除。
-- **上游删除**：上游确实下架的规则集/分类会被清理；失败的名字会保留旧文件。
+  统一库按来源顺序保留两种规则，并把差异写入 `Rules/CONFLICTS.md`。
+- **下载保护**　完整同步中任一规则文件下载失败或缺少有效规则时，在写入前中止，保留已有镜像、统一库和索引。
+- **上游删除**　文件树完整且同步成功后才清理带有镜像或统一库生成标记的已下架规则。回退列表会复查本地已有路径，避免漏掉分组子目录。
+- **试运行**　`--dry-run` 或 `--limit N` 只统计，不改动规则、清单或索引。传入 `--summary-out` 时仍会按指定位置写入统计 JSON。
 
 ## 5. 定时任务
 
@@ -114,7 +112,7 @@ DOMAIN,abematv.akamaized.net
 每次任务按顺序执行：`scripts/sync.py` 同步 Loon 规则 → `scripts/loon2egern.py`
 把全部规则转换为 Egern 版本（`Egern/`，见 [docs/EGERN_RULES.md](EGERN_RULES.md)）→
 `scripts/gen_comparison.py` 更新双平台对照表 [RULES_COMPARISON.md](../RULES_COMPARISON.md)；
-两个转换脚本输出确定性（不写时间戳），规则无变化时不产生 diff。
+提交前自动运行离线测试，检查规则指纹、转换配对和链接。选择 `dry_run` 时只执行抓取和统计。
 
 选 08:00 的原因：来源一每天 07:30（北京时间）自动构建，08:00 抓取能拿到当天最新结果。
 
@@ -130,7 +128,7 @@ python scripts/sync.py --repo-root . --dry-run
 # 完整生成
 python scripts/sync.py --repo-root . --summary-out /tmp/sync.json
 
-# 只处理前 3 个文件/分类（调试）
+# 只统计前 3 个文件/分类（调试）
 python scripts/sync.py --repo-root . --limit 3
 ```
 
@@ -146,7 +144,7 @@ python scripts/sync.py --repo-root . --limit 3
 2. 也可以把 raw 地址直接加进「远程规则订阅」，例如：
 
    ```text
-   https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Rules/Unified/Apple.list
+   https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Rules/Unified/apple.list
    ```
 
 3. 规则文件只负责「匹配」，**策略在 Loon 的订阅项里单独指定**（直连 / 代理 / 拦截）。

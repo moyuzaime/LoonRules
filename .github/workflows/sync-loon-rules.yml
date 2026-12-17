@@ -40,10 +40,15 @@ jobs:
 
       - name: Sync rules
         env:
+          DRY_RUN: ${{ inputs.dry_run }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONUNBUFFERED: "1"
         run: |
-          python scripts/sync.py \
+          args=()
+          if [[ "$DRY_RUN" == "true" ]]; then
+            args+=(--dry-run)
+          fi
+          python scripts/sync.py "${args[@]}" \
             --repo-root . \
             --summary-out "$RUNNER_TEMP/sync-summary.json"
 
@@ -60,6 +65,10 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: |
           python scripts/gen_comparison.py .
+
+      - name: Check generated files and import links
+        if: ${{ !inputs.dry_run }}
+        run: python -m unittest discover -s test -v
 
       - name: Write job summary
         if: always()

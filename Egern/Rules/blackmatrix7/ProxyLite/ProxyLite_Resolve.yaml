@@ -892,7 +892,7 @@ domain_suffix_set:
 - zyxel.com
 domain_keyword_set:
 - .pinterest.
-- 1e100
+- '1e100'
 - abema
 - appledaily
 - avtb

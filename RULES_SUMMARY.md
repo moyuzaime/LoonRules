@@ -16,7 +16,7 @@ ProxyRules/
 ├── RULES_COMPARISON.md            # 全部规则 Loon/Egern 对照表（点击直达导入）
 ├── ChinaUnicom/                   # Egern 中国联通小组件模块（YAML + 脚本）
 ├── ChinaBroadnet/                 # Egern 中国广电小组件模块（YAML + 脚本）
-├── test/                          # Egern 模块冒烟测试
+├── test/                          # 规则、订阅链接及 Egern 模块测试
 ├── Custom/                        # 远程规则集（.list）
 │   ├── 18comic.list               # 禁漫天堂（已启用）
 │   ├── Picacomic.list             # 哔咔（已启用）
@@ -39,7 +39,7 @@ ProxyRules/
 │   └── Rules/INDEX.md             # Egern 索引 + 转换报告
 ├── Plugins/AdBlock/               # 去广告插件
 ├── docs/                          # EGERN_RULES / EGERN_MODULES / THIRD_PARTY_RULES
-└── scripts/                       # sync.py / loon2egern.py / gen_comparison.py
+└── scripts/                       # 规则同步、转换、对照表生成与文件写入工具
 ```
 
 ## 2. 已启用的规则（共 7 个文件、57 条规则）
@@ -143,7 +143,7 @@ MITM 需要的域名：`huangguo.video`、`huangguoai.com`、`2048ai.vip`。
 | --- | --- | --- |
 | `Rules/QuixoticHeart/` | QuixoticHeart/rule-set（`ruleset` 分支 `loon/`） | 约 52 个规则集镜像 |
 | `Rules/blackmatrix7/` | blackmatrix7/ios_rule_script（`master` 分支 `rule/Loon/`） | 689 个分类 / 815 个文件，保留上游目录与文件名（`.list` / `_Domain.list` / `_Resolve.list`） |
-| `Rules/Unified/` | 上述两个来源 | 按分类合并去重，来源一优先；冲突见 `Rules/CONFLICTS.md` |
+| `Rules/Unified/` | 上述两个来源 | 同类型重复项优先采用来源一，类型不同则保留两种；详见 `Rules/CONFLICTS.md` |
 | `Rules/INDEX.md` | — | 自动生成的索引与一键导入链接 |
 
 - 定时：GitHub Actions `.github/workflows/sync-loon-rules.yml`，每天 08:00（北京时间）。

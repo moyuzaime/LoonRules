@@ -1,0 +1,37 @@
+name: Repository checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Check rule pipeline, manifests and links
+        run: python -m unittest discover -s test -v
+      - name: Check widgets and plugin scripts
+        run: |
+          node test/unicom-mini-replay.smoke.mjs
+          node test/widget-layout.smoke.mjs
+          for file in Plugins/*/*.js; do node --check "$file"; done
+      - name: Verify generated outputs are current
+        run: |
+          python scripts/loon2egern.py
+          python scripts/gen_comparison.py
+          git diff --exit-code --stat -- Egern RULES_COMPARISON.md
+          test -z "$(git ls-files --others --exclude-standard -- Egern RULES_COMPARISON.md)"

@@ -5,7 +5,7 @@
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/blackmatrix7/Proxy/Proxy_Resolve.list
 domain_keyword_set:
 - 1drv
-- 1e100
+- '1e100'
 - abema
 - appledaily
 - avtb

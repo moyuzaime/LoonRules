@@ -9,7 +9,7 @@
    - 文件以 GitHub raw 方式逐个下载。
 
 2. blackmatrix7/ios_rule_script
-   - 分支 master，目录 rule/Loon/，共 668 个分类目录。
+   - 分支 master，目录 rule/Loon/，按分类目录镜像。
    - 每个分类通常包含：
        <Category>.list         规则（DOMAIN-KEYWORD / USER-AGENT / IP-CIDR 等）
        <Category>_Domain.list  域名列表（.example.com 表示后缀，example.com 表示精确）
@@ -32,7 +32,7 @@
   * 单个文件内：完全相同的 (规则类型, 值, 参数) 只保留第一次出现，顺序不变；
     域名列表文件按整行去重。
   * 统一库：分类名归一化（忽略大小写与标点）后合并；先来源一、后来源二，
-    重复项保留来源一；同一域名在两边类型不同时记入 CONFLICTS.md，保留来源一。
+    重复项保留来源一；同一域名在两边类型不同时记入 CONFLICTS.md，保留两种匹配方式。
 
 仅依赖 Python 标准库，可在 GitHub Actions ubuntu-latest 或本地直接运行。
 """
@@ -53,6 +53,12 @@ from collections import OrderedDict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from pathlib import Path
+
+if __package__:
+    from .rule_files import write_if_changed
+else:
+    from rule_files import write_if_changed
+
 
 # --------------------------------------------------------------------------
 # 配置（如需换源/换目录，改这里即可）
@@ -365,12 +371,15 @@ def load_blackmatrix7_descriptions() -> dict[str, str]:
 # --------------------------------------------------------------------------
 
 
-def list_quixoticheart_files() -> list[str]:
+def list_quixoticheart_files(previous: set[str]) -> list[str]:
     """先走 GitHub API 树，失败则回退到 README 里的 loon 链接。"""
     api = config_value("quixoticheart", "tree_api")
     try:
         payload = fetch_text(api)
-        tree = json.loads(payload).get("tree", [])
+        listing = json.loads(payload)
+        if listing.get("truncated"):
+            raise FetchError("Git Trees 结果被截断")
+        tree = listing.get("tree", [])
         names = sorted(
             {
                 Path(item["path"]).name
@@ -389,11 +398,11 @@ def list_quixoticheart_files() -> list[str]:
     names = sorted(set(re.findall(r"/loon/([^/\s)\"'<>]+\.list)", readme or "")))
     if not names:
         raise FetchError("QuixoticHeart：无法从 API 或 README 取得 loon/ 文件列表")
-    return names
+    return sorted(previous.union(names))
 
 
-def fetch_source_quixoticheart(limit: int | None = None) -> tuple[dict, list[str]]:
-    names = list_quixoticheart_files()
+def fetch_source_quixoticheart(previous: set[str], limit: int | None = None) -> tuple[dict, list[str]]:
+    names = list_quixoticheart_files(previous)
     if limit:
         names = names[:limit]
     raw_base = config_value("quixoticheart", "raw_base").rstrip("/") + "/"
@@ -405,6 +414,8 @@ def fetch_source_quixoticheart(limit: int | None = None) -> tuple[dict, list[str
         url = f"{raw_base}loon/{urllib.parse.quote(name)}"
         text = fetch_text(url)
         cleaned = clean_rules(text)
+        if not cleaned.rules:
+            raise FetchError(f"{name} 没有有效规则")
         base = name[: -len(CONFIG["quixoticheart"]["ext"])] if name.endswith(
             CONFIG["quixoticheart"]["ext"]
         ) else name
@@ -462,12 +473,12 @@ def fetch_source_quixoticheart(limit: int | None = None) -> tuple[dict, list[str
 SUFFIX_RE = re.compile(r"^(?P<stem>.+?)(?P<suffix>_Domain|_Resolve)?\.list$")
 
 
-def list_blackmatrix7_files() -> list[str]:
+def list_blackmatrix7_files(previous: set[str]) -> list[str]:
     """返回 rule/Loon 下全部 .list 的相对路径。
 
     形如 `Apple/Apple.list`、`Cloud/AkamaiCloud/AkamaiCloud.list`。
     优先用 Git Trees API 一次列出（2 次 API 调用）；失败时回退为逐目录按固定后缀探测，
-    此时会漏掉 Cloud 这类「分组目录」下的子分类，但不会漏掉顶层分类。
+    回退时一并探测已有的嵌套路径，无法确认完整性时取消写入。
     """
     tree_api = config_value("blackmatrix7", "tree_api")
     try:
@@ -491,19 +502,17 @@ def list_blackmatrix7_files() -> list[str]:
 
     listing = json.loads(fetch_text(config_value("blackmatrix7", "listing_api")))
     base = config_value("blackmatrix7", "raw_base").rstrip("/") + "/"
-    paths: list[str] = []
+    # 顶层目录枚举无法发现嵌套分类。保留已有路径，交给下载阶段逐个确认；
+    # 只有完整的 Git 树才能确认文件确实已被上游删除。
+    paths = previous.copy()
     for item in listing:
         if item.get("type") != "dir":
             continue
         category = item["name"]
         for suffix in CONFIG["blackmatrix7"]["suffixes"]:
-            filename = f"{category}{suffix}.list"
-            url = f"{base}{urllib.parse.quote(category)}/{urllib.parse.quote(filename)}"
-            try:
-                if fetch_text(url, retries=1, allow_404=True):
-                    paths.append(f"{category}/{filename}")
-            except FetchError:
-                continue
+            rel = f"{category}/{category}{suffix}.list"
+            if rel not in paths and fetch_text(base + urllib.parse.quote(rel), allow_404=True) is not None:
+                paths.add(rel)
     if not paths:
         raise FetchError("blackmatrix7：无法取得 rule/Loon 下的 .list 文件列表")
     return sorted(paths)
@@ -523,8 +532,8 @@ def group_blackmatrix7_files(paths: list[str]) -> "OrderedDict[tuple[str, str], 
     return groups
 
 
-def fetch_source_blackmatrix7(limit: int | None = None) -> tuple[dict, list[dict], list[str], dict]:
-    paths = list_blackmatrix7_files()
+def fetch_source_blackmatrix7(previous: set[str], limit: int | None = None) -> tuple[dict, list[dict], list[str], dict]:
+    paths = list_blackmatrix7_files(previous)
     groups = group_blackmatrix7_files(paths)
     if limit:
         groups = OrderedDict(list(groups.items())[:limit])
@@ -557,6 +566,7 @@ def fetch_source_blackmatrix7(limit: int | None = None) -> tuple[dict, list[dict
                 continue
             texts[rel] = text
 
+    futures.clear()  # 下载完成后不再通过 Future 保留所有响应正文
     mirror: dict[str, dict] = {}
     unified_items: list[dict] = []
     missing: list[str] = []
@@ -582,7 +592,7 @@ def fetch_source_blackmatrix7(limit: int | None = None) -> tuple[dict, list[dict
                 continue
             filename = files[suffix]
             rel = f"{directory}/{filename}"
-            text = texts[rel]
+            text = texts.pop(rel)
             parts.append(text)
             url = base + urllib.parse.quote(rel, safe="/")
             if suffix == "_Domain":
@@ -595,6 +605,8 @@ def fetch_source_blackmatrix7(limit: int | None = None) -> tuple[dict, list[dict
                 kind, label = "rules", "规则数"
                 totals["rules"] += count
                 totals["unparsed"] += cleaned.unparsed
+            if not count:
+                raise FetchError(f"{rel} 没有有效规则，取消同步")
             totals["duplicates"] += duplicates
             totals["files"] += 1
             desc = descriptions.get(stem, "")
@@ -668,50 +680,28 @@ def render_file(header: list[str], lines: list[str], note: str | None = None) ->
     return f"{head}\n{body}\n"
 
 
-def write_if_changed(path: Path, text: str) -> bool:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists():
-        try:
-            if path.read_text(encoding="utf-8") == text:
-                return False
-        except UnicodeDecodeError:
-            pass
-    path.write_text(text, encoding="utf-8", newline="\n")
-    return True
-
-
-def prune_stale(directory: Path, keep: set[str], extensions: tuple[str, ...]) -> list[str]:
-    """删除目录中不在 keep 里的文件（顶层）。"""
-    removed: list[str] = []
-    if not directory.is_dir():
-        return removed
-    for path in sorted(directory.iterdir()):
-        if not path.is_file() or path.suffix not in extensions:
+def prune_tree(directory: Path, keep: set[str]) -> list[Path]:
+    """只清理当前生成器写入、上游不再提供的规则。"""
+    removed = []
+    for path in directory.rglob("*.list"):
+        if path.is_symlink() or not path.is_file() or path.relative_to(directory).as_posix() in keep:
             continue
-        if path.name not in keep:
-            path.unlink()
-            removed.append(str(path))
-    return removed
-
-
-def prune_tree(directory: Path, keep: set[str], extensions: tuple[str, ...]) -> list[str]:
-    """删除目录树中不在 keep（相对路径）里的文件，并清理空目录。"""
-    removed: list[str] = []
-    if not directory.is_dir():
-        return removed
-    for path in sorted(directory.rglob("*")):
-        if not path.is_file() or path.suffix not in extensions:
+        with path.open("rb") as f:
+            first = f.readline().decode("utf-8-sig", errors="replace")
+        if not first.startswith(("# 统一规则库 | 分类: ", "# 来源: QuixoticHeart/rule-set@",
+                                 "# 来源: blackmatrix7/ios_rule_script ")):
             continue
-        rel = path.relative_to(directory).as_posix()
-        if rel not in keep:
-            path.unlink()
-            removed.append(str(path))
-    for sub in sorted((p for p in directory.rglob("*") if p.is_dir()), key=lambda p: len(p.parts), reverse=True):
-        try:
-            if not any(sub.iterdir()):
-                sub.rmdir()
-        except OSError:
-            pass
+        path.unlink()
+        removed.append(path)
+    # 仅尝试移除本轮清理产生的空目录。
+    for path in removed:
+        parent = path.parent
+        while parent != directory:
+            try:
+                parent.rmdir()
+            except OSError:
+                break
+            parent = parent.parent
     return removed
 
 
@@ -720,75 +710,68 @@ def prune_tree(directory: Path, keep: set[str], extensions: tuple[str, ...]) -> 
 # --------------------------------------------------------------------------
 
 
+def merge_sources(group: list[tuple[str, dict]], stats: dict) -> tuple[list[str], dict]:
+    lines, seen, values = [], set(), {}
+    for source, item in group:
+        for line in item["lines"]:
+            parsed = parse_rule(line)
+            if parsed is None:
+                continue
+            if parsed in seen:
+                stats["duplicates_across_sources"] += 1
+                continue
+            seen.add(parsed)
+            lines.append(line)
+            rule_type, value, _params = parsed
+            if rule_type in DOMAIN_RULE_TYPES:
+                values.setdefault(value.lower(), []).append((rule_type, source))
+    return lines, values
+
+
 def build_unified(source_items: dict[str, list[dict]], priority: list[str]) -> tuple[dict[str, dict], dict]:
     """按归一化分类名合并多个来源，来源一优先。
 
     source_items[source] = [{"name": 分类名, "lines": [规则行, ...]}, ...]
     """
-    by_category: "OrderedDict[str, dict]" = OrderedDict()
-    stats = {
-        "duplicates_across_sources": 0,
-        "conflicts": [],
-        "source_files": {},
-    }
-
+    by_category = OrderedDict()
+    stats = {"duplicates_across_sources": 0, "conflicts": [], "source_files": {}}
     for source in priority:
         items = source_items.get(source, [])
         stats["source_files"][source] = len(items)
         for item in sorted(items, key=lambda entry: entry["name"].lower()):
-            key = canon_category(item["name"])
-            category = by_category.setdefault(
-                key,
-                {
-                    "display": item["name"],
-                    "description": "",
-                    "origin": {},
-                    "lines": [],
-                    "seen": set(),
-                    "values": {},
-                    "count": 0,
-                },
-            )
-            category["origin"][source] = item["name"]
-            if item.get("description") and not category["description"]:
-                category["description"] = item["description"]
-            for line in item["lines"]:
-                parsed = parse_rule(line)
-                if parsed is None:
-                    continue
-                rule_type, value, _params = parsed
-                if parsed in category["seen"]:
-                    stats["duplicates_across_sources"] += 1
-                    continue
-                category["seen"].add(parsed)
-                category["lines"].append(line)
-                category["count"] += 1
-                if rule_type in DOMAIN_RULE_TYPES:
-                    category["values"].setdefault(value.lower(), []).append((rule_type, source))
+            by_category.setdefault(canon_category(item["name"]), []).append((source, item))
 
-    unified: dict[str, dict] = {}
-    for category in by_category.values():
-        name = category["display"]
+    # 一次只为一个分类建立去重集合。单个来源的规则已经在下载阶段去重。
+    unified = {}
+    for group in by_category.values():
+        name = group[0][1]["name"]
+        origins = {source: item["name"] for source, item in group}
+        description = next((item["description"] for _, item in group if item.get("description")), "")
+        if len(group) == 1:
+            lines = group[0][1]["lines"]
+            values = {}
+        else:
+            lines, values = merge_sources(group, stats)
         origin_notes = []
         for source in priority:
-            if source in category["origin"]:
-                origin_notes.append(f"{CONFIG[source]['label']} {category['origin'][source]}")
+            if source in origins:
+                origin_notes.append(f"{CONFIG[source]['label']} {origins[source]}")
         header = [
             f"统一规则库 | 分类: {name}",
             "合并来源: " + "; ".join(origin_notes),
         ]
-        if category["description"]:
-            header.append(f"说明: {category['description']}")
-        header.append(f"规则数: {category['count']}")
+        if description:
+            header.append(f"说明: {description}")
+        header.append(f"规则数: {len(lines)}")
         unified[f"{name}{CONFIG['unified']['ext']}"] = {
             "name": name,
-            "description": category["description"],
-            "text": render_file(header=header, lines=category["lines"], note=name),
-            "rules": category["count"],
+            "description": description,
+            "text": render_file(header=header, lines=lines, note=name),
+            "rules": len(lines),
             "origins": origin_notes,
             "path": f"{CONFIG['unified']['out']}/{name}{CONFIG['unified']['ext']}",
         }
-        for value, occurrences in category["values"].items():
+        for value, occurrences in values.items():
             types = {item[0] for item in occurrences}
             sources = {item[1] for item in occurrences}
             # 只报告「两个来源对同一域名用了不同规则类型」的情况；
@@ -931,9 +914,8 @@ def build_conflicts(
         lines += [
             "## 类型冲突",
             "",
-            "同一域名在两个来源中使用不同规则类型。统一库保留来源一（QuixoticHeart）写法，"
-            "另一写法不再重复收录；如需以来源二为准，请修改 `scripts/sync.py` 中 "
-            "`CONFIG['unified']['priority']` 的顺序。",
+            "同一域名在两个来源中使用不同规则类型。统一库保留不同类型的规则，按来源优先级排列；"
+            "规则类型、值和参数均相同时只保留第一条。",
             "",
             "| 分类 | 域名 | 类型 | 明细 |",
             "| --- | --- | --- | --- |",
@@ -1041,20 +1023,23 @@ def log(message: str) -> None:
 
 def sync(repo_root: Path, *, limit: int | None = None, dry_run: bool = False) -> dict:
     started = time.time()
-    qx, qx_failed = fetch_source_quixoticheart(limit=limit)
-    bmx, bmx_items, bmx_missing, bmx_totals = fetch_source_blackmatrix7(limit=limit)
 
-    if limit is None:
-        # 防御：来源异常大面积失败时不要删除已有文件
-        if len(qx) == 0:
-            raise FetchError("QuixoticHeart：没有任何文件下载成功，保留现有文件并中止")
-        if len(bmx) == 0:
-            raise FetchError("blackmatrix7：没有任何文件下载成功，保留现有文件并中止")
-        if bmx_missing and bmx_totals["categories"] and len(bmx_missing) > bmx_totals["categories"] * 0.2:
-            raise FetchError(
-                f"blackmatrix7：缺失 {len(bmx_missing)} 个分类，超过 20%，"
-                "为避免误删保留现有文件并中止"
-            )
+    def previous(source: str) -> set[str]:
+        base = repo_root / CONFIG[source]["out"]
+        return {path.relative_to(base).as_posix() for path in base.rglob("*.list")}
+
+    # 抽样不能替换完整索引，也不能用残缺来源覆盖已合并的分类。
+    if limit is not None:
+        if limit <= 0:
+            raise ValueError("limit 必须大于 0")
+        dry_run = True
+    qx, qx_failed = fetch_source_quixoticheart(previous("quixoticheart"), limit=limit)
+    bmx, bmx_items, bmx_missing, bmx_totals = fetch_source_blackmatrix7(previous("blackmatrix7"), limit=limit)
+    if not qx or not bmx:
+        raise FetchError("没有取得两个来源的有效规则，取消同步")
+    if not dry_run and (qx_failed or bmx_missing):
+        raise FetchError(f"下载不完整，取消写入：来源一失败 {len(qx_failed)} 个文件，"
+                         f"来源二缺失 {len(bmx_missing)} 个分类")
 
     source_items = {
         "quixoticheart": [
@@ -1076,21 +1061,6 @@ def sync(repo_root: Path, *, limit: int | None = None, dry_run: bool = False) ->
         "blackmatrix7_categories": bmx_totals["categories"],
         "unified": sum(item["rules"] for item in unified.values()),
     }
-    qx_dupes = sum(item.get("duplicates", 0) for item in qx.values())
-    qx_unparsed = sum(item.get("unparsed", 0) for item in qx.values())
-    bmx_dupes = bmx_totals["duplicates"]
-    bmx_unparsed = bmx_totals["unparsed"]
-
-    index_text = build_index(qx, bmx, unified, totals)
-    conflicts_text = build_conflicts(
-        unified_stats,
-        {"duplicates": qx_dupes, "unparsed": qx_unparsed},
-        {"duplicates": bmx_dupes, "unparsed": bmx_unparsed},
-        qx_failed,
-        bmx_missing,
-    )
-    manifest_text = build_manifest(qx, bmx, unified, qx_failed, bmx_missing, totals)
-
     summary = {
         "quixoticheart_files": len(qx),
         "quixoticheart_rules": totals["quixoticheart"],
@@ -1110,30 +1080,31 @@ def sync(repo_root: Path, *, limit: int | None = None, dry_run: bool = False) ->
     if dry_run:
         return summary
 
-    changed: list[str] = []
-    for item in qx.values():
-        if write_if_changed(repo_root / item["path"], item["text"]):
-            changed.append(item["path"])
-    for item in bmx.values():
-        if write_if_changed(repo_root / item["path"], item["text"]):
-            changed.append(item["path"])
-    for item in unified.values():
-        if write_if_changed(repo_root / item["path"], item["text"]):
-            changed.append(item["path"])
+    qx_dupes = sum(item.get("duplicates", 0) for item in qx.values())
+    qx_unparsed = sum(item.get("unparsed", 0) for item in qx.values())
+    bmx_dupes = bmx_totals["duplicates"]
+    bmx_unparsed = bmx_totals["unparsed"]
 
-    # 清理上游已删除的规则集（--limit 调试模式或有失败时不做删除，避免误删）
-    if limit is None:
-        removed = prune_stale(repo_root / CONFIG["quixoticheart"]["out"], set(qx), (".list",))
-        if not bmx_missing:
-            removed += prune_tree(
-                repo_root / CONFIG["blackmatrix7"]["out"], set(bmx), (".list",)
-            )
-        if not bmx_missing and not qx_failed:
-            removed += prune_stale(
-                repo_root / CONFIG["unified"]["out"],
-                set(unified),
-                (CONFIG["unified"]["ext"],),
-            )
+    index_text = build_index(qx, bmx, unified, totals)
+    conflicts_text = build_conflicts(
+        unified_stats,
+        {"duplicates": qx_dupes, "unparsed": qx_unparsed},
+        {"duplicates": bmx_dupes, "unparsed": bmx_unparsed},
+        qx_failed,
+        bmx_missing,
+    )
+    manifest_text = build_manifest(qx, bmx, unified, qx_failed, bmx_missing, totals)
+
+    changed: list[str] = []
+    outputs = (("quixoticheart", qx), ("blackmatrix7", bmx), ("unified", unified))
+    for _, items in outputs:
+        for item in items.values():
+            if write_if_changed(repo_root / item["path"], item["text"]):
+                changed.append(item["path"])
+
+    # 只有完整同步才会到达这里。
+    for source, items in outputs:
+        removed = prune_tree(repo_root / CONFIG[source]["out"], set(items))
         changed.extend(os.path.relpath(path, repo_root) for path in removed)
 
     for rel_path, text in (
@@ -1151,11 +1122,13 @@ def sync(repo_root: Path, *, limit: int | None = None, dry_run: bool = False) ->
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="整合 QuixoticHeart 与 blackmatrix7 的 Loon 规则")
     parser.add_argument("--repo-root", default=str(Path(__file__).resolve().parent.parent))
-    parser.add_argument("--limit", type=int, default=None, help="只处理前 N 个文件/分类（调试用）")
+    parser.add_argument("--limit", type=int, default=None, help="只统计前 N 个文件/分类，不写入规则")
     parser.add_argument("--dry-run", action="store_true", help="只抓取统计，不写文件")
     parser.add_argument("--summary-out", default=None, help="把 JSON 统计写到该路径")
     args = parser.parse_args(argv)
 
+    if args.limit is not None and args.limit <= 0:
+        parser.error("--limit 必须大于 0")
     repo_root = Path(args.repo_root).resolve()
     try:
         summary = sync(repo_root, limit=args.limit, dry_run=args.dry_run)
