@@ -1,7 +1,15 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/disney.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/disney.list
 # 说明: 迪士尼 视频流媒体平台
-# 规则数: 236
+# 规则数: 222
+# 目标: disney
+DOMAIN,disney.my.sentry.io
+# 目标: disney
+DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
+# 目标: disney
+DOMAIN,espn.hb.omtrdc.net
+# 目标: disney
+DOMAIN,espndotcom.tt.omtrdc.net
 # 目标: disney
 DOMAIN-SUFFIX,112263.com
 # 目标: disney
@@ -19,17 +27,11 @@ DOMAIN-SUFFIX,abc.com
 # 目标: disney
 DOMAIN-SUFFIX,abcnews.com
 # 目标: disney
-DOMAIN-SUFFIX,abcnews.edgesuite.net
-# 目标: disney
-DOMAIN-SUFFIX,adobedtm.com
-# 目标: disney
 DOMAIN-SUFFIX,adventuresbydisney.com
 # 目标: disney
 DOMAIN-SUFFIX,babble.com
 # 目标: disney
 DOMAIN-SUFFIX,babyzone.com
-# 目标: disney
-DOMAIN-SUFFIX,bam.nr-data.net
 # 目标: disney
 DOMAIN-SUFFIX,bamgrid.com
 # 目标: disney
@@ -37,15 +39,7 @@ DOMAIN-SUFFIX,bamtech.net
 # 目标: disney
 DOMAIN-SUFFIX,beautyandthebeastmusical.co.uk
 # 目标: disney
-DOMAIN-SUFFIX,braze.com
-# 目标: disney
 DOMAIN-SUFFIX,callhulu.com
-# 目标: disney
-DOMAIN-SUFFIX,cdn.optimizely.com
-# 目标: disney
-DOMAIN-SUFFIX,conviva.com
-# 目标: disney
-DOMAIN-SUFFIX,d9.flashtalking.com
 # 目标: disney
 DOMAIN-SUFFIX,detpress.com
 # 目标: disney
@@ -99,8 +93,6 @@ DOMAIN-SUFFIX,disney.cz
 # 目标: disney
 DOMAIN-SUFFIX,disney.de
 # 目标: disney
-DOMAIN-SUFFIX,disney.demdex.net
-# 目标: disney
 DOMAIN-SUFFIX,disney.dk
 # 目标: disney
 DOMAIN-SUFFIX,disney.es
@@ -122,8 +114,6 @@ DOMAIN-SUFFIX,disney.io
 DOMAIN-SUFFIX,disney.it
 # 目标: disney
 DOMAIN-SUFFIX,disney.my
-# 目标: disney
-DOMAIN-SUFFIX,disney.my.sentry.io
 # 目标: disney
 DOMAIN-SUFFIX,disney.nl
 # 目标: disney
@@ -221,8 +211,6 @@ DOMAIN-SUFFIX,disneyplus.bn5x.net
 # 目标: disney
 DOMAIN-SUFFIX,disneyplus.com
 # 目标: disney
-DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net
-# 目标: disney
 DOMAIN-SUFFIX,disneyprivacycenter.com
 # 目标: disney
 DOMAIN-SUFFIX,disneyredirects.com
@@ -245,11 +233,7 @@ DOMAIN-SUFFIX,disneytvajobs.com
 # 目标: disney
 DOMAIN-SUFFIX,disneyworld-go.com
 # 目标: disney
-DOMAIN-SUFFIX,dlp-media.com
-# 目标: disney
 DOMAIN-SUFFIX,dmed.technology
-# 目标: disney
-DOMAIN-SUFFIX,dssedge.com
 # 目标: disney
 DOMAIN-SUFFIX,dssott.com
 # 目标: disney
@@ -263,17 +247,11 @@ DOMAIN-SUFFIX,espn.co.uk
 # 目标: disney
 DOMAIN-SUFFIX,espn.com
 # 目标: disney
-DOMAIN-SUFFIX,espn.hb.omtrdc.net
-# 目标: disney
 DOMAIN-SUFFIX,espn.net
 # 目标: disney
 DOMAIN-SUFFIX,espncdn.com
 # 目标: disney
-DOMAIN-SUFFIX,espndotcom.tt.omtrdc.net
-# 目标: disney
 DOMAIN-SUFFIX,espnqa.com
-# 目标: disney
-DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
 # 目标: disney
 DOMAIN-SUFFIX,findyourlimits.com
 # 目标: disney
@@ -373,8 +351,6 @@ DOMAIN-SUFFIX,huluusa.com
 # 目标: disney
 DOMAIN-SUFFIX,joinmaidez.com
 # 目标: disney
-DOMAIN-SUFFIX,js-agent.newrelic.com
-# 目标: disney
 DOMAIN-SUFFIX,lucasfilm.com
 # 目标: disney
 DOMAIN-SUFFIX,marvel.com
@@ -470,7 +446,3 @@ DOMAIN-SUFFIX,watchdisneyfe.com
 DOMAIN-SUFFIX,watchespn.com
 # 目标: disney
 DOMAIN-SUFFIX,wwwhuluplus.com
-# 目标: disney
-PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
-# 目标: disney
-PROCESS-NAME,com.disney.disneyplus

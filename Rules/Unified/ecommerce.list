@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ecommerce
 # 合并来源: QuixoticHeart/rule-set ecommerce
 # 说明: 电子商务平台
-# 规则数: 1543
+# 规则数: 1515
 # 目标: ecommerce
 DOMAIN,api-p.videomarket.jp
 # 目标: ecommerce
@@ -20,8 +20,6 @@ DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,a2z.org.cn
 # 目标: ecommerce
 DOMAIN-SUFFIX,abb.travel
-# 目标: ecommerce
-DOMAIN-SUFFIX,about.co.kr
 # 目标: ecommerce
 DOMAIN-SUFFIX,aboutamazon.cn
 # 目标: ecommerce
@@ -561,13 +559,7 @@ DOMAIN-SUFFIX,amazonses.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,amazonstudiosguilds.com
 # 目标: ecommerce
-DOMAIN-SUFFIX,amazontools.com
-# 目标: ecommerce
-DOMAIN-SUFFIX,amazontours.com
-# 目标: ecommerce
 DOMAIN-SUFFIX,amazontrust.com
-# 目标: ecommerce
-DOMAIN-SUFFIX,amazonuniversity.jobs
 # 目标: ecommerce
 DOMAIN-SUFFIX,amazonvideodirect.com
 # 目标: ecommerce
@@ -625,8 +617,6 @@ DOMAIN-SUFFIX,assoc-amazon.cn
 # 目标: ecommerce
 DOMAIN-SUFFIX,associates-amazon.com
 # 目标: ecommerce
-DOMAIN-SUFFIX,auction.co.kr
-# 目标: ecommerce
 DOMAIN-SUFFIX,audible.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,auto.ru
@@ -642,8 +632,6 @@ DOMAIN-SUFFIX,avito.ru
 DOMAIN-SUFFIX,avito.st
 # 目标: ecommerce
 DOMAIN-SUFFIX,avito.tech
-# 目标: ecommerce
-DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 # 目标: ecommerce
 DOMAIN-SUFFIX,avto.ru
 # 目标: ecommerce
@@ -672,8 +660,6 @@ DOMAIN-SUFFIX,awsautopilot.com
 DOMAIN-SUFFIX,awsautoscaling.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,awsbraket.com
-# 目标: ecommerce
-DOMAIN-SUFFIX,awscloud.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,awscommandlineinterface.com
 # 目标: ecommerce
@@ -1041,8 +1027,6 @@ DOMAIN-SUFFIX,ebay.ch
 # 目标: ecommerce
 DOMAIN-SUFFIX,ebay.cn
 # 目标: ecommerce
-DOMAIN-SUFFIX,ebay.co.krhe
-# 目标: ecommerce
 DOMAIN-SUFFIX,ebay.co.nz
 # 目标: ecommerce
 DOMAIN-SUFFIX,ebay.co.uk
@@ -1263,8 +1247,6 @@ DOMAIN-SUFFIX,ebayjewelry.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,ebayjob.com
 # 目标: ecommerce
-DOMAIN-SUFFIX,ebaykorea.com
-# 目标: ecommerce
 DOMAIN-SUFFIX,ebayla.org
 # 目标: ecommerce
 DOMAIN-SUFFIX,ebaylisting.com
@@ -1407,8 +1389,6 @@ DOMAIN-SUFFIX,eneba.games
 # 目标: ecommerce
 DOMAIN-SUFFIX,epinions.com
 # 目标: ecommerce
-DOMAIN-SUFFIX,esmplus.com
-# 目标: ecommerce
 DOMAIN-SUFFIX,etradebook.ru
 # 目标: ecommerce
 DOMAIN-SUFFIX,eu-consumer-empowerment.com
@@ -1463,8 +1443,6 @@ DOMAIN-SUFFIX,funpay.ru
 # 目标: ecommerce
 DOMAIN-SUFFIX,futureshop.ca
 # 目标: ecommerce
-DOMAIN-SUFFIX,g9.co.kr
-# 目标: ecommerce
 DOMAIN-SUFFIX,gameon-masters.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,gamewtb.com
@@ -1518,8 +1496,6 @@ DOMAIN-SUFFIX,gittigidiyorsikayet.com
 DOMAIN-SUFFIX,glitchprod.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,glitchproductions.store
-# 目标: ecommerce
-DOMAIN-SUFFIX,gmarket.co.kr
 # 目标: ecommerce
 DOMAIN-SUFFIX,gmossp-sp.jp
 # 目标: ecommerce
@@ -1877,8 +1853,6 @@ DOMAIN-SUFFIX,listinganalytics.net
 # 目标: ecommerce
 DOMAIN-SUFFIX,liveauction.com
 # 目标: ecommerce
-DOMAIN-SUFFIX,llnwd.net
-# 目标: ecommerce
 DOMAIN-SUFFIX,loveminiso.com.br
 # 目标: ecommerce
 DOMAIN-SUFFIX,magnoliaav.com.cn
@@ -1886,6 +1860,8 @@ DOMAIN-SUFFIX,magnoliaav.com.cn
 DOMAIN-SUFFIX,makeship.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,marketexecutive.net
+# 目标: ecommerce
+DOMAIN-SUFFIX,media-amazon.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,media-imdb.com
 # 目标: ecommerce
@@ -3056,35 +3032,3 @@ DOMAIN-SUFFIX,youtooz.com
 DOMAIN-SUFFIX,z.cn
 # 目标: ecommerce
 DOMAIN-SUFFIX,zappos
-# 目标: ecommerce
-IP-CIDR,13.32.0.0/15,no-resolve
-# 目标: ecommerce
-IP-CIDR,13.35.0.0/17,no-resolve
-# 目标: ecommerce
-IP-CIDR,18.184.0.0/15,no-resolve
-# 目标: ecommerce
-IP-CIDR,18.194.0.0/15,no-resolve
-# 目标: ecommerce
-IP-CIDR,18.208.0.0/13,no-resolve
-# 目标: ecommerce
-IP-CIDR,18.232.0.0/14,no-resolve
-# 目标: ecommerce
-IP-CIDR,52.200.0.0/13,no-resolve
-# 目标: ecommerce
-IP-CIDR,52.58.0.0/15,no-resolve
-# 目标: ecommerce
-IP-CIDR,52.74.0.0/16,no-resolve
-# 目标: ecommerce
-IP-CIDR,52.77.0.0/16,no-resolve
-# 目标: ecommerce
-IP-CIDR,52.84.0.0/15,no-resolve
-# 目标: ecommerce
-IP-CIDR,54.156.0.0/14,no-resolve
-# 目标: ecommerce
-IP-CIDR,54.226.0.0/15,no-resolve
-# 目标: ecommerce
-IP-CIDR,54.230.156.0/22,no-resolve
-# 目标: ecommerce
-IP-CIDR,54.93.0.0/16,no-resolve
-# 目标: ecommerce
-PROCESS-NAME,com.amazon.avod.thirdpartyclient

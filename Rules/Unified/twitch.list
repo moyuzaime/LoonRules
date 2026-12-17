@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: twitch
 # 合并来源: QuixoticHeart/rule-set twitch; blackmatrix7/ios_rule_script Twitch
 # 说明: Twitch 直播平台
-# 规则数: 62
+# 规则数: 61
 # 目标: twitch
 DOMAIN,d1g1f25tn8m2e6.cloudfront.net
 # 目标: twitch
@@ -65,8 +65,6 @@ DOMAIN-SUFFIX,live-video.net
 # 目标: twitch
 DOMAIN-SUFFIX,ttvnw.net
 # 目标: twitch
-DOMAIN-SUFFIX,twitch-ext.rootonline.de
-# 目标: twitch
 DOMAIN-SUFFIX,twitch.tv
 # 目标: twitch
 DOMAIN-SUFFIX,twitchcdn.net
@@ -74,6 +72,8 @@ DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchcon.com
 # 目标: twitch
 DOMAIN-SUFFIX,twitchsvc.net
+# 目标: twitch
+DOMAIN-SUFFIX,twitch-ext.rootonline.de
 # 目标: twitch
 DOMAIN-KEYWORD,ttvnw
 # 目标: twitch
@@ -100,8 +100,6 @@ IP-CIDR,52.223.224.0/19,no-resolve
 IP-CIDR,99.181.64.0/18,no-resolve
 # 目标: twitch
 IP-CIDR6,2402:2a80::/32,no-resolve
-# 目标: twitch
-PROCESS-NAME,tv.twitch.android.app
 # 目标: twitch
 IP-CIDR,103.53.48.0/23
 # 目标: twitch

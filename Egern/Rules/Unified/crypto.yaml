@@ -228,7 +228,6 @@ domain_suffix_set:
 - filecoin.io
 - flare.network
 - flashbots.net
-- fragment.com
 - ftx.com
 - fundingrates.xyz
 - gate.ac
@@ -426,6 +425,7 @@ domain_suffix_set:
 - zklighter.elliot.ai
 - zkscan.io
 - zksync.io
+- fragment.com
 domain_keyword_set:
 - binance
 - huobi

@@ -1,7 +1,9 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/games-cn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/games-cn.list
 # 说明: 游戏平台、游戏下载在中国大陆可直连的规则列表
-# 规则数: 99
+# 规则数: 95
+# 目标: games-cn
+DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 # 目标: games-cn
 DOMAIN,blzdist-d3.necdn.leihuo.netease.com
 # 目标: games-cn
@@ -17,8 +19,6 @@ DOMAIN,blzdist-wow.necdn.leihuo.netease.com
 # 目标: games-cn
 DOMAIN,dl.delivery.mp.microsoft.com
 # 目标: games-cn
-DOMAIN,dl.steam.ksyna.com
-# 目标: games-cn
 DOMAIN,epicgames-download1-1251447533.file.myqcloud.com
 # 目标: games-cn
 DOMAIN,gog.qtlglb.com
@@ -26,8 +26,6 @@ DOMAIN,gog.qtlglb.com
 DOMAIN,lv.queniujq.cn
 # 目标: games-cn
 DOMAIN,st-bak.viv.wanwang.space
-# 目标: games-cn
-DOMAIN,steampipe.steamcontent.tnkjmec.com
 # 目标: games-cn
 DOMAIN,tlu.dl.delivery.mp.microsoft.com
 # 目标: games-cn
@@ -56,8 +54,6 @@ DOMAIN-SUFFIX,bohejiasuqi.com
 DOMAIN-SUFFIX,ccspeed.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,client-update.queniuqe.com
-# 目标: games-cn
-DOMAIN-SUFFIX,cm.steampowered.com
 # 目标: games-cn
 DOMAIN-SUFFIX,csgo.com.cn
 # 目标: games-cn
@@ -143,8 +139,6 @@ DOMAIN-SUFFIX,nnbooster.com
 # 目标: games-cn
 DOMAIN-SUFFIX,oojsq.com
 # 目标: games-cn
-DOMAIN-SUFFIX,pdl.wow.battlenet.com.cn
-# 目标: games-cn
 DOMAIN-SUFFIX,qiyou.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,rmbgame.net
@@ -158,8 +152,6 @@ DOMAIN-SUFFIX,st.dl.pinyuncloud.com
 DOMAIN-SUFFIX,steam302.xyz
 # 目标: games-cn
 DOMAIN-SUFFIX,steamchina.com
-# 目标: games-cn
-DOMAIN-SUFFIX,steamcontent.com
 # 目标: games-cn
 DOMAIN-SUFFIX,steampowered.com.8686c.com
 # 目标: games-cn

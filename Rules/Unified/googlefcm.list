@@ -19,12 +19,6 @@ DOMAIN,alt7-mtalk.google.com
 # 目标: googlefcm
 DOMAIN,alt8-mtalk.google.com
 # 目标: googlefcm
-DOMAIN,android.apis.google.com
-# 目标: googlefcm
-DOMAIN,device-provisioning.googleapis.com
-# 目标: googlefcm
-DOMAIN,firebaseinstallations.googleapis.com
-# 目标: googlefcm
 DOMAIN,mtalk-dev.google.com
 # 目标: googlefcm
 DOMAIN,mtalk-staging.google.com
@@ -32,6 +26,12 @@ DOMAIN,mtalk-staging.google.com
 DOMAIN,mtalk.google.com
 # 目标: googlefcm
 DOMAIN,mtalk4.google.com
+# 目标: googlefcm
+DOMAIN,android.apis.google.com
+# 目标: googlefcm
+DOMAIN,device-provisioning.googleapis.com
+# 目标: googlefcm
+DOMAIN,firebaseinstallations.googleapis.com
 # 目标: googlefcm
 IP-CIDR,108.177.125.188/32,no-resolve
 # 目标: googlefcm

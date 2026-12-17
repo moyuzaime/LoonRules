@@ -1,10 +1,11 @@
 # 统一规则库 | 分类: bilibili
 # 合并来源: QuixoticHeart/rule-set bilibili; blackmatrix7/ios_rule_script BiliBili
 # 说明: 哔哩哔哩动漫
-# 规则数: 146
+# 规则数: 141
 # 目标: bilibili
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/bilibili.list
 domain_set:
+- upos-hz-mirrorakam.akamaized.net
 - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 - 0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
 - 0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com
@@ -66,7 +67,6 @@ domain_suffix_set:
 - anitama.cn
 - anitama.net
 - b23.tv
-- baka.im
 - bigfun.cn
 - bigfunapp.cn
 - bili22.cn
@@ -77,7 +77,6 @@ domain_suffix_set:
 - biliapi.net
 - bilibili.cc
 - bilibili.cn
-- bilibili.co
 - bilibili.com
 - bilibili.net
 - bilibili.tv
@@ -93,39 +92,41 @@ domain_suffix_set:
 - bilicdn5.com
 - bilicomic.com
 - bilicomics.com
-- biligame.cn
 - biligame.co
 - biligame.com
 - biligame.net
 - biligo.com
 - biliimg.com
-- biliintl.co
 - biliintl.com
-- biliplus.com
 - bilivideo.cn
 - bilivideo.com
 - bilivideo.net
-- corari.com
 - dreamcast.hk
-- dyhgames.com
 - hdslb.com
-- hdslb.com.w.kunlunhuf.com
-- hdslb.com.w.kunlunpi.com
-- hdslb.net
 - hdslb.org
 - huasheng.cn
 - im9.com
 - maoer.com
 - maoercdn.com
-- mcbbs.net
 - mincdn.com
 - missevan.com
+- updream.cn
+- yo9.com
+- baka.im
+- bilibili.co
+- biligame.cn
+- biliintl.co
+- biliplus.com
+- corari.com
+- dyhgames.com
+- hdslb.com.w.kunlunhuf.com
+- hdslb.com.w.kunlunpi.com
+- hdslb.net
+- mcbbs.net
 - sharejoytech.com
 - smtcdns.net
-- updream.cn
 - upos-hz-mirrorakam.akamaized.net
 - uposdash-302-bilivideo.yfcdn.net
-- yo9.com
 ip_cidr_set:
 - 106.75.74.76/32
 - 111.206.25.147/32
@@ -136,12 +137,6 @@ ip_cidr_set:
 - 134.175.207.130/32
 - 203.107.1.0/24
 # ---- 以下为 Egern 不支持的规则类型，原样保留 ----
-# [未转换] PROCESS-NAME,com.bilibili.app.blue
-# [未转换] PROCESS-NAME,com.bilibili.app.in
-# [未转换] PROCESS-NAME,com.bilibili.comic
-# [未转换] PROCESS-NAME,com.bilibili.comic.intl
-# [未转换] PROCESS-NAME,tv.danmaku.bili
-# [未转换] PROCESS-NAME,tv.danmaku.bilibilihd
 # [未转换] USER-AGENT,*bili*
 # [未转换] USER-AGENT,Bilibili*
 # [未转换] USER-AGENT,bili*

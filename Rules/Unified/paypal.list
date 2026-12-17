@@ -1,7 +1,9 @@
 # 统一规则库 | 分类: paypal
 # 合并来源: QuixoticHeart/rule-set paypal; blackmatrix7/ios_rule_script PayPal
 # 说明: PayPal 在线支付与转账平台
-# 规则数: 248
+# 规则数: 249
+# 目标: paypal
+DOMAIN,venmo.s3.amazonaws.com
 # 目标: paypal
 DOMAIN-SUFFIX,account-paypal.info
 # 目标: paypal
@@ -222,8 +224,6 @@ DOMAIN-SUFFIX,paypal-marketing.com
 DOMAIN-SUFFIX,paypal-media.com
 # 目标: paypal
 DOMAIN-SUFFIX,paypal-merchantloyalty.com
-# 目标: paypal
-DOMAIN-SUFFIX,paypal-mktg.com
 # 目标: paypal
 DOMAIN-SUFFIX,paypal-mobilemoney.com
 # 目标: paypal
@@ -469,8 +469,6 @@ DOMAIN-SUFFIX,venmo.net
 # 目标: paypal
 DOMAIN-SUFFIX,venmo.org
 # 目标: paypal
-DOMAIN-SUFFIX,venmo.s3.amazonaws.com
-# 目标: paypal
 DOMAIN-SUFFIX,webmoneyinfo.com
 # 目标: paypal
 DOMAIN-SUFFIX,wiremoneytoirelandwithxoomeasierandcheaper.com
@@ -494,6 +492,10 @@ DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,xoom.us
 # 目标: paypal
 DOMAIN-SUFFIX,xoomcom.com
+# 目标: paypal
+DOMAIN-SUFFIX,paypal-mktg.com
+# 目标: paypal
+DOMAIN-SUFFIX,venmo.s3.amazonaws.com
 # 目标: paypal
 DOMAIN-KEYWORD,paypal
 # 目标: paypal

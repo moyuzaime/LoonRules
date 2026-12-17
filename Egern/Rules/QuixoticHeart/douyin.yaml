@@ -1,11 +1,10 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/douyin.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/douyin.list
 # 说明: 抖音短视频平台
-# 规则数: 51
+# 规则数: 46
 # 目标: douyin
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/douyin.list
 domain_suffix_set:
-- amemv.com
 - bdxiguavod.com
 - bytecdn.cn
 - bytecdntp.com
@@ -47,12 +46,8 @@ domain_suffix_set:
 - idouyinvod.com
 - iesdouyin.com
 - iesdouyin.net
-- ixigua.com
-- ixiguavideo.com
 - ndcpp.com
 - pstatp.com
-- snssdk.com
-- toutiao.com
 - zijiecdn.com
 - zijiecdn.net
 - zjcdn.com

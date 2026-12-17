@@ -1,19 +1,15 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/youtube.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/youtube.list
 # 说明: YouTube 视频网站
-# 规则数: 185
+# 规则数: 178
 # 目标: youtube
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/youtube.list
-no_resolve: true
 domain_set:
 - yt3.googleusercontent.com
 domain_suffix_set:
 - ggpht.cn
 - ggpht.com
 - googlevideo.com
-- gvt1.com
-- gvt2.com
-- video.google.com
 - wide-youtube.l.google.com
 - withyoutube.com
 - youtu.be
@@ -188,9 +184,3 @@ domain_suffix_set:
 - youtubemobilesupport.com
 - yt.be
 - ytimg.com
-domain_keyword_set:
-- youtube
-ip_cidr_set:
-- 172.110.32.0/21
-- 216.73.80.0/20
-- '2620:120:e000::/40'

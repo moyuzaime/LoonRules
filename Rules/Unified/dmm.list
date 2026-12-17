@@ -1,31 +1,17 @@
 # 统一规则库 | 分类: dmm
 # 合并来源: QuixoticHeart/rule-set dmm; blackmatrix7/ios_rule_script DMM
 # 说明: DMM 在线内容提供商
-# 规则数: 33
+# 规则数: 34
 # 目标: dmm
-DOMAIN-SUFFIX,akabeesoft2.com
-# 目标: dmm
-DOMAIN-SUFFIX,akabeesoft3.com
-# 目标: dmm
-DOMAIN-SUFFIX,akatsukiworks.com
-# 目标: dmm
-DOMAIN-SUFFIX,alicesoft.com
-# 目标: dmm
-DOMAIN-SUFFIX,api-p.videomarket.jp
+DOMAIN,api-p.videomarket.jp
 # 目标: dmm
 DOMAIN-SUFFIX,bluekai.com
-# 目标: dmm
-DOMAIN-SUFFIX,cosmiccute.com
-# 目标: dmm
-DOMAIN-SUFFIX,ddo.jp
 # 目标: dmm
 DOMAIN-SUFFIX,dmm-extension.com
 # 目标: dmm
 DOMAIN-SUFFIX,dmm.co.jp
 # 目标: dmm
 DOMAIN-SUFFIX,dmm.com
-# 目标: dmm
-DOMAIN-SUFFIX,dmm.hk
 # 目标: dmm
 DOMAIN-SUFFIX,dmmapis.com
 # 目标: dmm
@@ -36,8 +22,6 @@ DOMAIN-SUFFIX,fanza.jp
 DOMAIN-SUFFIX,fout.jp
 # 目标: dmm
 DOMAIN-SUFFIX,gmossp-sp.jp
-# 目标: dmm
-DOMAIN-SUFFIX,hibiki-site.com
 # 目标: dmm
 DOMAIN-SUFFIX,i-mobile.co.jp
 # 目标: dmm
@@ -51,11 +35,29 @@ DOMAIN-SUFFIX,microad.co.jp
 # 目标: dmm
 DOMAIN-SUFFIX,microad.jp
 # 目标: dmm
+DOMAIN-SUFFIX,socdm.com
+# 目标: dmm
+DOMAIN-SUFFIX,akabeesoft2.com
+# 目标: dmm
+DOMAIN-SUFFIX,akabeesoft3.com
+# 目标: dmm
+DOMAIN-SUFFIX,akatsukiworks.com
+# 目标: dmm
+DOMAIN-SUFFIX,alicesoft.com
+# 目标: dmm
+DOMAIN-SUFFIX,api-p.videomarket.jp
+# 目标: dmm
+DOMAIN-SUFFIX,cosmiccute.com
+# 目标: dmm
+DOMAIN-SUFFIX,ddo.jp
+# 目标: dmm
+DOMAIN-SUFFIX,dmm.hk
+# 目标: dmm
+DOMAIN-SUFFIX,hibiki-site.com
+# 目标: dmm
 DOMAIN-SUFFIX,minori.ph
 # 目标: dmm
 DOMAIN-SUFFIX,navismithapis-cdn.com
-# 目标: dmm
-DOMAIN-SUFFIX,socdm.com
 # 目标: dmm
 DOMAIN-SUFFIX,tenco.cc
 # 目标: dmm

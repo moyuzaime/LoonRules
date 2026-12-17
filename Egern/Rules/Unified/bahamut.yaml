@@ -1,16 +1,18 @@
 # 统一规则库 | 分类: bahamut
 # 合并来源: QuixoticHeart/rule-set bahamut; blackmatrix7/ios_rule_script Bahamut
 # 说明: 巴哈姆特动漫
-# 规则数: 9
+# 规则数: 11
 # 目标: bahamut
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/bahamut.list
 domain_set:
+- gamer-cds.cdn.hinet.net
+- gamer2-cds.cdn.hinet.net
 - bahamut.akamaized.net
 domain_suffix_set:
 - bahamut.akamaized.net
 - bahamut.com.tw
-- digicert.com
 - gamer.com.tw
+- digicert.com
 - gvt1.com
 - hinet.net
 - viblast.com

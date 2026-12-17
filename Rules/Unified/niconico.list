@@ -23,8 +23,8 @@ DOMAIN-SUFFIX,nimg.jp
 # 目标: niconico
 DOMAIN-SUFFIX,simg.jp
 # 目标: niconico
-DOMAIN-SUFFIX,socdm.com
-# 目标: niconico
 DOMAIN-SUFFIX,dmc.nico
+# 目标: niconico
+DOMAIN-SUFFIX,socdm.com
 # 目标: niconico
 USER-AGENT,Niconico*

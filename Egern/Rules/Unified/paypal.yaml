@@ -1,9 +1,11 @@
 # 统一规则库 | 分类: paypal
 # 合并来源: QuixoticHeart/rule-set paypal; blackmatrix7/ios_rule_script PayPal
 # 说明: PayPal 在线支付与转账平台
-# 规则数: 248
+# 规则数: 249
 # 目标: paypal
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/paypal.list
+domain_set:
+- venmo.s3.amazonaws.com
 domain_suffix_set:
 - account-paypal.info
 - account-paypal.net
@@ -115,7 +117,6 @@ domain_suffix_set:
 - paypal-marketing.com
 - paypal-media.com
 - paypal-merchantloyalty.com
-- paypal-mktg.com
 - paypal-mobilemoney.com
 - paypal-network.org
 - paypal-notice.com
@@ -238,7 +239,6 @@ domain_suffix_set:
 - venmo.info
 - venmo.net
 - venmo.org
-- venmo.s3.amazonaws.com
 - webmoneyinfo.com
 - wiremoneytoirelandwithxoomeasierandcheaper.com
 - www-paypal.info
@@ -251,6 +251,8 @@ domain_suffix_set:
 - xoom.net.cn
 - xoom.us
 - xoomcom.com
+- paypal-mktg.com
+- venmo.s3.amazonaws.com
 domain_keyword_set:
 - paypal
 # ---- 以下为 Egern 不支持的规则类型，原样保留 ----

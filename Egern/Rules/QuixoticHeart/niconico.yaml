@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/niconico.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/niconico.list
 # 说明: Niconico 视频网站
-# 规则数: 11
+# 规则数: 10
 # 目标: niconico
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/niconico.list
 domain_suffix_set:
@@ -15,4 +15,3 @@ domain_suffix_set:
 - nicovideo.jp
 - nimg.jp
 - simg.jp
-- socdm.com

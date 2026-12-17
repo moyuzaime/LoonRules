@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1408
+# 规则数: 1400
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/dmca.list
 no_resolve: true
@@ -83,7 +83,6 @@ domain_set:
 - tracker.opentorrent.top
 - tracker.orsvarn.com
 - tracker.picotorrent.one
-- tracker.plx.im
 - tracker.privateseedbox.xyz
 - tracker.segso.net
 - tracker.sharebro.in
@@ -319,7 +318,6 @@ domain_suffix_set:
 - dxdhd.com
 - eastgame.org
 - eddie4.nl
-- edgev.duckdns.org
 - edu.uifr.ru
 - ehtracker.org
 - eliastre100.fr
@@ -906,6 +904,7 @@ domain_suffix_set:
 - tracker.pirateparty.gr
 - tracker.piratepublic.com
 - tracker.playground.ru
+- tracker.plx.im
 - tracker.pmman.tech
 - tracker.pomf.se
 - tracker.port443.xyz
@@ -1032,6 +1031,7 @@ domain_suffix_set:
 - ultrahd.net
 - unhide-torrents.org
 - unlimitz.com
+- v2.iperson.xyz
 - valakas.rollo.dnsabr.com
 - vibe.community
 - video.blender.org
@@ -1072,14 +1072,9 @@ domain_suffix_set:
 - zone-torrent.net
 domain_keyword_set:
 - announce
-- aria2
 - chdbits
 - m-team
-- thunder
 - torrent
-- xlliveud
-- xunlei
-- yunpan
 ip_cidr_set:
 - 103.196.36.31/32
 - 103.224.212.222/32
@@ -1341,8 +1336,6 @@ ip_cidr_set:
 # [未转换] PROCESS-NAME,WebTorrent
 # [未转换] PROCESS-NAME,WebTorrent Helper
 # [未转换] PROCESS-NAME,WebTorrent.exe
-# [未转换] PROCESS-NAME,WebTorrentHelper
-# [未转换] PROCESS-NAME,Weiyun
 # [未转换] PROCESS-NAME,aria2
 # [未转换] PROCESS-NAME,aria2.exe
 # [未转换] PROCESS-NAME,aria2c
@@ -1367,7 +1360,6 @@ ip_cidr_set:
 # [未转换] PROCESS-NAME,proxifier
 # [未转换] PROCESS-NAME,proxifier.exe
 # [未转换] PROCESS-NAME,qBittorrent
-# [未转换] PROCESS-NAME,qbittorrent
 # [未转换] PROCESS-NAME,qbittorrent-nox
 # [未转换] PROCESS-NAME,qbittorrent.exe
 # [未转换] PROCESS-NAME,shadowsocks

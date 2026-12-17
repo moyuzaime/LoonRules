@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/socialmedia.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/socialmedia.list
 # 说明: 国外社交媒体规则集合
-# 规则数: 851
+# 规则数: 718
 # 目标: socialmedia
 DOMAIN,api.imem.app
 # 目标: socialmedia
@@ -9,7 +9,13 @@ DOMAIN,api.iturrit.com
 # 目标: socialmedia
 DOMAIN,api.swiftgram.app
 # 目标: socialmedia
+DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
+# 目标: socialmedia
 DOMAIN,e122475.dscg.akamaiedge.net
+# 目标: socialmedia
+DOMAIN,fbcdn-a.akamaihd.net
+# 目标: socialmedia
+DOMAIN,hammerandchisel.ssl.zendesk.com
 # 目标: socialmedia
 DOMAIN,licdn.cn.cdn20.com
 # 目标: socialmedia
@@ -20,8 +26,6 @@ DOMAIN-SUFFIX,9ineverse.com
 DOMAIN-SUFFIX,aboutfacebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,accessfacebookfromschool.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,accountkit.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,acebooik.com
 # 目标: socialmedia
@@ -55,19 +59,11 @@ DOMAIN-SUFFIX,atlasdmt.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,atlasonepoint.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,atscaleconference.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,bigbeans.solutions
-# 目标: socialmedia
-DOMAIN-SUFFIX,binoculus.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,bintray.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,bizographics.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,bookstagram.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,botorch.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,bsky.app
 # 目标: socialmedia
@@ -75,15 +71,9 @@ DOMAIN-SUFFIX,bsky.network
 # 目标: socialmedia
 DOMAIN-SUFFIX,bsky.social
 # 目标: socialmedia
-DOMAIN-SUFFIX,buck.build
-# 目标: socialmedia
-DOMAIN-SUFFIX,buckbuild.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,buicha.social
 # 目标: socialmedia
 DOMAIN-SUFFIX,buyingfacebooklikes.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,buyoculus.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,careersatfb.com
 # 目标: socialmedia
@@ -111,8 +101,6 @@ DOMAIN-SUFFIX,comments.app
 # 目标: socialmedia
 DOMAIN-SUFFIX,como-hackearfacebook.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,componentkit.org
-# 目标: socialmedia
 DOMAIN-SUFFIX,contest.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,crowdtangle.com
@@ -122,8 +110,6 @@ DOMAIN-SUFFIX,dacebook.com
 DOMAIN-SUFFIX,dis.gd
 # 目标: socialmedia
 DOMAIN-SUFFIX,discord-activities.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,discord.co
 # 目标: socialmedia
@@ -155,8 +141,6 @@ DOMAIN-SUFFIX,discordapp.io
 # 目标: socialmedia
 DOMAIN-SUFFIX,discordapp.net
 # 目标: socialmedia
-DOMAIN-SUFFIX,discordapp.page.link
-# 目标: socialmedia
 DOMAIN-SUFFIX,discordcdn.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,discordmerch.com
@@ -173,11 +157,7 @@ DOMAIN-SUFFIX,dotfacebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,dotfacebook.net
 # 目标: socialmedia
-DOMAIN-SUFFIX,draftjs.org
-# 目标: socialmedia
 DOMAIN-SUFFIX,expresswifi.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,f8.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,faacebok.com
 # 目标: socialmedia
@@ -361,12 +341,6 @@ DOMAIN-SUFFIX,facebookads.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebookadvertisingsecrets.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,facebookappcenter.info
-# 目标: socialmedia
-DOMAIN-SUFFIX,facebookappcenter.net
-# 目标: socialmedia
-DOMAIN-SUFFIX,facebookappcenter.org
-# 目标: socialmedia
 DOMAIN-SUFFIX,facebookatschool.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebookawards.com
@@ -389,8 +363,6 @@ DOMAIN-SUFFIX,facebookclub.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebookcom.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,facebookconnect.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,facebookconsultant.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebookcoronavirus.com
@@ -400,8 +372,6 @@ DOMAIN-SUFFIX,facebookcovers.org
 DOMAIN-SUFFIX,facebookcredits.info
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebookdating.net
-# 目标: socialmedia
-DOMAIN-SUFFIX,facebookdevelopergarage.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebookdusexe.org
 # 目标: socialmedia
@@ -508,8 +478,6 @@ DOMAIN-SUFFIX,facebookporn.org
 DOMAIN-SUFFIX,facebookporno.net
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebookportal.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,facebookquotes4u.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,facebooks.com
 # 目标: socialmedia
@@ -639,8 +607,6 @@ DOMAIN-SUFFIX,facfacebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,facfebook.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,faciometrics.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,fackebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,facnbook.com
@@ -679,8 +645,6 @@ DOMAIN-SUFFIX,fasebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,faseboox.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,fasttext.cc
-# 目标: socialmedia
 DOMAIN-SUFFIX,favebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,faycbok.com
@@ -697,19 +661,13 @@ DOMAIN-SUFFIX,fb.watch
 # 目标: socialmedia
 DOMAIN-SUFFIX,fbacebook.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,fbaddins.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,fbbmarket.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,fbboostyourbusiness.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
-# 目标: socialmedia
 DOMAIN-SUFFIX,fbcdn.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,fbcdn.net
-# 目标: socialmedia
-DOMAIN-SUFFIX,fbf8.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,fbfeedback.com
 # 目标: socialmedia
@@ -719,21 +677,11 @@ DOMAIN-SUFFIX,fbidb.io
 # 目标: socialmedia
 DOMAIN-SUFFIX,fbinc.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,fbinfer.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,fbinnovation.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,fblitho.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,fbmarketing.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,fbmessenger.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,fbredex.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,fbreg.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,fbrell.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,fbrpms.com
 # 目标: socialmedia
@@ -803,12 +751,6 @@ DOMAIN-SUFFIX,fgacebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,ficeboock.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,flow.dev
-# 目标: socialmedia
-DOMAIN-SUFFIX,flow.org
-# 目标: socialmedia
-DOMAIN-SUFFIX,flowtype.org
-# 目标: socialmedia
 DOMAIN-SUFFIX,fmcebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,fnacebook.com
@@ -840,8 +782,6 @@ DOMAIN-SUFFIX,freefacebookads.net
 DOMAIN-SUFFIX,freefblikes.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,freindfeed.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,frescolib.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,friendbook.info
 # 目标: socialmedia
@@ -875,8 +815,6 @@ DOMAIN-SUFFIX,gfacecbook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,graph.org
 # 目标: socialmedia
-DOMAIN-SUFFIX,grok.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,groups.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,gyutte.site
@@ -886,12 +824,6 @@ DOMAIN-SUFFIX,hackerfacebook.com
 DOMAIN-SUFFIX,hackfacebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,hackfacebookid.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,hacklang.org
-# 目标: socialmedia
-DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,hhvm.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,hifacebook.info
 # 目标: socialmedia
@@ -938,8 +870,6 @@ DOMAIN-SUFFIX,instagify.com
 DOMAIN-SUFFIX,instagmania.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,instagor.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,instagr.am
 # 目标: socialmedia
 DOMAIN-SUFFIX,instagram-brand.com
 # 目标: socialmedia
@@ -1025,8 +955,6 @@ DOMAIN-SUFFIX,internet.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,intgram.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,ip6.static.sl-reverse.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,joinmastodon.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,kingstagram.com
@@ -1063,6 +991,8 @@ DOMAIN-SUFFIX,line.biz
 # 目标: socialmedia
 DOMAIN-SUFFIX,line.me
 # 目标: socialmedia
+DOMAIN-SUFFIX,line.naver.jp
+# 目标: socialmedia
 DOMAIN-SUFFIX,linecorp.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,linefriends.com
@@ -1095,10 +1025,6 @@ DOMAIN-SUFFIX,lnstagram-help.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,login-account.net
 # 目标: socialmedia
-DOMAIN-SUFFIX,m.me
-# 目标: socialmedia
-DOMAIN-SUFFIX,makeitopen.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,maniakey.homes
 # 目标: socialmedia
 DOMAIN-SUFFIX,markzuckerberg.com
@@ -1108,16 +1034,6 @@ DOMAIN-SUFFIX,mastodon.online
 DOMAIN-SUFFIX,mastodon.social
 # 目标: socialmedia
 DOMAIN-SUFFIX,mbrx.app
-# 目标: socialmedia
-DOMAIN-SUFFIX,mcrouter.net
-# 目标: socialmedia
-DOMAIN-SUFFIX,mcrouter.org
-# 目标: socialmedia
-DOMAIN-SUFFIX,messenger.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,messengerdevelopers.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,meta.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,mfmf.club
 # 目标: socialmedia
@@ -1183,10 +1099,6 @@ DOMAIN-SUFFIX,mvk.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,myfbfans.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,naver.jp
-# 目标: socialmedia
-DOMAIN-SUFFIX,nbabot.net
-# 目标: socialmedia
 DOMAIN-SUFFIX,newsfeed.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,nextstop.com
@@ -1196,34 +1108,6 @@ DOMAIN-SUFFIX,nhncorp.jp
 DOMAIN-SUFFIX,nicegram.app
 # 目标: socialmedia
 DOMAIN-SUFFIX,nijimiss.moe
-# 目标: socialmedia
-DOMAIN-SUFFIX,ocul.us
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculus-china.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculus.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculus2014.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculus3d.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculusblog.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculusbrand.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculuscasino.net
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculuscdn.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculusconnect.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculusdiving.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculusforbusiness.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculusrift.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,oculusvr.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,odkl.ru
 # 目标: socialmedia
@@ -1247,8 +1131,6 @@ DOMAIN-SUFFIX,odnoklassniki.tj
 # 目标: socialmedia
 DOMAIN-SUFFIX,oekakiskey.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,ogp.me
-# 目标: socialmedia
 DOMAIN-SUFFIX,ok.me
 # 目标: socialmedia
 DOMAIN-SUFFIX,ok.ru
@@ -1271,41 +1153,17 @@ DOMAIN-SUFFIX,onlyfans.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,opencreate.org
 # 目标: socialmedia
-DOMAIN-SUFFIX,opengraphprotocol.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,opengraphprotocol.org
-# 目标: socialmedia
-DOMAIN-SUFFIX,parse.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,pawoo.net
 # 目标: socialmedia
 DOMAIN-SUFFIX,periscope.tv
 # 目标: socialmedia
-DOMAIN-SUFFIX,powersunitedvr.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,pscp.tv
-# 目标: socialmedia
-DOMAIN-SUFFIX,pyrobot.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,quiz.directory
 # 目标: socialmedia
 DOMAIN-SUFFIX,reachtheworldonfacebook.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,react.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,reactjs.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,reactjs.org
-# 目标: socialmedia
-DOMAIN-SUFFIX,recoiljs.org
-# 目标: socialmedia
 DOMAIN-SUFFIX,redkix.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,rocksdb.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,rocksdb.net
-# 目标: socialmedia
-DOMAIN-SUFFIX,rocksdb.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,shopfacebook.com
 # 目标: socialmedia
@@ -1393,11 +1251,7 @@ DOMAIN-SUFFIX,truthsocial.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,tweetdeck.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,twimg.co
-# 目标: socialmedia
 DOMAIN-SUFFIX,twimg.com
-# 目标: socialmedia
-DOMAIN-SUFFIX,twimg.org
 # 目标: socialmedia
 DOMAIN-SUFFIX,twitpic.com
 # 目标: socialmedia
@@ -1517,8 +1371,6 @@ DOMAIN-SUFFIX,whatsapp-plus.me
 # 目标: socialmedia
 DOMAIN-SUFFIX,whatsapp-plus.net
 # 目标: socialmedia
-DOMAIN-SUFFIX,whatsapp.biz
-# 目标: socialmedia
 DOMAIN-SUFFIX,whatsapp.cc
 # 目标: socialmedia
 DOMAIN-SUFFIX,whatsapp.com
@@ -1555,135 +1407,17 @@ DOMAIN-SUFFIX,wwwmfacebook.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,x.com
 # 目标: socialmedia
-DOMAIN-SUFFIX,yogalayout.com
-# 目标: socialmedia
 DOMAIN-SUFFIX,zuckerberg.com
 # 目标: socialmedia
 DOMAIN-SUFFIX,zuckerberg.net
 # 目标: socialmedia
-DOMAIN-KEYWORD,facebook
-# 目标: socialmedia
-DOMAIN-KEYWORD,fbcdn
-# 目标: socialmedia
-DOMAIN-KEYWORD,instagram
-# 目标: socialmedia
-DOMAIN-KEYWORD,twitter
-# 目标: socialmedia
-DOMAIN-KEYWORD,whatsapp
-# 目标: socialmedia
-IP-CIDR,103.2.28.0/22,no-resolve
-# 目标: socialmedia
-IP-CIDR,108.168.176.192/26,no-resolve
-# 目标: socialmedia
-IP-CIDR,108.168.177.0/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,108.168.180.96/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,108.168.254.65/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,108.168.255.224/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,108.168.255.227/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,108.177.8.0/21,no-resolve
-# 目标: socialmedia
 IP-CIDR,109.239.140.0/24,no-resolve
-# 目标: socialmedia
-IP-CIDR,119.235.224.0/21,no-resolve
-# 目标: socialmedia
-IP-CIDR,119.235.232.0/23,no-resolve
-# 目标: socialmedia
-IP-CIDR,119.235.235.0/24,no-resolve
-# 目标: socialmedia
-IP-CIDR,119.235.236.0/23,no-resolve
-# 目标: socialmedia
-IP-CIDR,125.209.208.0/20,no-resolve
-# 目标: socialmedia
-IP-CIDR,125.209.252.103/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,125.209.252.208/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,125.6.146.0/24,no-resolve
-# 目标: socialmedia
-IP-CIDR,125.6.149.0/24,no-resolve
-# 目标: socialmedia
-IP-CIDR,125.6.190.0/24,no-resolve
-# 目标: socialmedia
-IP-CIDR,129.134.0.0/17,no-resolve
-# 目标: socialmedia
-IP-CIDR,147.92.128.0/17,no-resolve
 # 目标: socialmedia
 IP-CIDR,149.154.160.0/20,no-resolve
 # 目标: socialmedia
-IP-CIDR,157.240.0.0/17,no-resolve
-# 目标: socialmedia
-IP-CIDR,158.85.224.160/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,158.85.46.128/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,158.85.5.192/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,169.45.248.118/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,173.192.222.160/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,173.192.231.32/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,173.252.64.0/18,no-resolve
-# 目标: socialmedia
-IP-CIDR,18.194.0.0/15,no-resolve
-# 目标: socialmedia
-IP-CIDR,184.173.128.0/17,no-resolve
-# 目标: socialmedia
 IP-CIDR,185.76.151.0/24,no-resolve
 # 目标: socialmedia
-IP-CIDR,192.133.76.0/22,no-resolve
-# 目标: socialmedia
-IP-CIDR,199.59.148.0/22,no-resolve
-# 目标: socialmedia
-IP-CIDR,199.96.56.0/21,no-resolve
-# 目标: socialmedia
-IP-CIDR,202.160.128.0/22,no-resolve
-# 目标: socialmedia
-IP-CIDR,203.104.103.0/24,no-resolve
-# 目标: socialmedia
-IP-CIDR,203.104.128.0/19,no-resolve
-# 目标: socialmedia
-IP-CIDR,203.174.66.64/26,no-resolve
-# 目标: socialmedia
-IP-CIDR,203.174.77.0/24,no-resolve
-# 目标: socialmedia
-IP-CIDR,208.43.122.128/27,no-resolve
-# 目标: socialmedia
-IP-CIDR,209.237.192.0/19,no-resolve
-# 目标: socialmedia
-IP-CIDR,3.123.36.126/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,31.13.64.0/18,no-resolve
-# 目标: socialmedia
-IP-CIDR,34.224.0.0/12,no-resolve
-# 目标: socialmedia
-IP-CIDR,35.157.215.84/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,35.157.217.255/32,no-resolve
-# 目标: socialmedia
 IP-CIDR,5.28.192.0/18,no-resolve
-# 目标: socialmedia
-IP-CIDR,50.22.198.204/30,no-resolve
-# 目标: socialmedia
-IP-CIDR,52.58.209.134/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,54.162.243.80/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,54.173.34.141/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,54.235.23.242/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,54.242.0.0/15,no-resolve
-# 目标: socialmedia
-IP-CIDR,54.93.124.31/32,no-resolve
-# 目标: socialmedia
-IP-CIDR,69.195.160.0/19,no-resolve
 # 目标: socialmedia
 IP-CIDR,91.105.192.0/23,no-resolve
 # 目标: socialmedia

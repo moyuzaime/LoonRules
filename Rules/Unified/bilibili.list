@@ -1,7 +1,113 @@
 # 统一规则库 | 分类: bilibili
 # 合并来源: QuixoticHeart/rule-set bilibili; blackmatrix7/ios_rule_script BiliBili
 # 说明: 哔哩哔哩动漫
-# 规则数: 146
+# 规则数: 141
+# 目标: bilibili
+DOMAIN,upos-hz-mirrorakam.akamaized.net
+# 目标: bilibili
+DOMAIN-SUFFIX,acg.tv
+# 目标: bilibili
+DOMAIN-SUFFIX,acgvideo.com
+# 目标: bilibili
+DOMAIN-SUFFIX,animetamashi.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,animetamashi.com
+# 目标: bilibili
+DOMAIN-SUFFIX,anitama.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,anitama.net
+# 目标: bilibili
+DOMAIN-SUFFIX,b23.tv
+# 目标: bilibili
+DOMAIN-SUFFIX,bigfun.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bigfunapp.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bili22.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bili2233.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bili23.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bili33.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,biliapi.com
+# 目标: bilibili
+DOMAIN-SUFFIX,biliapi.net
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibili.cc
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibili.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibili.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibili.net
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibili.tv
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibiligame.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibiligame.co
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibiligame.net
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibilipay.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bilibilipay.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilicdn1.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilicdn2.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilicdn3.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilicdn4.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilicdn5.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilicomic.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilicomics.com
+# 目标: bilibili
+DOMAIN-SUFFIX,biligame.co
+# 目标: bilibili
+DOMAIN-SUFFIX,biligame.com
+# 目标: bilibili
+DOMAIN-SUFFIX,biligame.net
+# 目标: bilibili
+DOMAIN-SUFFIX,biligo.com
+# 目标: bilibili
+DOMAIN-SUFFIX,biliimg.com
+# 目标: bilibili
+DOMAIN-SUFFIX,biliintl.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilivideo.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,bilivideo.com
+# 目标: bilibili
+DOMAIN-SUFFIX,bilivideo.net
+# 目标: bilibili
+DOMAIN-SUFFIX,dreamcast.hk
+# 目标: bilibili
+DOMAIN-SUFFIX,hdslb.com
+# 目标: bilibili
+DOMAIN-SUFFIX,hdslb.org
+# 目标: bilibili
+DOMAIN-SUFFIX,huasheng.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,im9.com
+# 目标: bilibili
+DOMAIN-SUFFIX,maoer.com
+# 目标: bilibili
+DOMAIN-SUFFIX,maoercdn.com
+# 目标: bilibili
+DOMAIN-SUFFIX,mincdn.com
+# 目标: bilibili
+DOMAIN-SUFFIX,missevan.com
+# 目标: bilibili
+DOMAIN-SUFFIX,updream.cn
+# 目标: bilibili
+DOMAIN-SUFFIX,yo9.com
 # 目标: bilibili
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 # 目标: bilibili
@@ -109,105 +215,19 @@ DOMAIN,upos-bstar-mirrorakam.akamaized.net
 # 目标: bilibili
 DOMAIN,upos-bstar1-mirrorakam.akamaized.net
 # 目标: bilibili
-DOMAIN-SUFFIX,acg.tv
-# 目标: bilibili
-DOMAIN-SUFFIX,acgvideo.com
-# 目标: bilibili
-DOMAIN-SUFFIX,animetamashi.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,animetamashi.com
-# 目标: bilibili
-DOMAIN-SUFFIX,anitama.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,anitama.net
-# 目标: bilibili
-DOMAIN-SUFFIX,b23.tv
-# 目标: bilibili
 DOMAIN-SUFFIX,baka.im
-# 目标: bilibili
-DOMAIN-SUFFIX,bigfun.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bigfunapp.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bili22.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bili2233.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bili23.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bili33.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,biliapi.com
-# 目标: bilibili
-DOMAIN-SUFFIX,biliapi.net
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibili.cc
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibili.cn
 # 目标: bilibili
 DOMAIN-SUFFIX,bilibili.co
 # 目标: bilibili
-DOMAIN-SUFFIX,bilibili.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibili.net
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibili.tv
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibiligame.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibiligame.co
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibiligame.net
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibilipay.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bilibilipay.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilicdn1.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilicdn2.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilicdn3.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilicdn4.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilicdn5.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilicomic.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilicomics.com
-# 目标: bilibili
 DOMAIN-SUFFIX,biligame.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,biligame.co
-# 目标: bilibili
-DOMAIN-SUFFIX,biligame.com
-# 目标: bilibili
-DOMAIN-SUFFIX,biligame.net
-# 目标: bilibili
-DOMAIN-SUFFIX,biligo.com
-# 目标: bilibili
-DOMAIN-SUFFIX,biliimg.com
 # 目标: bilibili
 DOMAIN-SUFFIX,biliintl.co
 # 目标: bilibili
-DOMAIN-SUFFIX,biliintl.com
-# 目标: bilibili
 DOMAIN-SUFFIX,biliplus.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilivideo.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,bilivideo.com
-# 目标: bilibili
-DOMAIN-SUFFIX,bilivideo.net
 # 目标: bilibili
 DOMAIN-SUFFIX,corari.com
 # 目标: bilibili
-DOMAIN-SUFFIX,dreamcast.hk
-# 目标: bilibili
 DOMAIN-SUFFIX,dyhgames.com
-# 目标: bilibili
-DOMAIN-SUFFIX,hdslb.com
 # 目标: bilibili
 DOMAIN-SUFFIX,hdslb.com.w.kunlunhuf.com
 # 目标: bilibili
@@ -215,33 +235,23 @@ DOMAIN-SUFFIX,hdslb.com.w.kunlunpi.com
 # 目标: bilibili
 DOMAIN-SUFFIX,hdslb.net
 # 目标: bilibili
-DOMAIN-SUFFIX,hdslb.org
-# 目标: bilibili
-DOMAIN-SUFFIX,huasheng.cn
-# 目标: bilibili
-DOMAIN-SUFFIX,im9.com
-# 目标: bilibili
-DOMAIN-SUFFIX,maoer.com
-# 目标: bilibili
-DOMAIN-SUFFIX,maoercdn.com
-# 目标: bilibili
 DOMAIN-SUFFIX,mcbbs.net
-# 目标: bilibili
-DOMAIN-SUFFIX,mincdn.com
-# 目标: bilibili
-DOMAIN-SUFFIX,missevan.com
 # 目标: bilibili
 DOMAIN-SUFFIX,sharejoytech.com
 # 目标: bilibili
 DOMAIN-SUFFIX,smtcdns.net
 # 目标: bilibili
-DOMAIN-SUFFIX,updream.cn
-# 目标: bilibili
 DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 # 目标: bilibili
 DOMAIN-SUFFIX,uposdash-302-bilivideo.yfcdn.net
 # 目标: bilibili
-DOMAIN-SUFFIX,yo9.com
+USER-AGENT,*bili*
+# 目标: bilibili
+USER-AGENT,Bilibili*
+# 目标: bilibili
+USER-AGENT,bili*
+# 目标: bilibili
+USER-AGENT,bili-inter*
 # 目标: bilibili
 IP-CIDR,106.75.74.76/32,no-resolve
 # 目标: bilibili
@@ -258,26 +268,6 @@ IP-CIDR,120.92.153.217/32,no-resolve
 IP-CIDR,134.175.207.130/32,no-resolve
 # 目标: bilibili
 IP-CIDR,203.107.1.0/24,no-resolve
-# 目标: bilibili
-PROCESS-NAME,com.bilibili.app.blue
-# 目标: bilibili
-PROCESS-NAME,com.bilibili.app.in
-# 目标: bilibili
-PROCESS-NAME,com.bilibili.comic
-# 目标: bilibili
-PROCESS-NAME,com.bilibili.comic.intl
-# 目标: bilibili
-PROCESS-NAME,tv.danmaku.bili
-# 目标: bilibili
-PROCESS-NAME,tv.danmaku.bilibilihd
-# 目标: bilibili
-USER-AGENT,*bili*
-# 目标: bilibili
-USER-AGENT,Bilibili*
-# 目标: bilibili
-USER-AGENT,bili*
-# 目标: bilibili
-USER-AGENT,bili-inter*
 # 目标: bilibili
 IP-CIDR,106.75.74.76/32
 # 目标: bilibili

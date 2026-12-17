@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: twitch
 # 合并来源: QuixoticHeart/rule-set twitch; blackmatrix7/ios_rule_script Twitch
 # 说明: Twitch 直播平台
-# 规则数: 62
+# 规则数: 61
 # 目标: twitch
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/twitch.list
 domain_set:
@@ -37,11 +37,11 @@ domain_suffix_set:
 - jtvnw.net
 - live-video.net
 - ttvnw.net
-- twitch-ext.rootonline.de
 - twitch.tv
 - twitchcdn.net
 - twitchcon.com
 - twitchsvc.net
+- twitch-ext.rootonline.de
 domain_keyword_set:
 - ttvnw
 ip_cidr_set:
@@ -57,5 +57,3 @@ ip_cidr_set:
 - 52.223.224.0/19
 - 99.181.64.0/18
 - '2402:2a80::/32'
-# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
-# [未转换] PROCESS-NAME,tv.twitch.android.app

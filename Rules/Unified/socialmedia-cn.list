@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: socialmedia-cn
 # 合并来源: QuixoticHeart/rule-set socialmedia-cn
 # 说明: 国内社交媒体规则集合
-# 规则数: 60
+# 规则数: 53
 # 目标: socialmedia-cn
 DOMAIN-SUFFIX,178.com
 # 目标: socialmedia-cn
@@ -22,8 +22,6 @@ DOMAIN-SUFFIX,douban.com
 DOMAIN-SUFFIX,douban.fm
 # 目标: socialmedia-cn
 DOMAIN-SUFFIX,doubanio.com
-# 目标: socialmedia-cn
-DOMAIN-SUFFIX,fengkongcloud.com
 # 目标: socialmedia-cn
 DOMAIN-SUFFIX,krcom.cn
 # 目标: socialmedia-cn
@@ -110,15 +108,3 @@ DOMAIN-SUFFIX,xn--9krt00a
 DOMAIN-SUFFIX,zhihu.com
 # 目标: socialmedia-cn
 DOMAIN-SUFFIX,zhimg.com
-# 目标: socialmedia-cn
-DOMAIN-KEYWORD,weibo
-# 目标: socialmedia-cn
-IP-CIDR,103.41.167.226/32,no-resolve
-# 目标: socialmedia-cn
-IP-CIDR,103.41.167.234/31,no-resolve
-# 目标: socialmedia-cn
-IP-CIDR,103.41.167.236/32,no-resolve
-# 目标: socialmedia-cn
-IP-CIDR,118.89.204.198/32,no-resolve
-# 目标: socialmedia-cn
-IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve

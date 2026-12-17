@@ -10,21 +10,21 @@
 
 | Loon 类型 | 条数 | egern 集合键 |
 |---|---|---|
-| DOMAIN | 150895 | `domain_set` |
-| DOMAIN-SUFFIX | 3350721 | `domain_suffix_set` |
-| DOMAIN-KEYWORD | 3483 | `domain_keyword_set` |
+| DOMAIN | 150877 | `domain_set` |
+| DOMAIN-SUFFIX | 3341298 | `domain_suffix_set` |
+| DOMAIN-KEYWORD | 3340 | `domain_keyword_set` |
 | DOMAIN-WILDCARD | 898 | `domain_wildcard_set` |
 | DOMAIN-REGEX | 0 | `domain_regex_set` |
-| IP-CIDR | 585537 | `ip_cidr_set` |
+| IP-CIDR | 583902 | `ip_cidr_set` |
 | IP-ASN | 4088 | 不支持，保留为注释 |
-| PROCESS-NAME | 306 | 不支持，保留为注释 |
+| PROCESS-NAME | 218 | 不支持，保留为注释 |
 | URL-REGEX | 119 | 不支持，保留为注释 |
 | USER-AGENT | 1838 | 不支持，保留为注释 |
 
 ## 说明
 
 - 同一集合内完全相同的值会去重（如 `IP-CIDR,x,no-resolve` 与 `IP-CIDR,x` 两个变体合并为一条，语义不变）：本次共去除 123713 条重复。
-- IP 规则全部带 `no-resolve` 的文件输出 `no_resolve: true`（共 143 个）；
+- IP 规则全部带 `no-resolve` 的文件输出 `no_resolve: true`（共 128 个）；
 - `no-resolve` 与非 `no-resolve` IP 规则混用的文件（216 个）省略该开关，即 egern 中这些规则会执行 DNS 解析后匹配（匹配面比 Loon 略宽）：
 
   - Rules/QuixoticHeart/cncidr-resolve.list
@@ -247,7 +247,7 @@
 - 不支持类型保留为输出文件末尾的 `# [未转换]` 注释，源规则可查：
 
   - IP-ASN：4088 条，涉及 27 个文件（如 Rules/Unified/ChinaASN.list）
-  - PROCESS-NAME：306 条，涉及 38 个文件（如 Rules/QuixoticHeart/apple-proxy.list）
+  - PROCESS-NAME：218 条，涉及 8 个文件（如 Rules/QuixoticHeart/crypto.list）
   - URL-REGEX：119 条，涉及 20 个文件（如 Rules/Unified/Advertising.list）
   - USER-AGENT：1838 条，涉及 200 个文件（如 Rules/Unified/AbemaTV.list）
 

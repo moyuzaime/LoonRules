@@ -1,10 +1,9 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ecommerce.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ecommerce.list
 # 说明: 电子商务平台
-# 规则数: 1543
+# 规则数: 1515
 # 目标: ecommerce
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/ecommerce.list
-no_resolve: true
 domain_set:
 - api-p.videomarket.jp
 - ecapi-pchome.cdn.hinet.net
@@ -16,7 +15,6 @@ domain_suffix_set:
 - a2z.com
 - a2z.org.cn
 - abb.travel
-- about.co.kr
 - aboutamazon.cn
 - aboutamazon.co.uk
 - aboutamazon.com
@@ -286,10 +284,7 @@ domain_suffix_set:
 - amazonsdi.com
 - amazonses.com
 - amazonstudiosguilds.com
-- amazontools.com
-- amazontours.com
 - amazontrust.com
-- amazonuniversity.jobs
 - amazonvideodirect.com
 - amazonwebservices.cn
 - amazonwebservices.com
@@ -318,7 +313,6 @@ domain_suffix_set:
 - asfiovnxocqpcry.com.cn
 - assoc-amazon.cn
 - associates-amazon.com
-- auction.co.kr
 - audible.com
 - auto.ru
 - automobile.fr
@@ -327,7 +321,6 @@ domain_suffix_set:
 - avito.ru
 - avito.st
 - avito.tech
-- avodmp4s3ww-a.akamaihd.net
 - avto.ru
 - aws
 - aws-border.cn
@@ -342,7 +335,6 @@ domain_suffix_set:
 - awsautopilot.com
 - awsautoscaling.com
 - awsbraket.com
-- awscloud.com
 - awscommandlineinterface.com
 - awsedstart.com
 - awseducate.com
@@ -526,7 +518,6 @@ domain_suffix_set:
 - ebay.ca
 - ebay.ch
 - ebay.cn
-- ebay.co.krhe
 - ebay.co.nz
 - ebay.co.uk
 - ebay.co.ve
@@ -637,7 +628,6 @@ domain_suffix_set:
 - ebayit.com
 - ebayjewelry.com
 - ebayjob.com
-- ebaykorea.com
 - ebayla.org
 - ebaylisting.com
 - ebaylocal.net
@@ -709,7 +699,6 @@ domain_suffix_set:
 - eneba.com
 - eneba.games
 - epinions.com
-- esmplus.com
 - etradebook.ru
 - eu-consumer-empowerment.com
 - ewisdom.us.kg
@@ -737,7 +726,6 @@ domain_suffix_set:
 - funpay.com
 - funpay.ru
 - futureshop.ca
-- g9.co.kr
 - gameon-masters.com
 - gamewtb.com
 - gdansk-amazon.com
@@ -765,7 +753,6 @@ domain_suffix_set:
 - gittigidiyorsikayet.com
 - glitchprod.com
 - glitchproductions.store
-- gmarket.co.kr
 - gmossp-sp.jp
 - goldnikeclub.com
 - gonike.com
@@ -944,11 +931,11 @@ domain_suffix_set:
 - liketwice.com
 - listinganalytics.net
 - liveauction.com
-- llnwd.net
 - loveminiso.com.br
 - magnoliaav.com.cn
 - makeship.com
 - marketexecutive.net
+- media-amazon.com
 - media-imdb.com
 - miadidas.com
 - micoach.com
@@ -1534,21 +1521,3 @@ domain_suffix_set:
 - youtooz.com
 - z.cn
 - zappos
-ip_cidr_set:
-- 13.32.0.0/15
-- 13.35.0.0/17
-- 18.184.0.0/15
-- 18.194.0.0/15
-- 18.208.0.0/13
-- 18.232.0.0/14
-- 52.200.0.0/13
-- 52.58.0.0/15
-- 52.74.0.0/16
-- 52.77.0.0/16
-- 52.84.0.0/15
-- 54.156.0.0/14
-- 54.226.0.0/15
-- 54.230.156.0/22
-- 54.93.0.0/16
-# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
-# [未转换] PROCESS-NAME,com.amazon.avod.thirdpartyclient

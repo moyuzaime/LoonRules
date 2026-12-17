@@ -1,27 +1,17 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/hbo.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/hbo.list
 # 说明: HBO 视频流媒体平台
-# 规则数: 90
-# 目标: hbo
-DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
+# 规则数: 65
 # 目标: hbo
 DOMAIN-SUFFIX,beforeigners.com
 # 目标: hbo
 DOMAIN-SUFFIX,brightline.tv
 # 目标: hbo
-DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net
-# 目标: hbo
 DOMAIN-SUFFIX,cinemax.com
-# 目标: hbo
-DOMAIN-SUFFIX,dai3fd1oh325y.cloudfront.net
 # 目标: hbo
 DOMAIN-SUFFIX,discomax.com
 # 目标: hbo
 DOMAIN-SUFFIX,elpionero.es
-# 目标: hbo
-DOMAIN-SUFFIX,execute-api.ap-southeast-1.amazonaws.com
-# 目标: hbo
-DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
 # 目标: hbo
 DOMAIN-SUFFIX,forthethrone.com
 # 目标: hbo
@@ -69,23 +59,9 @@ DOMAIN-SUFFIX,hboarchives.com
 # 目标: hbo
 DOMAIN-SUFFIX,hboasia.com
 # 目标: hbo
-DOMAIN-SUFFIX,hboasia1-i.akamaihd.net
-# 目标: hbo
-DOMAIN-SUFFIX,hboasia2-i.akamaihd.net
-# 目标: hbo
-DOMAIN-SUFFIX,hboasia3-i.akamaihd.net
-# 目标: hbo
-DOMAIN-SUFFIX,hboasia4-i.akamaihd.net
-# 目标: hbo
-DOMAIN-SUFFIX,hboasia5-i.akamaihd.net
-# 目标: hbo
-DOMAIN-SUFFIX,hboasialive.akamaized.net
-# 目标: hbo
 DOMAIN-SUFFIX,hboenterprises.com
 # 目标: hbo
 DOMAIN-SUFFIX,hboespana.com
-# 目标: hbo
-DOMAIN-SUFFIX,hbogeo.cust.footprint.net
 # 目标: hbo
 DOMAIN-SUFFIX,hbogo.co.th
 # 目标: hbo
@@ -113,17 +89,15 @@ DOMAIN-SUFFIX,hbogoasia.sg
 # 目标: hbo
 DOMAIN-SUFFIX,hbogoasia.tw
 # 目标: hbo
-DOMAIN-SUFFIX,hbogoprod-vod.akamaized.net
-# 目标: hbo
 DOMAIN-SUFFIX,hboinflight.com
 # 目标: hbo
 DOMAIN-SUFFIX,hbolacontent.net
 # 目标: hbo
 DOMAIN-SUFFIX,hbolaunchpad.com
 # 目标: hbo
-DOMAIN-SUFFIX,hbolb.onwardsmg.com
-# 目标: hbo
 DOMAIN-SUFFIX,hbomailman.com
+# 目标: hbo
+DOMAIN-SUFFIX,hbomax-images.warnermediacdn.com
 # 目标: hbo
 DOMAIN-SUFFIX,hbomax.com
 # 目标: hbo
@@ -149,36 +123,12 @@ DOMAIN-SUFFIX,hbospain.com
 # 目标: hbo
 DOMAIN-SUFFIX,hbotvsales.com
 # 目标: hbo
-DOMAIN-SUFFIX,hbounify-prod.evergent.com
-# 目标: hbo
 DOMAIN-SUFFIX,homebox.com
 # 目标: hbo
 DOMAIN-SUFFIX,homeboxoffice.com
-# 目标: hbo
-DOMAIN-SUFFIX,manifest.prod.boltdns.net
 # 目标: hbo
 DOMAIN-SUFFIX,max.com
 # 目标: hbo
 DOMAIN-SUFFIX,maxgo.com
 # 目标: hbo
-DOMAIN-SUFFIX,now-ashare.com
-# 目标: hbo
-DOMAIN-SUFFIX,now-tv.com
-# 目标: hbo
-DOMAIN-SUFFIX,now.com
-# 目标: hbo
-DOMAIN-SUFFIX,now.com.hk
-# 目标: hbo
-DOMAIN-SUFFIX,nowe.com
-# 目标: hbo
-DOMAIN-SUFFIX,nowe.hk
-# 目标: hbo
-DOMAIN-SUFFIX,players.brightcove.net
-# 目标: hbo
 DOMAIN-SUFFIX,redbyhbo.com
-# 目标: hbo
-DOMAIN-SUFFIX,warnermediacdn.com
-# 目标: hbo
-DOMAIN-SUFFIX,youboranqs01.com
-# 目标: hbo
-PROCESS-NAME,com.hbo.hbonow

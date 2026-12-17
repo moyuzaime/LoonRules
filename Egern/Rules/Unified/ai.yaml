@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ai
 # 合并来源: QuixoticHeart/rule-set ai
 # 说明: AI 规则集合
-# 规则数: 280
+# 规则数: 282
 # 目标: ai
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/ai.list
 domain_set:
@@ -234,6 +234,7 @@ domain_suffix_set:
 - openai.com.cdn.cloudflare.net
 - openai.org
 - openaiapi-site.azureedge.net
+- openaifoundation.org
 - openaimerge.com
 - openart.ai
 - openclaw.ai
@@ -260,6 +261,7 @@ domain_suffix_set:
 - spicywriter.com
 - stitch.withgoogle.com
 - syntx.ai
+- tabbit.ai
 - talkai.info
 - tapnow.ai
 - themeforest.net

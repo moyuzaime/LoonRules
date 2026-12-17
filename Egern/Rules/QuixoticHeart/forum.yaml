@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/forum.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/forum.list
 # 说明: 国外常见论坛平台
-# 规则数: 115
+# 规则数: 112
 # 目标: forum
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/forum.list
 domain_set:
@@ -98,9 +98,6 @@ domain_suffix_set:
 - redditspace.com
 - redditstatic.com
 - redditstatus.com
-- reddituploads.com
-- reddituploads.com.cdn-cf.behance.net
-- reddituploads.com.cdn-cf.dropbox.com
 - rutracker.cc
 - rutracker.cr
 - rutracker.me

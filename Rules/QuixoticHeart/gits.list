@@ -1,11 +1,13 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/gits.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/gits.list
 # 说明: Git仓库规则集合
-# 规则数: 78
+# 规则数: 71
 # 目标: gits
 DOMAIN,copilotprodattachments.blob.core.windows.net
 # 目标: gits
 DOMAIN,github-api.arkoselabs.com
+# 目标: gits
+DOMAIN,github-cloud.s3.amazonaws.com
 # 目标: gits
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
 # 目标: gits
@@ -16,6 +18,8 @@ DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
 DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 # 目标: gits
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+# 目标: gits
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 # 目标: gits
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 # 目标: gits
@@ -75,19 +79,11 @@ DOMAIN-SUFFIX,gitbook.com
 # 目标: gits
 DOMAIN-SUFFIX,gitbook.io
 # 目标: gits
-DOMAIN-SUFFIX,gitbook.zendesk.com
-# 目标: gits
 DOMAIN-SUFFIX,gitee.com
 # 目标: gits
 DOMAIN-SUFFIX,gitee.io
 # 目标: gits
 DOMAIN-SUFFIX,giteeusercontent.com
-# 目标: gits
-DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
-# 目标: gits
-DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
-# 目标: gits
-DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
 # 目标: gits
 DOMAIN-SUFFIX,github.ai
 # 目标: gits
@@ -123,8 +119,6 @@ DOMAIN-SUFFIX,githubuniverse.com
 # 目标: gits
 DOMAIN-SUFFIX,githubusercontent.com
 # 目标: gits
-DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
-# 目标: gits
 DOMAIN-SUFFIX,gitlab-static.net
 # 目标: gits
 DOMAIN-SUFFIX,gitlab.com
@@ -133,9 +127,7 @@ DOMAIN-SUFFIX,gitlab.io
 # 目标: gits
 DOMAIN-SUFFIX,gitlab.net
 # 目标: gits
-DOMAIN-SUFFIX,gitter-static.net
-# 目标: gits
-DOMAIN-SUFFIX,gitter.im
+DOMAIN-SUFFIX,moark.com
 # 目标: gits
 DOMAIN-SUFFIX,myoctocat.com
 # 目标: gits
@@ -149,12 +141,6 @@ DOMAIN-SUFFIX,octocaptcha.com
 # 目标: gits
 DOMAIN-SUFFIX,opensource.guide
 # 目标: gits
-DOMAIN-SUFFIX,rawgit.com
-# 目标: gits
-DOMAIN-SUFFIX,rawgithub.com
-# 目标: gits
 DOMAIN-SUFFIX,repo.new
 # 目标: gits
 DOMAIN-SUFFIX,thegithubshop.com
-# 目标: gits
-DOMAIN-KEYWORD,github

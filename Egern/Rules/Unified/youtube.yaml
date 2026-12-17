@@ -10,9 +10,6 @@ domain_suffix_set:
 - ggpht.cn
 - ggpht.com
 - googlevideo.com
-- gvt1.com
-- gvt2.com
-- video.google.com
 - wide-youtube.l.google.com
 - withyoutube.com
 - youtu.be
@@ -187,6 +184,9 @@ domain_suffix_set:
 - youtubemobilesupport.com
 - yt.be
 - ytimg.com
+- gvt1.com
+- gvt2.com
+- video.google.com
 domain_keyword_set:
 - youtube
 ip_cidr_set:

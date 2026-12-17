@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/crypto.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/crypto.list
 # 说明: 加密货币相关规则
-# 规则数: 427
+# 规则数: 426
 # 目标: crypto
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/crypto.list
 domain_set:
@@ -228,7 +228,6 @@ domain_suffix_set:
 - filecoin.io
 - flare.network
 - flashbots.net
-- fragment.com
 - ftx.com
 - fundingrates.xyz
 - gate.ac

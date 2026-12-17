@@ -15,7 +15,7 @@ domain_suffix_set:
 - nicovideo.jp
 - nimg.jp
 - simg.jp
-- socdm.com
 - dmc.nico
+- socdm.com
 # ---- 以下为 Egern 不支持的规则类型，原样保留 ----
 # [未转换] USER-AGENT,Niconico*

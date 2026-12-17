@@ -447,8 +447,6 @@ DOMAIN-SUFFIX,flare.network
 # 目标: crypto
 DOMAIN-SUFFIX,flashbots.net
 # 目标: crypto
-DOMAIN-SUFFIX,fragment.com
-# 目标: crypto
 DOMAIN-SUFFIX,ftx.com
 # 目标: crypto
 DOMAIN-SUFFIX,fundingrates.xyz
@@ -856,3 +854,5 @@ PROCESS-NAME,Binance.exe
 PROCESS-NAME,Huobi.exe
 # 目标: crypto
 PROCESS-NAME,OKX.exe
+# 目标: crypto
+DOMAIN-SUFFIX,fragment.com

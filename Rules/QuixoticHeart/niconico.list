@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/niconico.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/niconico.list
 # 说明: Niconico 视频网站
-# 规则数: 11
+# 规则数: 10
 # 目标: niconico
 DOMAIN-SUFFIX,nico
 # 目标: niconico
@@ -22,5 +22,3 @@ DOMAIN-SUFFIX,nicovideo.jp
 DOMAIN-SUFFIX,nimg.jp
 # 目标: niconico
 DOMAIN-SUFFIX,simg.jp
-# 目标: niconico
-DOMAIN-SUFFIX,socdm.com

@@ -1,9 +1,14 @@
 # 统一规则库 | 分类: disney
 # 合并来源: QuixoticHeart/rule-set disney; blackmatrix7/ios_rule_script Disney
 # 说明: 迪士尼 视频流媒体平台
-# 规则数: 237
+# 规则数: 239
 # 目标: disney
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/disney.list
+domain_set:
+- disney.my.sentry.io
+- disneyplus.com.ssl.sc.omtrdc.net
+- espn.hb.omtrdc.net
+- espndotcom.tt.omtrdc.net
 domain_suffix_set:
 - 112263.com
 - 20thcenturystudios.com
@@ -13,20 +18,13 @@ domain_suffix_set:
 - abc-studios.com
 - abc.com
 - abcnews.com
-- abcnews.edgesuite.net
-- adobedtm.com
 - adventuresbydisney.com
 - babble.com
 - babyzone.com
-- bam.nr-data.net
 - bamgrid.com
 - bamtech.net
 - beautyandthebeastmusical.co.uk
-- braze.com
 - callhulu.com
-- cdn.optimizely.com
-- conviva.com
-- d9.flashtalking.com
 - detpress.com
 - dilcdn.com
 - disney-asia.com
@@ -53,7 +51,6 @@ domain_suffix_set:
 - disney.com.tw
 - disney.cz
 - disney.de
-- disney.demdex.net
 - disney.dk
 - disney.es
 - disney.fi
@@ -65,7 +62,6 @@ domain_suffix_set:
 - disney.io
 - disney.it
 - disney.my
-- disney.my.sentry.io
 - disney.nl
 - disney.no
 - disney.ph
@@ -114,7 +110,6 @@ domain_suffix_set:
 - disneypeoplesurveys.com
 - disneyplus.bn5x.net
 - disneyplus.com
-- disneyplus.com.ssl.sc.omtrdc.net
 - disneyprivacycenter.com
 - disneyredirects.com
 - disneysrivieraresort.com
@@ -126,21 +121,16 @@ domain_suffix_set:
 - disneyturkiye.com.tr
 - disneytvajobs.com
 - disneyworld-go.com
-- dlp-media.com
 - dmed.technology
-- dssedge.com
 - dssott.com
 - dtci.co
 - dtci.technology
 - edgedatg.com
 - espn.co.uk
 - espn.com
-- espn.hb.omtrdc.net
 - espn.net
 - espncdn.com
-- espndotcom.tt.omtrdc.net
 - espnqa.com
-- execute-api.us-east-1.amazonaws.com
 - findyourlimits.com
 - freeform.com
 - freehulu.com
@@ -190,7 +180,6 @@ domain_suffix_set:
 - hulutv.com
 - huluusa.com
 - joinmaidez.com
-- js-agent.newrelic.com
 - lucasfilm.com
 - marvel.com
 - marvel10thanniversary.com
@@ -239,7 +228,21 @@ domain_suffix_set:
 - watchdisneyfe.com
 - watchespn.com
 - wwwhuluplus.com
+- abcnews.edgesuite.net
+- adobedtm.com
+- bam.nr-data.net
+- braze.com
+- cdn.optimizely.com
+- conviva.com
+- d9.flashtalking.com
+- disney.demdex.net
+- disney.my.sentry.io
+- disneyplus.com.ssl.sc.omtrdc.net
+- dlp-media.com
+- dssedge.com
+- espn.hb.omtrdc.net
+- espndotcom.tt.omtrdc.net
+- execute-api.us-east-1.amazonaws.com
+- js-agent.newrelic.com
 # ---- 以下为 Egern 不支持的规则类型，原样保留 ----
-# [未转换] PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
-# [未转换] PROCESS-NAME,com.disney.disneyplus
 # [未转换] USER-AGENT,Disney+*

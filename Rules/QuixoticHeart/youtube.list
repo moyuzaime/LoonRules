@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/youtube.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/youtube.list
 # 说明: YouTube 视频网站
-# 规则数: 185
+# 规则数: 178
 # 目标: youtube
 DOMAIN,yt3.googleusercontent.com
 # 目标: youtube
@@ -10,12 +10,6 @@ DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 # 目标: youtube
 DOMAIN-SUFFIX,googlevideo.com
-# 目标: youtube
-DOMAIN-SUFFIX,gvt1.com
-# 目标: youtube
-DOMAIN-SUFFIX,gvt2.com
-# 目标: youtube
-DOMAIN-SUFFIX,video.google.com
 # 目标: youtube
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 # 目标: youtube
@@ -364,11 +358,3 @@ DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 # 目标: youtube
 DOMAIN-SUFFIX,ytimg.com
-# 目标: youtube
-DOMAIN-KEYWORD,youtube
-# 目标: youtube
-IP-CIDR,172.110.32.0/21,no-resolve
-# 目标: youtube
-IP-CIDR,216.73.80.0/20,no-resolve
-# 目标: youtube
-IP-CIDR6,2620:120:e000::/40,no-resolve

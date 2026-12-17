@@ -1,9 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/apple.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/apple.list
 # 说明: Apple 服务
-# 规则数: 1596
-# 目标: apple
-DOMAIN,apple-events.akamaized.net
+# 规则数: 1435
 # 目标: apple
 DOMAIN,apple-relay.cloudflare.com
 # 目标: apple
@@ -15,15 +13,23 @@ DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 # 目标: apple
 DOMAIN,beatselectronicsllc.tt.omtrdc.net
 # 目标: apple
+DOMAIN,cl2.apple.com.edgekey.net.globalredir.akadns.net
+# 目标: apple
 DOMAIN,cp4.cloudflare.com
 # 目标: apple
-DOMAIN,e16991.b.akamaiedge.net
+DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
+# 目标: apple
+DOMAIN,images.apple.com.edgekey.net.globalredir.akadns.net
 # 目标: apple
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 # 目标: apple
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 # 目标: apple
 DOMAIN,p-events-delivery.akamaized.net
+# 目标: apple
+DOMAIN,store.apple.com.edgekey.net.globalredir.akadns.net
+# 目标: apple
+DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net
 # 目标: apple
 DOMAIN-SUFFIX,100beatscheap.com
 # 目标: apple
@@ -87,8 +93,6 @@ DOMAIN-SUFFIX,2buybeatsbydre.com
 # 目标: apple
 DOMAIN-SUFFIX,2drdrebeats.com
 # 目标: apple
-DOMAIN-SUFFIX,40shopping.com
-# 目标: apple
 DOMAIN-SUFFIX,4beatsbydre.com
 # 目标: apple
 DOMAIN-SUFFIX,5beatsbydre.com
@@ -99,8 +103,6 @@ DOMAIN-SUFFIX,a0pple.net
 # 目标: apple
 DOMAIN-SUFFIX,aaagradeheadphones.com
 # 目标: apple
-DOMAIN-SUFFIX,aanaan.com
-# 目标: apple
 DOMAIN-SUFFIX,aapl.tw
 # 目标: apple
 DOMAIN-SUFFIX,aaplimg.com
@@ -108,10 +110,6 @@ DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,abcheadphones.com
 # 目标: apple
 DOMAIN-SUFFIX,abeatsbydrdre.com
-# 目标: apple
-DOMAIN-SUFFIX,aeasyshop.com
-# 目标: apple
-DOMAIN-SUFFIX,airmay.com
 # 目标: apple
 DOMAIN-SUFFIX,airport.brussels
 # 目标: apple
@@ -127,17 +125,9 @@ DOMAIN-SUFFIX,airtunes.info
 # 目标: apple
 DOMAIN-SUFFIX,airtunes.net
 # 目标: apple
-DOMAIN-SUFFIX,ajtalk.com
-# 目标: apple
-DOMAIN-SUFFIX,akadns.net
-# 目标: apple
 DOMAIN-SUFFIX,albeats.com
 # 目标: apple
 DOMAIN-SUFFIX,alchemysynth.com
-# 目标: apple
-DOMAIN-SUFFIX,annstores.net
-# 目标: apple
-DOMAIN-SUFFIX,aokwholesale.net
 # 目标: apple
 DOMAIN-SUFFIX,ap0le.com
 # 目标: apple
@@ -162,8 +152,6 @@ DOMAIN-SUFFIX,appl.com
 DOMAIN-SUFFIX,appl4e.com
 # 目标: apple
 DOMAIN-SUFFIX,appla.com
-# 目标: apple
-DOMAIN-SUFFIX,appldnld.apple.com.edgesuite.net
 # 目标: apple
 DOMAIN-SUFFIX,apple
 # 目标: apple
@@ -225,6 +213,8 @@ DOMAIN-SUFFIX,apple-store.wang
 # 目标: apple
 DOMAIN-SUFFIX,apple-studies.com
 # 目标: apple
+DOMAIN-SUFFIX,apple-support.akadns.net
+# 目标: apple
 DOMAIN-SUFFIX,apple-usa.net
 # 目标: apple
 DOMAIN-SUFFIX,apple-watch.com.ru
@@ -271,13 +261,13 @@ DOMAIN-SUFFIX,apple.com
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.af
 # 目标: apple
+DOMAIN-SUFFIX,apple.com.akadns.net
+# 目标: apple
 DOMAIN-SUFFIX,apple.com.au
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.bo
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.br
-# 目标: apple
-DOMAIN-SUFFIX,apple.com.cdn20.com
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.cn
 # 目标: apple
@@ -298,10 +288,6 @@ DOMAIN-SUFFIX,apple.com.jm
 DOMAIN-SUFFIX,apple.com.lk
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.mg
-# 目标: apple
-DOMAIN-SUFFIX,apple.com.mwcloudcdn.com
-# 目标: apple
-DOMAIN-SUFFIX,apple.com.mwcname.com
 # 目标: apple
 DOMAIN-SUFFIX,apple.com.mx
 # 目标: apple
@@ -837,8 +823,6 @@ DOMAIN-SUFFIX,appsto.re
 # 目标: apple
 DOMAIN-SUFFIX,appstore.co.id
 # 目标: apple
-DOMAIN-SUFFIX,appstore.com
-# 目标: apple
 DOMAIN-SUFFIX,appstore.hk
 # 目标: apple
 DOMAIN-SUFFIX,appstore.my
@@ -874,14 +858,6 @@ DOMAIN-SUFFIX,auricularesbeatsmarkt.com
 DOMAIN-SUFFIX,ausbeatsbydrdre.com
 # 目标: apple
 DOMAIN-SUFFIX,axm-usercontent-apple.com
-# 目标: apple
-DOMAIN-SUFFIX,bag-glasses1.com
-# 目标: apple
-DOMAIN-SUFFIX,bandgirlz.com
-# 目标: apple
-DOMAIN-SUFFIX,baxsound.com
-# 目标: apple
-DOMAIN-SUFFIX,bbestmall.com
 # 目标: apple
 DOMAIN-SUFFIX,beatbd.com
 # 目标: apple
@@ -1415,43 +1391,21 @@ DOMAIN-SUFFIX,beatswirelesscuffie.com
 # 目标: apple
 DOMAIN-SUFFIX,beddit.tv
 # 目标: apple
-DOMAIN-SUFFIX,begin-trade.com
-# 目标: apple
 DOMAIN-SUFFIX,bestbeats4u.com
 # 目标: apple
 DOMAIN-SUFFIX,bestiphonestuff.com
 # 目标: apple
 DOMAIN-SUFFIX,bestshoesale2014.net
 # 目标: apple
-DOMAIN-SUFFIX,biitii.com
-# 目标: apple
 DOMAIN-SUFFIX,blackfridaydrebeatsnew.com
 # 目标: apple
 DOMAIN-SUFFIX,blackfridaydrebeatsshop.com
 # 目标: apple
-DOMAIN-SUFFIX,bloommicroventures.com
-# 目标: apple
-DOMAIN-SUFFIX,bookonsky.net
-# 目标: apple
-DOMAIN-SUFFIX,bossae.com
-# 目标: apple
 DOMAIN-SUFFIX,braeburncapital.com
-# 目标: apple
-DOMAIN-SUFFIX,brandeasygo.com
-# 目标: apple
-DOMAIN-SUFFIX,brandelectronic.com
-# 目标: apple
-DOMAIN-SUFFIX,brandproducts1688.com
-# 目标: apple
-DOMAIN-SUFFIX,brands098.com
 # 目标: apple
 DOMAIN-SUFFIX,burstly.net
 # 目标: apple
 DOMAIN-SUFFIX,burstlyrewards.com
-# 目标: apple
-DOMAIN-SUFFIX,businesswebwise.com
-# 目标: apple
-DOMAIN-SUFFIX,buy-from-shanghai.com
 # 目标: apple
 DOMAIN-SUFFIX,buyaapl.com
 # 目标: apple
@@ -1476,10 +1430,6 @@ DOMAIN-SUFFIX,buydrdrebeatbox.com
 DOMAIN-SUFFIX,buyminibeatbox.com
 # 目标: apple
 DOMAIN-SUFFIX,buyonlineheadphones.com
-# 目标: apple
-DOMAIN-SUFFIX,buyshoponly.com
-# 目标: apple
-DOMAIN-SUFFIX,buzzardflapper.com
 # 目标: apple
 DOMAIN-SUFFIX,bybeatsdre.com
 # 目标: apple
@@ -1527,9 +1477,9 @@ DOMAIN-SUFFIX,casquesbeatsaudio.com
 # 目标: apple
 DOMAIN-SUFFIX,catalina.hk
 # 目标: apple
-DOMAIN-SUFFIX,cdn-apple-mapkit.com
-# 目标: apple
 DOMAIN-SUFFIX,cdn-apple.com
+# 目标: apple
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net
 # 目标: apple
 DOMAIN-SUFFIX,cheap-beats-by-dre.net
 # 目标: apple
@@ -1611,10 +1561,6 @@ DOMAIN-SUFFIX,cheapheadphonesland.com
 # 目标: apple
 DOMAIN-SUFFIX,cheapheadphonessale.com
 # 目标: apple
-DOMAIN-SUFFIX,cheapheadsetmall.com
-# 目标: apple
-DOMAIN-SUFFIX,cheapheadsetshop.com
-# 目标: apple
 DOMAIN-SUFFIX,cheapmonsterbeatsbydrdre.com
 # 目标: apple
 DOMAIN-SUFFIX,cheapmonsterbeatsheadsets.com
@@ -1629,25 +1575,9 @@ DOMAIN-SUFFIX,cheapnewbeatsbydre.com
 # 目标: apple
 DOMAIN-SUFFIX,cheapsalemonster.com
 # 目标: apple
-DOMAIN-SUFFIX,cheapshoesvip.com
-# 目标: apple
-DOMAIN-SUFFIX,cheapwireless04.com
-# 目标: apple
 DOMAIN-SUFFIX,cheapwirelessbeats.com
 # 目标: apple
-DOMAIN-SUFFIX,cheerwholesale.us
-# 目标: apple
-DOMAIN-SUFFIX,chihair-straightener.com
-# 目标: apple
-DOMAIN-SUFFIX,chinaclothesstore.com
-# 目标: apple
 DOMAIN-SUFFIX,chomp.com
-# 目标: apple
-DOMAIN-SUFFIX,ciattackers.com
-# 目标: apple
-DOMAIN-SUFFIX,cmhalq.com
-# 目标: apple
-DOMAIN-SUFFIX,cnshopin.com
 # 目标: apple
 DOMAIN-SUFFIX,cooliphonecasesstore.com
 # 目标: apple
@@ -1655,13 +1585,9 @@ DOMAIN-SUFFIX,coolmonster.net
 # 目标: apple
 DOMAIN-SUFFIX,coreml.net
 # 目标: apple
+DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+# 目标: apple
 DOMAIN-SUFFIX,cozydrdrebeats.com
-# 目标: apple
-DOMAIN-SUFFIX,cqcorea.com
-# 目标: apple
-DOMAIN-SUFFIX,crashlytics.com
-# 目标: apple
-DOMAIN-SUFFIX,cuffiesaldi.com
 # 目标: apple
 DOMAIN-SUFFIX,cups.org
 # 目标: apple
@@ -1686,8 +1612,6 @@ DOMAIN-SUFFIX,customizedbeatsbydre.com
 DOMAIN-SUFFIX,customizedbeatsdre.com
 # 目标: apple
 DOMAIN-SUFFIX,cybermondaybeats4sale.com
-# 目标: apple
-DOMAIN-SUFFIX,danemarket.com
 # 目标: apple
 DOMAIN-SUFFIX,danmarkbeatsbydrdre.com
 # 目标: apple
@@ -1715,15 +1639,11 @@ DOMAIN-SUFFIX,desktopmovies.net
 # 目标: apple
 DOMAIN-SUFFIX,desktopmovies.org
 # 目标: apple
-DOMAIN-SUFFIX,detaliczny.com
-# 目标: apple
 DOMAIN-SUFFIX,developer-advisor.com
 # 目标: apple
 DOMAIN-SUFFIX,device-manager.us
 # 目标: apple
 DOMAIN-SUFFIX,digicert.cn
-# 目标: apple
-DOMAIN-SUFFIX,digicert.com
 # 目标: apple
 DOMAIN-SUFFIX,digitalhub.com
 # 目标: apple
@@ -1732,8 +1652,6 @@ DOMAIN-SUFFIX,discountbeatsbydre-us.com
 DOMAIN-SUFFIX,discountbeatsstore.com
 # 目标: apple
 DOMAIN-SUFFIX,discussionsapple.com
-# 目标: apple
-DOMAIN-SUFFIX,dispatcher.is.autonavi.com
 # 目标: apple
 DOMAIN-SUFFIX,dkbeatsbydre.com
 # 目标: apple
@@ -1847,8 +1765,6 @@ DOMAIN-SUFFIX,dreprobeats.com
 # 目标: apple
 DOMAIN-SUFFIX,dreprofy.com
 # 目标: apple
-DOMAIN-SUFFIX,dtsell.com
-# 目标: apple
 DOMAIN-SUFFIX,dvdstudiopro.biz
 # 目标: apple
 DOMAIN-SUFFIX,dvdstudiopro.com
@@ -1861,13 +1777,9 @@ DOMAIN-SUFFIX,dvdstudiopro.org
 # 目标: apple
 DOMAIN-SUFFIX,dvdstudiopro.us
 # 目标: apple
-DOMAIN-SUFFIX,earphonescheapest.com
-# 目标: apple
 DOMAIN-SUFFIX,earpod.net
 # 目标: apple
 DOMAIN-SUFFIX,ebookforipad.com
-# 目标: apple
-DOMAIN-SUFFIX,ebuyheadphones.com
 # 目标: apple
 DOMAIN-SUFFIX,ecgapp.com.cn
 # 目标: apple
@@ -1883,8 +1795,6 @@ DOMAIN-SUFFIX,emagic.de
 # 目标: apple
 DOMAIN-SUFFIX,esbeatsbydrebuy.com
 # 目标: apple
-DOMAIN-SUFFIX,etheadphones.com
-# 目标: apple
 DOMAIN-SUFFIX,euroipad.com
 # 目标: apple
 DOMAIN-SUFFIX,eworld.com
@@ -1898,8 +1808,6 @@ DOMAIN-SUFFIX,faceidglobal.com
 DOMAIN-SUFFIX,faceshift.cn
 # 目标: apple
 DOMAIN-SUFFIX,facetime.net
-# 目标: apple
-DOMAIN-SUFFIX,famosascalvas.com
 # 目标: apple
 DOMAIN-SUFFIX,finalcutpro.com
 # 目标: apple
@@ -1921,12 +1829,6 @@ DOMAIN-SUFFIX,francecasquebeatssolde.com
 # 目标: apple
 DOMAIN-SUFFIX,frcasquesbeats.com
 # 目标: apple
-DOMAIN-SUFFIX,free-aa.com
-# 目标: apple
-DOMAIN-SUFFIX,free-sns.com
-# 目标: apple
-DOMAIN-SUFFIX,frishoes.com
-# 目标: apple
 DOMAIN-SUFFIX,fundaiphone5s.com
 # 目标: apple
 DOMAIN-SUFFIX,gamebeforethegame.com
@@ -1935,17 +1837,9 @@ DOMAIN-SUFFIX,geoport.com
 # 目标: apple
 DOMAIN-SUFFIX,getdrebeatssale.com
 # 目标: apple
-DOMAIN-SUFFIX,gmnetworks.net
-# 目标: apple
 DOMAIN-SUFFIX,gobeatsye.com
 # 目标: apple
 DOMAIN-SUFFIX,gobuyonlinestore.net
-# 目标: apple
-DOMAIN-SUFFIX,goodsdunk.net
-# 目标: apple
-DOMAIN-SUFFIX,headphonepubs.com
-# 目标: apple
-DOMAIN-SUFFIX,headphones-cool.com
 # 目标: apple
 DOMAIN-SUFFIX,headphones-dre.com
 # 目标: apple
@@ -1957,19 +1851,7 @@ DOMAIN-SUFFIX,headphonesbeatsbydre.com
 # 目标: apple
 DOMAIN-SUFFIX,headphoneses.com
 # 目标: apple
-DOMAIN-SUFFIX,headphoneshome.com
-# 目标: apple
-DOMAIN-SUFFIX,headphoneshotsales.com
-# 目标: apple
-DOMAIN-SUFFIX,headphonesol.com
-# 目标: apple
 DOMAIN-SUFFIX,headphonesretailer.com
-# 目标: apple
-DOMAIN-SUFFIX,headphonessupply.com
-# 目标: apple
-DOMAIN-SUFFIX,headphonezip.com
-# 目标: apple
-DOMAIN-SUFFIX,headset987.com
 # 目标: apple
 DOMAIN-SUFFIX,hebiphone.com
 # 目标: apple
@@ -1981,23 +1863,13 @@ DOMAIN-SUFFIX,highbolt.net
 # 目标: apple
 DOMAIN-SUFFIX,highdefinitionbeatsbydre.com
 # 目标: apple
-DOMAIN-SUFFIX,hipaa6020.com
-# 目标: apple
-DOMAIN-SUFFIX,hipzoom.net
-# 目标: apple
 DOMAIN-SUFFIX,homepod.cn
-# 目标: apple
-DOMAIN-SUFFIX,honawalaan.com
 # 目标: apple
 DOMAIN-SUFFIX,hopstop.tv
 # 目标: apple
 DOMAIN-SUFFIX,hotbeatsonsale.com
 # 目标: apple
 DOMAIN-SUFFIX,hotmonsterbeats.com
-# 目标: apple
-DOMAIN-SUFFIX,hottestheadphonesonline.com
-# 目标: apple
-DOMAIN-SUFFIX,hrsaz.com
 # 目标: apple
 DOMAIN-SUFFIX,i-book.com
 # 目标: apple
@@ -2036,6 +1908,8 @@ DOMAIN-SUFFIX,icloud-sandbox.com
 DOMAIN-SUFFIX,icloud.ch
 # 目标: apple
 DOMAIN-SUFFIX,icloud.com
+# 目标: apple
+DOMAIN-SUFFIX,icloud.com.akadns.net
 # 目标: apple
 DOMAIN-SUFFIX,icloud.com.cn
 # 目标: apple
@@ -2115,8 +1989,6 @@ DOMAIN-SUFFIX,ids-apple.com
 # 目标: apple
 DOMAIN-SUFFIX,idvd.eu
 # 目标: apple
-DOMAIN-SUFFIX,igoshopping.net
-# 目标: apple
 DOMAIN-SUFFIX,ikids.com
 # 目标: apple
 DOMAIN-SUFFIX,ilecture.co.nz
@@ -2126,8 +1998,6 @@ DOMAIN-SUFFIX,ilife.eu
 DOMAIN-SUFFIX,ilife.gr
 # 目标: apple
 DOMAIN-SUFFIX,ilife.wang
-# 目标: apple
-DOMAIN-SUFFIX,illianacomputerrecycling.com
 # 目标: apple
 DOMAIN-SUFFIX,imac-apple.com
 # 目标: apple
@@ -2162,8 +2032,6 @@ DOMAIN-SUFFIX,imovie.eu
 DOMAIN-SUFFIX,imoviegallery.com
 # 目标: apple
 DOMAIN-SUFFIX,imoviestage.com
-# 目标: apple
-DOMAIN-SUFFIX,incentivetravelgifts.com
 # 目标: apple
 DOMAIN-SUFFIX,indiaipad.com
 # 目标: apple
@@ -2278,8 +2146,6 @@ DOMAIN-SUFFIX,iphone5casescovers.com
 DOMAIN-SUFFIX,iphone5s5case.com
 # 目标: apple
 DOMAIN-SUFFIX,iphoneacessorios.com.br
-# 目标: apple
-DOMAIN-SUFFIX,iphonecase2013.com
 # 目标: apple
 DOMAIN-SUFFIX,iphonecase5.com
 # 目标: apple
@@ -2399,8 +2265,6 @@ DOMAIN-SUFFIX,ipple.com
 # 目标: apple
 DOMAIN-SUFFIX,ischool.com
 # 目标: apple
-DOMAIN-SUFFIX,islamiccenterofnewlondon.com
-# 目标: apple
 DOMAIN-SUFFIX,italiabeatsbydrdre.com
 # 目标: apple
 DOMAIN-SUFFIX,itools.info
@@ -2413,6 +2277,8 @@ DOMAIN-SUFFIX,ituneas.com
 # 目标: apple
 DOMAIN-SUFFIX,itunes-apple.cn
 # 目标: apple
+DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+# 目标: apple
 DOMAIN-SUFFIX,itunes-radio.net
 # 目标: apple
 DOMAIN-SUFFIX,itunes.ca
@@ -2422,8 +2288,6 @@ DOMAIN-SUFFIX,itunes.co
 DOMAIN-SUFFIX,itunes.co.th
 # 目标: apple
 DOMAIN-SUFFIX,itunes.com
-# 目标: apple
-DOMAIN-SUFFIX,itunes.com.edgekey.net
 # 目标: apple
 DOMAIN-SUFFIX,itunes.hk
 # 目标: apple
@@ -2485,19 +2349,11 @@ DOMAIN-SUFFIX,jetfuelapps.com
 # 目标: apple
 DOMAIN-SUFFIX,jkbeats.com
 # 目标: apple
-DOMAIN-SUFFIX,kickshatchannel.com
-# 目标: apple
 DOMAIN-SUFFIX,kobbeatssbydredk.com
-# 目标: apple
-DOMAIN-SUFFIX,kopfhorergunstigshop.com
 # 目标: apple
 DOMAIN-SUFFIX,latticedata.com
 # 目标: apple
 DOMAIN-SUFFIX,launchpad.wang
-# 目标: apple
-DOMAIN-SUFFIX,leecountytimes.com
-# 目标: apple
-DOMAIN-SUFFIX,lexuemei.com
 # 目标: apple
 DOMAIN-SUFFIX,livephotos.cn
 # 目标: apple
@@ -2511,11 +2367,7 @@ DOMAIN-SUFFIX,lovebeatsdr.com
 # 目标: apple
 DOMAIN-SUFFIX,lovemarca.com
 # 目标: apple
-DOMAIN-SUFFIX,ls.apple.com.edgesuite.net
-# 目标: apple
-DOMAIN-SUFFIX,luckyissue.com
-# 目标: apple
-DOMAIN-SUFFIX,lyzsxx.com
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
 # 目标: apple
 DOMAIN-SUFFIX,mac-mini.com
 # 目标: apple
@@ -2615,17 +2467,9 @@ DOMAIN-SUFFIX,macruby.org
 # 目标: apple
 DOMAIN-SUFFIX,mairbeats.com
 # 目标: apple
-DOMAIN-SUFFIX,makeeu.com
-# 目标: apple
-DOMAIN-SUFFIX,mallheadphone.com
-# 目标: apple
 DOMAIN-SUFFIX,mbeats-tech.com
 # 目标: apple
-DOMAIN-SUFFIX,mbheadphone.com
-# 目标: apple
 DOMAIN-SUFFIX,me.com
-# 目标: apple
-DOMAIN-SUFFIX,micstl.com
 # 目标: apple
 DOMAIN-SUFFIX,mmonsterheadphones.net
 # 目标: apple
@@ -2747,15 +2591,11 @@ DOMAIN-SUFFIX,monsterdrebeats-usa.net
 # 目标: apple
 DOMAIN-SUFFIX,monsterheadphone.net
 # 目标: apple
-DOMAIN-SUFFIX,monsterproduct.net
-# 目标: apple
 DOMAIN-SUFFIX,monstersbeatbydres.com
 # 目标: apple
 DOMAIN-SUFFIX,monstersdebea.com
 # 目标: apple
 DOMAIN-SUFFIX,monstershopcheapbeats.net
-# 目标: apple
-DOMAIN-SUFFIX,moreheadphones.com
 # 目标: apple
 DOMAIN-SUFFIX,mr-apple.com.tw
 # 目标: apple
@@ -2783,37 +2623,23 @@ DOMAIN-SUFFIX,mzstatic.com
 # 目标: apple
 DOMAIN-SUFFIX,namemybeats.com
 # 目标: apple
-DOMAIN-SUFFIX,neborder.com
-# 目标: apple
 DOMAIN-SUFFIX,negozimonsterbeats.com
 # 目标: apple
 DOMAIN-SUFFIX,negoziomonsterbeats.com
 # 目标: apple
 DOMAIN-SUFFIX,newbeatsblackfriday.com
 # 目标: apple
-DOMAIN-SUFFIX,newbemany.com
-# 目标: apple
 DOMAIN-SUFFIX,newdrediscount.com
 # 目标: apple
 DOMAIN-SUFFIX,newestbeatsbydre.com
-# 目标: apple
-DOMAIN-SUFFIX,newlysprung.net
 # 目标: apple
 DOMAIN-SUFFIX,newmonst1erbeatsto1re.com
 # 目标: apple
 DOMAIN-SUFFIX,newmonsterbeatsheadphones.com
 # 目标: apple
-DOMAIN-SUFFIX,newschristmasshopping.com
-# 目标: apple
 DOMAIN-SUFFIX,newton.com
 # 目标: apple
 DOMAIN-SUFFIX,next.com
-# 目标: apple
-DOMAIN-SUFFIX,nflhotsalejerseys.com
-# 目标: apple
-DOMAIN-SUFFIX,nicesshop.net
-# 目标: apple
-DOMAIN-SUFFIX,offerairjordanlebron.com
 # 目标: apple
 DOMAIN-SUFFIX,officialbeatsbydreshop.com
 # 目标: apple
@@ -2825,8 +2651,6 @@ DOMAIN-SUFFIX,officialheadphone.com
 # 目标: apple
 DOMAIN-SUFFIX,offrezdesipods.com
 # 目标: apple
-DOMAIN-SUFFIX,ogameblog.com
-# 目标: apple
 DOMAIN-SUFFIX,onbeatsbydresale.com
 # 目标: apple
 DOMAIN-SUFFIX,onlineapplestore.com
@@ -2837,9 +2661,7 @@ DOMAIN-SUFFIX,onlyiphone5case.com
 # 目标: apple
 DOMAIN-SUFFIX,onsalekey.com
 # 目标: apple
-DOMAIN-SUFFIX,onsaletrend.com
-# 目标: apple
-DOMAIN-SUFFIX,organicfruitapps.com
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
 # 目标: apple
 DOMAIN-SUFFIX,outletbeatsshop.com
 # 目标: apple
@@ -2847,19 +2669,7 @@ DOMAIN-SUFFIX,overapple.com
 # 目标: apple
 DOMAIN-SUFFIX,pascherbeatsmonster.com
 # 目标: apple
-DOMAIN-SUFFIX,paulsimon-music.com
-# 目标: apple
-DOMAIN-SUFFIX,perfectkickz.net
-# 目标: apple
-DOMAIN-SUFFIX,personeelsland.com
-# 目标: apple
-DOMAIN-SUFFIX,picknicekicks.net
-# 目标: apple
-DOMAIN-SUFFIX,pickshoesclothes.com
-# 目标: apple
 DOMAIN-SUFFIX,pillbeatsblackfridaysale.com
-# 目标: apple
-DOMAIN-SUFFIX,pocketbiketrader.com
 # 目标: apple
 DOMAIN-SUFFIX,powerbeats2wireless.com
 # 目标: apple
@@ -2874,6 +2684,8 @@ DOMAIN-SUFFIX,promonsterbeatsbydre.com
 DOMAIN-SUFFIX,prostudiobeatscybersale.com
 # 目标: apple
 DOMAIN-SUFFIX,pullstring.net
+# 目标: apple
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 # 目标: apple
 DOMAIN-SUFFIX,quatrowireless.com
 # 目标: apple
@@ -2890,14 +2702,6 @@ DOMAIN-SUFFIX,quicktime.net
 DOMAIN-SUFFIX,quicktime.tv
 # 目标: apple
 DOMAIN-SUFFIX,qwapi.com
-# 目标: apple
-DOMAIN-SUFFIX,rbsgr.com
-# 目标: apple
-DOMAIN-SUFFIX,reform-apple.com
-# 目标: apple
-DOMAIN-SUFFIX,repsneakermall.com
-# 目标: apple
-DOMAIN-SUFFIX,repswing.com
 # 目标: apple
 DOMAIN-SUFFIX,researchandcare.org
 # 目标: apple
@@ -2917,23 +2721,11 @@ DOMAIN-SUFFIX,salebeatslasteststyle4you.com
 # 目标: apple
 DOMAIN-SUFFIX,saleblackfridaydrebeats.com
 # 目标: apple
-DOMAIN-SUFFIX,salecheaphandbags.com
-# 目标: apple
-DOMAIN-SUFFIX,samebags.com
-# 目标: apple
-DOMAIN-SUFFIX,sanvaras.com
-# 目标: apple
-DOMAIN-SUFFIX,scnshop.cc
-# 目标: apple
 DOMAIN-SUFFIX,services-apple.net
 # 目标: apple
 DOMAIN-SUFFIX,servicetalk.io
 # 目标: apple
 DOMAIN-SUFFIX,shazam.com
-# 目标: apple
-DOMAIN-SUFFIX,shoers.com
-# 目标: apple
-DOMAIN-SUFFIX,shoestop2.com
 # 目标: apple
 DOMAIN-SUFFIX,shop-headphones.net
 # 目标: apple
@@ -2947,41 +2739,17 @@ DOMAIN-SUFFIX,shopdrebeats.com
 # 目标: apple
 DOMAIN-SUFFIX,shopmonsterbeats.com
 # 目标: apple
-DOMAIN-SUFFIX,shopping-days.net
-# 目标: apple
-DOMAIN-SUFFIX,shoppinguheadphones.com
-# 目标: apple
 DOMAIN-SUFFIX,simplyipod.com
 # 目标: apple
 DOMAIN-SUFFIX,siri.com
 # 目标: apple
-DOMAIN-SUFFIX,sneaker666.com
-# 目标: apple
-DOMAIN-SUFFIX,sneakerpage.net
-# 目标: apple
-DOMAIN-SUFFIX,sneakerskick.com
-# 目标: apple
 DOMAIN-SUFFIX,solostudioksale.com
 # 目标: apple
-DOMAIN-SUFFIX,soso7778.com
-# 目标: apple
-DOMAIN-SUFFIX,specialtyheadphones.com
-# 目标: apple
 DOMAIN-SUFFIX,spektral.cc
-# 目标: apple
-DOMAIN-SUFFIX,spiritclubs.com
 # 目标: apple
 DOMAIN-SUFFIX,straightouttasomewhere.com
 # 目标: apple
 DOMAIN-SUFFIX,studiobeatsbydrdre.com
-# 目标: apple
-DOMAIN-SUFFIX,sulwerphoto.com
-# 目标: apple
-DOMAIN-SUFFIX,sunglassessale2014.com
-# 目标: apple
-DOMAIN-SUFFIX,superearsenjoy.com
-# 目标: apple
-DOMAIN-SUFFIX,supplybestjerseys.com
 # 目标: apple
 DOMAIN-SUFFIX,sustainthesound.com
 # 目标: apple
@@ -2995,10 +2763,6 @@ DOMAIN-SUFFIX,swiftui.com.cn
 # 目标: apple
 DOMAIN-SUFFIX,szcheapmonsterheadphones.com
 # 目标: apple
-DOMAIN-SUFFIX,szwinnertechnology.com
-# 目标: apple
-DOMAIN-SUFFIX,takegoto.com
-# 目标: apple
 DOMAIN-SUFFIX,texture.com
 # 目标: apple
 DOMAIN-SUFFIX,the-monster-beats.com
@@ -3008,8 +2772,6 @@ DOMAIN-SUFFIX,thebeatsbydre.com
 DOMAIN-SUFFIX,thebeatsbydre.net
 # 目标: apple
 DOMAIN-SUFFIX,thebeatsheadphonesale.com
-# 目标: apple
-DOMAIN-SUFFIX,theuab.net
 # 目标: apple
 DOMAIN-SUFFIX,thinkdifferent.us
 # 目标: apple
@@ -3025,13 +2787,9 @@ DOMAIN-SUFFIX,touchid.wang
 # 目标: apple
 DOMAIN-SUFFIX,tracking-location.com
 # 目标: apple
-DOMAIN-SUFFIX,tradevip1.com
-# 目标: apple
 DOMAIN-SUFFIX,truedepth3d.com
 # 目标: apple
 DOMAIN-SUFFIX,tryrating.com
-# 目标: apple
-DOMAIN-SUFFIX,tteshop.com
 # 目标: apple
 DOMAIN-SUFFIX,tvappstore.net
 # 目标: apple
@@ -3039,23 +2797,11 @@ DOMAIN-SUFFIX,ubnw.net
 # 目标: apple
 DOMAIN-SUFFIX,ukipad.com
 # 目标: apple
-DOMAIN-SUFFIX,unstyle.us
-# 目标: apple
 DOMAIN-SUFFIX,usa-beatsbydreheadphonesonsale.net
-# 目标: apple
-DOMAIN-SUFFIX,v-has.com
-# 目标: apple
-DOMAIN-SUFFIX,vertexsmb.com
 # 目标: apple
 DOMAIN-SUFFIX,vip-beats.com
 # 目标: apple
 DOMAIN-SUFFIX,vipbeatsbydre.com
-# 目标: apple
-DOMAIN-SUFFIX,vipheadphones.com
-# 目标: apple
-DOMAIN-SUFFIX,vipshoes2.com
-# 目标: apple
-DOMAIN-SUFFIX,wasdj.com
 # 目标: apple
 DOMAIN-SUFFIX,webkit.org
 # 目标: apple
@@ -3070,16 +2816,6 @@ DOMAIN-SUFFIX,webobjects.de
 DOMAIN-SUFFIX,webobjects.eu
 # 目标: apple
 DOMAIN-SUFFIX,webobjects.net
-# 目标: apple
-DOMAIN-SUFFIX,wholesale-exporter1.com
-# 目标: apple
-DOMAIN-SUFFIX,wholesalediscountpurses.com
-# 目标: apple
-DOMAIN-SUFFIX,wholesalefine.com
-# 目标: apple
-DOMAIN-SUFFIX,wholesaleonlinemart.com
-# 目标: apple
-DOMAIN-SUFFIX,worldcoinpay.com
 # 目标: apple
 DOMAIN-SUFFIX,wpewebkit.org
 # 目标: apple
@@ -3127,39 +2863,7 @@ DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
 # 目标: apple
 DOMAIN-SUFFIX,yourmonsterbeats.com
 # 目标: apple
-DOMAIN-KEYWORD,apple-support.akadns.net
-# 目标: apple
-DOMAIN-KEYWORD,apple.com.akadns.net
-# 目标: apple
-DOMAIN-KEYWORD,apple.com.edgekey.net
-# 目标: apple
-DOMAIN-KEYWORD,buy.itunes.apple.com
-# 目标: apple
-DOMAIN-KEYWORD,icloud.com.akadns.net
-# 目标: apple
-DOMAIN-KEYWORD,smp-device
-# 目标: apple
-DOMAIN-KEYWORD,testflight
-# 目标: apple
-IP-CIDR,139.178.128.0/18,no-resolve
-# 目标: apple
-IP-CIDR,144.178.0.0/19,no-resolve
-# 目标: apple
-IP-CIDR,144.178.36.0/22,no-resolve
-# 目标: apple
-IP-CIDR,144.178.48.0/20,no-resolve
-# 目标: apple
 IP-CIDR,17.0.0.0/8,no-resolve
-# 目标: apple
-IP-CIDR,192.35.50.0/24,no-resolve
-# 目标: apple
-IP-CIDR,198.183.17.0/24,no-resolve
-# 目标: apple
-IP-CIDR,205.180.175.0/24,no-resolve
-# 目标: apple
-IP-CIDR,63.92.224.0/19,no-resolve
-# 目标: apple
-IP-CIDR,65.199.22.0/23,no-resolve
 # 目标: apple
 IP-CIDR6,2403:300::/32,no-resolve
 # 目标: apple
@@ -3168,29 +2872,3 @@ IP-CIDR6,2620:149::/32,no-resolve
 IP-CIDR6,2a01:b740::/32,no-resolve
 # 目标: apple
 IP-CIDR6,2a01:b747::/32,no-resolve
-# 目标: apple
-PROCESS-NAME,CoreLocationAgent
-# 目标: apple
-PROCESS-NAME,LookupViewService
-# 目标: apple
-PROCESS-NAME,Music
-# 目标: apple
-PROCESS-NAME,TV
-# 目标: apple
-PROCESS-NAME,WeatherWidget
-# 目标: apple
-PROCESS-NAME,apsd
-# 目标: apple
-PROCESS-NAME,com.apple.Maps
-# 目标: apple
-PROCESS-NAME,com.apple.geod
-# 目标: apple
-PROCESS-NAME,findmydevice-user-agent
-# 目标: apple
-PROCESS-NAME,fmfd
-# 目标: apple
-PROCESS-NAME,mapspushd
-# 目标: apple
-PROCESS-NAME,netbiosd
-# 目标: apple
-PROCESS-NAME,trustd

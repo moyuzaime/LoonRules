@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: onedrive
 # 合并来源: QuixoticHeart/rule-set onedrive; blackmatrix7/ios_rule_script OneDrive
 # 说明: OneDrive 网盘
-# 规则数: 21
+# 规则数: 19
 # 目标: onedrive
 DOMAIN-SUFFIX,1drv.com
 # 目标: onedrive
@@ -40,7 +40,3 @@ DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,onedrive
 # 目标: onedrive
 DOMAIN-KEYWORD,skydrive
-# 目标: onedrive
-PROCESS-NAME,OneDrive
-# 目标: onedrive
-PROCESS-NAME,OneDriveUpdater

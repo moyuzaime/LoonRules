@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: onedrive
 # 合并来源: QuixoticHeart/rule-set onedrive; blackmatrix7/ios_rule_script OneDrive
 # 说明: OneDrive 网盘
-# 规则数: 21
+# 规则数: 19
 # 目标: onedrive
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/onedrive.list
 domain_suffix_set:
@@ -25,6 +25,3 @@ domain_keyword_set:
 - 1drv
 - onedrive
 - skydrive
-# ---- 以下为 Egern 不支持的规则类型，原样保留 ----
-# [未转换] PROCESS-NAME,OneDrive
-# [未转换] PROCESS-NAME,OneDriveUpdater
