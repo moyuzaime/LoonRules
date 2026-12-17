@@ -32,8 +32,8 @@ EGERN_IMPORT = "https://egernapp.com/rules/new/?match={q}&type=rule_set"
 
 # 自用规则说明（Custom/）
 CUSTOM_DESC = {
-    "18comic.list": "禁漫天堂：按域名关键字匹配",
-    "Picacomic.list": "哔咔：按域名关键字匹配",
+    "18comic.list": "禁漫天堂（网页、API、图片和线路更新）",
+    "Picacomic.list": "哔咔（网页、API、图片和下载）",
     "Baozimh.list": "包子漫画：精确域名匹配",
     "Hotmanga.list": "热辣漫画：后缀与精确域名匹配",
     "Mangacopy.list": "拷贝漫画：精确域名匹配",

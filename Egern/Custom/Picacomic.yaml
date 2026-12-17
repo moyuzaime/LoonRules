@@ -1,5 +1,20 @@
 # 哔咔
+# 主站、API 和图片服务器沿用原有关键字
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Picacomic.list
+domain_suffix_set:
+- bikawebapp.com
+- manhuabika.com
+- manhuapica.com
+- picawang.com
+- picawiki.xyz
+- bikaa.xyz
+- bikac.xyz
+- bikaios.xyz
+- picacgp.com
+- picacgy.com
+- picacn.xyz
+- diwodiwo.xyz
+- wikawika.xyz
 domain_keyword_set:
 - picacomic
 - picaapi

@@ -37,8 +37,8 @@
 | 文件 | 用途 | Loon 一键导入 |
 | --- | --- | --- |
 | [Custom/EHentai.list](Custom/EHentai.list) | E-Hentai / ExHentai：主站、图片资源、H@H、Wiki、Tracker | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FEHentai.list) |
-| [Custom/18comic.list](Custom/18comic.list) | 禁漫天堂：按域名关键字匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2F18comic.list) |
-| [Custom/Picacomic.list](Custom/Picacomic.list) | 哔咔：按域名关键字匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FPicacomic.list) |
+| [Custom/18comic.list](Custom/18comic.list) | 禁漫天堂（网页、API、图片和线路更新） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2F18comic.list) |
+| [Custom/Picacomic.list](Custom/Picacomic.list) | 哔咔（网页、API、图片和下载） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FPicacomic.list) |
 | [Custom/Baozimh.list](Custom/Baozimh.list) | 包子漫画：精确域名匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FBaozimh.list) |
 | [Custom/Hotmanga.list](Custom/Hotmanga.list) | 热辣漫画：后缀与精确域名匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FHotmanga.list) |
 | [Custom/Mangacopy.list](Custom/Mangacopy.list) | 拷贝漫画：精确域名匹配 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FMangacopy.list) |
