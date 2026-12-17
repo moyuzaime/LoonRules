@@ -1,10 +1,12 @@
 # E-Hentai / ExHentai
-# Main sites, image resources, H@H, Wiki and Tracker
+# 主站、图片、Hentai@Home、Wiki、Tracker 和 HentaiVerse
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/EHentai.list
 domain_suffix_set:
 - e-hentai.org
 - exhentai.org
 - ehgt.org
 - hath.network
+- hentaiathome.net
 - ehwiki.org
 - ehtracker.org
+- hentaiverse.org

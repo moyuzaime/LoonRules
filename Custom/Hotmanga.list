@@ -1,15 +1,24 @@
 # 热辣漫画
-# API 域名（DOMAIN-SUFFIX 覆盖裸域与 mapi 子域）
+# App 接口
 DOMAIN-SUFFIX,hotmangasg.com
 DOMAIN-SUFFIX,hotmangasd.com
 DOMAIN-SUFFIX,hotmangasf.com
 DOMAIN-SUFFIX,elfgjfghkk.club
 DOMAIN-SUFFIX,fgjfghkkcenter.club
 DOMAIN-SUFFIX,fgjfghkk.club
-DOMAIN,api.manga2025.com
-# 网页版域名
-DOMAIN,2024manga.com
-DOMAIN,relamanhua.com
-DOMAIN,manga2024.com
-DOMAIN,m.manga2025.com
-DOMAIN,www.manga2025.com
+
+# 网页版、登录和 API
+DOMAIN-SUFFIX,2024manga.com
+DOMAIN-SUFFIX,manga2024.com
+DOMAIN-SUFFIX,manga2025.com
+DOMAIN-SUFFIX,manga2026.com
+DOMAIN-SUFFIX,manga2026.online
+DOMAIN-SUFFIX,manga2026.xyz
+DOMAIN-SUFFIX,relamanhua.com
+DOMAIN-SUFFIX,relamanhua.org
+
+# 与拷贝漫画共用的图片及静态资源
+DOMAIN-SUFFIX,mangafuna.xyz
+DOMAIN-SUFFIX,mangafunb.fun
+DOMAIN,c3.mangashot.com
+DOMAIN,c3.yourfgjfghkk.club

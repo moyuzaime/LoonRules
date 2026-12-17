@@ -1,7 +1,11 @@
 # 漫画1234网
-# 主站（wmh1234.com 与 www.wmh1234.com 均 301 跳转 m.wmh1234.com；cdn 子域提供图片）
+# 主站及 Venera 漫画源使用的备用入口
 DOMAIN-SUFFIX,wmh1234.com
-# 图片与静态资源（共享 CDN 平台上本站点独立子域，精确匹配避免误伤同平台其他站点）
+DOMAIN,b.amh1234.com
+
+# 共享 CDN 仅匹配本站用到的主机
 DOMAIN,wmh1234.wszwhg.net
-# 在线阅读器
+DOMAIN,gmh1234.wszwhg.net
+
+# 在线阅读器和登录
 DOMAIN,reader.hqread.cc

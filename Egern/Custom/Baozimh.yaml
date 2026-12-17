@@ -1,23 +1,16 @@
 # 包子漫画
+# 主站、App 接口、封面和下载
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Baozimh.list
 domain_set:
-- s2.bzcdn.net
 - www.baozimh.co
-- s1.baozicdn.com
-- s2.baozicdn.com
-- www.baozimh.com
-- cn.baozimh.com
-- tw.baozimh.com
-- cn.webmota.com
-- tw.webmota.com
-- www.webmota.com
-- cn.kukuc.co
-- tw.kukuc.co
-- www.kukuc.co
-- cn.twmanga.com
-- tw.twmanga.com
-- www.twmanga.com
-- cn.dinnerku.com
-- tw.dinnerku.com
-- www.dinnerku.com
-- www.twbzmg.com
+domain_suffix_set:
+- baozimh.com
+- baozimhcn.com
+- bzmgcn.com
+- webmota.com
+- kukuc.co
+- twmanga.com
+- dinnerku.com
+- twbzmg.com
+- baozicdn.com
+- bzcdn.net

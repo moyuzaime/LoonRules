@@ -1,13 +1,9 @@
 # 热辣漫画
-# API 域名（DOMAIN-SUFFIX 覆盖裸域与 mapi 子域）
+# App 接口
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Hotmanga.list
 domain_set:
-- api.manga2025.com
-- 2024manga.com
-- relamanhua.com
-- manga2024.com
-- m.manga2025.com
-- www.manga2025.com
+- c3.mangashot.com
+- c3.yourfgjfghkk.club
 domain_suffix_set:
 - hotmangasg.com
 - hotmangasd.com
@@ -15,3 +11,13 @@ domain_suffix_set:
 - elfgjfghkk.club
 - fgjfghkkcenter.club
 - fgjfghkk.club
+- 2024manga.com
+- manga2024.com
+- manga2025.com
+- manga2026.com
+- manga2026.online
+- manga2026.xyz
+- relamanhua.com
+- relamanhua.org
+- mangafuna.xyz
+- mangafunb.fun

@@ -1,17 +1,23 @@
 # 拷贝漫画
-# API 域名
+# 网页版、登录和 API
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Mangacopy.list
 domain_set:
-- api.mangacopy.com
-- mapi.copy20.com
-- mapi.copy2000.site
-- api.2026copy.com
-- api.copy3000.com
-- api.copy4000.com
-- api.copy5000.com
-- www.mangacopy.com
-- www.copy20.com
-- www.2026copy.com
-- www.copy3000.com
-- www.copy4000.com
-- www.copy5000.com
+- api.copymanga.site
+- marketing.aiacgn.com
+- c3.mangashot.com
+- c3.yourfgjfghkk.club
+domain_suffix_set:
+- mangacopy.com
+- copy-manga.com
+- copymanga.fun
+- copy20.com
+- copy2000.online
+- copy2000.site
+- copy3000.com
+- copy4000.com
+- copy5000.com
+- 2025copy.com
+- 2026copy.com
+- copy202601.com
+- mangafuna.xyz
+- mangafunb.fun
