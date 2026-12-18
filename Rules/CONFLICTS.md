@@ -11,7 +11,7 @@
 | 来源一无法解析的行 | 0 |
 | 来源二无法解析的行 | 0 |
 | 统一库跨来源重复（保留来源一） | 7772 |
-| 统一库跨来源类型冲突 | 46 |
+| 统一库跨来源类型冲突 | 45 |
 | 来源一下载失败文件 | 0 |
 | 来源二缺失分类 | 0 |
 
@@ -60,7 +60,6 @@
 | microsoft | `microsoft` | DOMAIN-KEYWORD / DOMAIN-SUFFIX | DOMAIN-SUFFIX(quixoticheart); DOMAIN-KEYWORD(blackmatrix7) |
 | netflix | `netflix.com.edgesuite.net` | DOMAIN / DOMAIN-SUFFIX | DOMAIN-SUFFIX(quixoticheart); DOMAIN(blackmatrix7) |
 | paypal | `venmo.s3.amazonaws.com` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
-| proxy | `disneyplus.com.ssl.sc.omtrdc.net` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
 | spotify | `audio-ak-spotify-com.akamaized.net` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
 | spotify | `heads4-ak-spotify-com.akamaized.net` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
 | spotify | `spotify.com.edgesuite.net` | DOMAIN / DOMAIN-SUFFIX | DOMAIN-SUFFIX(quixoticheart); DOMAIN(blackmatrix7) |

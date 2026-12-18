@@ -1,11 +1,10 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 282
+# 规则数: 281
 # 目标: ai
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/ai.list
 domain_set:
-- 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 - ai.google.dev
 - aicode.clients.google.com
 - aicode.clients6.google.com

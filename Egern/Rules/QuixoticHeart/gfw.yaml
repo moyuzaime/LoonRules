@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/gfw.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/gfw.list
 # 说明: 被 GFW 屏蔽的域名列表
-# 规则数: 4546
+# 规则数: 4547
 # 目标: gfw
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/gfw.list
 domain_suffix_set:
@@ -2604,6 +2604,7 @@ domain_suffix_set:
 - mobatek.net
 - mobile01.com
 - mobileways.de
+- mobilism.org
 - moby.to
 - mod.io
 - modernchinastudies.org

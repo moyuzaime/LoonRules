@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cn
 # 合并来源: QuixoticHeart/rule-set cn
 # 说明: 中国大陆域名
-# 规则数: 106223
+# 规则数: 106191
 # 目标: cn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/cn.list
 domain_suffix_set:
@@ -24,7 +24,6 @@ domain_suffix_set:
 - 0006111xtz2.shop
 - 0006266.com
 - 00063.xin
-- 000678.xin
 - 000700.com
 - 000714.xyz
 - 000793.com
@@ -169,7 +168,6 @@ domain_suffix_set:
 - 01jinhua.com
 - 01jzw.com
 - 01p6xc08451.xin
-- 01pxzw0737.xin
 - 01rv.com
 - 01skjj.com
 - 01studio.cc
@@ -718,7 +716,6 @@ domain_suffix_set:
 - 0771.tv
 - 07712008.com
 - 07715555555.com
-- 0771cts.com
 - 0771cyts.com
 - 0771rc.com
 - 0772fang.com
@@ -872,7 +869,6 @@ domain_suffix_set:
 - 0de41y26132.xin
 - 0dian8.org
 - 0dmhu412466.xin
-- 0dou490764.xin
 - 0dt83e18342.xin
 - 0du.net
 - 0du4br04412.xin
@@ -2978,7 +2974,6 @@ domain_suffix_set:
 - 2handsmt.com
 - 2haohr.com
 - 2heng.xin
-- 2hu.net
 - 2hua.com
 - 2i1i.com
 - 2ibook.com
@@ -3030,7 +3025,6 @@ domain_suffix_set:
 - 2tubaobao.xyz
 - 2tx.com
 - 2umj.com
-- 2uroz.info
 - 2v8d.com
 - 2v9t3xf9z2.com
 - 2w.com
@@ -12508,7 +12502,6 @@ domain_suffix_set:
 - baijincdn.com
 - baijingapp.com
 - baijob.com
-- baijunjz.com
 - baijunyao.com
 - baijus.net
 - baijuyi.com
@@ -24440,7 +24433,6 @@ domain_suffix_set:
 - cuggw.com
 - cugroup.com
 - cuhnj.com
-- cui1000.com
 - cuihuan.net
 - cuijiahua.com
 - cuilai.com
@@ -25077,7 +25069,6 @@ domain_suffix_set:
 - dadongwu.com
 - dadou.com
 - daduoduo.com
-- daduofa.com
 - dadushixiecheng.com
 - daerzhu.com
 - daeshin-china.com
@@ -30144,7 +30135,6 @@ domain_suffix_set:
 - enthalpy.space
 - entive.com
 - entstudy.com
-- enuomachinery.net
 - envi-ch.com
 - envisionagents.com
 - envisioncn.com
@@ -32572,7 +32562,6 @@ domain_suffix_set:
 - fm918.net
 - fm960.net
 - fmbimg.com
-- fmd360.com
 - fmetro.net
 - fmi33.com
 - fmjmm.com
@@ -32921,7 +32910,6 @@ domain_suffix_set:
 - freemancn.com
 - freemindworld.com
 - freemoban.com
-- freemudgame.com
 - freemypay.com
 - freeoa.net
 - freeovp.com
@@ -35250,7 +35238,6 @@ domain_suffix_set:
 - ghoffice.com
 - ghost-him.com
 - ghost11.com
-- ghost32.net
 - ghost64.com
 - ghostchu.com
 - ghostoact.com
@@ -36477,7 +36464,6 @@ domain_suffix_set:
 - groupjh.com
 - groupjx.com
 - grouplus.com
-- groupshenxi.com
 - growatt.com
 - growful.com
 - growthbox.net
@@ -40086,7 +40072,6 @@ domain_suffix_set:
 - halobear.com
 - halomobi.com
 - halopepper.com
-- halsplastics.com
 - haluan2u.com
 - haluoha.com
 - haluolinks.com
@@ -40321,7 +40306,6 @@ domain_suffix_set:
 - hao251.com
 - hao268.com
 - hao315.com
-- hao353.com
 - hao360.com
 - hao3gp.com
 - hao5.net
@@ -40508,7 +40492,6 @@ domain_suffix_set:
 - haosf.net
 - haoshangqi.com
 - haoshanxi.com
-- haosheng168.com
 - haoshengmall.com
 - haoshengyin.org
 - haoshenqi.com
@@ -43696,6 +43679,7 @@ domain_suffix_set:
 - hotgamehl.com
 - hotgopark.com
 - hotiis.com
+- hotjk007.asia
 - hotkidclub.com
 - hotking.com
 - hotlcd.com
@@ -51034,7 +51018,6 @@ domain_suffix_set:
 - jitaba.net
 - jitabang.com
 - jitadaren.com
-- jitadog.com
 - jitailian.com
 - jitaivalve.com
 - jitangcn.com
@@ -53944,7 +53927,6 @@ domain_suffix_set:
 - kanyouxi.com
 - kanyouxi.tv
 - kanyun.com
-- kanzhekou.com
 - kanzhun.com
 - kanzuixian.com
 - kao100.com
@@ -56442,7 +56424,6 @@ domain_suffix_set:
 - lcdfans.com
 - lcdhome.net
 - lcdtz.com
-- lcdushi.com
 - lcdwiki.com
 - lcdzsww.com
 - lcenn.com
@@ -56456,7 +56437,6 @@ domain_suffix_set:
 - lcgjcj.com
 - lcgod.com
 - lchdf.work
-- lchfunv.xyz
 - lchot.com
 - lchzzs.com
 - lciuyou.com
@@ -58922,7 +58902,6 @@ domain_suffix_set:
 - lslgzn.com
 - lsmaps.com
 - lsmtjy.com
-- lsmzt.cc
 - lsnm.com
 - lsoos.com
 - lsplayer.com
@@ -59016,7 +58995,6 @@ domain_suffix_set:
 - lttconn.com
 - lttmgc.com
 - lttvip.com
-- ltwkw.com
 - ltwy.com
 - ltxbbs.com
 - ltxhglass.com
@@ -59351,7 +59329,6 @@ domain_suffix_set:
 - lvkcn.com
 - lvke.wiki
 - lvkhouse.com
-- lvkun.site
 - lvluowang.com
 - lvlvlvyou.com
 - lvmae.com
@@ -59484,6 +59461,7 @@ domain_suffix_set:
 - lxny.vip
 - lxq7t234u.shop
 - lxqrmyy.com
+- lxqskj.com
 - lxrcsc.com
 - lxsales.com
 - lxsec.com
@@ -63378,7 +63356,6 @@ domain_suffix_set:
 - mycaidan.com
 - mycaigou.com
 - mycaijing.com
-- mycall.click
 - mycar58.com
 - mycaraok.com
 - mycarbar.com
@@ -63750,7 +63727,6 @@ domain_suffix_set:
 - naaln.com
 - nabel.cc
 - nabluemedia.com
-- naboyi.com
 - nabucuo.com
 - nac88.com
 - nachuan.com
@@ -64103,7 +64079,6 @@ domain_suffix_set:
 - nbmzyy.com
 - nbnnn.xyz
 - nbocc.com
-- nbocqdm.xyz
 - nbosco.com
 - nbpathcent.org
 - nbpmia.com
@@ -66714,7 +66689,6 @@ domain_suffix_set:
 - oldmantvg.net
 - oldpan.me
 - ole-vod.com
-- olecn.com
 - oleoad.com
 - oli-wolong.com
 - oliannews.com
@@ -68976,7 +68950,6 @@ domain_suffix_set:
 - posyn.com
 - poszjia.com
 - potalapalace.com
-- potassiumnitrate-zx.com
 - potensic.com
 - potevio.com
 - potianji.net
@@ -71497,7 +71470,6 @@ domain_suffix_set:
 - qudayun.com
 - qudingshui.com
 - qudong.com
-- qudong51.net
 - qudong9.com
 - qudou100.com
 - qudushu.com
@@ -76322,6 +76294,7 @@ domain_suffix_set:
 - shclkj.com
 - shcmer.com
 - shcmhr.com
+- shcmnet.com
 - shcngz.com
 - shcsinfo.com
 - shcstheatre.com
@@ -77702,7 +77675,6 @@ domain_suffix_set:
 - shuqireader.com
 - shuqistat.com
 - shuquge.com
-- shuquta.com
 - shuquxs.com
 - shuqw.com
 - shuren100.com
@@ -80094,6 +80066,7 @@ domain_suffix_set:
 - staticmeow.com
 - statics.cc
 - staticsdd.com
+- staticsim.com
 - staticsoe.com
 - staticsoem.com
 - staticswin.com
@@ -84517,7 +84490,6 @@ domain_suffix_set:
 - tjculture.com
 - tjcyts.com
 - tjczjxsb.com
-- tjdeviser.com
 - tjdewy.com
 - tjdyf.com
 - tjeco-city.com
@@ -86895,6 +86867,7 @@ domain_suffix_set:
 - ukvisacenterd.com
 - ulab360.com
 - ulamps.com
+- ulanzistudio.com
 - ulanzou.com
 - ulapia.com
 - ule.com
@@ -91630,6 +91603,7 @@ domain_suffix_set:
 - wp-china-yes.net
 - wp-hz.com
 - wpan123.com
+- wpassets-gamma.com
 - wpbattery.com
 - wpcsh.com
 - wpdaxue.com
@@ -94319,7 +94293,6 @@ domain_suffix_set:
 - xinfenlei.com
 - xinfinite.net
 - xinfox.net
-- xinfree.com
 - xinfuhk.com
 - xinfushe.com
 - xinfuyouxi.com
@@ -100041,7 +100014,6 @@ domain_suffix_set:
 - ysepay.com
 - ysext.com
 - ysfog.com
-- ysgang.com
 - ysgfood.com
 - ysghh.com
 - ysgtg.com
@@ -101083,7 +101055,6 @@ domain_suffix_set:
 - yuzhenhai.com
 - yuzhiguo.com
 - yuzhike.com
-- yuzhong.biz
 - yuzhong.net
 - yuzhongxxw.com
 - yuzhoua.com
@@ -103619,7 +103590,6 @@ domain_suffix_set:
 - zhouxuanyu.com
 - zhouyi.biz
 - zhouyi.cc
-- zhouyi114.com
 - zhouyiapi.com
 - zhouyiy.com
 - zhouyou360.com
@@ -103719,7 +103689,6 @@ domain_suffix_set:
 - zhuchuang.club
 - zhudai.com
 - zhudianquan.com
-- zhufaner.com
 - zhufangdianping.com
 - zhuge.com
 - zhuge888.com
@@ -105295,7 +105264,6 @@ domain_suffix_set:
 - zs-nj.com
 - zs-rh.com
 - zs-united.com
-- zs6y.com
 - zs8q.com
 - zs9.com
 - zs91.com

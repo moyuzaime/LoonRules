@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 26792
+# 规则数: 26780
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -15,17 +15,9 @@ DOMAIN,angle.com.tw
 # 目标: proxy
 DOMAIN,api-p.videomarket.jp
 # 目标: proxy
-DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
-# 目标: proxy
-DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
-# 目标: proxy
-DOMAIN,asahishimbun.sc.omtrdc.net
-# 目标: proxy
 DOMAIN,aurora-customization-usw2.lithium.com
 # 目标: proxy
 DOMAIN,bbs.boingboing.net
-# 目标: proxy
-DOMAIN,beatselectronicsllc.tt.omtrdc.net
 # 目标: proxy
 DOMAIN,beck-online.beck.de
 # 目标: proxy
@@ -61,17 +53,9 @@ DOMAIN,deribit.cdn.prismic.io
 # 目标: proxy
 DOMAIN,deutschewelle.h-cdn.com
 # 目标: proxy
-DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
-# 目标: proxy
 DOMAIN,dl.begellhouse.com
 # 目标: proxy
-DOMAIN,ea.tt.omtrdc.net
-# 目标: proxy
 DOMAIN,elib.maruzen.co.jp
-# 目标: proxy
-DOMAIN,espn.hb.omtrdc.net
-# 目标: proxy
-DOMAIN,espndotcom.tt.omtrdc.net
 # 目标: proxy
 DOMAIN,f3b7q2p3.ssl.hwcdn.net
 # 目标: proxy
@@ -101,13 +85,9 @@ DOMAIN,i.jeded.com
 # 目标: proxy
 DOMAIN,imperial.insendi.com
 # 目标: proxy
-DOMAIN,lgelectronics.122.2o7.net
-# 目标: proxy
 DOMAIN,licdn.cn.cdn20.com
 # 目标: proxy
 DOMAIN,link.theplatform.com
-# 目标: proxy
-DOMAIN,linkedin.sc.omtrdc.net
 # 目标: proxy
 DOMAIN,live-patreon-marketing.pantheonsite.io
 # 目标: proxy
@@ -145,8 +125,6 @@ DOMAIN,ntppool1.time.nl
 # 目标: proxy
 DOMAIN,ntppool2.time.nl
 # 目标: proxy
-DOMAIN,nvidia.tt.omtrdc.net
-# 目标: proxy
 DOMAIN,o1158394.ingest.us.sentry.io
 # 目标: proxy
 DOMAIN,ood.opsource.net
@@ -156,8 +134,6 @@ DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 DOMAIN,public-us-pingsx.api.clonoth.com
 # 目标: proxy
 DOMAIN,q676790b.pmhcjk.com
-# 目标: proxy
-DOMAIN,qualcomm.sc.omtrdc.net
 # 目标: proxy
 DOMAIN,rink.hockeyapp.net
 # 目标: proxy
@@ -197,10 +173,6 @@ DOMAIN,rsshub.umzzz.com
 # 目标: proxy
 DOMAIN,rsshub2.asailor.org
 # 目标: proxy
-DOMAIN,standchartbank.sc.omtrdc.net
-# 目标: proxy
-DOMAIN,standchartbank.tt.omtrdc.net
-# 目标: proxy
 DOMAIN,store.ui.com.cn
 # 目标: proxy
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
@@ -216,8 +188,6 @@ DOMAIN,time.smg.gov.mo
 DOMAIN,time.ufe.cz
 # 目标: proxy
 DOMAIN,ubisoft.siteintercept.qualtrics.com
-# 目标: proxy
-DOMAIN,vmware.tt.omtrdc.net
 # 目标: proxy
 DOMAIN,vsmarketplacebadge.apphb.com
 # 目标: proxy
@@ -31575,6 +31545,8 @@ DOMAIN-SUFFIX,mobilevrxxx.com
 # 目标: proxy
 DOMAIN-SUFFIX,mobileways.de
 # 目标: proxy
+DOMAIN-SUFFIX,mobilism.org
+# 目标: proxy
 DOMAIN-SUFFIX,mobimon.com.tw
 # 目标: proxy
 DOMAIN-SUFFIX,mobmyanmar.com
@@ -35344,6 +35316,8 @@ DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,openai.com
 # 目标: proxy
 DOMAIN-SUFFIX,openai.org
+# 目标: proxy
+DOMAIN-SUFFIX,openaifoundation.org
 # 目标: proxy
 DOMAIN-SUFFIX,openaimerge.com
 # 目标: proxy
@@ -44170,6 +44144,8 @@ DOMAIN-SUFFIX,t66y.com
 DOMAIN-SUFFIX,taa-usa.org
 # 目标: proxy
 DOMAIN-SUFFIX,taaze.tw
+# 目标: proxy
+DOMAIN-SUFFIX,tabbit.ai
 # 目标: proxy
 DOMAIN-SUFFIX,tabooporn.tv
 # 目标: proxy

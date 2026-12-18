@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: gfw
 # 合并来源: QuixoticHeart/rule-set gfw
 # 说明: 被 GFW 屏蔽的域名列表
-# 规则数: 4546
+# 规则数: 4547
 # 目标: gfw
 DOMAIN-SUFFIX,000webhost.com
 # 目标: gfw
@@ -5200,6 +5200,8 @@ DOMAIN-SUFFIX,mobatek.net
 DOMAIN-SUFFIX,mobile01.com
 # 目标: gfw
 DOMAIN-SUFFIX,mobileways.de
+# 目标: gfw
+DOMAIN-SUFFIX,mobilism.org
 # 目标: gfw
 DOMAIN-SUFFIX,moby.to
 # 目标: gfw

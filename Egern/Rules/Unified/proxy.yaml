@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29774
+# 规则数: 29762
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -11,12 +11,8 @@ domain_set:
 - agb9r0ad.qllfkl.com
 - angle.com.tw
 - api-p.videomarket.jp
-- appleworldwidedeveloper.hb-api.omtrdc.net
-- appleworldwidedeveloper.sc.omtrdc.net
-- asahishimbun.sc.omtrdc.net
 - aurora-customization-usw2.lithium.com
 - bbs.boingboing.net
-- beatselectronicsllc.tt.omtrdc.net
 - beck-online.beck.de
 - blizzard.nefficient.co.kr
 - board.zash.run.place
@@ -34,12 +30,8 @@ domain_set:
 - datarouter.apps.netherrealm.com
 - deribit.cdn.prismic.io
 - deutschewelle.h-cdn.com
-- disneyplus.com.ssl.sc.omtrdc.net
 - dl.begellhouse.com
-- ea.tt.omtrdc.net
 - elib.maruzen.co.jp
-- espn.hb.omtrdc.net
-- espndotcom.tt.omtrdc.net
 - f3b7q2p3.ssl.hwcdn.net
 - faronics.kayako.com
 - firstsearch.oclc.org
@@ -54,10 +46,8 @@ domain_set:
 - hub.slarker.me
 - i.jeded.com
 - imperial.insendi.com
-- lgelectronics.122.2o7.net
 - licdn.cn.cdn20.com
 - link.theplatform.com
-- linkedin.sc.omtrdc.net
 - live-patreon-marketing.pantheonsite.io
 - medone-education.thieme.com
 - muse.jhu.edu
@@ -76,13 +66,11 @@ domain_set:
 - ntp7.ntp-servers.net
 - ntppool1.time.nl
 - ntppool2.time.nl
-- nvidia.tt.omtrdc.net
 - o1158394.ingest.us.sentry.io
 - ood.opsource.net
 - p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 - public-us-pingsx.api.clonoth.com
 - q676790b.pmhcjk.com
-- qualcomm.sc.omtrdc.net
 - rink.hockeyapp.net
 - roovza-launches.appsflyersdk.com
 - roovza.inapps.appsflyersdk.com
@@ -102,8 +90,6 @@ domain_set:
 - rsshub.rssforever.com
 - rsshub.umzzz.com
 - rsshub2.asailor.org
-- standchartbank.sc.omtrdc.net
-- standchartbank.tt.omtrdc.net
 - store.ui.com.cn
 - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 - supercell.helpshift.com
@@ -112,7 +98,6 @@ domain_set:
 - time.smg.gov.mo
 - time.ufe.cz
 - ubisoft.siteintercept.qualtrics.com
-- vmware.tt.omtrdc.net
 - vsmarketplacebadge.apphb.com
 - widgets.stripst.com
 - wrds-www.wharton.upenn.edu
@@ -15801,6 +15786,7 @@ domain_suffix_set:
 - mobileview.page
 - mobilevrxxx.com
 - mobileways.de
+- mobilism.org
 - mobimon.com.tw
 - mobmyanmar.com
 - moby.to
@@ -17686,6 +17672,7 @@ domain_suffix_set:
 - open.firstory.me
 - openai.com
 - openai.org
+- openaifoundation.org
 - openaimerge.com
 - openamt.com
 - openapiplatform.com
@@ -22099,6 +22086,7 @@ domain_suffix_set:
 - t66y.com
 - taa-usa.org
 - taaze.tw
+- tabbit.ai
 - tabooporn.tv
 - tabooporns.com
 - tabootube.xxx
