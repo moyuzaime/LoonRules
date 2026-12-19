@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/gfw.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/gfw.list
 # 说明: 被 GFW 屏蔽的域名列表
-# 规则数: 4547
+# 规则数: 4550
 # 目标: gfw
 DOMAIN-SUFFIX,000webhost.com
 # 目标: gfw
@@ -2309,6 +2309,8 @@ DOMAIN-SUFFIX,efksoft.com
 # 目标: gfw
 DOMAIN-SUFFIX,efukt.com
 # 目标: gfw
+DOMAIN-SUFFIX,ehgt.org
+# 目标: gfw
 DOMAIN-SUFFIX,eic-av.com
 # 目标: gfw
 DOMAIN-SUFFIX,eireinikotaerukai.com
@@ -4365,6 +4367,8 @@ DOMAIN-SUFFIX,itiger.com
 # 目标: gfw
 DOMAIN-SUFFIX,itigerup.com
 # 目标: gfw
+DOMAIN-SUFFIX,itsacg.com
+# 目标: gfw
 DOMAIN-SUFFIX,itshidden.com
 # 目标: gfw
 DOMAIN-SUFFIX,itweet.net
@@ -5506,6 +5510,8 @@ DOMAIN-SUFFIX,nfscofficial.com
 DOMAIN-SUFFIX,nftstorage.link
 # 目标: gfw
 DOMAIN-SUFFIX,nga.mil
+# 目标: gfw
+DOMAIN-SUFFIX,nhentai.com
 # 目标: gfw
 DOMAIN-SUFFIX,nhentai.net
 # 目标: gfw

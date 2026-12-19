@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/gfw.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/gfw.list
 # 说明: 被 GFW 屏蔽的域名列表
-# 规则数: 4547
+# 规则数: 4550
 # 目标: gfw
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/gfw.list
 domain_suffix_set:
@@ -1158,6 +1158,7 @@ domain_suffix_set:
 - eff.org
 - efksoft.com
 - efukt.com
+- ehgt.org
 - eic-av.com
 - eireinikotaerukai.com
 - eksisozluk.com
@@ -2186,6 +2187,7 @@ domain_suffix_set:
 - itemfix.com
 - itiger.com
 - itigerup.com
+- itsacg.com
 - itshidden.com
 - itweet.net
 - iuhrdf.org
@@ -2757,6 +2759,7 @@ domain_suffix_set:
 - nfscofficial.com
 - nftstorage.link
 - nga.mil
+- nhentai.com
 - nhentai.net
 - nic.cz.cc
 - nic.gov

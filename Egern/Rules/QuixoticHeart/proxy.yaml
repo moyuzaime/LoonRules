@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 26780
+# 规则数: 26781
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 domain_set:
@@ -13088,6 +13088,7 @@ domain_suffix_set:
 - itnel.com
 - itools.info
 - itripto.com
+- itsacg.com
 - itsbetterwhenyouwinit.com
 - itsfuck.com
 - itshidden.com

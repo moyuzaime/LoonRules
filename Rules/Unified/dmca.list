@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1401
+# 规则数: 1402
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -153,6 +153,8 @@ DOMAIN,tracker.orsvarn.com
 # 目标: dmca
 DOMAIN,tracker.picotorrent.one
 # 目标: dmca
+DOMAIN,tracker.plx.im
+# 目标: dmca
 DOMAIN,tracker.privateseedbox.xyz
 # 目标: dmca
 DOMAIN,tracker.segso.net
@@ -180,8 +182,6 @@ DOMAIN,tracker.waaa.moe
 DOMAIN,tracker.webtorrent.dev
 # 目标: dmca
 DOMAIN,tracker.xiaoduola.xyz
-# 目标: dmca
-DOMAIN,tracker.xn--djrq4gl4hvoi.top
 # 目标: dmca
 DOMAIN,tracker.yemekyedim.com
 # 目标: dmca
@@ -620,6 +620,8 @@ DOMAIN-SUFFIX,dxdhd.com
 DOMAIN-SUFFIX,eastgame.org
 # 目标: dmca
 DOMAIN-SUFFIX,eddie4.nl
+# 目标: dmca
+DOMAIN-SUFFIX,edgev.duckdns.org
 # 目标: dmca
 DOMAIN-SUFFIX,edu.uifr.ru
 # 目标: dmca
@@ -1725,8 +1727,6 @@ DOMAIN-SUFFIX,tracker.lelux.fi
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.lilithraws.cf
 # 目标: dmca
-DOMAIN-SUFFIX,tracker.linvk.com
-# 目标: dmca
 DOMAIN-SUFFIX,tracker.loadbt.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.marshyonline.net
@@ -1798,8 +1798,6 @@ DOMAIN-SUFFIX,tracker.pirateparty.gr
 DOMAIN-SUFFIX,tracker.piratepublic.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.playground.ru
-# 目标: dmca
-DOMAIN-SUFFIX,tracker.plx.im
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.pmman.tech
 # 目标: dmca
@@ -1947,6 +1945,8 @@ DOMAIN-SUFFIX,tracker.xfsub.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.xku.tv
 # 目标: dmca
+DOMAIN-SUFFIX,tracker.xn--djrq4gl4hvoi.top
+# 目标: dmca
 DOMAIN-SUFFIX,tracker.y34r.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.ygsub.com
@@ -2040,6 +2040,8 @@ DOMAIN-SUFFIX,u4.trakx.nibba.trade
 DOMAIN-SUFFIX,ubits.club
 # 目标: dmca
 DOMAIN-SUFFIX,udp-tracker.shittyurl.org
+# 目标: dmca
+DOMAIN-SUFFIX,udp.tracker.linvk.com
 # 目标: dmca
 DOMAIN-SUFFIX,uhdbits.org
 # 目标: dmca
