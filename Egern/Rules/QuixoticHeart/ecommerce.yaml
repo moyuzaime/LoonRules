@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ecommerce.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ecommerce.list
 # 说明: 电子商务平台
-# 规则数: 1515
+# 规则数: 1517
 # 目标: ecommerce
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/ecommerce.list
 domain_set:
@@ -756,6 +756,8 @@ domain_suffix_set:
 - gmossp-sp.jp
 - goldnikeclub.com
 - gonike.com
+- goq.co.jp
+- goqsystem.com
 - gscanada.info
 - gsccdn.com
 - gslink.us

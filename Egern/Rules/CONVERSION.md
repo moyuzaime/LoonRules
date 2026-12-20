@@ -10,8 +10,8 @@
 
 | Loon 类型 | 条数 | egern 集合键 |
 |---|---|---|
-| DOMAIN | 150822 | `domain_set` |
-| DOMAIN-SUFFIX | 3342803 | `domain_suffix_set` |
+| DOMAIN | 150826 | `domain_set` |
+| DOMAIN-SUFFIX | 3343397 | `domain_suffix_set` |
 | DOMAIN-KEYWORD | 3340 | `domain_keyword_set` |
 | DOMAIN-WILDCARD | 900 | `domain_wildcard_set` |
 | DOMAIN-REGEX | 0 | `domain_regex_set` |

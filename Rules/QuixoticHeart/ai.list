@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 281
+# 规则数: 289
 # 目标: ai
 DOMAIN,ai.google.dev
 # 目标: ai
@@ -168,6 +168,8 @@ DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,auth0.com
 # 目标: ai
 DOMAIN-SUFFIX,bard.google.com
+# 目标: ai
+DOMAIN-SUFFIX,bolt.new
 # 目标: ai
 DOMAIN-SUFFIX,byteoversea.com
 # 目标: ai
@@ -391,6 +393,12 @@ DOMAIN-SUFFIX,llama.com
 # 目标: ai
 DOMAIN-SUFFIX,lmstudio.ai
 # 目标: ai
+DOMAIN-SUFFIX,lovable.app
+# 目标: ai
+DOMAIN-SUFFIX,lovable.dev
+# 目标: ai
+DOMAIN-SUFFIX,lovableproject.com
+# 目标: ai
 DOMAIN-SUFFIX,lovart.ai
 # 目标: ai
 DOMAIN-SUFFIX,lpsnmedia.net
@@ -509,6 +517,10 @@ DOMAIN-SUFFIX,spicywriter.com
 # 目标: ai
 DOMAIN-SUFFIX,stitch.withgoogle.com
 # 目标: ai
+DOMAIN-SUFFIX,suno.ai
+# 目标: ai
+DOMAIN-SUFFIX,suno.com
+# 目标: ai
 DOMAIN-SUFFIX,syntx.ai
 # 目标: ai
 DOMAIN-SUFFIX,tabbit.ai
@@ -526,6 +538,10 @@ DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,typesafe.ai
 # 目标: ai
 DOMAIN-SUFFIX,undetectable.ai
+# 目标: ai
+DOMAIN-SUFFIX,v0.app
+# 目标: ai
+DOMAIN-SUFFIX,v0.dev
 # 目标: ai
 DOMAIN-SUFFIX,vibes.ai
 # 目标: ai

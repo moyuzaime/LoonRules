@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 281
+# 规则数: 289
 # 目标: ai
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/ai.list
 domain_set:
@@ -89,6 +89,7 @@ domain_suffix_set:
 - artificialanalysis.ai
 - auth0.com
 - bard.google.com
+- bolt.new
 - byteoversea.com
 - cerebras.ai
 - chat.com
@@ -200,6 +201,9 @@ domain_suffix_set:
 - liveperson.net
 - llama.com
 - lmstudio.ai
+- lovable.app
+- lovable.dev
+- lovableproject.com
 - lovart.ai
 - lpsnmedia.net
 - magnific.com
@@ -259,6 +263,8 @@ domain_suffix_set:
 - sora.com
 - spicywriter.com
 - stitch.withgoogle.com
+- suno.ai
+- suno.com
 - syntx.ai
 - tabbit.ai
 - talkai.info
@@ -268,6 +274,8 @@ domain_suffix_set:
 - tripo3d.ai
 - typesafe.ai
 - undetectable.ai
+- v0.app
+- v0.dev
 - vibes.ai
 - windsurf.build
 - windsurf.com

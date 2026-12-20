@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1402
+# 规则数: 1398
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -117,8 +117,6 @@ DOMAIN,tracker.gcrreen.xyz
 # 目标: dmca
 DOMAIN,tracker.hismz.cn
 # 目标: dmca
-DOMAIN,tracker.iperson.xyz
-# 目标: dmca
 DOMAIN,tracker.ipfsscan.io
 # 目标: dmca
 DOMAIN,tracker.ipv6tracker.org
@@ -182,6 +180,8 @@ DOMAIN,tracker.waaa.moe
 DOMAIN,tracker.webtorrent.dev
 # 目标: dmca
 DOMAIN,tracker.xiaoduola.xyz
+# 目标: dmca
+DOMAIN,tracker.xn--djrq4gl4hvoi.top
 # 目标: dmca
 DOMAIN,tracker.yemekyedim.com
 # 目标: dmca
@@ -1443,8 +1443,6 @@ DOMAIN-SUFFIX,tr.bangumi.moe
 # 目标: dmca
 DOMAIN-SUFFIX,tr.btube3.com
 # 目标: dmca
-DOMAIN-SUFFIX,tr.burnabyhighstar.com
-# 目标: dmca
 DOMAIN-SUFFIX,tr.cili001.com
 # 目标: dmca
 DOMAIN-SUFFIX,tr.fuuko.net
@@ -1688,6 +1686,8 @@ DOMAIN-SUFFIX,tracker.ilibr.org
 DOMAIN-SUFFIX,tracker.imgoingto.icu
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.internetwarriors.net
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.iperson.xyz
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.ipv6tracker.ru
 # 目标: dmca
@@ -1945,8 +1945,6 @@ DOMAIN-SUFFIX,tracker.xfsub.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.xku.tv
 # 目标: dmca
-DOMAIN-SUFFIX,tracker.xn--djrq4gl4hvoi.top
-# 目标: dmca
 DOMAIN-SUFFIX,tracker.y34r.net
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.ygsub.com
@@ -2029,8 +2027,6 @@ DOMAIN-SUFFIX,tube.privacytools.io
 # 目标: dmca
 DOMAIN-SUFFIX,tvnihon.com
 # 目标: dmca
-DOMAIN-SUFFIX,tycho.sytes.net
-# 目标: dmca
 DOMAIN-SUFFIX,u.wwwww.wtf
 # 目标: dmca
 DOMAIN-SUFFIX,u2.dmhy.org
@@ -2040,8 +2036,6 @@ DOMAIN-SUFFIX,u4.trakx.nibba.trade
 DOMAIN-SUFFIX,ubits.club
 # 目标: dmca
 DOMAIN-SUFFIX,udp-tracker.shittyurl.org
-# 目标: dmca
-DOMAIN-SUFFIX,udp.tracker.linvk.com
 # 目标: dmca
 DOMAIN-SUFFIX,uhdbits.org
 # 目标: dmca
@@ -2054,8 +2048,6 @@ DOMAIN-SUFFIX,ultrahd.net
 DOMAIN-SUFFIX,unhide-torrents.org
 # 目标: dmca
 DOMAIN-SUFFIX,unlimitz.com
-# 目标: dmca
-DOMAIN-SUFFIX,v2.iperson.xyz
 # 目标: dmca
 DOMAIN-SUFFIX,valakas.rollo.dnsabr.com
 # 目标: dmca

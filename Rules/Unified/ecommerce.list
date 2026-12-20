@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ecommerce
 # 合并来源: QuixoticHeart/rule-set ecommerce
 # 说明: 电子商务平台
-# 规则数: 1515
+# 规则数: 1517
 # 目标: ecommerce
 DOMAIN,api-p.videomarket.jp
 # 目标: ecommerce
@@ -1502,6 +1502,10 @@ DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,goldnikeclub.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,gonike.com
+# 目标: ecommerce
+DOMAIN-SUFFIX,goq.co.jp
+# 目标: ecommerce
+DOMAIN-SUFFIX,goqsystem.com
 # 目标: ecommerce
 DOMAIN-SUFFIX,gscanada.info
 # 目标: ecommerce

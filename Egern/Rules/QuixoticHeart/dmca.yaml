@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1402
+# 规则数: 1398
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/dmca.list
 no_resolve: true
@@ -63,7 +63,6 @@ domain_set:
 - tracker.fatkhoala.org
 - tracker.gcrreen.xyz
 - tracker.hismz.cn
-- tracker.iperson.xyz
 - tracker.ipfsscan.io
 - tracker.ipv6tracker.org
 - tracker.iro.moe
@@ -96,6 +95,7 @@ domain_set:
 - tracker.waaa.moe
 - tracker.webtorrent.dev
 - tracker.xiaoduola.xyz
+- tracker.xn--djrq4gl4hvoi.top
 - tracker.yemekyedim.com
 - tracker.zond.org
 - ttk2.nbaonlineservice.com
@@ -727,7 +727,6 @@ domain_suffix_set:
 - tr.back.re
 - tr.bangumi.moe
 - tr.btube3.com
-- tr.burnabyhighstar.com
 - tr.cili001.com
 - tr.fuuko.net
 - tr.greenhat.be
@@ -850,6 +849,7 @@ domain_suffix_set:
 - tracker.ilibr.org
 - tracker.imgoingto.icu
 - tracker.internetwarriors.net
+- tracker.iperson.xyz
 - tracker.ipv6tracker.ru
 - tracker.iriseden.eu
 - tracker.iriseden.fr
@@ -978,7 +978,6 @@ domain_suffix_set:
 - tracker.xdvdz.com
 - tracker.xfsub.com
 - tracker.xku.tv
-- tracker.xn--djrq4gl4hvoi.top
 - tracker.y34r.net
 - tracker.ygsub.com
 - tracker.yify-torrents.com
@@ -1020,20 +1019,17 @@ domain_suffix_set:
 - trun.tom.ru
 - tube.privacytools.io
 - tvnihon.com
-- tycho.sytes.net
 - u.wwwww.wtf
 - u2.dmhy.org
 - u4.trakx.nibba.trade
 - ubits.club
 - udp-tracker.shittyurl.org
-- udp.tracker.linvk.com
 - uhdbits.org
 - ulfbrueggemann.no-ip.org
 - ultra.zt.ua
 - ultrahd.net
 - unhide-torrents.org
 - unlimitz.com
-- v2.iperson.xyz
 - valakas.rollo.dnsabr.com
 - vibe.community
 - video.blender.org
