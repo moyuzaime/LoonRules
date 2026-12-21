@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29775
+# 规则数: 29805
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -4625,6 +4625,8 @@ DOMAIN-SUFFIX,arc.net
 # 目标: proxy
 DOMAIN-SUFFIX,arcadewank.com
 # 目标: proxy
+DOMAIN-SUFFIX,arcane.com
+# 目标: proxy
 DOMAIN-SUFFIX,arcgis.com
 # 目标: proxy
 DOMAIN-SUFFIX,arcgisonline.com
@@ -6003,6 +6005,8 @@ DOMAIN-SUFFIX,bandag.com
 # 目标: proxy
 DOMAIN-SUFFIX,bandcamp.com
 # 目标: proxy
+DOMAIN-SUFFIX,bandletale.com
+# 目标: proxy
 DOMAIN-SUFFIX,bandpage.com
 # 目标: proxy
 DOMAIN-SUFFIX,bandwagonhost.com
@@ -6307,7 +6311,11 @@ DOMAIN-SUFFIX,bearteach.com
 # 目标: proxy
 DOMAIN-SUFFIX,beascoremodel.com
 # 目标: proxy
+DOMAIN-SUFFIX,beastgames.com
+# 目标: proxy
 DOMAIN-SUFFIX,beastiegals.com
+# 目标: proxy
+DOMAIN-SUFFIX,beastphilanthropy.org
 # 目标: proxy
 DOMAIN-SUFFIX,beastysexlinks.com
 # 目标: proxy
@@ -11935,6 +11943,8 @@ DOMAIN-SUFFIX,compass-systems.com
 # 目标: proxy
 DOMAIN-SUFFIX,compass.is
 # 目标: proxy
+DOMAIN-SUFFIX,competetft.com
+# 目标: proxy
 DOMAIN-SUFFIX,compileheart.com
 # 目标: proxy
 DOMAIN-SUFFIX,componentkit.org
@@ -15907,6 +15917,8 @@ DOMAIN-SUFFIX,emc.com
 # 目标: proxy
 DOMAIN-SUFFIX,emcs.org
 # 目标: proxy
+DOMAIN-SUFFIX,emea-competitiveops.com
+# 目标: proxy
 DOMAIN-SUFFIX,emerald.com
 # 目标: proxy
 DOMAIN-SUFFIX,emergingsolutions.com
@@ -17734,6 +17746,8 @@ DOMAIN-SUFFIX,feacbooke.com
 DOMAIN-SUFFIX,feacebook.com
 # 目标: proxy
 DOMAIN-SUFFIX,feanonlinear.com
+# 目标: proxy
+DOMAIN-SUFFIX,feastables.com
 # 目标: proxy
 DOMAIN-SUFFIX,featurecam.com
 # 目标: proxy
@@ -22576,6 +22590,8 @@ DOMAIN-SUFFIX,hexdocs.pm
 DOMAIN-SUFFIX,hexieshe.com
 # 目标: proxy
 DOMAIN-SUFFIX,hexieshe.xyz
+# 目标: proxy
+DOMAIN-SUFFIX,hextechmayhem.com
 # 目标: proxy
 DOMAIN-SUFFIX,hexxeh.net
 # 目标: proxy
@@ -27779,6 +27795,8 @@ DOMAIN-SUFFIX,kktv.me
 # 目标: proxy
 DOMAIN-SUFFIX,klik.me
 # 目标: proxy
+DOMAIN-SUFFIX,kling.ai
+# 目标: proxy
 DOMAIN-SUFFIX,kmdhyy.com
 # 目标: proxy
 DOMAIN-SUFFIX,kmeleonbrowser.org
@@ -29038,6 +29056,8 @@ DOMAIN-SUFFIX,luckysrv.de
 DOMAIN-SUFFIX,ludepress.com
 # 目标: proxy
 DOMAIN-SUFFIX,lumendatabase.org
+# 目标: proxy
+DOMAIN-SUFFIX,lunchly.com
 # 目标: proxy
 DOMAIN-SUFFIX,lunchwithpype.com
 # 目标: proxy
@@ -32144,6 +32164,12 @@ DOMAIN-SUFFIX,mr-tireman.jp
 DOMAIN-SUFFIX,mray.club
 # 目标: proxy
 DOMAIN-SUFFIX,mrbdsm.com
+# 目标: proxy
+DOMAIN-SUFFIX,mrbeast.store
+# 目标: proxy
+DOMAIN-SUFFIX,mrbeastburger.com
+# 目标: proxy
+DOMAIN-SUFFIX,mrbeastjobs.com
 # 目标: proxy
 DOMAIN-SUFFIX,mrchewsasianbeaver.com
 # 目标: proxy
@@ -37079,6 +37105,10 @@ DOMAIN-SUFFIX,playporngames.com
 # 目标: proxy
 DOMAIN-SUFFIX,playpornogames.com
 # 目标: proxy
+DOMAIN-SUFFIX,playriftbound.com
+# 目标: proxy
+DOMAIN-SUFFIX,playruneterra.com
+# 目标: proxy
 DOMAIN-SUFFIX,playsexgames.xxx
 # 目标: proxy
 DOMAIN-SUFFIX,playsexygame.com
@@ -39243,6 +39273,8 @@ DOMAIN-SUFFIX,rclon.com
 # 目标: proxy
 DOMAIN-SUFFIX,rd.com
 # 目标: proxy
+DOMAIN-SUFFIX,rdatasrv.net
+# 目标: proxy
 DOMAIN-SUFFIX,rdb.ru
 # 目标: proxy
 DOMAIN-SUFFIX,rdrom.ru
@@ -39733,6 +39765,8 @@ DOMAIN-SUFFIX,rfi.fr
 # 目标: proxy
 DOMAIN-SUFFIX,rfi.my
 # 目标: proxy
+DOMAIN-SUFFIX,rgmerch.io
+# 目标: proxy
 DOMAIN-SUFFIX,rgpub.io
 # 目标: proxy
 DOMAIN-SUFFIX,rhodeislandbmw.com
@@ -39757,13 +39791,21 @@ DOMAIN-SUFFIX,rinvdh7.xyz
 # 目标: proxy
 DOMAIN-SUFFIX,riot-games.com
 # 目标: proxy
+DOMAIN-SUFFIX,riot-store.co.kr
+# 目标: proxy
 DOMAIN-SUFFIX,riot.com
 # 目标: proxy
 DOMAIN-SUFFIX,riot.im
 # 目标: proxy
 DOMAIN-SUFFIX,riot.net
 # 目标: proxy
+DOMAIN-SUFFIX,riotcdn.com
+# 目标: proxy
 DOMAIN-SUFFIX,riotcdn.net
+# 目标: proxy
+DOMAIN-SUFFIX,riotesports.com
+# 目标: proxy
+DOMAIN-SUFFIX,riotesportsdata.com
 # 目标: proxy
 DOMAIN-SUFFIX,riotforgegames.com
 # 目标: proxy
@@ -39772,6 +39814,8 @@ DOMAIN-SUFFIX,riotgames.co.kr
 DOMAIN-SUFFIX,riotgames.com
 # 目标: proxy
 DOMAIN-SUFFIX,riotgames.info
+# 目标: proxy
+DOMAIN-SUFFIX,riotgames.io
 # 目标: proxy
 DOMAIN-SUFFIX,riotgames.jp
 # 目标: proxy
@@ -39782,6 +39826,8 @@ DOMAIN-SUFFIX,riotgames.tv
 DOMAIN-SUFFIX,riotpin.com
 # 目标: proxy
 DOMAIN-SUFFIX,riotpoints.com
+# 目标: proxy
+DOMAIN-SUFFIX,riotsports.com
 # 目标: proxy
 DOMAIN-SUFFIX,rip
 # 目标: proxy
@@ -42517,6 +42563,8 @@ DOMAIN-SUFFIX,sonemic.com
 # 目标: proxy
 DOMAIN-SUFFIX,songjianjun.com
 # 目标: proxy
+DOMAIN-SUFFIX,songofnunu.com
+# 目标: proxy
 DOMAIN-SUFFIX,sonorousporn.com
 # 目标: proxy
 DOMAIN-SUFFIX,sony-africa.com
@@ -44391,6 +44439,8 @@ DOMAIN-SUFFIX,teachmyass.com
 # 目标: proxy
 DOMAIN-SUFFIX,teachparentstech.org
 # 目标: proxy
+DOMAIN-SUFFIX,teamfighttactics.com
+# 目标: proxy
 DOMAIN-SUFFIX,teamneedforspeed.com
 # 目标: proxy
 DOMAIN-SUFFIX,teamskeet.com
@@ -44576,6 +44626,8 @@ DOMAIN-SUFFIX,telex.cc
 DOMAIN-SUFFIX,tellme.pw
 # 目标: proxy
 DOMAIN-SUFFIX,tellmewhygame.com
+# 目标: proxy
+DOMAIN-SUFFIX,tellstones.com
 # 目标: proxy
 DOMAIN-SUFFIX,temetube.xyz
 # 目标: proxy
@@ -44901,6 +44953,8 @@ DOMAIN-SUFFIX,thelegendarystarfy.com
 # 目标: proxy
 DOMAIN-SUFFIX,thelittleslush.com
 # 目标: proxy
+DOMAIN-SUFFIX,themageseeker.com
+# 目标: proxy
 DOMAIN-SUFFIX,theman.in
 # 目标: proxy
 DOMAIN-SUFFIX,themarvelexperiencetour.com
@@ -44914,6 +44968,8 @@ DOMAIN-SUFFIX,themercury.com.au
 DOMAIN-SUFFIX,themessengeradelaide.com.au
 # 目标: proxy
 DOMAIN-SUFFIX,themilfmovies.com
+# 目标: proxy
+DOMAIN-SUFFIX,themostdangerousgames.com
 # 目标: proxy
 DOMAIN-SUFFIX,themoviedb.org
 # 目标: proxy
@@ -47346,6 +47402,8 @@ DOMAIN-SUFFIX,vagrantup.com
 DOMAIN-SUFFIX,valeursactuelles.com
 # 目标: proxy
 DOMAIN-SUFFIX,valor.com.br
+# 目标: proxy
+DOMAIN-SUFFIX,valorantesports.com
 # 目标: proxy
 DOMAIN-SUFFIX,valoreconomico.com.br
 # 目标: proxy
@@ -50130,6 +50188,8 @@ DOMAIN-SUFFIX,wildeberris.ru
 DOMAIN-SUFFIX,wildfanny.com
 # 目标: proxy
 DOMAIN-SUFFIX,wildfreevideos.com
+# 目标: proxy
+DOMAIN-SUFFIX,wildriftesports.com
 # 目标: proxy
 DOMAIN-SUFFIX,wildxxxhardcore.com
 # 目标: proxy

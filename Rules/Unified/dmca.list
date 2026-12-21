@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1398
+# 规则数: 1396
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -620,8 +620,6 @@ DOMAIN-SUFFIX,dxdhd.com
 DOMAIN-SUFFIX,eastgame.org
 # 目标: dmca
 DOMAIN-SUFFIX,eddie4.nl
-# 目标: dmca
-DOMAIN-SUFFIX,edgev.duckdns.org
 # 目标: dmca
 DOMAIN-SUFFIX,edu.uifr.ru
 # 目标: dmca
@@ -1440,8 +1438,6 @@ DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
-# 目标: dmca
-DOMAIN-SUFFIX,tr.btube3.com
 # 目标: dmca
 DOMAIN-SUFFIX,tr.cili001.com
 # 目标: dmca

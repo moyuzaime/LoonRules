@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1398
+# 规则数: 1396
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/dmca.list
 no_resolve: true
@@ -316,7 +316,6 @@ domain_suffix_set:
 - dxdhd.com
 - eastgame.org
 - eddie4.nl
-- edgev.duckdns.org
 - edu.uifr.ru
 - ehtracker.org
 - eliastre100.fr
@@ -726,7 +725,6 @@ domain_suffix_set:
 - tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
-- tr.btube3.com
 - tr.cili001.com
 - tr.fuuko.net
 - tr.greenhat.be

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29775
+# 规则数: 29805
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -2326,6 +2326,7 @@ domain_suffix_set:
 - arbitrum.io
 - arc.net
 - arcadewank.com
+- arcane.com
 - arcgis.com
 - arcgisonline.com
 - architectural-cadcam.com
@@ -3015,6 +3016,7 @@ domain_suffix_set:
 - bandag.cc
 - bandag.com
 - bandcamp.com
+- bandletale.com
 - bandpage.com
 - bandwagonhost.com
 - bang-dream.com
@@ -3167,7 +3169,9 @@ domain_suffix_set:
 - beacondb.net
 - bearteach.com
 - beascoremodel.com
+- beastgames.com
 - beastiegals.com
+- beastphilanthropy.org
 - beastysexlinks.com
 - beastythumbs.com
 - beatbd.com
@@ -5981,6 +5985,7 @@ domain_suffix_set:
 - compass-system.com
 - compass-systems.com
 - compass.is
+- competetft.com
 - compileheart.com
 - componentkit.org
 - compose-spec.io
@@ -7967,6 +7972,7 @@ domain_suffix_set:
 - embs.org
 - emc.com
 - emcs.org
+- emea-competitiveops.com
 - emerald.com
 - emergingsolutions.com
 - emojipedia.org
@@ -8881,6 +8887,7 @@ domain_suffix_set:
 - feacbooke.com
 - feacebook.com
 - feanonlinear.com
+- feastables.com
 - featurecam.com
 - fecbbok.com
 - fecbooc.com
@@ -11302,6 +11309,7 @@ domain_suffix_set:
 - hexdocs.pm
 - hexieshe.com
 - hexieshe.xyz
+- hextechmayhem.com
 - hexxeh.net
 - hey.boo
 - heydoga.com
@@ -13903,6 +13911,7 @@ domain_suffix_set:
 - kktv.com.tw
 - kktv.me
 - klik.me
+- kling.ai
 - kmdhyy.com
 - kmeleonbrowser.org
 - kmff17.com
@@ -14533,6 +14542,7 @@ domain_suffix_set:
 - luckysrv.de
 - ludepress.com
 - lumendatabase.org
+- lunchly.com
 - lunchwithpype.com
 - luoli.info
 - luotihg-tv.buzz
@@ -16086,6 +16096,9 @@ domain_suffix_set:
 - mr-tireman.jp
 - mray.club
 - mrbdsm.com
+- mrbeast.store
+- mrbeastburger.com
+- mrbeastjobs.com
 - mrchewsasianbeaver.com
 - mrcong.com
 - mrdeepfakes.com
@@ -18553,6 +18566,8 @@ domain_suffix_set:
 - playporngame.com
 - playporngames.com
 - playpornogames.com
+- playriftbound.com
+- playruneterra.com
 - playsexgames.xxx
 - playsexygame.com
 - playshow.io
@@ -19635,6 +19650,7 @@ domain_suffix_set:
 - rcl07.xyz
 - rclon.com
 - rd.com
+- rdatasrv.net
 - rdb.ru
 - rdrom.ru
 - rds-yes.buzz
@@ -19880,6 +19896,7 @@ domain_suffix_set:
 - rferl.org
 - rfi.fr
 - rfi.my
+- rgmerch.io
 - rgpub.io
 - rhodeislandbmw.com
 - rhyw.me
@@ -19892,19 +19909,25 @@ domain_suffix_set:
 - rimg.com.tw
 - rinvdh7.xyz
 - riot-games.com
+- riot-store.co.kr
 - riot.com
 - riot.im
 - riot.net
+- riotcdn.com
 - riotcdn.net
+- riotesports.com
+- riotesportsdata.com
 - riotforgegames.com
 - riotgames.co.kr
 - riotgames.com
 - riotgames.info
+- riotgames.io
 - riotgames.jp
 - riotgames.net
 - riotgames.tv
 - riotpin.com
 - riotpoints.com
+- riotsports.com
 - rip
 - ripe.net
 - ripple.com
@@ -21272,6 +21295,7 @@ domain_suffix_set:
 - sonematic.net
 - sonemic.com
 - songjianjun.com
+- songofnunu.com
 - sonorousporn.com
 - sony-africa.com
 - sony-asia.com
@@ -22209,6 +22233,7 @@ domain_suffix_set:
 - teacherfucksteens.com
 - teachmyass.com
 - teachparentstech.org
+- teamfighttactics.com
 - teamneedforspeed.com
 - teamskeet.com
 - teamspeak-services.com
@@ -22302,6 +22327,7 @@ domain_suffix_set:
 - telex.cc
 - tellme.pw
 - tellmewhygame.com
+- tellstones.com
 - temetube.xyz
 - temp-mail.org
 - templatemonster.com
@@ -22464,6 +22490,7 @@ domain_suffix_set:
 - theleakbay.com
 - thelegendarystarfy.com
 - thelittleslush.com
+- themageseeker.com
 - theman.in
 - themarvelexperiencetour.com
 - themathsfactor.com
@@ -22471,6 +22498,7 @@ domain_suffix_set:
 - themercury.com.au
 - themessengeradelaide.com.au
 - themilfmovies.com
+- themostdangerousgames.com
 - themoviedb.org
 - thenationalpulse.com
 - thenewgirlspooping.com
@@ -23687,6 +23715,7 @@ domain_suffix_set:
 - vagrantup.com
 - valeursactuelles.com
 - valor.com.br
+- valorantesports.com
 - valoreconomico.com.br
 - valorinveste.com
 - valorinveste.com.br
@@ -25079,6 +25108,7 @@ domain_suffix_set:
 - wildeberris.ru
 - wildfanny.com
 - wildfreevideos.com
+- wildriftesports.com
 - wildxxxhardcore.com
 - wiley.com
 - wiliberes.ru
