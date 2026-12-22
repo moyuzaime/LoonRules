@@ -1,10 +1,12 @@
 # 漫画1234网
-# 主站及 Venera 漫画源使用的备用入口
+# 桌面站、移动站和在线阅读器
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Manga1234.list
 domain_set:
-- b.amh1234.com
+- reader.hqread.cc
 - wmh1234.wszwhg.net
 - gmh1234.wszwhg.net
-- reader.hqread.cc
+- cfst-mobile-c99bad53ce10439b.mhkan.com
+- cfst-mobile-2a7f2ff060b4451d.mhkan.com
+- cfst-mobile-d9696fa474454ccb.mhkan.com
 domain_suffix_set:
 - wmh1234.com

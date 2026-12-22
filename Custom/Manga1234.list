@@ -1,11 +1,13 @@
 # 漫画1234网
-# 主站及 Venera 漫画源使用的备用入口
+# 桌面站、移动站和在线阅读器
 DOMAIN-SUFFIX,wmh1234.com
-DOMAIN,b.amh1234.com
+DOMAIN,reader.hqread.cc
 
-# 共享 CDN 仅匹配本站用到的主机
+# 共享 CDN 仅匹配本站用到的图片主机
 DOMAIN,wmh1234.wszwhg.net
 DOMAIN,gmh1234.wszwhg.net
 
-# 在线阅读器和登录
-DOMAIN,reader.hqread.cc
+# www.wmh1234.com、m.wmh1234.com、reader.hqread.cc 的 DNS 别名（按顺序）
+DOMAIN,cfst-mobile-c99bad53ce10439b.mhkan.com
+DOMAIN,cfst-mobile-2a7f2ff060b4451d.mhkan.com
+DOMAIN,cfst-mobile-d9696fa474454ccb.mhkan.com
