@@ -2,7 +2,7 @@
 
 > 输出确定性：内容只随 Loon 规则变化而变化，不写生成时间/耗时，避免定时任务空提交。
 
-- 转换文件数：1595
+- 转换文件数：1596
 - 仅注释模板（无生效规则，仍输出）：4
 - 跳过（完全空文件）：0
 
@@ -10,7 +10,7 @@
 
 | Loon 类型 | 条数 | egern 集合键 |
 |---|---|---|
-| DOMAIN | 150848 | `domain_set` |
+| DOMAIN | 150856 | `domain_set` |
 | DOMAIN-SUFFIX | 3348452 | `domain_suffix_set` |
 | DOMAIN-KEYWORD | 3340 | `domain_keyword_set` |
 | DOMAIN-WILDCARD | 900 | `domain_wildcard_set` |

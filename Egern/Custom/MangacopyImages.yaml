@@ -1,0 +1,13 @@
+# 拷贝漫画（实测图片节点，使用 DIRECT）
+# 放在 Mangacopy 和 Hotmanga 之前，两个站点共用部分节点
+# 由 ProxyRules scripts/loon2egern.py 转换自 Custom/MangacopyImages.list
+domain_set:
+- sb.mangafunb.fun
+- sg.mangafunb.fun
+- sh.mangafunb.fun
+- sn.mangafunb.fun
+- sp.mangafunb.fun
+- sr.mangafunb.fun
+- ss.mangafunb.fun
+- sx.mangafunb.fun
+- sy.mangafunb.fun

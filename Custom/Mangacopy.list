@@ -1,4 +1,5 @@
-# 拷贝漫画
+# 拷贝漫画（主站、API 和其他资源，使用代理策略）
+# 请将 MangacopyImages 直连规则放在本规则之前
 # 网页版、登录和 API
 DOMAIN-SUFFIX,mangacopy.com
 DOMAIN-SUFFIX,copy-manga.com
@@ -17,7 +18,7 @@ DOMAIN,api.copymanga.site
 # Venera 漫画源获取请求 ID
 DOMAIN,marketing.aiacgn.com
 
-# 与热辣漫画共用的图片及静态资源
+# 其他图片和静态资源继续走代理，包含与热辣漫画共用的域名
 DOMAIN-SUFFIX,mangafuna.xyz
 DOMAIN-SUFFIX,mangafunb.fun
 DOMAIN,c3.mangashot.com

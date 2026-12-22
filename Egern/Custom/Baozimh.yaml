@@ -1,8 +1,6 @@
 # 包子漫画
 # 主站、App 接口、封面和下载
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Baozimh.list
-domain_set:
-- www.baozimh.co
 domain_suffix_set:
 - baozimh.com
 - baozimhcn.com
