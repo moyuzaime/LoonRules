@@ -23,7 +23,8 @@ ProxyRules/
 │   ├── Baozimh.list               # 包子漫画（已启用）
 │   ├── Hotmanga.list              # 热辣漫画（已启用）
 │   ├── Mangacopy.list             # 拷贝漫画（已启用）
-│   ├── Manga1234.list             # 漫画1234网（已启用）
+│   ├── Manga1234.list             # 漫画1234网（主站和阅读器，代理）
+│   ├── Manga1234Images.list       # 漫画1234网（图片，直连）
 │   ├── EHentai.list               # E-Hentai / ExHentai（已启用）
 │   ├── Direct.list                # 直连模板（注释状态）
 │   ├── Proxy.list                 # 代理模板（注释状态）
@@ -42,7 +43,7 @@ ProxyRules/
 └── scripts/                       # 规则同步、转换、对照表生成与文件写入工具
 ```
 
-## 2. 已启用的规则（共 7 个文件、135 条规则）
+## 2. 已启用的规则（共 8 个文件、137 条规则）
 
 | 文件 | 用途 | 实际生效规则 | Loon 一键导入 |
 | --- | --- | --- | --- |
@@ -51,7 +52,8 @@ ProxyRules/
 | `Custom/Baozimh.list` | 包子漫画（简繁体站点、App 接口、下载和图片） | 共 11 条，含 10 条域名后缀和 1 条精确域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FBaozimh.list) |
 | `Custom/Hotmanga.list` | 热辣漫画（网页、登录、API 和图片） | 共 18 条，含 16 条域名后缀和 2 条精确域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FHotmanga.list) |
 | `Custom/Mangacopy.list` | 拷贝漫画（网页、登录、API 和图片） | 共 18 条，含 14 条域名后缀和 4 条精确域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FMangacopy.list) |
-| `Custom/Manga1234.list` | 漫画1234网（主站、阅读器和图片） | 共 7 条，含 1 条域名后缀和 6 条精确域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FManga1234.list) |
+| `Custom/Manga1234.list` | 漫画1234网（主站和阅读器，代理） | 共 5 条，含 1 条域名后缀和 4 条精确域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FManga1234.list) |
+| `Custom/Manga1234Images.list` | 漫画1234网（图片，直连） | 共 2 条精确域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FManga1234Images.list) |
 | `Custom/EHentai.list` | E-Hentai / ExHentai（图片、H@H、Wiki、Tracker 和 HentaiVerse） | 共 8 条域名后缀 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FEHentai.list) |
 
 > Egern 版本：上表每个文件的同名 `.yaml` 在 `Egern/Custom/`（由 `scripts/loon2egern.py` 转换），
@@ -63,7 +65,7 @@ ProxyRules/
 - 包子漫画按[包子漫画扩展](https://github.com/LittleSurvival/copymanga-copy20/blob/main/src/zh/baozimanhuaplus/src/eu/kanade/tachiyomi/extension/zh/baozimanhuaplus/Constants.kt)和 [Venera 配置](https://github.com/venera-app/venera-configs/blob/main/baozi.js)整理。用 `baozimh.com` 覆盖接口、封面和下载子域，用 `baozicdn.com`、`bzcdn.net` 覆盖各地区图片节点。
 - [拷贝漫画](https://github.com/v2fly/domain-list-community/blob/master/data/copymanga)和[热辣漫画](https://github.com/keiyoushi/extensions-source/blob/main/src/zh/relamanhua/src/eu/kanade/tachiyomi/extension/zh/relamanhua/Relamanhua.kt)共用部分图片和静态资源。两份规则均保留这些域名，方便单独订阅。如分配不同策略，共用域名按客户端规则顺序匹配。
 - 拷贝漫画包含[新版接口](https://github.com/roxycon-dev/Ciallo-Reader/blob/main/docs/release-1.6.17-2026-12-07.md) `api.copy202601.com` 和 [Venera](https://github.com/venera-app/venera-configs/blob/main/copy_manga.js) 取请求 ID 的 `marketing.aiacgn.com`。域名分流不代表接口一定可用。
-- 漫画1234网覆盖 `wmh1234.com` 主站及移动站、`reader.hqread.cc` 阅读器和这三个入口当前的 DNS 别名。只精确匹配相关的 `mhkan.com` 别名和 `wszwhg.net` 图片主机。请把本规则放在包含 `wszwhg.net` 的中国直连规则前。旧入口 `b.amh1234.com` 已显示域名出售页，已移除。
+- 漫画1234网原订阅 `Manga1234` 现仅含主站、移动站、阅读器和对应的 DNS 别名，请将策略改为代理。新增 `Manga1234Images` 订阅，指定 `DIRECT`，只匹配 `wmh1234.wszwhg.net` 和 `gmh1234.wszwhg.net`。图片规则放在原订阅之前，避免旧缓存把图片送往代理。两组均放在通用分流规则之前。
 - E-Hentai / ExHentai 参考 [V2Fly EHentai](https://github.com/v2fly/domain-list-community/blob/master/data/ehentai)，包含 Hentai@Home 及 HentaiVerse 的独立域名。
 
 ## 3. 模板文件（4 个，均为注释状态、不执行）

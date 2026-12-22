@@ -42,7 +42,8 @@
 | [Custom/Baozimh.list](Custom/Baozimh.list) | 包子漫画（简繁体站点、App 接口、下载和图片） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FBaozimh.list) |
 | [Custom/Hotmanga.list](Custom/Hotmanga.list) | 热辣漫画（网页、登录、API 和图片） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FHotmanga.list) |
 | [Custom/Mangacopy.list](Custom/Mangacopy.list) | 拷贝漫画（网页、登录、API 和图片） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FMangacopy.list) |
-| [Custom/Manga1234.list](Custom/Manga1234.list) | 漫画1234网（主站、阅读器和图片） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FManga1234.list) |
+| [Custom/Manga1234.list](Custom/Manga1234.list) | 漫画1234网（主站和阅读器，代理） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FManga1234.list) |
+| [Custom/Manga1234Images.list](Custom/Manga1234Images.list) | 漫画1234网（图片，直连） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FManga1234Images.list) |
 | [Plugins/AdBlock/huangguo-ad.plugin](Plugins/AdBlock/huangguo-ad.plugin) | 黄果与2048AI去广告插件 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FPlugins%2FAdBlock%2Fhuangguo-ad.plugin) |
 
 <details>

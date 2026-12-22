@@ -1,11 +1,7 @@
-# 漫画1234网
+# 漫画1234网（主站和阅读器，使用代理策略）
 # 桌面站、移动站和在线阅读器
 DOMAIN-SUFFIX,wmh1234.com
 DOMAIN,reader.hqread.cc
-
-# 共享 CDN 仅匹配本站用到的图片主机
-DOMAIN,wmh1234.wszwhg.net
-DOMAIN,gmh1234.wszwhg.net
 
 # www.wmh1234.com、m.wmh1234.com、reader.hqread.cc 的 DNS 别名（按顺序）
 DOMAIN,cfst-mobile-c99bad53ce10439b.mhkan.com

@@ -1,10 +1,8 @@
-# 漫画1234网
+# 漫画1234网（主站和阅读器，使用代理策略）
 # 桌面站、移动站和在线阅读器
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Manga1234.list
 domain_set:
 - reader.hqread.cc
-- wmh1234.wszwhg.net
-- gmh1234.wszwhg.net
 - cfst-mobile-c99bad53ce10439b.mhkan.com
 - cfst-mobile-2a7f2ff060b4451d.mhkan.com
 - cfst-mobile-d9696fa474454ccb.mhkan.com
