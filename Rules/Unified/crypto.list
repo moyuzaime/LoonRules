@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: crypto
 # 合并来源: QuixoticHeart/rule-set crypto; blackmatrix7/ios_rule_script Crypto
 # 说明: 加密货币相关规则
-# 规则数: 427
+# 规则数: 423
 # 目标: crypto
 DOMAIN,bybit-exchange.github.io
 # 目标: crypto
@@ -278,8 +278,6 @@ DOMAIN-SUFFIX,chainid.network
 DOMAIN-SUFFIX,chippay.com
 # 目标: crypto
 DOMAIN-SUFFIX,clearpool.finance
-# 目标: crypto
-DOMAIN-SUFFIX,cloudbet.com
 # 目标: crypto
 DOMAIN-SUFFIX,coin.dance
 # 目标: crypto
@@ -767,8 +765,6 @@ DOMAIN-SUFFIX,traderjoexyz.com
 # 目标: crypto
 DOMAIN-SUFFIX,tradingview.com
 # 目标: crypto
-DOMAIN-SUFFIX,transferwise.com
-# 目标: crypto
 DOMAIN-SUFFIX,trezor.io
 # 目标: crypto
 DOMAIN-SUFFIX,tronlink.org
@@ -803,8 +799,6 @@ DOMAIN-SUFFIX,web3modal.org
 # 目标: crypto
 DOMAIN-SUFFIX,wintermute.com
 # 目标: crypto
-DOMAIN-SUFFIX,wise.com
-# 目标: crypto
 DOMAIN-SUFFIX,wisecoin.com
 # 目标: crypto
 DOMAIN-SUFFIX,wiseid.com
@@ -812,8 +806,6 @@ DOMAIN-SUFFIX,wiseid.com
 DOMAIN-SUFFIX,wisekey.com
 # 目标: crypto
 DOMAIN-SUFFIX,wisekey.com.hk
-# 目标: crypto
-DOMAIN-SUFFIX,wmtransfer.com
 # 目标: crypto
 DOMAIN-SUFFIX,wsot2022.com
 # 目标: crypto

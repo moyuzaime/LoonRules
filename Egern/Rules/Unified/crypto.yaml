@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: crypto
 # 合并来源: QuixoticHeart/rule-set crypto; blackmatrix7/ios_rule_script Crypto
 # 说明: 加密货币相关规则
-# 规则数: 427
+# 规则数: 423
 # 目标: crypto
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/crypto.list
 domain_set:
@@ -144,7 +144,6 @@ domain_suffix_set:
 - chainid.network
 - chippay.com
 - clearpool.finance
-- cloudbet.com
 - coin.dance
 - coinalyze.net
 - coinbase.com
@@ -388,7 +387,6 @@ domain_suffix_set:
 - tradeblock.com
 - traderjoexyz.com
 - tradingview.com
-- transferwise.com
 - trezor.io
 - tronlink.org
 - tronscan.org
@@ -406,12 +404,10 @@ domain_suffix_set:
 - wbtc.network
 - web3modal.org
 - wintermute.com
-- wise.com
 - wisecoin.com
 - wiseid.com
 - wisekey.com
 - wisekey.com.hk
-- wmtransfer.com
 - wsot2022.com
 - wynd.network
 - wyndlabs.ai

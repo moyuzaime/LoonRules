@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29805
+# 规则数: 29804
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -11428,8 +11428,6 @@ DOMAIN-SUFFIX,clojure.org
 DOMAIN-SUFFIX,cloudapp.net
 # 目标: proxy
 DOMAIN-SUFFIX,cloudappsecurity.com
-# 目标: proxy
-DOMAIN-SUFFIX,cloudbet.com
 # 目标: proxy
 DOMAIN-SUFFIX,cloudburstresearch.com
 # 目标: proxy
@@ -48773,6 +48771,8 @@ DOMAIN-SUFFIX,vokevr.com
 # 目标: proxy
 DOMAIN-SUFFIX,vol.moe
 # 目标: proxy
+DOMAIN-SUFFIX,volna.top
+# 目标: proxy
 DOMAIN-SUFFIX,volvo-truck.nl
 # 目标: proxy
 DOMAIN-SUFFIX,volvo.ca
@@ -50352,8 +50352,6 @@ DOMAIN-SUFFIX,wmflabs.org
 DOMAIN-SUFFIX,wmfusercontent.org
 # 目标: proxy
 DOMAIN-SUFFIX,wmt.co
-# 目标: proxy
-DOMAIN-SUFFIX,wmtransfer.com
 # 目标: proxy
 DOMAIN-SUFFIX,wn.com
 # 目标: proxy

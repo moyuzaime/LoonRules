@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29805
+# 规则数: 29804
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -5728,7 +5728,6 @@ domain_suffix_set:
 - clojure.org
 - cloudapp.net
 - cloudappsecurity.com
-- cloudbet.com
 - cloudburstresearch.com
 - cloudchoose.com
 - cloudcone.com
@@ -24400,6 +24399,7 @@ domain_suffix_set:
 - voicettank.org
 - vokevr.com
 - vol.moe
+- volna.top
 - volvo-truck.nl
 - volvo.ca
 - volvo.com
@@ -25190,7 +25190,6 @@ domain_suffix_set:
 - wmflabs.org
 - wmfusercontent.org
 - wmt.co
-- wmtransfer.com
 - wn.com
 - wnacg.com
 - wnacg.link

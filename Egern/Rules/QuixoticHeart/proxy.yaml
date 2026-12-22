@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 26823
+# 规则数: 26822
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 domain_set:
@@ -5719,7 +5719,6 @@ domain_suffix_set:
 - clojure.org
 - cloudapp.net
 - cloudappsecurity.com
-- cloudbet.com
 - cloudburstresearch.com
 - cloudchoose.com
 - cloudcone.com
@@ -24391,6 +24390,7 @@ domain_suffix_set:
 - voicettank.org
 - vokevr.com
 - vol.moe
+- volna.top
 - volvo-truck.nl
 - volvo.ca
 - volvo.com
@@ -25181,7 +25181,6 @@ domain_suffix_set:
 - wmflabs.org
 - wmfusercontent.org
 - wmt.co
-- wmtransfer.com
 - wn.com
 - wnacg.com
 - wnacg.link

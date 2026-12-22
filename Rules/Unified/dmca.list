@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1396
+# 规则数: 1397
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
@@ -82,6 +82,8 @@ DOMAIN,torrentclub.space
 DOMAIN,torrents.artixlinux.org
 # 目标: dmca
 DOMAIN,torrents.tmtime.dev
+# 目标: dmca
+DOMAIN,tr.abir.ga
 # 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
@@ -620,6 +622,8 @@ DOMAIN-SUFFIX,dxdhd.com
 DOMAIN-SUFFIX,eastgame.org
 # 目标: dmca
 DOMAIN-SUFFIX,eddie4.nl
+# 目标: dmca
+DOMAIN-SUFFIX,edgev.duckdns.org
 # 目标: dmca
 DOMAIN-SUFFIX,edu.uifr.ru
 # 目标: dmca
@@ -1335,8 +1339,6 @@ DOMAIN-SUFFIX,t1.hloli.org
 # 目标: dmca
 DOMAIN-SUFFIX,t1.leech.ie
 # 目标: dmca
-DOMAIN-SUFFIX,t1.torrentstream.org
-# 目标: dmca
 DOMAIN-SUFFIX,t2.leech.ie
 # 目标: dmca
 DOMAIN-SUFFIX,t2.popgo.org
@@ -1433,11 +1435,11 @@ DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
 # 目标: dmca
-DOMAIN-SUFFIX,tr.abir.ga
-# 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
+# 目标: dmca
+DOMAIN-SUFFIX,tr.burnabyhighstar.com
 # 目标: dmca
 DOMAIN-SUFFIX,tr.cili001.com
 # 目标: dmca

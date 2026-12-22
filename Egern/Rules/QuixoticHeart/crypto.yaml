@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/crypto.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/crypto.list
 # 说明: 加密货币相关规则
-# 规则数: 426
+# 规则数: 422
 # 目标: crypto
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/crypto.list
 domain_set:
@@ -144,7 +144,6 @@ domain_suffix_set:
 - chainid.network
 - chippay.com
 - clearpool.finance
-- cloudbet.com
 - coin.dance
 - coinalyze.net
 - coinbase.com
@@ -388,7 +387,6 @@ domain_suffix_set:
 - tradeblock.com
 - traderjoexyz.com
 - tradingview.com
-- transferwise.com
 - trezor.io
 - tronlink.org
 - tronscan.org
@@ -406,12 +404,10 @@ domain_suffix_set:
 - wbtc.network
 - web3modal.org
 - wintermute.com
-- wise.com
 - wisecoin.com
 - wiseid.com
 - wisekey.com
 - wisekey.com.hk
-- wmtransfer.com
 - wsot2022.com
 - wynd.network
 - wyndlabs.ai

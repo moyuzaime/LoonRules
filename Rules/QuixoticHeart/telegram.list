@@ -1,0 +1,92 @@
+# 来源: QuixoticHeart/rule-set@ruleset/loon/telegram.list
+# 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/telegram.list
+# 说明: Telegram 即时通讯工具
+# 规则数: 44
+# 目标: telegram
+DOMAIN,api.imem.app
+# 目标: telegram
+DOMAIN,api.iturrit.com
+# 目标: telegram
+DOMAIN,api.swiftgram.app
+# 目标: telegram
+DOMAIN-SUFFIX,cdn-telegram.org
+# 目标: telegram
+DOMAIN-SUFFIX,comments.app
+# 目标: telegram
+DOMAIN-SUFFIX,contest.com
+# 目标: telegram
+DOMAIN-SUFFIX,fragment.com
+# 目标: telegram
+DOMAIN-SUFFIX,graph.org
+# 目标: telegram
+DOMAIN-SUFFIX,legra.ph
+# 目标: telegram
+DOMAIN-SUFFIX,mbrx.app
+# 目标: telegram
+DOMAIN-SUFFIX,nicegram.app
+# 目标: telegram
+DOMAIN-SUFFIX,quiz.directory
+# 目标: telegram
+DOMAIN-SUFFIX,stel.com
+# 目标: telegram
+DOMAIN-SUFFIX,t.me
+# 目标: telegram
+DOMAIN-SUFFIX,tdesktop.com
+# 目标: telegram
+DOMAIN-SUFFIX,telega.one
+# 目标: telegram
+DOMAIN-SUFFIX,telegra.ph
+# 目标: telegram
+DOMAIN-SUFFIX,telegram-cdn.org
+# 目标: telegram
+DOMAIN-SUFFIX,telegram.dog
+# 目标: telegram
+DOMAIN-SUFFIX,telegram.me
+# 目标: telegram
+DOMAIN-SUFFIX,telegram.org
+# 目标: telegram
+DOMAIN-SUFFIX,telegram.space
+# 目标: telegram
+DOMAIN-SUFFIX,telegramdownload.com
+# 目标: telegram
+DOMAIN-SUFFIX,telesco.pe
+# 目标: telegram
+DOMAIN-SUFFIX,tg.dev
+# 目标: telegram
+DOMAIN-SUFFIX,tgstat.com
+# 目标: telegram
+DOMAIN-SUFFIX,ton.org
+# 目标: telegram
+DOMAIN-SUFFIX,toncenter.com
+# 目标: telegram
+DOMAIN-SUFFIX,tx.me
+# 目标: telegram
+DOMAIN-SUFFIX,usercontent.dev
+# 目标: telegram
+IP-CIDR,109.239.140.0/24,no-resolve
+# 目标: telegram
+IP-CIDR,149.154.160.0/20,no-resolve
+# 目标: telegram
+IP-CIDR,185.76.151.0/24,no-resolve
+# 目标: telegram
+IP-CIDR,5.28.192.0/18,no-resolve
+# 目标: telegram
+IP-CIDR,91.105.192.0/23,no-resolve
+# 目标: telegram
+IP-CIDR,91.108.16.0/21,no-resolve
+# 目标: telegram
+IP-CIDR,91.108.4.0/22,no-resolve
+# 目标: telegram
+IP-CIDR,91.108.56.0/22,no-resolve
+# 目标: telegram
+IP-CIDR,91.108.8.0/21,no-resolve
+# 目标: telegram
+IP-CIDR,95.161.64.0/20,no-resolve
+# 目标: telegram
+IP-CIDR6,2001:67c:4e8::/48,no-resolve
+# 目标: telegram
+IP-CIDR6,2001:b28:f23c::/47,no-resolve
+# 目标: telegram
+IP-CIDR6,2001:b28:f23f::/48,no-resolve
+# 目标: telegram
+IP-CIDR6,2a0a:f280::/32,no-resolve

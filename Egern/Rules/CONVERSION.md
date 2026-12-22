@@ -2,7 +2,7 @@
 
 > 输出确定性：内容只随 Loon 规则变化而变化，不写生成时间/耗时，避免定时任务空提交。
 
-- 转换文件数：1590
+- 转换文件数：1594
 - 仅注释模板（无生效规则，仍输出）：4
 - 跳过（完全空文件）：0
 
@@ -10,12 +10,12 @@
 
 | Loon 类型 | 条数 | egern 集合键 |
 |---|---|---|
-| DOMAIN | 150834 | `domain_set` |
-| DOMAIN-SUFFIX | 3344909 | `domain_suffix_set` |
+| DOMAIN | 150846 | `domain_set` |
+| DOMAIN-SUFFIX | 3348452 | `domain_suffix_set` |
 | DOMAIN-KEYWORD | 3340 | `domain_keyword_set` |
 | DOMAIN-WILDCARD | 900 | `domain_wildcard_set` |
 | DOMAIN-REGEX | 0 | `domain_regex_set` |
-| IP-CIDR / IP-CIDR6 | 583874 | `ip_cidr_set` |
+| IP-CIDR / IP-CIDR6 | 585980 | `ip_cidr_set` |
 | IP-ASN | 4088 | 不支持，保留为注释 |
 | PROCESS-NAME | 218 | 不支持，保留为注释 |
 | URL-REGEX | 119 | 不支持，保留为注释 |
@@ -24,7 +24,7 @@
 ## 说明
 
 - 同一集合内按值去重，共去除 123713 条重复。IP 解析行为见下方说明。
-- IP 规则全部带 `no-resolve` 的文件输出 `no_resolve: true`（共 128 个）；
+- IP 规则全部带 `no-resolve` 的文件输出 `no_resolve: true`（共 130 个）；
 - `no-resolve` 与非 `no-resolve` IP 规则混用的文件（107 个）省略该开关，即 egern 中这些规则会执行 DNS 解析后匹配（匹配面比 Loon 略宽）：
 
   - Rules/Unified/360Cloud.list
@@ -59,7 +59,6 @@
   - Rules/Unified/ChinaUnicom.list
   - Rules/Unified/CloudCN.list
   - Rules/Unified/CloudGlobal.list
-  - Rules/Unified/Cloudflare.list
   - Rules/Unified/ClubhouseIP.list
   - Rules/Unified/Copilot.list
   - Rules/Unified/DNS.list
@@ -106,7 +105,6 @@
   - Rules/Unified/Steam.list
   - Rules/Unified/Supercell.list
   - Rules/Unified/TeamViewer.list
-  - Rules/Unified/Telegram.list
   - Rules/Unified/TelegramNL.list
   - Rules/Unified/TelegramSG.list
   - Rules/Unified/TelegramUS.list
@@ -124,6 +122,7 @@
   - Rules/Unified/ZhihuAds.list
   - Rules/Unified/apple.list
   - Rules/Unified/bilibili.list
+  - Rules/Unified/cloudflare.list
   - Rules/Unified/dmm.list
   - Rules/Unified/google.list
   - Rules/Unified/googlefcm.list
@@ -132,6 +131,7 @@
   - Rules/Unified/netflix.list
   - Rules/Unified/proxy.list
   - Rules/Unified/spotify.list
+  - Rules/Unified/telegram.list
   - Rules/Unified/twitch.list
   - Rules/Unified/youtube.list
 
