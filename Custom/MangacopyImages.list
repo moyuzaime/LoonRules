@@ -1,11 +1,29 @@
-# 拷贝漫画（实测图片节点，使用 DIRECT）
-# 放在 Mangacopy 和 Hotmanga 之前，两个站点共用部分节点
+# 热辣漫画和拷贝漫画共用图片节点（DIRECT）
+# 请放在 Hotmanga 和 Mangacopy 两组代理规则之前
+DOMAIN,s0.mangafunb.fun
+DOMAIN,sa.mangafunb.fun
 DOMAIN,sb.mangafunb.fun
+DOMAIN,sc.mangafunb.fun
+DOMAIN,sd.mangafunb.fun
+DOMAIN,se.mangafunb.fun
+DOMAIN,sf.mangafunb.fun
 DOMAIN,sg.mangafunb.fun
 DOMAIN,sh.mangafunb.fun
+DOMAIN,si.mangafunb.fun
+DOMAIN,sj.mangafunb.fun
+DOMAIN,sk.mangafunb.fun
+DOMAIN,sl.mangafunb.fun
+DOMAIN,sm.mangafunb.fun
 DOMAIN,sn.mangafunb.fun
+DOMAIN,so.mangafunb.fun
 DOMAIN,sp.mangafunb.fun
+DOMAIN,sq.mangafunb.fun
 DOMAIN,sr.mangafunb.fun
 DOMAIN,ss.mangafunb.fun
+DOMAIN,st.mangafunb.fun
+DOMAIN,su.mangafunb.fun
+DOMAIN,sv.mangafunb.fun
+DOMAIN,sw.mangafunb.fun
 DOMAIN,sx.mangafunb.fun
 DOMAIN,sy.mangafunb.fun
+DOMAIN,sz.mangafunb.fun

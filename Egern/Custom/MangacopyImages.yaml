@@ -1,13 +1,31 @@
-# 拷贝漫画（实测图片节点，使用 DIRECT）
-# 放在 Mangacopy 和 Hotmanga 之前，两个站点共用部分节点
+# 热辣漫画和拷贝漫画共用图片节点（DIRECT）
+# 请放在 Hotmanga 和 Mangacopy 两组代理规则之前
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/MangacopyImages.list
 domain_set:
+- s0.mangafunb.fun
+- sa.mangafunb.fun
 - sb.mangafunb.fun
+- sc.mangafunb.fun
+- sd.mangafunb.fun
+- se.mangafunb.fun
+- sf.mangafunb.fun
 - sg.mangafunb.fun
 - sh.mangafunb.fun
+- si.mangafunb.fun
+- sj.mangafunb.fun
+- sk.mangafunb.fun
+- sl.mangafunb.fun
+- sm.mangafunb.fun
 - sn.mangafunb.fun
+- so.mangafunb.fun
 - sp.mangafunb.fun
+- sq.mangafunb.fun
 - sr.mangafunb.fun
 - ss.mangafunb.fun
+- st.mangafunb.fun
+- su.mangafunb.fun
+- sv.mangafunb.fun
+- sw.mangafunb.fun
 - sx.mangafunb.fun
 - sy.mangafunb.fun
+- sz.mangafunb.fun

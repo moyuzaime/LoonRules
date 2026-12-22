@@ -1,4 +1,5 @@
-# 热辣漫画
+# 热辣漫画（主站、API 和其他资源，使用代理策略）
+# 请将 MangacopyImages 直连规则放在本规则之前
 # App 接口
 # 由 ProxyRules scripts/loon2egern.py 转换自 Custom/Hotmanga.list
 domain_set:
