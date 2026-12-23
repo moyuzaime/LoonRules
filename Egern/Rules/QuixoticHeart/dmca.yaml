@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1397
+# 规则数: 1398
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/dmca.list
 no_resolve: true
@@ -9,6 +9,7 @@ domain_set:
 - 021912.xyz
 - aboutbeautifulgallopinghorsesinthegreenpasture.online
 - alltorrents.net
+- anime-tracker.aruku.kro.kr
 - banananetwork.qzz.io
 - bittorrent.kali.org
 - bt.beatrice-raws.org
@@ -46,7 +47,6 @@ domain_set:
 - torrentclub.space
 - torrents.artixlinux.org
 - torrents.tmtime.dev
-- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
@@ -76,6 +76,7 @@ domain_set:
 - tracker.monikadesign.uk
 - tracker.moviesdb.top
 - tracker.moxing.party
+- tracker.nekomi.cn
 - tracker.novaopcj.eu.org
 - tracker.nucozer-tracker.ml
 - tracker.opentorrent.top
@@ -154,7 +155,6 @@ domain_suffix_set:
 - alpharatio.cc
 - amigacity.xyz
 - anidex.moe
-- anime-tracker.aruku.kro.kr
 - animebytes.tv
 - animetorrents.me
 - anirena.com
@@ -675,6 +675,7 @@ domain_suffix_set:
 - t.quic.ws
 - t1.hloli.org
 - t1.leech.ie
+- t1.torrentstream.org
 - t2.leech.ie
 - t2.popgo.org
 - t3.leech.ie
@@ -723,6 +724,7 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
+- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.burnabyhighstar.com
@@ -877,7 +879,6 @@ domain_suffix_set:
 - tracker.monitorit4.me
 - tracker.msm8916.com
 - tracker.nanoha.org
-- tracker.nekomi.cn
 - tracker.nextrp.ru
 - tracker.nitrix.me
 - tracker.noobsubs.net

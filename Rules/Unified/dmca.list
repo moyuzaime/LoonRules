@@ -1,13 +1,15 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1397
+# 规则数: 1398
 # 目标: dmca
 DOMAIN,021912.xyz
 # 目标: dmca
 DOMAIN,aboutbeautifulgallopinghorsesinthegreenpasture.online
 # 目标: dmca
 DOMAIN,alltorrents.net
+# 目标: dmca
+DOMAIN,anime-tracker.aruku.kro.kr
 # 目标: dmca
 DOMAIN,banananetwork.qzz.io
 # 目标: dmca
@@ -83,8 +85,6 @@ DOMAIN,torrents.artixlinux.org
 # 目标: dmca
 DOMAIN,torrents.tmtime.dev
 # 目标: dmca
-DOMAIN,tr.abir.ga
-# 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
 DOMAIN,tr.qfruiti.in
@@ -142,6 +142,8 @@ DOMAIN,tracker.monikadesign.uk
 DOMAIN,tracker.moviesdb.top
 # 目标: dmca
 DOMAIN,tracker.moxing.party
+# 目标: dmca
+DOMAIN,tracker.nekomi.cn
 # 目标: dmca
 DOMAIN,tracker.novaopcj.eu.org
 # 目标: dmca
@@ -296,8 +298,6 @@ DOMAIN-SUFFIX,alpharatio.cc
 DOMAIN-SUFFIX,amigacity.xyz
 # 目标: dmca
 DOMAIN-SUFFIX,anidex.moe
-# 目标: dmca
-DOMAIN-SUFFIX,anime-tracker.aruku.kro.kr
 # 目标: dmca
 DOMAIN-SUFFIX,animebytes.tv
 # 目标: dmca
@@ -1339,6 +1339,8 @@ DOMAIN-SUFFIX,t1.hloli.org
 # 目标: dmca
 DOMAIN-SUFFIX,t1.leech.ie
 # 目标: dmca
+DOMAIN-SUFFIX,t1.torrentstream.org
+# 目标: dmca
 DOMAIN-SUFFIX,t2.leech.ie
 # 目标: dmca
 DOMAIN-SUFFIX,t2.popgo.org
@@ -1434,6 +1436,8 @@ DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
+# 目标: dmca
+DOMAIN-SUFFIX,tr.abir.ga
 # 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
@@ -1742,8 +1746,6 @@ DOMAIN-SUFFIX,tracker.monitorit4.me
 DOMAIN-SUFFIX,tracker.msm8916.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.nanoha.org
-# 目标: dmca
-DOMAIN-SUFFIX,tracker.nekomi.cn
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.nextrp.ru
 # 目标: dmca

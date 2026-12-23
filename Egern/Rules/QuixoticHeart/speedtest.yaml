@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9705
+# 规则数: 9707
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/speedtest.list
 domain_set:
@@ -6331,6 +6331,7 @@ domain_set:
 - speedtest.vsm.sh
 - speedtest.vt.mycci.net
 - speedtest.vuduacres.com
+- speedtest.vulut.com
 - speedtest.vyme.fr
 - speedtest.w-net.us
 - speedtest.wa.edgeix.net.au
@@ -6866,6 +6867,7 @@ domain_set:
 - spt.ict.ufvjm.edu.br
 - spt.ifxnetworks.com
 - spt.ifxnetworks.com.ar
+- spt.ipnetbroadband.com
 - spt.omonia.hr
 - spt.oms.fcu.edu.tw
 - spt.valexcloud.com
