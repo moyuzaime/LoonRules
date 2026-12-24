@@ -1643,7 +1643,9 @@ IP-CIDR6,2a03:2880::/32,no-resolve
 # 目标: socialmedia
 IP-CIDR6,2a03:2887:ff00::/48,no-resolve
 # 目标: socialmedia
-IP-CIDR6,2a03:2887:ff04::/46,no-resolve
+IP-CIDR6,2a03:2887:ff05::/48,no-resolve
+# 目标: socialmedia
+IP-CIDR6,2a03:2887:ff06::/47,no-resolve
 # 目标: socialmedia
 IP-CIDR6,2a03:2887:ff09::/48,no-resolve
 # 目标: socialmedia
@@ -1673,9 +1675,7 @@ IP-CIDR6,2a03:2887:ff38::/46,no-resolve
 # 目标: socialmedia
 IP-CIDR6,2a03:2887:ff3e::/47,no-resolve
 # 目标: socialmedia
-IP-CIDR6,2a03:2887:ff41::/48,no-resolve
-# 目标: socialmedia
-IP-CIDR6,2a03:2887:ff42::/47,no-resolve
+IP-CIDR6,2a03:2887:ff40::/46,no-resolve
 # 目标: socialmedia
 IP-CIDR6,2a03:2887:ff44::/47,no-resolve
 # 目标: socialmedia

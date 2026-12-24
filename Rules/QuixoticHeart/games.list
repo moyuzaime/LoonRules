@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/games.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/games.list
 # 说明: 游戏平台、游戏下载规则列表
-# 规则数: 1211
+# 规则数: 1213
 # 目标: games
 DOMAIN,a.ppy.sh
 # 目标: games
@@ -969,6 +969,8 @@ DOMAIN-SUFFIX,humblebundle.com
 # 目标: games
 DOMAIN-SUFFIX,hutpromos.com
 # 目标: games
+DOMAIN-SUFFIX,hygxbgd.com
+# 目标: games
 DOMAIN-SUFFIX,hyprsense.com
 # 目标: games
 DOMAIN-SUFFIX,i3839.com
@@ -1218,6 +1220,8 @@ DOMAIN-SUFFIX,mihayou.com
 DOMAIN-SUFFIX,mihoyo.com
 # 目标: games
 DOMAIN-SUFFIX,mihoyocg.com
+# 目标: games
+DOMAIN-SUFFIX,mihoyocloud.com
 # 目标: games
 DOMAIN-SUFFIX,mihoyogift.com
 # 目标: games

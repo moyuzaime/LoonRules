@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9707
+# 规则数: 9743
 # 目标: speedtest
 DOMAIN,07internet.ro
 # 目标: speedtest
@@ -686,6 +686,8 @@ DOMAIN,bytecity.ru
 DOMAIN,bytp-speedtest-1.123.net
 # 目标: speedtest
 DOMAIN,c-gbps.suttonstelecom.co.uk
+# 目标: speedtest
+DOMAIN,ca-speedtest.sitehub.com.ng
 # 目标: speedtest
 DOMAIN,ca00svp-speed11.svc.tds.net
 # 目标: speedtest
@@ -1454,6 +1456,8 @@ DOMAIN,fast1.bb4s.com
 DOMAIN,fastme.ir
 # 目标: speedtest
 DOMAIN,fasttele.com.ua
+# 目标: speedtest
+DOMAIN,fat1-speedtest01.unwiredbb.net
 # 目标: speedtest
 DOMAIN,fatihvpn.turktelekom.com.tr
 # 目标: speedtest
@@ -3389,6 +3393,8 @@ DOMAIN,mtcspeedtest.catskill.net
 # 目标: speedtest
 DOMAIN,mtel.ru
 # 目标: speedtest
+DOMAIN,mtpkca-speedtest-ookla-01.st.charter.com
+# 目标: speedtest
 DOMAIN,mu.st.spacecore.pro
 # 目标: speedtest
 DOMAIN,multicableshn.ddns.net
@@ -4169,6 +4175,8 @@ DOMAIN,ookla.argsment.com
 # 目标: speedtest
 DOMAIN,ookla.as400442.net
 # 目标: speedtest
+DOMAIN,ookla.ayera.com
+# 目标: speedtest
 DOMAIN,ookla.b2.neptune.net.au
 # 目标: speedtest
 DOMAIN,ookla.ber-01.testpub.telefonica.de
@@ -4345,6 +4353,8 @@ DOMAIN,ookla.speedtest.freethought-internet.co.uk
 # 目标: speedtest
 DOMAIN,ookla.surnet.com.tr
 # 目标: speedtest
+DOMAIN,ookla.sv1.as6453.net
+# 目标: speedtest
 DOMAIN,ookla.svs.pl.ua
 # 目标: speedtest
 DOMAIN,ookla.svw.as6453.net
@@ -4360,6 +4370,8 @@ DOMAIN,ookla.trollfjord.no
 DOMAIN,ookla.tv2.as6453.net
 # 目标: speedtest
 DOMAIN,ookla.ukcell.net
+# 目标: speedtest
+DOMAIN,ookla.unwiredltd.com
 # 目标: speedtest
 DOMAIN,ookla.xponnet.com.br
 # 目标: speedtest
@@ -4404,6 +4416,8 @@ DOMAIN,ookla2.eaglecable.net
 DOMAIN,ookla2.mbspeed.net
 # 目标: speedtest
 DOMAIN,ookla3.1und1-mobilfunk.de
+# 目标: speedtest
+DOMAIN,ookla6.eaglecable.net
 # 目标: speedtest
 DOMAIN,ooklahost.aquafon.com
 # 目标: speedtest
@@ -4482,6 +4496,8 @@ DOMAIN,osk-st1.2day.kz
 DOMAIN,osp1.tvalphaville.com.br
 # 目标: speedtest
 DOMAIN,ospeed1.cruzio.com
+# 目标: speedtest
+DOMAIN,ost-c1-h1.fmt.prodinfra.com
 # 目标: speedtest
 DOMAIN,ost.hostdime.in
 # 目标: speedtest
@@ -4782,6 +4798,8 @@ DOMAIN,qoeookla-mimi-01.sys.comcast.net
 DOMAIN,qoeookla-ncst-01.sys.comcast.net
 # 目标: speedtest
 DOMAIN,qoeookla-rmnd-01.sys.comcast.net
+# 目标: speedtest
+DOMAIN,qoeookla-scla-01.sys.comcast.net
 # 目标: speedtest
 DOMAIN,qoeookla-seat-01.sys.comcast.net
 # 目标: speedtest
@@ -5271,6 +5289,10 @@ DOMAIN,sevas-st-srv.crimea-ix.net
 # 目标: speedtest
 DOMAIN,seveninternet.brsserver.com.br
 # 目标: speedtest
+DOMAIN,sfosf0003paxiospeedtestserver01.wiline.com
+# 目标: speedtest
+DOMAIN,sfosfookla.wiline.com
+# 目标: speedtest
 DOMAIN,sfosj0096speedtestserver01.wiline.com
 # 目标: speedtest
 DOMAIN,sfosj0096speedtestserver02.wiline.com
@@ -5436,6 +5458,8 @@ DOMAIN,smile-net.ru
 DOMAIN,smtest.supermedia.pl
 # 目标: speedtest
 DOMAIN,snelheid.routit.net
+# 目标: speedtest
+DOMAIN,snloca-speedtest-ookla-01.st.charter.com
 # 目标: speedtest
 DOMAIN,sntelecomltda.com.br
 # 目标: speedtest
@@ -9947,6 +9971,8 @@ DOMAIN,speedtest-chicago.ripplefiber.com
 # 目标: speedtest
 DOMAIN,speedtest-coda.noc.gatech.edu
 # 目标: speedtest
+DOMAIN,speedtest-conc.waveip.org
+# 目标: speedtest
 DOMAIN,speedtest-cv-1.zoominternet.net
 # 目标: speedtest
 DOMAIN,speedtest-dallas.swyftfiber.com
@@ -9976,6 +10002,8 @@ DOMAIN,speedtest-east.eastlink.ca
 DOMAIN,speedtest-eastburwood.optusnet.com.au
 # 目标: speedtest
 DOMAIN,speedtest-ebw.optusnet.com.au
+# 目标: speedtest
+DOMAIN,speedtest-ebw.telta.de
 # 目标: speedtest
 DOMAIN,speedtest-engine.primus.ca
 # 目标: speedtest
@@ -10559,6 +10587,8 @@ DOMAIN,speedtest.amazonasfiber.com.br
 # 目标: speedtest
 DOMAIN,speedtest.amazontelecom.com.br
 # 目标: speedtest
+DOMAIN,speedtest.americancloud.com
+# 目标: speedtest
 DOMAIN,speedtest.americatelecom.net.br
 # 目标: speedtest
 DOMAIN,speedtest.amesiaaa.metronetinc.com
@@ -10596,6 +10626,8 @@ DOMAIN,speedtest.antisatelecom.es
 DOMAIN,speedtest.aoter.net
 # 目标: speedtest
 DOMAIN,speedtest.apexbroadband.in
+# 目标: speedtest
+DOMAIN,speedtest.apfutura.net
 # 目标: speedtest
 DOMAIN,speedtest.apnet-rr.com.br
 # 目标: speedtest
@@ -10644,6 +10676,8 @@ DOMAIN,speedtest.ash.rolltide.network
 DOMAIN,speedtest.asimonetworks.com
 # 目标: speedtest
 DOMAIN,speedtest.asmfibra.es
+# 目标: speedtest
+DOMAIN,speedtest.aspirebroadband.net
 # 目标: speedtest
 DOMAIN,speedtest.asvt.ru
 # 目标: speedtest
@@ -10765,6 +10799,8 @@ DOMAIN,speedtest.cablevision.at
 # 目标: speedtest
 DOMAIN,speedtest.cadence.net.uk
 # 目标: speedtest
+DOMAIN,speedtest.caltel.com
+# 目标: speedtest
 DOMAIN,speedtest.capti.com.au
 # 目标: speedtest
 DOMAIN,speedtest.cascadecomm.com
@@ -10845,6 +10881,8 @@ DOMAIN,speedtest.cod4-server.com
 # 目标: speedtest
 DOMAIN,speedtest.cogeco.ca
 # 目标: speedtest
+DOMAIN,speedtest.colera.jctecnics.net
+# 目标: speedtest
 DOMAIN,speedtest.coliseunet.com.br
 # 目标: speedtest
 DOMAIN,speedtest.comunica.com
@@ -10870,6 +10908,8 @@ DOMAIN,speedtest.connectsp.com
 DOMAIN,speedtest.connectzone.in
 # 目标: speedtest
 DOMAIN,speedtest.connexio.ca
+# 目标: speedtest
+DOMAIN,speedtest.consamtelecom.com
 # 目标: speedtest
 DOMAIN,speedtest.coopesantos.com
 # 目标: speedtest
@@ -11080,6 +11120,8 @@ DOMAIN,speedtest.extremanetwork.com.br
 DOMAIN,speedtest.eyeit.com.br
 # 目标: speedtest
 DOMAIN,speedtest.eyg01.nl
+# 目标: speedtest
+DOMAIN,speedtest.ezwave.com
 # 目标: speedtest
 DOMAIN,speedtest.falconet.in
 # 目标: speedtest
@@ -11408,6 +11450,8 @@ DOMAIN,speedtest.instantsupport.co.in
 DOMAIN,speedtest.interligpro.com.br
 # 目标: speedtest
 DOMAIN,speedtest.internet.one
+# 目标: speedtest
+DOMAIN,speedtest.internet314.com
 # 目标: speedtest
 DOMAIN,speedtest.internetarribes.es
 # 目标: speedtest
@@ -11949,6 +11993,8 @@ DOMAIN,speedtest.nyc.elcro.digital
 # 目标: speedtest
 DOMAIN,speedtest.oa.net
 # 目标: speedtest
+DOMAIN,speedtest.oacys.com
+# 目标: speedtest
 DOMAIN,speedtest.oc.edu
 # 目标: speedtest
 DOMAIN,speedtest.oceansls.com
@@ -12079,6 +12125,8 @@ DOMAIN,speedtest.pnpt.com
 # 目标: speedtest
 DOMAIN,speedtest.polycomm.net
 # 目标: speedtest
+DOMAIN,speedtest.poohslab.xyz
+# 目标: speedtest
 DOMAIN,speedtest.por-aire.es
 # 目标: speedtest
 DOMAIN,speedtest.power-speed.at
@@ -12161,9 +12209,13 @@ DOMAIN,speedtest.rit.edu
 # 目标: speedtest
 DOMAIN,speedtest.rlimn.com
 # 目标: speedtest
+DOMAIN,speedtest.robinsonhss.com
+# 目标: speedtest
 DOMAIN,speedtest.rochestercolo.com
 # 目标: speedtest
 DOMAIN,speedtest.rochmnaa.metronetinc.com
+# 目标: speedtest
+DOMAIN,speedtest.rocketbroadband.net
 # 目标: speedtest
 DOMAIN,speedtest.ropa.de
 # 目标: speedtest
@@ -12188,6 +12240,8 @@ DOMAIN,speedtest.saidnettelecom.com.br
 DOMAIN,speedtest.samparkinfo.com
 # 目标: speedtest
 DOMAIN,speedtest.sandiego.intrepidfiber.com
+# 目标: speedtest
+DOMAIN,speedtest.santlloren.jctecnics.net
 # 目标: speedtest
 DOMAIN,speedtest.sarnettelekom.net.tr
 # 目标: speedtest
@@ -12294,6 +12348,10 @@ DOMAIN,speedtest.slic.com
 DOMAIN,speedtest.snghosting.com
 # 目标: speedtest
 DOMAIN,speedtest.snnet.com.br
+# 目标: speedtest
+DOMAIN,speedtest.sntc.ca.sailx.co
+# 目标: speedtest
+DOMAIN,speedtest.softcom.net
 # 目标: speedtest
 DOMAIN,speedtest.softechinfosol.com
 # 目标: speedtest
@@ -12428,6 +12486,8 @@ DOMAIN,speedtest.technobulut.com
 DOMAIN,speedtest.technofiber.co
 # 目标: speedtest
 DOMAIN,speedtest.tefenet.com.br
+# 目标: speedtest
+DOMAIN,speedtest.tekify.com
 # 目标: speedtest
 DOMAIN,speedtest.teknosos.com.tr
 # 目标: speedtest
@@ -12571,6 +12631,8 @@ DOMAIN,speedtest.us-mi2.kamatera.com
 # 目标: speedtest
 DOMAIN,speedtest.us-ny2.kamatera.com
 # 目标: speedtest
+DOMAIN,speedtest.us-sc.kamatera.com
+# 目标: speedtest
 DOMAIN,speedtest.us-se.kamatera.com
 # 目标: speedtest
 DOMAIN,speedtest.us-tx.kamatera.com
@@ -12600,6 +12662,8 @@ DOMAIN,speedtest.valleycom.com
 DOMAIN,speedtest.vanberkelgroep.nl
 # 目标: speedtest
 DOMAIN,speedtest.vanciscloud.nl
+# 目标: speedtest
+DOMAIN,speedtest.vastnetworks.com
 # 目标: speedtest
 DOMAIN,speedtest.vc.shawcable.net
 # 目标: speedtest
@@ -12792,6 +12856,8 @@ DOMAIN,speedtest.zenex5ive.com
 DOMAIN,speedtest.zentrointernet.com
 # 目标: speedtest
 DOMAIN,speedtest.zerospace.cloud
+# 目标: speedtest
+DOMAIN,speedtest.zetabroadband.com
 # 目标: speedtest
 DOMAIN,speedtest.zetrikcloud.com
 # 目标: speedtest
@@ -13114,6 +13180,8 @@ DOMAIN,speedtest2.aureon.com
 DOMAIN,speedtest2.avatel.es
 # 目标: speedtest
 DOMAIN,speedtest2.bitsandbyte.co.in
+# 目标: speedtest
+DOMAIN,speedtest2.bluefur.net
 # 目标: speedtest
 DOMAIN,speedtest2.cfoc.tech
 # 目标: speedtest
@@ -15795,6 +15863,8 @@ DOMAIN,surajpurst.isolnet.in
 # 目标: speedtest
 DOMAIN,surewestkc.net
 # 目标: speedtest
+DOMAIN,surfnetspeedtest.com
+# 目标: speedtest
 DOMAIN,suw1sp1.qtsdatacenters.com
 # 目标: speedtest
 DOMAIN,sv-ookla.geolinks.com
@@ -17544,6 +17614,8 @@ DOMAIN,velocidade.forteconnect.com.br
 DOMAIN,velocidade.fsonline.com.br
 # 目标: speedtest
 DOMAIN,velocidade.fullnet.net.br
+# 目标: speedtest
+DOMAIN,velocidade.futuredigital.net.br
 # 目标: speedtest
 DOMAIN,velocidade.gcnetprovedor.com.br
 # 目标: speedtest

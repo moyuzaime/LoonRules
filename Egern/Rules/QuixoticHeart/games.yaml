@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/games.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/games.list
 # 说明: 游戏平台、游戏下载规则列表
-# 规则数: 1211
+# 规则数: 1213
 # 目标: games
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/games.list
 domain_set:
@@ -489,6 +489,7 @@ domain_suffix_set:
 - humancoexperience.com
 - humblebundle.com
 - hutpromos.com
+- hygxbgd.com
 - hyprsense.com
 - i3839.com
 - ihykb.com
@@ -614,6 +615,7 @@ domain_suffix_set:
 - mihayou.com
 - mihoyo.com
 - mihoyocg.com
+- mihoyocloud.com
 - mihoyogift.com
 - mihoyomall.com
 - miitomo.com

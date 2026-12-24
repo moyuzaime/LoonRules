@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cncidr-resolve
 # 合并来源: QuixoticHeart/rule-set cncidr-resolve
 # 说明: 中国大陆 IP 地址去除 no-resolve 参数
-# 规则数: 18648
+# 规则数: 18652
 # 目标: cncidr-resolve
 IP-CIDR,1.0.1.0/24
 # 目标: cncidr-resolve
@@ -5150,8 +5150,6 @@ IP-CIDR,111.224.0.0/13
 IP-CIDR,111.235.156.0/22
 # 目标: cncidr-resolve
 IP-CIDR,111.235.160.0/21
-# 目标: cncidr-resolve
-IP-CIDR,111.235.169.0/24
 # 目标: cncidr-resolve
 IP-CIDR,111.235.170.0/23
 # 目标: cncidr-resolve
@@ -13272,8 +13270,6 @@ IP-CIDR,43.96.98.0/23
 IP-CIDR,43.97.0.0/16
 # 目标: cncidr-resolve
 IP-CIDR,43.98.0.0/15
-# 目标: cncidr-resolve
-IP-CIDR,44.29.0.0/24
 # 目标: cncidr-resolve
 IP-CIDR,44.30.120.0/24
 # 目标: cncidr-resolve
@@ -30225,6 +30221,12 @@ IP-CIDR6,2404:2280:31c::/48
 # 目标: cncidr-resolve
 IP-CIDR6,2404:2280:321::/48
 # 目标: cncidr-resolve
+IP-CIDR6,2404:2280:323::/48
+# 目标: cncidr-resolve
+IP-CIDR6,2404:2280:324::/48
+# 目标: cncidr-resolve
+IP-CIDR6,2404:2280:326::/48
+# 目标: cncidr-resolve
 IP-CIDR6,2404:240::/32
 # 目标: cncidr-resolve
 IP-CIDR6,2404:280::/32
@@ -36453,7 +36455,9 @@ IP-CIDR6,2a0f:1cc5:3700::/43
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:3720::/48
 # 目标: cncidr-resolve
-IP-CIDR6,2a0f:1cc5:4508::/45
+IP-CIDR6,2a0f:1cc5:4508::/46
+# 目标: cncidr-resolve
+IP-CIDR6,2a0f:1cc5:450e::/47
 # 目标: cncidr-resolve
 IP-CIDR6,2a0f:1cc5:4510::/44
 # 目标: cncidr-resolve
@@ -37211,6 +37215,8 @@ IP-CIDR6,2a14:67c3:770:8600::/56
 # 目标: cncidr-resolve
 IP-CIDR6,2a14:67c3:8800::/44
 # 目标: cncidr-resolve
+IP-CIDR6,2a14:6bc0::/29
+# 目标: cncidr-resolve
 IP-CIDR6,2a14:7580:740::/44
 # 目标: cncidr-resolve
 IP-CIDR6,2a14:7580:d00::/43
@@ -37236,6 +37242,8 @@ IP-CIDR6,2a14:7581:30c0::/44
 IP-CIDR6,2a14:7581:3101::/48
 # 目标: cncidr-resolve
 IP-CIDR6,2a14:7581:9786::/48
+# 目标: cncidr-resolve
+IP-CIDR6,2a14:7583:8f20::/48
 # 目标: cncidr-resolve
 IP-CIDR6,2a14:7583:e900::/48
 # 目标: cncidr-resolve

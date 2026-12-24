@@ -10,12 +10,12 @@
 
 | Loon 类型 | 条数 | egern 集合键 |
 |---|---|---|
-| DOMAIN | 150880 | `domain_set` |
-| DOMAIN-SUFFIX | 3349114 | `domain_suffix_set` |
+| DOMAIN | 150962 | `domain_set` |
+| DOMAIN-SUFFIX | 3349146 | `domain_suffix_set` |
 | DOMAIN-KEYWORD | 3340 | `domain_keyword_set` |
 | DOMAIN-WILDCARD | 900 | `domain_wildcard_set` |
 | DOMAIN-REGEX | 0 | `domain_regex_set` |
-| IP-CIDR / IP-CIDR6 | 586008 | `ip_cidr_set` |
+| IP-CIDR / IP-CIDR6 | 586102 | `ip_cidr_set` |
 | IP-ASN | 4088 | 不支持，保留为注释 |
 | PROCESS-NAME | 218 | 不支持，保留为注释 |
 | URL-REGEX | 119 | 不支持，保留为注释 |
