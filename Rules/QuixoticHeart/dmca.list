@@ -1,25 +1,15 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1403
-# 目标: dmca
-DOMAIN,021912.xyz
-# 目标: dmca
-DOMAIN,aboutbeautifulgallopinghorsesinthegreenpasture.online
+# 规则数: 1368
 # 目标: dmca
 DOMAIN,alltorrents.net
-# 目标: dmca
-DOMAIN,banananetwork.qzz.io
 # 目标: dmca
 DOMAIN,bittorrent.kali.org
 # 目标: dmca
 DOMAIN,bt.beatrice-raws.org
 # 目标: dmca
 DOMAIN,bt.svao-ix.ru
-# 目标: dmca
-DOMAIN,bvarf.tracker.sh
-# 目标: dmca
-DOMAIN,cerf.cs.umd.edu
 # 目标: dmca
 DOMAIN,dht.bt251.com
 # 目标: dmca
@@ -39,17 +29,9 @@ DOMAIN,irrenhaus.dyndns.dk
 # 目标: dmca
 DOMAIN,isk.richardsw.club
 # 目标: dmca
-DOMAIN,open.demonoid.ch
-# 目标: dmca
 DOMAIN,open.free-tracker.ga
 # 目标: dmca
 DOMAIN,opentracker.cc
-# 目标: dmca
-DOMAIN,orgtgju.org
-# 目标: dmca
-DOMAIN,pybittrack.retiolus.net
-# 目标: dmca
-DOMAIN,rekcart.duckdns.org
 # 目标: dmca
 DOMAIN,retracker.211.ru
 # 目标: dmca
@@ -69,8 +51,6 @@ DOMAIN,router.bt.ouinet.work
 # 目标: dmca
 DOMAIN,router.utorrent.com
 # 目标: dmca
-DOMAIN,shahidrazi.online
-# 目标: dmca
 DOMAIN,share.hkg-fansub.info
 # 目标: dmca
 DOMAIN,t.btcland.xyz
@@ -87,33 +67,23 @@ DOMAIN,torrent.mp3quran.net
 # 目标: dmca
 DOMAIN,torrent.opiums.eu
 # 目标: dmca
-DOMAIN,torrentclub.online
-# 目标: dmca
 DOMAIN,torrentclub.space
 # 目标: dmca
 DOMAIN,torrents.artixlinux.org
 # 目标: dmca
-DOMAIN,torrents.tmtime.dev
+DOMAIN,tr.abir.ga
 # 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
 DOMAIN,tr.qfruiti.in
 # 目标: dmca
-DOMAIN,tr.zukizuki.org
-# 目标: dmca
-DOMAIN,tracker.1h.is
-# 目标: dmca
 DOMAIN,tracker.alt.cx
 # 目标: dmca
 DOMAIN,tracker.anibt.net
 # 目标: dmca
-DOMAIN,tracker.aruku.ovh
-# 目标: dmca
 DOMAIN,tracker.auctor.tv
 # 目标: dmca
 DOMAIN,tracker.chaoz.li
-# 目标: dmca
-DOMAIN,tracker.ddunlimited.net
 # 目标: dmca
 DOMAIN,tracker.dix.tf
 # 目标: dmca
@@ -137,15 +107,9 @@ DOMAIN,tracker.iro.moe
 # 目标: dmca
 DOMAIN,tracker.kitaujisub.site
 # 目标: dmca
-DOMAIN,tracker.leechshield.link
-# 目标: dmca
 DOMAIN,tracker.linkomanija.org
 # 目标: dmca
 DOMAIN,tracker.lintk.me
-# 目标: dmca
-DOMAIN,tracker.manager.itislove.cz
-# 目标: dmca
-DOMAIN,tracker.manager.v6.navy
 # 目标: dmca
 DOMAIN,tracker.monikadesign.uk
 # 目标: dmca
@@ -153,29 +117,19 @@ DOMAIN,tracker.moviesdb.top
 # 目标: dmca
 DOMAIN,tracker.moxing.party
 # 目标: dmca
-DOMAIN,tracker.nekomi.cn
-# 目标: dmca
 DOMAIN,tracker.novaopcj.eu.org
 # 目标: dmca
 DOMAIN,tracker.nucozer-tracker.ml
-# 目标: dmca
-DOMAIN,tracker.opentorrent.top
 # 目标: dmca
 DOMAIN,tracker.orsvarn.com
 # 目标: dmca
 DOMAIN,tracker.picotorrent.one
 # 目标: dmca
-DOMAIN,tracker.plx.im
-# 目标: dmca
 DOMAIN,tracker.privateseedbox.xyz
 # 目标: dmca
 DOMAIN,tracker.segso.net
 # 目标: dmca
-DOMAIN,tracker.sharebro.in
-# 目标: dmca
 DOMAIN,tracker.sigterm.xyz
-# 目标: dmca
-DOMAIN,tracker.t-1.org
 # 目标: dmca
 DOMAIN,tracker.tallpenguin.org
 # 目标: dmca
@@ -184,8 +138,6 @@ DOMAIN,tracker.thinelephant.org
 DOMAIN,tracker.torrentbytes.net
 # 目标: dmca
 DOMAIN,tracker.trancetraffic.com
-# 目标: dmca
-DOMAIN,tracker.tritan.gg
 # 目标: dmca
 DOMAIN,tracker.tvgc.win
 # 目标: dmca
@@ -197,19 +149,11 @@ DOMAIN,tracker.xiaoduola.xyz
 # 目标: dmca
 DOMAIN,tracker.xn--djrq4gl4hvoi.top
 # 目标: dmca
-DOMAIN,tracker.yemekyedim.com
-# 目标: dmca
 DOMAIN,tracker.zond.org
 # 目标: dmca
 DOMAIN,ttk2.nbaonlineservice.com
 # 目标: dmca
-DOMAIN,uabits.today
-# 目标: dmca
-DOMAIN,v6.vito-tracker.space
-# 目标: dmca
 DOMAIN,xtremewrestlingtorrents.net
-# 目标: dmca
-DOMAIN,yuptracker-eu.gaijinent.com
 # 目标: dmca
 DOMAIN-SUFFIX,00.mercax.com
 # 目标: dmca
@@ -242,8 +186,6 @@ DOMAIN-SUFFIX,2.track.ga
 DOMAIN-SUFFIX,213891.xyz
 # 目标: dmca
 DOMAIN-SUFFIX,2sonar.com
-# 目标: dmca
-DOMAIN-SUFFIX,2xfree.org
 # 目标: dmca
 DOMAIN-SUFFIX,47.ip-51-68-199.eu
 # 目标: dmca
@@ -308,8 +250,6 @@ DOMAIN-SUFFIX,alpharatio.cc
 DOMAIN-SUFFIX,amigacity.xyz
 # 目标: dmca
 DOMAIN-SUFFIX,anidex.moe
-# 目标: dmca
-DOMAIN-SUFFIX,anime-tracker.aruku.kro.kr
 # 目标: dmca
 DOMAIN-SUFFIX,animebytes.tv
 # 目标: dmca
@@ -574,8 +514,6 @@ DOMAIN-SUFFIX,coppersurfer.tk
 DOMAIN-SUFFIX,cpleft.com
 # 目标: dmca
 DOMAIN-SUFFIX,craiovatracker.com
-# 目标: dmca
-DOMAIN-SUFFIX,creditracker.net
 # 目标: dmca
 DOMAIN-SUFFIX,cutiegirl.ru
 # 目标: dmca
@@ -854,8 +792,6 @@ DOMAIN-SUFFIX,jpopsuki.eu
 DOMAIN-SUFFIX,jptv.club
 # 目标: dmca
 DOMAIN-SUFFIX,jsb.by
-# 目标: dmca
-DOMAIN-SUFFIX,kamept.com
 # 目标: dmca
 DOMAIN-SUFFIX,kanal-4.de
 # 目标: dmca
@@ -1183,8 +1119,6 @@ DOMAIN-SUFFIX,qbittorrent.org
 # 目标: dmca
 DOMAIN-SUFFIX,qg.lorzl.gq
 # 目标: dmca
-DOMAIN-SUFFIX,qingwa.pro
-# 目标: dmca
 DOMAIN-SUFFIX,rainbowisland.co
 # 目标: dmca
 DOMAIN-SUFFIX,rds-zone.ro
@@ -1449,8 +1383,6 @@ DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
 # 目标: dmca
-DOMAIN-SUFFIX,tr.abir.ga
-# 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
@@ -1699,8 +1631,6 @@ DOMAIN-SUFFIX,tracker.imgoingto.icu
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.internetwarriors.net
 # 目标: dmca
-DOMAIN-SUFFIX,tracker.iperson.xyz
-# 目标: dmca
 DOMAIN-SUFFIX,tracker.ipv6tracker.ru
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.iriseden.eu
@@ -1756,6 +1686,8 @@ DOMAIN-SUFFIX,tracker.monitorit4.me
 DOMAIN-SUFFIX,tracker.msm8916.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.nanoha.org
+# 目标: dmca
+DOMAIN-SUFFIX,tracker.nekomi.cn
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.nextrp.ru
 # 目标: dmca
@@ -2089,6 +2021,8 @@ DOMAIN-SUFFIX,wintersakura.net
 # 目标: dmca
 DOMAIN-SUFFIX,worldboxingvideoarchive.com
 # 目标: dmca
+DOMAIN-SUFFIX,www.2600.com
+# 目标: dmca
 DOMAIN-SUFFIX,xauat6.edu.cn
 # 目标: dmca
 DOMAIN-SUFFIX,xbase.cloud
@@ -2136,10 +2070,6 @@ DOMAIN-SUFFIX,zmpt.cc
 DOMAIN-SUFFIX,zone-torrent.net
 # 目标: dmca
 DOMAIN-KEYWORD,announce
-# 目标: dmca
-DOMAIN-KEYWORD,chdbits
-# 目标: dmca
-DOMAIN-KEYWORD,m-team
 # 目标: dmca
 DOMAIN-KEYWORD,torrent
 # 目标: dmca

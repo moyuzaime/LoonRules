@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/games.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/games.list
 # 说明: 游戏平台、游戏下载规则列表
-# 规则数: 1213
+# 规则数: 1320
 # 目标: games
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/games.list
 domain_set:
@@ -85,6 +85,7 @@ domain_suffix_set:
 - 123u.com
 - 17173.com
 - 17173cdn.com
+- 17roco.com
 - 1y.com
 - 1ycdn.com
 - 2k.com
@@ -159,11 +160,14 @@ domain_suffix_set:
 - amiibo.com
 - anthemgame.com
 - anthemthegame.com
+- anticheatexpert.com
 - apexlegends.com
 - appeeres.com
 - arcaea.cn
 - arcane.com
 - arcraiders.com
+- arknights.com
+- arknights.com.cn
 - arma3.com
 - armaplatform.com
 - artstation.com
@@ -176,6 +180,7 @@ domain_suffix_set:
 - bandletale.com
 - battle.net
 - battlebreakers.com
+- battlecare.net
 - battlefield.com
 - battlefield1943.com
 - battlefield3.com
@@ -190,6 +195,7 @@ domain_suffix_set:
 - battlenet.com
 - battlenet.com.cn
 - battleye.com
+- bcfmglobal.com
 - bejeweledstars.com
 - bejewled-stars.com
 - benefitsforeveryworld.com
@@ -237,6 +243,7 @@ domain_suffix_set:
 - bohemia.net
 - boombeach.com
 - bowsersinsidestory.com
+- brawlstars.cn
 - brawlstars.com
 - brawlstarsgame.com
 - buke999.com
@@ -276,6 +283,7 @@ domain_suffix_set:
 - client-update.queniuqe.com
 - cloudsync-prod.s3.amazonaws.com
 - cncrivals.com
+- codm.com
 - commandandconquer.com
 - competetft.com
 - conquerwithcharacter.com
@@ -390,6 +398,7 @@ domain_suffix_set:
 - fanatical.com
 - fce.gg
 - feihuo.com
+- ffbuddy.com
 - fflogs.com
 - fhyx.com
 - ficgs.com
@@ -420,7 +429,10 @@ domain_suffix_set:
 - game-repack.site
 - gameabc.com
 - gamebanana.com
+- gamebonfire.com
 - gamedownloads-rockstargames-com.akamaized.net
+- gameitop.com
+- gameloop.com
 - gamemei.com
 - gamepass.com
 - gamesfirsthelsinki.com
@@ -438,6 +450,12 @@ domain_suffix_set:
 - garena.tw
 - garena.vn
 - garenanow.com
+- gcloudcs.com
+- gcloudcstest.com
+- gcloudcstestonly.com
+- gclouddolphin.com
+- gcloudsdk.com
+- gcloudsvcs.com
 - genshinimpact.com
 - ggkuai.com
 - ghostgames.com
@@ -455,15 +473,25 @@ domain_suffix_set:
 - golinkapi.com
 - golinkcn.com
 - gooblox.com
+- goto-game.com
+- goto-game.mobi
+- goto-game.net.cn
+- goto-game.org
+- gotolink.net
+- gouhuo.qq.com
 - gpstatic.com
 - gstore.val.manlaxy.com
+- gtgres.com
 - guaiku.com
 - guoping123.com
 - hackyourconsole.com
 - haohaowan.net
 - happyelements.com
+- happyhlddz.com
 - hayday.com
 - haydaygame.com
+- haydaypop.cn
+- hdyxgame.com
 - hearthstone.nosdn.127.net
 - heavenlywind.cc
 - helpshift.com
@@ -474,10 +502,12 @@ domain_suffix_set:
 - heroesports.com
 - herogame.com
 - hextechmayhem.com
+- hgto.cc
 - highmoonstudios.com
 - historyofdota.com
 - historyofdota.net
 - historyofdota.org
+- hkgcloudcs.com
 - honkaiimpact3.com
 - honkaistarrail.com
 - hoyo.link
@@ -489,9 +519,17 @@ domain_suffix_set:
 - humancoexperience.com
 - humblebundle.com
 - hutpromos.com
+- hycdn.cn
+- hycdn.com
 - hygxbgd.com
+- hypergryph.cn
+- hypergryph.com
+- hypergryph.com.cn
+- hypergryph.net
 - hyprsense.com
 - i3839.com
+- ihappystudio.cn
+- ihappystudio.com
 - ihykb.com
 - img4399.com
 - industrialtoys.com
@@ -536,6 +574,7 @@ domain_suffix_set:
 - kurogames.com
 - kurogames.net
 - kyurem.com
+- labycore.cn
 - langrenclub.com
 - laohu.com
 - lcsmerch.com
@@ -585,6 +624,8 @@ domain_suffix_set:
 - lpl.com.cn
 - ls66.cn
 - lsplayer.com
+- ludosuperstar.cn
+- ludoworld.net
 - lxjiasu.com
 - maa.plus
 - maddenchampionship.com
@@ -592,6 +633,10 @@ domain_suffix_set:
 - maddenseason.info
 - maddenseason.net
 - maddenseason.org
+- mahjongai.net
+- mahjongcup.cn
+- mahjongcup.com
+- mahjongcup.net
 - mail4399.com
 - maimai.wahlap.com
 - maindown4399.com
@@ -609,8 +654,10 @@ domain_suffix_set:
 - maxis.com
 - me4399.com
 - media-rockstargames-com.akamaized.net
+- metalrevolution.com
 - mhystatic.com
 - mhyurl.cn
+- midasbuy.com
 - mihayo.com
 - mihayou.com
 - mihoyo.com
@@ -641,6 +688,9 @@ domain_suffix_set:
 - molesports.com
 - morefreegame.com
 - msgamestudios.com
+- mszdld.cn
+- mszdld.com
+- mszdld.net
 - muvluv-girls-garden.com
 - my4399.com
 - mysims.com
@@ -650,6 +700,7 @@ domain_suffix_set:
 - mythicentertainment.net
 - mythicgames.com
 - n0vadesktop.com
+- nagcloudcs.com
 - nalrer.cn
 - namemc.com
 - needforspeed.com
@@ -675,6 +726,8 @@ domain_suffix_set:
 - nexon.net
 - nexoncdn.co.kr
 - nexongames.co.kr
+- nextstudios.com
+- nextworkshop.net
 - nexus-cdn.com
 - nexusmods.com
 - nfsworld.com
@@ -729,6 +782,7 @@ domain_suffix_set:
 - nnbooster.com
 - noxygames.com
 - nzsiteres.com
+- octavedge.com
 - offworldindustries.com
 - offworldindustries.net
 - oojsq.com
@@ -805,8 +859,12 @@ domain_suffix_set:
 - projectapex.com
 - projectmoon.studio
 - protondb.com
+- proximabeta.com
 - prts.plus
 - pubg.com
+- pubghelper.com
+- pubgno1.cn
+- pubgtool.com
 - pvp.net
 - pvp.tv
 - pvzgw2.com
@@ -814,6 +872,7 @@ domain_suffix_set:
 - qiyou.cn
 - qq163.com
 - qq163.net
+- qqgameapp.com
 - quiltmc.org
 - quixel.com
 - quixel.se
@@ -832,6 +891,7 @@ domain_suffix_set:
 - rbxtrk.com
 - rdatasrv.net
 - reachthefinals.com
+- realcybertron.com
 - realityscan.com
 - renovacionxboxlive.com
 - resella.jp
@@ -858,13 +918,16 @@ domain_suffix_set:
 - riotpoints.com
 - riotsports.com
 - rmbgame.net
+- rmwxgame.com
 - ro-blox.com
+- ro.com
 - roadblocks.com
 - roblocks.com
 - roblox-api.arkoselabs.com
 - roblox.ca
 - roblox.cc
 - roblox.cl
+- roblox.cn
 - roblox.co.jp
 - roblox.co.uk
 - roblox.com
@@ -881,15 +944,18 @@ domain_suffix_set:
 - roblox.org
 - roblox.ph
 - roblox.pt
+- roblox.qq.com
 - roblox.sk
 - roblox.tv
 - roblox.uk
 - roblox.us
 - roblox.vn
+- robloxdev.cn
 - robloxlabs.com
 - roborecall.com
 - rockstargames.com
 - rockstarnorth.com
+- roco.qq.com
 - rowblocks.com
 - rowblox.com
 - rpglogs.cn
@@ -903,6 +969,11 @@ domain_suffix_set:
 - sanguosha.cn
 - sanguosha.com
 - sc2.nosdn.127.net
+- sccreator.cn
+- sccreators.cn
+- scescdn.cn
+- scid.cn
+- scsentry.cn
 - sdo.com
 - seagroup.com
 - seaofsolitude.com
@@ -924,6 +995,9 @@ domain_suffix_set:
 - skate2.com
 - sketchfab.com
 - skinswap.com
+- skland.com
+- skland.net
+- skydweller.cn
 - skylanders.com
 - sl916.com
 - sledgehammergames.com
@@ -1005,10 +1079,12 @@ domain_suffix_set:
 - stellasora.jp
 - supercell.com
 - supercell.net
+- supercellcommunity.cn
 - supercellcreators.com
 - supercellgames.com
 - supercellid.com
 - supercellstore.com
+- supercellsupport.cn
 - supermario.com
 - supermario3dworld.com
 - supermariobros.com.cn
@@ -1024,14 +1100,27 @@ domain_suffix_set:
 - swjfo.com
 - swtor.com
 - swtor.net
+- syxlgame.com
 - take2games.com
 - tanwan.com
+- tapapks.com
+- tapimg.com
+- tapimg.net
+- taptap.cn
+- taptap.com
+- taptapdada.com
 - tarkov.com
+- tcfmglobal.com
 - teamfighttactics.com
 - teamneedforspeed.com
 - tellmewhygame.com
 - tellstones.com
+- tencent-gcloud.com
+- tencentstart.com
 - testplus.cn
+- texasholdemcup.cn
+- texasholdemcup.com
+- texasholdemcup.net
 - tgk-wcaime.wahlap.com
 - tgpro.top
 - tgprocs.net
@@ -1052,6 +1141,7 @@ domain_suffix_set:
 - tiancitycdn.com
 - tiberiumalliances.com
 - tiburon.com
+- timibase.com
 - titanfall.com
 - tmjiasuqi.com
 - tnt-ea.com
@@ -1087,6 +1177,7 @@ domain_suffix_set:
 - valve.net
 - valvesoftware.com
 - videos-rockstargames-com.akamaized.net
+- videoxiaoyouxi.com
 - vigorgame.com
 - visceralgames.com
 - vrchat.cloud
@@ -1110,8 +1201,13 @@ domain_suffix_set:
 - wbagora.com
 - wbgames.com
 - wbinsights.com
+- wcbygame.com
 - we4399.com
 - webgame163.com
+- wegame.com
+- wegame.com.cn
+- wegameplus.com
+- werepository.com.cn
 - wgcdn.co
 - wgcrowd.io
 - wii-u.com
@@ -1165,13 +1261,18 @@ domain_suffix_set:
 - xboxservices.com
 - xboxstudios.com
 - xbx.lv
+- xd.cn
+- xd.com
+- xdcdn.net
 - xdsummit.com
 - xenoblade.com
 - xhlsgs.com
+- xindong.com
 - xinwuji.com
 - xishanju.com
 - xn--mts47c3w9b1qr.cn
 - xn--mts47c3w9b1qr.net
+- xn--owtw8cc49ajfl.cn
 - xoyo.com
 - xoyocdn.com
 - xunyou.com
@@ -1201,12 +1302,18 @@ domain_suffix_set:
 - yuanshen.com
 - yuelun.com
 - yugioh-card.com
+- yxdmgame.com
 - yxhapi.com
 - yxhhdl.com
 - yxhimg.com
+- yximg.cn
+- yxwsgame.com
 - yysls.cn
+- yzyxgame.com
+- zcjbgame.com
 - zenlesszonezero.com
 - zhuoyou.com
+- zhuoyuegame.com
 - zjshulong.com
 - zt-g.com
 - ztgame.com

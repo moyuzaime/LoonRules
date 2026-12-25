@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: microsoft
 # 合并来源: QuixoticHeart/rule-set microsoft; blackmatrix7/ios_rule_script Microsoft
 # 说明: Microsoft 微软服务
-# 规则数: 781
+# 规则数: 779
 # 目标: microsoft
 DOMAIN,aurora-customization-usw2.lithium.com
 # 目标: microsoft
@@ -38,6 +38,8 @@ DOMAIN,statics-marketingsites-wcus-ms-com.akamaized.net
 DOMAIN,vsmarketplacebadge.apphb.com
 # 目标: microsoft
 DOMAIN-SUFFIX,1drv.com
+# 目标: microsoft
+DOMAIN-SUFFIX,1drv.ms
 # 目标: microsoft
 DOMAIN-SUFFIX,21vbc.com
 # 目标: microsoft
@@ -981,11 +983,17 @@ DOMAIN-SUFFIX,officeplus.cn
 # 目标: microsoft
 DOMAIN-SUFFIX,officewebapps.cn
 # 目标: microsoft
-DOMAIN-SUFFIX,onedrive
+DOMAIN-SUFFIX,onedrive.co
+# 目标: microsoft
+DOMAIN-SUFFIX,onedrive.co.uk
 # 目标: microsoft
 DOMAIN-SUFFIX,onedrive.com
 # 目标: microsoft
-DOMAIN-SUFFIX,onedriveupdater
+DOMAIN-SUFFIX,onedrive.eu
+# 目标: microsoft
+DOMAIN-SUFFIX,onedrive.net
+# 目标: microsoft
+DOMAIN-SUFFIX,onedrive.org
 # 目标: microsoft
 DOMAIN-SUFFIX,onenote.com
 # 目标: microsoft
@@ -1106,8 +1114,6 @@ DOMAIN-SUFFIX,sovcloud-usercontent.cn
 DOMAIN-SUFFIX,sovcloud.cn
 # 目标: microsoft
 DOMAIN-SUFFIX,spo-msedge.net
-# 目标: microsoft
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 # 目标: microsoft
 DOMAIN-SUFFIX,sprinklesapp.com
 # 目标: microsoft
@@ -1280,14 +1286,6 @@ DOMAIN-SUFFIX,xboxstudios.com
 DOMAIN-SUFFIX,xbx.lv
 # 目标: microsoft
 DOMAIN-SUFFIX,yammer.com
-# 目标: microsoft
-DOMAIN-KEYWORD,1drv
-# 目标: microsoft
-DOMAIN-KEYWORD,onedrive
-# 目标: microsoft
-DOMAIN-KEYWORD,skydrive
-# 目标: microsoft
-DOMAIN-SUFFIX,1drv.ms
 # 目标: microsoft
 DOMAIN-SUFFIX,a1158.g.akamai.net
 # 目标: microsoft
@@ -1485,16 +1483,6 @@ DOMAIN-SUFFIX,omniroot.com
 # 目标: microsoft
 DOMAIN-SUFFIX,onecollector.cloudapp.aria
 # 目标: microsoft
-DOMAIN-SUFFIX,onedrive.co
-# 目标: microsoft
-DOMAIN-SUFFIX,onedrive.co.uk
-# 目标: microsoft
-DOMAIN-SUFFIX,onedrive.eu
-# 目标: microsoft
-DOMAIN-SUFFIX,onedrive.net
-# 目标: microsoft
-DOMAIN-SUFFIX,onedrive.org
-# 目标: microsoft
 DOMAIN-SUFFIX,onmicrosoft.com
 # 目标: microsoft
 DOMAIN-SUFFIX,optimizely.com
@@ -1557,7 +1545,15 @@ DOMAIN-SUFFIX,wunderlist.com
 # 目标: microsoft
 DOMAIN-SUFFIX,yammerusercontent.com
 # 目标: microsoft
+DOMAIN-SUFFIX,spoprod-a.akamaihd.net
+# 目标: microsoft
 DOMAIN-KEYWORD,microsoft
+# 目标: microsoft
+DOMAIN-KEYWORD,1drv
+# 目标: microsoft
+DOMAIN-KEYWORD,onedrive
+# 目标: microsoft
+DOMAIN-KEYWORD,skydrive
 # 目标: microsoft
 USER-AGENT,Microsoft*
 # 目标: microsoft

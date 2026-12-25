@@ -1,20 +1,15 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1403
+# 规则数: 1368
 # 目标: dmca
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/dmca.list
 no_resolve: true
 domain_set:
-- 021912.xyz
-- aboutbeautifulgallopinghorsesinthegreenpasture.online
 - alltorrents.net
-- banananetwork.qzz.io
 - bittorrent.kali.org
 - bt.beatrice-raws.org
 - bt.svao-ix.ru
-- bvarf.tracker.sh
-- cerf.cs.umd.edu
 - dht.bt251.com
 - dht.ftorrent.com
 - dht.libtorrent.org
@@ -24,12 +19,8 @@ domain_set:
 - home.yxgz.club
 - irrenhaus.dyndns.dk
 - isk.richardsw.club
-- open.demonoid.ch
 - open.free-tracker.ga
 - opentracker.cc
-- orgtgju.org
-- pybittrack.retiolus.net
-- rekcart.duckdns.org
 - retracker.211.ru
 - retracker.hq.ertelecom.ru
 - retracker.ip.ncnet.ru
@@ -39,7 +30,6 @@ domain_set:
 - retracker.x2k.ru
 - router.bt.ouinet.work
 - router.utorrent.com
-- shahidrazi.online
 - share.hkg-fansub.info
 - t.btcland.xyz
 - tehconnection.eu
@@ -48,20 +38,15 @@ domain_set:
 - torrent.hificode.in
 - torrent.mp3quran.net
 - torrent.opiums.eu
-- torrentclub.online
 - torrentclub.space
 - torrents.artixlinux.org
-- torrents.tmtime.dev
+- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
-- tr.zukizuki.org
-- tracker.1h.is
 - tracker.alt.cx
 - tracker.anibt.net
-- tracker.aruku.ovh
 - tracker.auctor.tv
 - tracker.chaoz.li
-- tracker.ddunlimited.net
 - tracker.dix.tf
 - tracker.dmcomic.org
 - tracker.dump.cl
@@ -73,43 +58,30 @@ domain_set:
 - tracker.ipv6tracker.org
 - tracker.iro.moe
 - tracker.kitaujisub.site
-- tracker.leechshield.link
 - tracker.linkomanija.org
 - tracker.lintk.me
-- tracker.manager.itislove.cz
-- tracker.manager.v6.navy
 - tracker.monikadesign.uk
 - tracker.moviesdb.top
 - tracker.moxing.party
-- tracker.nekomi.cn
 - tracker.novaopcj.eu.org
 - tracker.nucozer-tracker.ml
-- tracker.opentorrent.top
 - tracker.orsvarn.com
 - tracker.picotorrent.one
-- tracker.plx.im
 - tracker.privateseedbox.xyz
 - tracker.segso.net
-- tracker.sharebro.in
 - tracker.sigterm.xyz
-- tracker.t-1.org
 - tracker.tallpenguin.org
 - tracker.thinelephant.org
 - tracker.torrentbytes.net
 - tracker.trancetraffic.com
-- tracker.tritan.gg
 - tracker.tvgc.win
 - tracker.waaa.moe
 - tracker.webtorrent.dev
 - tracker.xiaoduola.xyz
 - tracker.xn--djrq4gl4hvoi.top
-- tracker.yemekyedim.com
 - tracker.zond.org
 - ttk2.nbaonlineservice.com
-- uabits.today
-- v6.vito-tracker.space
 - xtremewrestlingtorrents.net
-- yuptracker-eu.gaijinent.com
 domain_suffix_set:
 - 00.mercax.com
 - 004430.xyz
@@ -127,7 +99,6 @@ domain_suffix_set:
 - 2.track.ga
 - 213891.xyz
 - 2sonar.com
-- 2xfree.org
 - 47.ip-51-68-199.eu
 - 52dic.vip
 - 52pt.site
@@ -160,7 +131,6 @@ domain_suffix_set:
 - alpharatio.cc
 - amigacity.xyz
 - anidex.moe
-- anime-tracker.aruku.kro.kr
 - animebytes.tv
 - animetorrents.me
 - anirena.com
@@ -293,7 +263,6 @@ domain_suffix_set:
 - coppersurfer.tk
 - cpleft.com
 - craiovatracker.com
-- creditracker.net
 - cutiegirl.ru
 - cx42light.cn
 - cyanbug.net
@@ -433,7 +402,6 @@ domain_suffix_set:
 - jpopsuki.eu
 - jptv.club
 - jsb.by
-- kamept.com
 - kanal-4.de
 - kanimg.com
 - kankan.com
@@ -597,7 +565,6 @@ domain_suffix_set:
 - pussytorrents.org
 - qbittorrent.org
 - qg.lorzl.gq
-- qingwa.pro
 - rainbowisland.co
 - rds-zone.ro
 - re-tracker.uz
@@ -730,7 +697,6 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
-- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.cili001.com
@@ -855,7 +821,6 @@ domain_suffix_set:
 - tracker.ilibr.org
 - tracker.imgoingto.icu
 - tracker.internetwarriors.net
-- tracker.iperson.xyz
 - tracker.ipv6tracker.ru
 - tracker.iriseden.eu
 - tracker.iriseden.fr
@@ -884,6 +849,7 @@ domain_suffix_set:
 - tracker.monitorit4.me
 - tracker.msm8916.com
 - tracker.nanoha.org
+- tracker.nekomi.cn
 - tracker.nextrp.ru
 - tracker.nitrix.me
 - tracker.noobsubs.net
@@ -1050,6 +1016,7 @@ domain_suffix_set:
 - wegkxfcivgx.chickenkiller.com
 - wintersakura.net
 - worldboxingvideoarchive.com
+- www.2600.com
 - xauat6.edu.cn
 - xbase.cloud
 - xbase.xyz
@@ -1075,8 +1042,6 @@ domain_suffix_set:
 - zone-torrent.net
 domain_keyword_set:
 - announce
-- chdbits
-- m-team
 - torrent
 ip_cidr_set:
 - 103.196.36.31/32

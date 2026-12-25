@@ -1,25 +1,28 @@
 # 统一规则库 | 分类: onedrive
 # 合并来源: QuixoticHeart/rule-set onedrive; blackmatrix7/ios_rule_script OneDrive
 # 说明: OneDrive 网盘
-# 规则数: 19
+# 规则数: 22
 # 目标: onedrive
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/onedrive.list
 domain_suffix_set:
 - 1drv.com
+- 1drv.ms
 - livefilestore.com
+- onedrive.co
+- onedrive.co.uk
+- onedrive.com
+- onedrive.eu
+- onedrive.live.com
+- onedrive.net
+- onedrive.org
+- storage.live.com
 - microsoftpersonalcontent.com
 - oneclient.sfx.ms
-- onedrive
-- onedrive.com
-- onedrive.live.com
-- onedriveupdater
 - photos.live.com
-- sharepoint.cn
 - sharepoint.com
 - sharepointonline.com
 - skydrive.wns.windows.com
 - spoprod-a.akamaihd.net
-- storage.live.com
 - storage.msn.com
 domain_keyword_set:
 - 1drv

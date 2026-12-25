@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: google
 # 合并来源: QuixoticHeart/rule-set google; blackmatrix7/ios_rule_script Google
 # 说明: Google 谷歌服务
-# 规则数: 7635
+# 规则数: 7636
 # 目标: google
 DOMAIN,apps5.oingo.com
 # 目标: google
@@ -80,6 +80,8 @@ DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 # 目标: google
 DOMAIN-SUFFIX,adwordsexpress.com
+# 目标: google
+DOMAIN-SUFFIX,ai.dev
 # 目标: google
 DOMAIN-SUFFIX,ai.studio
 # 目标: google

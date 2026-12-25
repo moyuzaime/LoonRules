@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cdn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6837
+# 规则数: 6838
 # 目标: cdn
 DOMAIN,0x0.st
 # 目标: cdn
@@ -1426,6 +1426,8 @@ DOMAIN,cdn.cmcmarkets.com
 DOMAIN,cdn.cms-twdigitalassets.com
 # 目标: cdn
 DOMAIN,cdn.cnn.com
+# 目标: cdn
+DOMAIN,cdn.cnstrc.com
 # 目标: cdn
 DOMAIN,cdn.cnx-software.com
 # 目标: cdn

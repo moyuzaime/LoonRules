@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: microsoft
 # 合并来源: QuixoticHeart/rule-set microsoft; blackmatrix7/ios_rule_script Microsoft
 # 说明: Microsoft 微软服务
-# 规则数: 781
+# 规则数: 779
 # 目标: microsoft
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/microsoft.list
 domain_set:
@@ -24,6 +24,7 @@ domain_set:
 - vsmarketplacebadge.apphb.com
 domain_suffix_set:
 - 1drv.com
+- 1drv.ms
 - 21vbc.com
 - 21vbluecloud.com
 - 21vbluecloud.net
@@ -495,9 +496,12 @@ domain_suffix_set:
 - office365tw.com
 - officeplus.cn
 - officewebapps.cn
-- onedrive
+- onedrive.co
+- onedrive.co.uk
 - onedrive.com
-- onedriveupdater
+- onedrive.eu
+- onedrive.net
+- onedrive.org
 - onenote.com
 - onenote.net
 - onestore.ms
@@ -558,7 +562,6 @@ domain_suffix_set:
 - sovcloud-usercontent.cn
 - sovcloud.cn
 - spo-msedge.net
-- spoprod-a.akamaihd.net
 - sprinklesapp.com
 - sqlserveronlinux.com
 - staffhub.ms
@@ -645,7 +648,6 @@ domain_suffix_set:
 - xboxstudios.com
 - xbx.lv
 - yammer.com
-- 1drv.ms
 - a1158.g.akamai.net
 - a122.dscg3.akamai.net
 - a767.dscg3.akamai.net
@@ -744,11 +746,6 @@ domain_suffix_set:
 - officeppe.net
 - omniroot.com
 - onecollector.cloudapp.aria
-- onedrive.co
-- onedrive.co.uk
-- onedrive.eu
-- onedrive.net
-- onedrive.org
 - onmicrosoft.com
 - optimizely.com
 - osdinfra.net
@@ -780,11 +777,12 @@ domain_suffix_set:
 - working-bing-int.com
 - wunderlist.com
 - yammerusercontent.com
+- spoprod-a.akamaihd.net
 domain_keyword_set:
+- microsoft
 - 1drv
 - onedrive
 - skydrive
-- microsoft
 # ---- 以下为 Egern 不支持的规则类型，原样保留 ----
 # [未转换] USER-AGENT,Microsoft*
 # [未转换] USER-AGENT,OneDrive*

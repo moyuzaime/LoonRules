@@ -39,6 +39,8 @@ DOMAIN,vsmarketplacebadge.apphb.com
 # 目标: microsoft
 DOMAIN-SUFFIX,1drv.com
 # 目标: microsoft
+DOMAIN-SUFFIX,1drv.ms
+# 目标: microsoft
 DOMAIN-SUFFIX,21vbc.com
 # 目标: microsoft
 DOMAIN-SUFFIX,21vbluecloud.com
@@ -981,11 +983,17 @@ DOMAIN-SUFFIX,officeplus.cn
 # 目标: microsoft
 DOMAIN-SUFFIX,officewebapps.cn
 # 目标: microsoft
-DOMAIN-SUFFIX,onedrive
+DOMAIN-SUFFIX,onedrive.co
+# 目标: microsoft
+DOMAIN-SUFFIX,onedrive.co.uk
 # 目标: microsoft
 DOMAIN-SUFFIX,onedrive.com
 # 目标: microsoft
-DOMAIN-SUFFIX,onedriveupdater
+DOMAIN-SUFFIX,onedrive.eu
+# 目标: microsoft
+DOMAIN-SUFFIX,onedrive.net
+# 目标: microsoft
+DOMAIN-SUFFIX,onedrive.org
 # 目标: microsoft
 DOMAIN-SUFFIX,onenote.com
 # 目标: microsoft
@@ -1106,8 +1114,6 @@ DOMAIN-SUFFIX,sovcloud-usercontent.cn
 DOMAIN-SUFFIX,sovcloud.cn
 # 目标: microsoft
 DOMAIN-SUFFIX,spo-msedge.net
-# 目标: microsoft
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 # 目标: microsoft
 DOMAIN-SUFFIX,sprinklesapp.com
 # 目标: microsoft
@@ -1280,9 +1286,3 @@ DOMAIN-SUFFIX,xboxstudios.com
 DOMAIN-SUFFIX,xbx.lv
 # 目标: microsoft
 DOMAIN-SUFFIX,yammer.com
-# 目标: microsoft
-DOMAIN-KEYWORD,1drv
-# 目标: microsoft
-DOMAIN-KEYWORD,onedrive
-# 目标: microsoft
-DOMAIN-KEYWORD,skydrive

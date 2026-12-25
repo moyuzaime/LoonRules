@@ -1,13 +1,17 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 290
-# 目标: ai
-DOMAIN,ai.google.dev
+# 规则数: 293
 # 目标: ai
 DOMAIN,aicode.clients.google.com
 # 目标: ai
 DOMAIN,aicode.clients6.google.com
+# 目标: ai
+DOMAIN,aicode.googleapis.com
+# 目标: ai
+DOMAIN,aida.googleapis.com
+# 目标: ai
+DOMAIN,aisandbox-pa.googleapis.com
 # 目标: ai
 DOMAIN,alkalicore-pa.clients.google.com
 # 目标: ai
@@ -16,6 +20,10 @@ DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 # 目标: ai
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+# 目标: ai
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+# 目标: ai
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 # 目标: ai
 DOMAIN,anthropic-com.ghost.io
 # 目标: ai
@@ -81,6 +89,8 @@ DOMAIN,http-intake.logs.us5.datadoghq.com
 # 目标: ai
 DOMAIN,imagine.meta.com
 # 目标: ai
+DOMAIN,labstailwind.pa.googleapis.com
+# 目标: ai
 DOMAIN,notebooklm-pa.googleapis.com
 # 目标: ai
 DOMAIN,notebooklm.googleapis.com
@@ -113,6 +123,8 @@ DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 # 目标: ai
 DOMAIN,production-openaicom-storage.azureedge.net
 # 目标: ai
+DOMAIN,robinfrontend-pa.googleapis.com
+# 目标: ai
 DOMAIN,servd-anthropic-website.b-cdn.net
 # 目标: ai
 DOMAIN,sydney.bing.com
@@ -129,17 +141,15 @@ DOMAIN-SUFFIX,ai.azure.com
 # 目标: ai
 DOMAIN-SUFFIX,ai.com
 # 目标: ai
+DOMAIN-SUFFIX,ai.dev
+# 目标: ai
+DOMAIN-SUFFIX,ai.google.dev
+# 目标: ai
 DOMAIN-SUFFIX,ai.meta.com
 # 目标: ai
 DOMAIN-SUFFIX,ai.studio
 # 目标: ai
-DOMAIN-SUFFIX,aicode.googleapis.com
-# 目标: ai
-DOMAIN-SUFFIX,aida.googleapis.com
-# 目标: ai
 DOMAIN-SUFFIX,aidemos.meta.com
-# 目标: ai
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 # 目标: ai
 DOMAIN-SUFFIX,aistudio.google.com
 # 目标: ai
@@ -383,8 +393,6 @@ DOMAIN-SUFFIX,labs.google
 # 目标: ai
 DOMAIN-SUFFIX,labs.google.com
 # 目标: ai
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
-# 目标: ai
 DOMAIN-SUFFIX,langchain.com
 # 目标: ai
 DOMAIN-SUFFIX,livekit.cloud
@@ -504,8 +512,6 @@ DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwen.com
 # 目标: ai
 DOMAIN-SUFFIX,qwenlm.ai
-# 目标: ai
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 # 目标: ai
 DOMAIN-SUFFIX,searchgpt.com
 # 目标: ai

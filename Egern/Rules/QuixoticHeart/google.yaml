@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/google.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/google.list
 # 说明: Google 谷歌服务
-# 规则数: 7549
+# 规则数: 7550
 # 目标: google
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/google.list
 no_resolve: true
@@ -46,6 +46,7 @@ domain_suffix_set:
 - adwords-community.com
 - adwords.com
 - adwordsexpress.com
+- ai.dev
 - ai.studio
 - android
 - android.com

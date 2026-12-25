@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 26822
+# 规则数: 26826
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 domain_set:
@@ -3713,6 +3713,7 @@ domain_suffix_set:
 - binance.vision
 - binanceapi.com
 - binancecnt.com
+- binancefuture.com
 - binanceru.net
 - binancezh.be
 - binancezh.biz
@@ -6702,6 +6703,7 @@ domain_suffix_set:
 - delltechnologies.com
 - delltechnologiescapital.com
 - delltechnologiesworld.com
+- delta-dubbing.online
 - deltacredit.ru
 - delvenetworks.com
 - demandware.com
@@ -19761,6 +19763,7 @@ domain_suffix_set:
 - redditspace.com
 - redditstatic.com
 - redditstatus.com
+- reddituploads.com
 - redfaptube.com
 - redgifs.com
 - redhat.com
@@ -23865,6 +23868,7 @@ domain_suffix_set:
 - vercel.com
 - vercel.dev
 - vercel.events
+- vercel.link
 - vercel.live
 - vercel.pub
 - vercel.sh

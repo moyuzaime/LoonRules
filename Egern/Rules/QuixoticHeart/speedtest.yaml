@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/speedtest.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/speedtest.list
 # 说明: 收集到的 Ookla SpeedTest 服务器
-# 规则数: 9743
+# 规则数: 9744
 # 目标: speedtest
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/speedtest.list
 domain_set:
@@ -6035,6 +6035,7 @@ domain_set:
 - speedtest.par1.adky.net
 - speedtest.par2.as216190.net
 - speedtest.parishbroadband.com
+- speedtest.paulannes.fr
 - speedtest.paynetdigital.com
 - speedtest.pcibroadband.in
 - speedtest.peariverbroadband.com

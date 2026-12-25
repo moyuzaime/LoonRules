@@ -1,27 +1,18 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/onedrive.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/onedrive.list
 # 说明: OneDrive 网盘
-# 规则数: 19
+# 规则数: 11
 # 目标: onedrive
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/onedrive.list
 domain_suffix_set:
 - 1drv.com
+- 1drv.ms
 - livefilestore.com
-- microsoftpersonalcontent.com
-- oneclient.sfx.ms
-- onedrive
+- onedrive.co
+- onedrive.co.uk
 - onedrive.com
+- onedrive.eu
 - onedrive.live.com
-- onedriveupdater
-- photos.live.com
-- sharepoint.cn
-- sharepoint.com
-- sharepointonline.com
-- skydrive.wns.windows.com
-- spoprod-a.akamaihd.net
+- onedrive.net
+- onedrive.org
 - storage.live.com
-- storage.msn.com
-domain_keyword_set:
-- 1drv
-- onedrive
-- skydrive

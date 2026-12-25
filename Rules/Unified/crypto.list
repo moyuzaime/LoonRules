@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: crypto
 # 合并来源: QuixoticHeart/rule-set crypto; blackmatrix7/ios_rule_script Crypto
 # 说明: 加密货币相关规则
-# 规则数: 423
+# 规则数: 424
 # 目标: crypto
 DOMAIN,bybit-exchange.github.io
 # 目标: crypto
@@ -90,6 +90,8 @@ DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 # 目标: crypto
 DOMAIN-SUFFIX,binancecnt.com
+# 目标: crypto
+DOMAIN-SUFFIX,binancefuture.com
 # 目标: crypto
 DOMAIN-SUFFIX,binanceru.net
 # 目标: crypto

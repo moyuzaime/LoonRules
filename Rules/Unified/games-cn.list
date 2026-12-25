@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: games-cn
 # 合并来源: QuixoticHeart/rule-set games-cn
 # 说明: 游戏平台、游戏下载在中国大陆可直连的规则列表
-# 规则数: 293
+# 规则数: 406
 # 目标: games-cn
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 # 目标: games-cn
@@ -46,6 +46,8 @@ DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,17173.com
 # 目标: games-cn
 DOMAIN-SUFFIX,17173cdn.com
+# 目标: games-cn
+DOMAIN-SUFFIX,17roco.com
 # 目标: games-cn
 DOMAIN-SUFFIX,1y.com
 # 目标: games-cn
@@ -147,15 +149,29 @@ DOMAIN-SUFFIX,9xgame.com
 # 目标: games-cn
 DOMAIN-SUFFIX,abdf002.com
 # 目标: games-cn
+DOMAIN-SUFFIX,aki-game.com
+# 目标: games-cn
+DOMAIN-SUFFIX,aki-game2.com
+# 目标: games-cn
 DOMAIN-SUFFIX,akspeedy.com
 # 目标: games-cn
 DOMAIN-SUFFIX,aligames.com
+# 目标: games-cn
+DOMAIN-SUFFIX,anticheatexpert.com
 # 目标: games-cn
 DOMAIN-SUFFIX,appeeres.com
 # 目标: games-cn
 DOMAIN-SUFFIX,arcaea.cn
 # 目标: games-cn
+DOMAIN-SUFFIX,arknights.com
+# 目标: games-cn
+DOMAIN-SUFFIX,arknights.com.cn
+# 目标: games-cn
 DOMAIN-SUFFIX,astral-vector.com
+# 目标: games-cn
+DOMAIN-SUFFIX,battlecare.net
+# 目标: games-cn
+DOMAIN-SUFFIX,bcfmglobal.com
 # 目标: games-cn
 DOMAIN-SUFFIX,benfuip.com
 # 目标: games-cn
@@ -183,6 +199,8 @@ DOMAIN-SUFFIX,bluearchive-cn.com
 # 目标: games-cn
 DOMAIN-SUFFIX,bohejiasuqi.com
 # 目标: games-cn
+DOMAIN-SUFFIX,brawlstars.cn
+# 目标: games-cn
 DOMAIN-SUFFIX,buke999.com
 # 目标: games-cn
 DOMAIN-SUFFIX,bx1k.com
@@ -200,6 +218,8 @@ DOMAIN-SUFFIX,changyou.com
 DOMAIN-SUFFIX,chunithm.wahlap.com
 # 目标: games-cn
 DOMAIN-SUFFIX,client-update.queniuqe.com
+# 目标: games-cn
+DOMAIN-SUFFIX,codm.com
 # 目标: games-cn
 DOMAIN-SUFFIX,cowlevel.net
 # 目标: games-cn
@@ -227,6 +247,8 @@ DOMAIN-SUFFIX,et001.com
 # 目标: games-cn
 DOMAIN-SUFFIX,feihuo.com
 # 目标: games-cn
+DOMAIN-SUFFIX,ffbuddy.com
+# 目标: games-cn
 DOMAIN-SUFFIX,fhyx.com
 # 目标: games-cn
 DOMAIN-SUFFIX,fnjiasu.com
@@ -241,9 +263,27 @@ DOMAIN-SUFFIX,fxt365.com
 # 目标: games-cn
 DOMAIN-SUFFIX,gameabc.com
 # 目标: games-cn
+DOMAIN-SUFFIX,gamebonfire.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gameitop.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gameloop.com
+# 目标: games-cn
 DOMAIN-SUFFIX,gamemei.com
 # 目标: games-cn
 DOMAIN-SUFFIX,gangwan.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gcloudcs.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gcloudcstest.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gcloudcstestonly.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gclouddolphin.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gcloudsdk.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gcloudsvcs.com
 # 目标: games-cn
 DOMAIN-SUFFIX,ggkuai.com
 # 目标: games-cn
@@ -255,7 +295,21 @@ DOMAIN-SUFFIX,golinkapi.com
 # 目标: games-cn
 DOMAIN-SUFFIX,golinkcn.com
 # 目标: games-cn
+DOMAIN-SUFFIX,goto-game.com
+# 目标: games-cn
+DOMAIN-SUFFIX,goto-game.mobi
+# 目标: games-cn
+DOMAIN-SUFFIX,goto-game.net.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,goto-game.org
+# 目标: games-cn
+DOMAIN-SUFFIX,gotolink.net
+# 目标: games-cn
+DOMAIN-SUFFIX,gouhuo.qq.com
+# 目标: games-cn
 DOMAIN-SUFFIX,gstore.val.manlaxy.com
+# 目标: games-cn
+DOMAIN-SUFFIX,gtgres.com
 # 目标: games-cn
 DOMAIN-SUFFIX,guaiku.com
 # 目标: games-cn
@@ -265,6 +319,12 @@ DOMAIN-SUFFIX,haohaowan.net
 # 目标: games-cn
 DOMAIN-SUFFIX,happyelements.com
 # 目标: games-cn
+DOMAIN-SUFFIX,happyhlddz.com
+# 目标: games-cn
+DOMAIN-SUFFIX,haydaypop.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,hdyxgame.com
+# 目标: games-cn
 DOMAIN-SUFFIX,heavenlywind.cc
 # 目标: games-cn
 DOMAIN-SUFFIX,hero.com
@@ -273,13 +333,33 @@ DOMAIN-SUFFIX,heroesports.com
 # 目标: games-cn
 DOMAIN-SUFFIX,herogame.com
 # 目标: games-cn
+DOMAIN-SUFFIX,hgto.cc
+# 目标: games-cn
+DOMAIN-SUFFIX,hkgcloudcs.com
+# 目标: games-cn
 DOMAIN-SUFFIX,htjsq.com
 # 目标: games-cn
 DOMAIN-SUFFIX,htjsq.mobi
 # 目标: games-cn
 DOMAIN-SUFFIX,huanle.com
 # 目标: games-cn
+DOMAIN-SUFFIX,hycdn.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,hycdn.com
+# 目标: games-cn
+DOMAIN-SUFFIX,hypergryph.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,hypergryph.com
+# 目标: games-cn
+DOMAIN-SUFFIX,hypergryph.com.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,hypergryph.net
+# 目标: games-cn
 DOMAIN-SUFFIX,i3839.com
+# 目标: games-cn
+DOMAIN-SUFFIX,ihappystudio.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,ihappystudio.com
 # 目标: games-cn
 DOMAIN-SUFFIX,ihykb.com
 # 目标: games-cn
@@ -298,6 +378,18 @@ DOMAIN-SUFFIX,juwan.com
 DOMAIN-SUFFIX,kk1.vip
 # 目标: games-cn
 DOMAIN-SUFFIX,ku25.com
+# 目标: games-cn
+DOMAIN-SUFFIX,kurobbs.com
+# 目标: games-cn
+DOMAIN-SUFFIX,kurogame.com
+# 目标: games-cn
+DOMAIN-SUFFIX,kurogame.xyz
+# 目标: games-cn
+DOMAIN-SUFFIX,kurogames-ads.com
+# 目标: games-cn
+DOMAIN-SUFFIX,kurogames.com
+# 目标: games-cn
+DOMAIN-SUFFIX,labycore.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,langrenclub.com
 # 目标: games-cn
@@ -339,7 +431,19 @@ DOMAIN-SUFFIX,ls66.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,lsplayer.com
 # 目标: games-cn
+DOMAIN-SUFFIX,ludosuperstar.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,ludoworld.net
+# 目标: games-cn
 DOMAIN-SUFFIX,lxjiasu.com
+# 目标: games-cn
+DOMAIN-SUFFIX,mahjongai.net
+# 目标: games-cn
+DOMAIN-SUFFIX,mahjongcup.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,mahjongcup.com
+# 目标: games-cn
+DOMAIN-SUFFIX,mahjongcup.net
 # 目标: games-cn
 DOMAIN-SUFFIX,mail4399.com
 # 目标: games-cn
@@ -353,9 +457,13 @@ DOMAIN-SUFFIX,mariokart.com.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,me4399.com
 # 目标: games-cn
+DOMAIN-SUFFIX,metalrevolution.com
+# 目标: games-cn
 DOMAIN-SUFFIX,mhystatic.com
 # 目标: games-cn
 DOMAIN-SUFFIX,mhyurl.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,midasbuy.com
 # 目标: games-cn
 DOMAIN-SUFFIX,mihayo.com
 # 目标: games-cn
@@ -375,11 +483,23 @@ DOMAIN-SUFFIX,miyoushe.com
 # 目标: games-cn
 DOMAIN-SUFFIX,morefreegame.com
 # 目标: games-cn
+DOMAIN-SUFFIX,mszdld.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,mszdld.com
+# 目标: games-cn
+DOMAIN-SUFFIX,mszdld.net
+# 目标: games-cn
 DOMAIN-SUFFIX,my4399.com
 # 目标: games-cn
 DOMAIN-SUFFIX,mysiteres.com
 # 目标: games-cn
+DOMAIN-SUFFIX,nagcloudcs.com
+# 目标: games-cn
 DOMAIN-SUFFIX,nalrer.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,nextstudios.com
+# 目标: games-cn
+DOMAIN-SUFFIX,nextworkshop.net
 # 目标: games-cn
 DOMAIN-SUFFIX,nikkigames.cn
 # 目标: games-cn
@@ -397,6 +517,8 @@ DOMAIN-SUFFIX,nnbooster.com
 # 目标: games-cn
 DOMAIN-SUFFIX,nzsiteres.com
 # 目标: games-cn
+DOMAIN-SUFFIX,octavedge.com
+# 目标: games-cn
 DOMAIN-SUFFIX,oojsq.com
 # 目标: games-cn
 DOMAIN-SUFFIX,papegames.cn
@@ -407,13 +529,37 @@ DOMAIN-SUFFIX,phira.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,playcool.com
 # 目标: games-cn
+DOMAIN-SUFFIX,proximabeta.com
+# 目标: games-cn
+DOMAIN-SUFFIX,pubghelper.com
+# 目标: games-cn
+DOMAIN-SUFFIX,pubgno1.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,pubgtool.com
+# 目标: games-cn
 DOMAIN-SUFFIX,qiyou.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,qq163.com
 # 目标: games-cn
 DOMAIN-SUFFIX,qq163.net
 # 目标: games-cn
+DOMAIN-SUFFIX,qqgameapp.com
+# 目标: games-cn
+DOMAIN-SUFFIX,realcybertron.com
+# 目标: games-cn
 DOMAIN-SUFFIX,rmbgame.net
+# 目标: games-cn
+DOMAIN-SUFFIX,rmwxgame.com
+# 目标: games-cn
+DOMAIN-SUFFIX,ro.com
+# 目标: games-cn
+DOMAIN-SUFFIX,roblox.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,roblox.qq.com
+# 目标: games-cn
+DOMAIN-SUFFIX,robloxdev.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,roco.qq.com
 # 目标: games-cn
 DOMAIN-SUFFIX,rpglogs.cn
 # 目标: games-cn
@@ -422,6 +568,16 @@ DOMAIN-SUFFIX,ruyi.cn
 DOMAIN-SUFFIX,sanguosha.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,sanguosha.com
+# 目标: games-cn
+DOMAIN-SUFFIX,sccreator.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,sccreators.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,scescdn.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,scid.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,scsentry.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,sdo.com
 # 目标: games-cn
@@ -434,6 +590,12 @@ DOMAIN-SUFFIX,seasunwbl.com
 DOMAIN-SUFFIX,shengqugames.com
 # 目标: games-cn
 DOMAIN-SUFFIX,shyxhy.com
+# 目标: games-cn
+DOMAIN-SUFFIX,skland.com
+# 目标: games-cn
+DOMAIN-SUFFIX,skland.net
+# 目标: games-cn
+DOMAIN-SUFFIX,skydweller.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,sl916.com
 # 目标: games-cn
@@ -451,11 +613,11 @@ DOMAIN-SUFFIX,steampowered.com.8686c.com
 # 目标: games-cn
 DOMAIN-SUFFIX,steampp.net
 # 目标: games-cn
-DOMAIN-SUFFIX,steamserver.net
-# 目标: games-cn
 DOMAIN-SUFFIX,steamstatic.com.8686c.com
 # 目标: games-cn
-DOMAIN-SUFFIX,steamusercontent.com
+DOMAIN-SUFFIX,supercellcommunity.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,supercellsupport.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,supermariobros.com.cn
 # 目标: games-cn
@@ -463,9 +625,35 @@ DOMAIN-SUFFIX,supersmashbros.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,supersmashbros.com.cn
 # 目标: games-cn
+DOMAIN-SUFFIX,syxlgame.com
+# 目标: games-cn
 DOMAIN-SUFFIX,tanwan.com
 # 目标: games-cn
+DOMAIN-SUFFIX,tapapks.com
+# 目标: games-cn
+DOMAIN-SUFFIX,tapimg.com
+# 目标: games-cn
+DOMAIN-SUFFIX,tapimg.net
+# 目标: games-cn
+DOMAIN-SUFFIX,taptap.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,taptap.com
+# 目标: games-cn
+DOMAIN-SUFFIX,taptapdada.com
+# 目标: games-cn
+DOMAIN-SUFFIX,tcfmglobal.com
+# 目标: games-cn
+DOMAIN-SUFFIX,tencent-gcloud.com
+# 目标: games-cn
+DOMAIN-SUFFIX,tencentstart.com
+# 目标: games-cn
 DOMAIN-SUFFIX,testplus.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,texasholdemcup.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,texasholdemcup.com
+# 目标: games-cn
+DOMAIN-SUFFIX,texasholdemcup.net
 # 目标: games-cn
 DOMAIN-SUFFIX,tgk-wcaime.wahlap.com
 # 目标: games-cn
@@ -479,6 +667,8 @@ DOMAIN-SUFFIX,tiancity.com
 # 目标: games-cn
 DOMAIN-SUFFIX,tiancitycdn.com
 # 目标: games-cn
+DOMAIN-SUFFIX,timibase.com
+# 目标: games-cn
 DOMAIN-SUFFIX,tmjiasuqi.com
 # 目标: games-cn
 DOMAIN-SUFFIX,tuer123.com
@@ -490,6 +680,8 @@ DOMAIN-SUFFIX,twyx.cn
 DOMAIN-SUFFIX,twyxh.com
 # 目标: games-cn
 DOMAIN-SUFFIX,uu.163.com
+# 目标: games-cn
+DOMAIN-SUFFIX,videoxiaoyouxi.com
 # 目标: games-cn
 DOMAIN-SUFFIX,vrzwk.cn
 # 目标: games-cn
@@ -509,9 +701,19 @@ DOMAIN-SUFFIX,wanmei.com
 # 目标: games-cn
 DOMAIN-SUFFIX,wanwan4399.com
 # 目标: games-cn
+DOMAIN-SUFFIX,wcbygame.com
+# 目标: games-cn
 DOMAIN-SUFFIX,we4399.com
 # 目标: games-cn
 DOMAIN-SUFFIX,webgame163.com
+# 目标: games-cn
+DOMAIN-SUFFIX,wegame.com
+# 目标: games-cn
+DOMAIN-SUFFIX,wegame.com.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,wegameplus.com
+# 目标: games-cn
+DOMAIN-SUFFIX,werepository.com.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,winegame.net
 # 目标: games-cn
@@ -523,15 +725,27 @@ DOMAIN-SUFFIX,wmupd.com
 # 目标: games-cn
 DOMAIN-SUFFIX,wo1wan.com
 # 目标: games-cn
+DOMAIN-SUFFIX,wutheringwaves.cn
+# 目标: games-cn
 DOMAIN-SUFFIX,xboxlive.cn
 # 目标: games-cn
+DOMAIN-SUFFIX,xd.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,xd.com
+# 目标: games-cn
+DOMAIN-SUFFIX,xdcdn.net
+# 目标: games-cn
 DOMAIN-SUFFIX,xhlsgs.com
+# 目标: games-cn
+DOMAIN-SUFFIX,xindong.com
 # 目标: games-cn
 DOMAIN-SUFFIX,xinwuji.com
 # 目标: games-cn
 DOMAIN-SUFFIX,xishanju.com
 # 目标: games-cn
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,xn--owtw8cc49ajfl.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,xoyo.com
 # 目标: games-cn
@@ -571,15 +785,27 @@ DOMAIN-SUFFIX,yuanshen.com
 # 目标: games-cn
 DOMAIN-SUFFIX,yuelun.com
 # 目标: games-cn
+DOMAIN-SUFFIX,yxdmgame.com
+# 目标: games-cn
 DOMAIN-SUFFIX,yxhapi.com
 # 目标: games-cn
 DOMAIN-SUFFIX,yxhhdl.com
 # 目标: games-cn
 DOMAIN-SUFFIX,yxhimg.com
 # 目标: games-cn
+DOMAIN-SUFFIX,yximg.cn
+# 目标: games-cn
+DOMAIN-SUFFIX,yxwsgame.com
+# 目标: games-cn
 DOMAIN-SUFFIX,yysls.cn
 # 目标: games-cn
+DOMAIN-SUFFIX,yzyxgame.com
+# 目标: games-cn
+DOMAIN-SUFFIX,zcjbgame.com
+# 目标: games-cn
 DOMAIN-SUFFIX,zhuoyou.com
+# 目标: games-cn
+DOMAIN-SUFFIX,zhuoyuegame.com
 # 目标: games-cn
 DOMAIN-SUFFIX,zjshulong.com
 # 目标: games-cn

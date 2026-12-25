@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: crypto
 # 合并来源: QuixoticHeart/rule-set crypto; blackmatrix7/ios_rule_script Crypto
 # 说明: 加密货币相关规则
-# 规则数: 423
+# 规则数: 424
 # 目标: crypto
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/crypto.list
 domain_set:
@@ -50,6 +50,7 @@ domain_suffix_set:
 - binance.vision
 - binanceapi.com
 - binancecnt.com
+- binancefuture.com
 - binanceru.net
 - binancezh.be
 - binancezh.biz

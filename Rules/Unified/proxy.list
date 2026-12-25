@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29804
+# 规则数: 29808
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -7417,6 +7417,8 @@ DOMAIN-SUFFIX,binanceapi.com
 # 目标: proxy
 DOMAIN-SUFFIX,binancecnt.com
 # 目标: proxy
+DOMAIN-SUFFIX,binancefuture.com
+# 目标: proxy
 DOMAIN-SUFFIX,binanceru.net
 # 目标: proxy
 DOMAIN-SUFFIX,binancezh.be
@@ -13394,6 +13396,8 @@ DOMAIN-SUFFIX,delltechnologies.com
 DOMAIN-SUFFIX,delltechnologiescapital.com
 # 目标: proxy
 DOMAIN-SUFFIX,delltechnologiesworld.com
+# 目标: proxy
+DOMAIN-SUFFIX,delta-dubbing.online
 # 目标: proxy
 DOMAIN-SUFFIX,deltacredit.ru
 # 目标: proxy
@@ -39513,6 +39517,8 @@ DOMAIN-SUFFIX,redditstatic.com
 # 目标: proxy
 DOMAIN-SUFFIX,redditstatus.com
 # 目标: proxy
+DOMAIN-SUFFIX,reddituploads.com
+# 目标: proxy
 DOMAIN-SUFFIX,redfaptube.com
 # 目标: proxy
 DOMAIN-SUFFIX,redgifs.com
@@ -47720,6 +47726,8 @@ DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vercel.dev
 # 目标: proxy
 DOMAIN-SUFFIX,vercel.events
+# 目标: proxy
+DOMAIN-SUFFIX,vercel.link
 # 目标: proxy
 DOMAIN-SUFFIX,vercel.live
 # 目标: proxy

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29804
+# 规则数: 29808
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -3722,6 +3722,7 @@ domain_suffix_set:
 - binance.vision
 - binanceapi.com
 - binancecnt.com
+- binancefuture.com
 - binanceru.net
 - binancezh.be
 - binancezh.biz
@@ -6711,6 +6712,7 @@ domain_suffix_set:
 - delltechnologies.com
 - delltechnologiescapital.com
 - delltechnologiesworld.com
+- delta-dubbing.online
 - deltacredit.ru
 - delvenetworks.com
 - demandware.com
@@ -19770,6 +19772,7 @@ domain_suffix_set:
 - redditspace.com
 - redditstatic.com
 - redditstatus.com
+- reddituploads.com
 - redfaptube.com
 - redgifs.com
 - redhat.com
@@ -23874,6 +23877,7 @@ domain_suffix_set:
 - vercel.com
 - vercel.dev
 - vercel.events
+- vercel.link
 - vercel.live
 - vercel.pub
 - vercel.sh
