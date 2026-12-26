@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 26826
+# 规则数: 26827
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -49798,6 +49798,8 @@ DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 # 目标: proxy
 DOMAIN-SUFFIX,weldberric.ru
+# 目标: proxy
+DOMAIN-SUFFIX,welib.gl
 # 目标: proxy
 DOMAIN-SUFFIX,wellberes.ru
 # 目标: proxy

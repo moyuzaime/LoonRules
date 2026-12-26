@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cncidr.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cncidr.list
 # 说明: 中国大陆 IP 地址
-# 规则数: 18898
+# 规则数: 18901
 # 目标: cncidr
 IP-CIDR,1.0.1.0/24,no-resolve
 # 目标: cncidr
@@ -6927,8 +6927,6 @@ IP-CIDR,137.59.88.0/22,no-resolve
 # 目标: cncidr
 IP-CIDR,138.113.127.0/24,no-resolve
 # 目标: cncidr
-IP-CIDR,138.113.17.0/24,no-resolve
-# 目标: cncidr
 IP-CIDR,138.113.30.0/24,no-resolve
 # 目标: cncidr
 IP-CIDR,138.113.40.0/24,no-resolve
@@ -7706,6 +7704,8 @@ IP-CIDR,160.22.244.0/22,no-resolve
 IP-CIDR,160.22.58.0/23,no-resolve
 # 目标: cncidr
 IP-CIDR,160.22.82.0/23,no-resolve
+# 目标: cncidr
+IP-CIDR,160.222.168.0/21,no-resolve
 # 目标: cncidr
 IP-CIDR,160.236.234.0/24,no-resolve
 # 目标: cncidr
@@ -9496,6 +9496,8 @@ IP-CIDR,202.66.169.0/24,no-resolve
 IP-CIDR,202.66.170.0/23,no-resolve
 # 目标: cncidr
 IP-CIDR,202.67.0.0/22,no-resolve
+# 目标: cncidr
+IP-CIDR,202.68.96.0/21,no-resolve
 # 目标: cncidr
 IP-CIDR,202.69.16.0/20,no-resolve
 # 目标: cncidr
@@ -11711,6 +11713,8 @@ IP-CIDR,203.99.8.0/21,no-resolve
 # 目标: cncidr
 IP-CIDR,203.99.80.0/20,no-resolve
 # 目标: cncidr
+IP-CIDR,204.10.96.0/21,no-resolve
+# 目标: cncidr
 IP-CIDR,204.235.241.0/24,no-resolve
 # 目标: cncidr
 IP-CIDR,204.55.160.0/24,no-resolve
@@ -12160,6 +12164,8 @@ IP-CIDR,27.0.188.0/22,no-resolve
 IP-CIDR,27.0.204.0/22,no-resolve
 # 目标: cncidr
 IP-CIDR,27.0.208.0/21,no-resolve
+# 目标: cncidr
+IP-CIDR,27.0.80.0/21,no-resolve
 # 目标: cncidr
 IP-CIDR,27.103.0.0/16,no-resolve
 # 目标: cncidr
