@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/gfw.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/gfw.list
 # 说明: 被 GFW 屏蔽的域名列表
-# 规则数: 4551
+# 规则数: 4591
 # 目标: gfw
 DOMAIN-SUFFIX,000webhost.com
 # 目标: gfw
@@ -421,6 +421,8 @@ DOMAIN-SUFFIX,annas-archive.gl
 # 目标: gfw
 DOMAIN-SUFFIX,annas-archive.pk
 # 目标: gfw
+DOMAIN-SUFFIX,anntw.com
+# 目标: gfw
 DOMAIN-SUFFIX,anobii.com
 # 目标: gfw
 DOMAIN-SUFFIX,anonfiles.com
@@ -588,6 +590,8 @@ DOMAIN-SUFFIX,asiansexdiary.com
 DOMAIN-SUFFIX,asiaone.com
 # 目标: gfw
 DOMAIN-SUFFIX,asiasociety.org
+# 目标: gfw
+DOMAIN-SUFFIX,asiatimes.com
 # 目标: gfw
 DOMAIN-SUFFIX,ask.com
 # 目标: gfw
@@ -1225,6 +1229,8 @@ DOMAIN-SUFFIX,bumingbai.net
 # 目标: gfw
 DOMAIN-SUFFIX,bunbunhk.com
 # 目标: gfw
+DOMAIN-SUFFIX,bunshun.jp
+# 目标: gfw
 DOMAIN-SUFFIX,busayari.com
 # 目标: gfw
 DOMAIN-SUFFIX,business-humanrights.org
@@ -1232,6 +1238,8 @@ DOMAIN-SUFFIX,business-humanrights.org
 DOMAIN-SUFFIX,business.page
 # 目标: gfw
 DOMAIN-SUFFIX,businessinsider.com
+# 目标: gfw
+DOMAIN-SUFFIX,businessinsider.jp
 # 目标: gfw
 DOMAIN-SUFFIX,businesstoday.com.tw
 # 目标: gfw
@@ -1397,6 +1405,8 @@ DOMAIN-SUFFIX,cdn.statically.io
 # 目标: gfw
 DOMAIN-SUFFIX,cdninstagram.com
 # 目标: gfw
+DOMAIN-SUFFIX,cdns.com.tw
+# 目标: gfw
 DOMAIN-SUFFIX,cdp1998.org
 # 目标: gfw
 DOMAIN-SUFFIX,cdp2006.org
@@ -1484,6 +1494,10 @@ DOMAIN-SUFFIX,chenpokongvip.com
 DOMAIN-SUFFIX,cherrysave.com
 # 目标: gfw
 DOMAIN-SUFFIX,chhongbi.org
+# 目标: gfw
+DOMAIN-SUFFIX,chiangraitimes.com
+# 目标: gfw
+DOMAIN-SUFFIX,chibanippo.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,chii.in
 # 目标: gfw
@@ -1596,6 +1610,8 @@ DOMAIN-SUFFIX,chromeexperiments.com
 DOMAIN-SUFFIX,chromestatus.com
 # 目标: gfw
 DOMAIN-SUFFIX,cht.com.tw
+# 目标: gfw
+DOMAIN-SUFFIX,chugoku-np.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,ci-en.jp
 # 目标: gfw
@@ -1710,6 +1726,8 @@ DOMAIN-SUFFIX,cna.com.tw
 DOMAIN-SUFFIX,cnbeta.com.tw
 # 目标: gfw
 DOMAIN-SUFFIX,cnd.org
+# 目标: gfw
+DOMAIN-SUFFIX,cnews.com.tw
 # 目标: gfw
 DOMAIN-SUFFIX,cnnews.chosun.com
 # 目标: gfw
@@ -2046,6 +2064,8 @@ DOMAIN-SUFFIX,devpn.com
 DOMAIN-SUFFIX,devv.ai
 # 目标: gfw
 DOMAIN-SUFFIX,dh.net
+# 目标: gfw
+DOMAIN-SUFFIX,diamond.jp
 # 目标: gfw
 DOMAIN-SUFFIX,diaoyuislands.org
 # 目标: gfw
@@ -3097,6 +3117,8 @@ DOMAIN-SUFFIX,global.ssl.fastly.net
 # 目标: gfw
 DOMAIN-SUFFIX,globaljihad.net
 # 目标: gfw
+DOMAIN-SUFFIX,globalnewstv.com.tw
+# 目标: gfw
 DOMAIN-SUFFIX,globalrescue.net
 # 目标: gfw
 DOMAIN-SUFFIX,globalvoices.org
@@ -3721,6 +3743,8 @@ DOMAIN-SUFFIX,guishan.org
 # 目标: gfw
 DOMAIN-SUFFIX,gumroad.com
 # 目标: gfw
+DOMAIN-SUFFIX,gunosy.com
+# 目标: gfw
 DOMAIN-SUFFIX,gunsamerica.com
 # 目标: gfw
 DOMAIN-SUFFIX,gutteruncensored.com
@@ -3935,6 +3959,8 @@ DOMAIN-SUFFIX,hnjhj.com
 # 目标: gfw
 DOMAIN-SUFFIX,hojemacau.com.mo
 # 目标: gfw
+DOMAIN-SUFFIX,hokkaido-np.co.jp
+# 目标: gfw
 DOMAIN-SUFFIX,hola.com
 # 目标: gfw
 DOMAIN-SUFFIX,hola.org
@@ -4086,6 +4112,8 @@ DOMAIN-SUFFIX,hyperbeam.com
 DOMAIN-SUFFIX,hyperrate.com
 # 目标: gfw
 DOMAIN-SUFFIX,hypothes.is
+# 目标: gfw
+DOMAIN-SUFFIX,i-meihua.com
 # 目标: gfw
 DOMAIN-SUFFIX,i-scmp.com
 # 目标: gfw
@@ -4389,6 +4417,8 @@ DOMAIN-SUFFIX,iyouport.com
 # 目标: gfw
 DOMAIN-SUFFIX,iyouport.org
 # 目标: gfw
+DOMAIN-SUFFIX,j-cast.com
+# 目标: gfw
 DOMAIN-SUFFIX,j.mp
 # 目标: gfw
 DOMAIN-SUFFIX,jable.tv
@@ -4430,6 +4460,8 @@ DOMAIN-SUFFIX,javlibrary.com
 DOMAIN-SUFFIX,javmobile.net
 # 目标: gfw
 DOMAIN-SUFFIX,javseen.com
+# 目标: gfw
+DOMAIN-SUFFIX,jbpress.ismedia.jp
 # 目标: gfw
 DOMAIN-SUFFIX,jcpenney.com
 # 目标: gfw
@@ -4525,6 +4557,8 @@ DOMAIN-SUFFIX,kakao.com
 # 目标: gfw
 DOMAIN-SUFFIX,kanald.com.tr
 # 目标: gfw
+DOMAIN-SUFFIX,kanaloco.jp
+# 目标: gfw
 DOMAIN-SUFFIX,kannewyork.com
 # 目标: gfw
 DOMAIN-SUFFIX,kanshifang.com
@@ -4601,6 +4635,8 @@ DOMAIN-SUFFIX,kknews.cc
 # 目标: gfw
 DOMAIN-SUFFIX,knowyourmeme.com
 # 目标: gfw
+DOMAIN-SUFFIX,kobe-np.co.jp
+# 目标: gfw
 DOMAIN-SUFFIX,kobo.com
 # 目标: gfw
 DOMAIN-SUFFIX,kobobooks.com
@@ -4638,6 +4674,8 @@ DOMAIN-SUFFIX,kwcg.ca
 DOMAIN-SUFFIX,kwongwah.com.my
 # 目标: gfw
 DOMAIN-SUFFIX,kxsw.life
+# 目标: gfw
+DOMAIN-SUFFIX,kyoto-np.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,kzaobao.com
 # 目标: gfw
@@ -4924,6 +4962,8 @@ DOMAIN-SUFFIX,madthumbs.com
 DOMAIN-SUFFIX,mahjongsoul.com
 # 目标: gfw
 DOMAIN-SUFFIX,main-ecnpaper-economist.content.pugpig.com
+# 目标: gfw
+DOMAIN-SUFFIX,mainichi.jp
 # 目标: gfw
 DOMAIN-SUFFIX,maiplus.com
 # 目标: gfw
@@ -5445,7 +5485,11 @@ DOMAIN-SUFFIX,newmitbbs.com
 # 目标: gfw
 DOMAIN-SUFFIX,news.ebc.net.tw
 # 目标: gfw
+DOMAIN-SUFFIX,news.livedoor.com
+# 目标: gfw
 DOMAIN-SUFFIX,news.mt.co.kr
+# 目标: gfw
+DOMAIN-SUFFIX,news.ntv.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,news.seehua.com
 # 目标: gfw
@@ -5461,9 +5505,13 @@ DOMAIN-SUFFIX,newsancai.com
 # 目标: gfw
 DOMAIN-SUFFIX,newsblur.com
 # 目标: gfw
+DOMAIN-SUFFIX,newsdig.tbs.co.jp
+# 目标: gfw
 DOMAIN-SUFFIX,newshub.co.nz
 # 目标: gfw
 DOMAIN-SUFFIX,newsmax.com
+# 目标: gfw
+DOMAIN-SUFFIX,newspicks.com
 # 目标: gfw
 DOMAIN-SUFFIX,newstamago.com
 # 目标: gfw
@@ -5523,6 +5571,8 @@ DOMAIN-SUFFIX,nicoseiga.jp
 # 目标: gfw
 DOMAIN-SUFFIX,nicovideo.jp
 # 目标: gfw
+DOMAIN-SUFFIX,nifty.com
+# 目标: gfw
 DOMAIN-SUFFIX,nightswatch.top
 # 目标: gfw
 DOMAIN-SUFFIX,nikke-en.com
@@ -5538,6 +5588,8 @@ DOMAIN-SUFFIX,nikkei.com
 DOMAIN-SUFFIX,ninjaproxy.ninja
 # 目标: gfw
 DOMAIN-SUFFIX,nirsoft.net
+# 目标: gfw
+DOMAIN-SUFFIX,nishinippon.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,nitter.cc
 # 目标: gfw
@@ -5694,6 +5746,8 @@ DOMAIN-SUFFIX,okayfreedom.com
 DOMAIN-SUFFIX,okcoin.com
 # 目标: gfw
 DOMAIN-SUFFIX,okex.com
+# 目标: gfw
+DOMAIN-SUFFIX,okinawatimes.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,okk.tw
 # 目标: gfw
@@ -6035,6 +6089,8 @@ DOMAIN-SUFFIX,pinterest.pt
 # 目标: gfw
 DOMAIN-SUFFIX,pinterest.se
 # 目标: gfw
+DOMAIN-SUFFIX,pinview.com.tw
+# 目标: gfw
 DOMAIN-SUFFIX,pixeldrain.com
 # 目标: gfw
 DOMAIN-SUFFIX,pixelqi.com
@@ -6172,6 +6228,8 @@ DOMAIN-SUFFIX,presentation.new
 DOMAIN-SUFFIX,presentationzen.com
 # 目标: gfw
 DOMAIN-SUFFIX,president.ir
+# 目标: gfw
+DOMAIN-SUFFIX,president.jp
 # 目标: gfw
 DOMAIN-SUFFIX,presidentlee.tw
 # 目标: gfw
@@ -6857,11 +6915,15 @@ DOMAIN-SUFFIX,slides.new
 # 目标: gfw
 DOMAIN-SUFFIX,slideshare.net
 # 目标: gfw
+DOMAIN-SUFFIX,slownews.com
+# 目标: gfw
 DOMAIN-SUFFIX,slutmoonbeam.com
 # 目标: gfw
 DOMAIN-SUFFIX,sm-miracle.com
 # 目标: gfw
 DOMAIN-SUFFIX,smartdnsproxy.com
+# 目标: gfw
+DOMAIN-SUFFIX,smartnews.com
 # 目标: gfw
 DOMAIN-SUFFIX,smh.com.au
 # 目标: gfw
@@ -7227,6 +7289,8 @@ DOMAIN-SUFFIX,taiwanncf.org.tw
 # 目标: gfw
 DOMAIN-SUFFIX,taiwannews.com.tw
 # 目标: gfw
+DOMAIN-SUFFIX,taiwantimes.com.tw
+# 目标: gfw
 DOMAIN-SUFFIX,taiwantoday.tw
 # 目标: gfw
 DOMAIN-SUFFIX,taiwantt.org.tw
@@ -7254,6 +7318,8 @@ DOMAIN-SUFFIX,tapatalk.com
 DOMAIN-SUFFIX,taptap.io
 # 目标: gfw
 DOMAIN-SUFFIX,tardigrade.io
+# 目标: gfw
+DOMAIN-SUFFIX,taronews.tw
 # 目标: gfw
 DOMAIN-SUFFIX,tarr.uspto.gov
 # 目标: gfw
@@ -7338,6 +7404,12 @@ DOMAIN-SUFFIX,tg-me.com
 DOMAIN-SUFFIX,tg.dev
 # 目标: gfw
 DOMAIN-SUFFIX,tgstat.com
+# 目标: gfw
+DOMAIN-SUFFIX,thaiexaminer.com
+# 目标: gfw
+DOMAIN-SUFFIX,thaipbsworld.com
+# 目标: gfw
+DOMAIN-SUFFIX,thaipublica.org
 # 目标: gfw
 DOMAIN-SUFFIX,the-sun.com
 # 目标: gfw
@@ -7639,6 +7711,8 @@ DOMAIN-SUFFIX,tokenlon.im
 # 目标: gfw
 DOMAIN-SUFFIX,tokenplus.app
 # 目标: gfw
+DOMAIN-SUFFIX,tokyo-np.co.jp
+# 目标: gfw
 DOMAIN-SUFFIX,tokyo-porn-tube.com
 # 目标: gfw
 DOMAIN-SUFFIX,tokyocn.com
@@ -7922,6 +7996,8 @@ DOMAIN-SUFFIX,twtkr.com
 DOMAIN-SUFFIX,twttr.com
 # 目标: gfw
 DOMAIN-SUFFIX,tx.me
+# 目标: gfw
+DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,tybio.com.tw
 # 目标: gfw
@@ -8699,6 +8775,8 @@ DOMAIN-SUFFIX,www.xicons.org
 # 目标: gfw
 DOMAIN-SUFFIX,www.zensur.freerk.com
 # 目标: gfw
+DOMAIN-SUFFIX,www3.nhk.or.jp
+# 目标: gfw
 DOMAIN-SUFFIX,wxw.cat
 # 目标: gfw
 DOMAIN-SUFFIX,wxw.moe
@@ -8908,6 +8986,8 @@ DOMAIN-SUFFIX,yobit.net
 DOMAIN-SUFFIX,yobt.tv
 # 目标: gfw
 DOMAIN-SUFFIX,yogichen.org
+# 目标: gfw
+DOMAIN-SUFFIX,yomiuri.co.jp
 # 目标: gfw
 DOMAIN-SUFFIX,you-get.org
 # 目标: gfw

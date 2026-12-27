@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cdn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6838
+# 规则数: 6840
 # 目标: cdn
 DOMAIN,0x0.st
 # 目标: cdn
@@ -434,6 +434,8 @@ DOMAIN,assets.cmcmarkets.com
 DOMAIN,assets.codeguru.com
 # 目标: cdn
 DOMAIN,assets.codepen.io
+# 目标: cdn
+DOMAIN,assets.coderabbit.ai
 # 目标: cdn
 DOMAIN,assets.coinbase.com
 # 目标: cdn
@@ -5575,6 +5577,8 @@ DOMAIN,media.invisioncic.com
 # 目标: cdn
 DOMAIN,media.istockphoto.com
 # 目标: cdn
+DOMAIN,media.jewelfeed.com
+# 目标: cdn
 DOMAIN,media.karousell.com
 # 目标: cdn
 DOMAIN,media.kit.com
@@ -6500,8 +6504,6 @@ DOMAIN,mirrors.accretive-networks.net
 DOMAIN,mirrors.advancedhosters.com
 # 目标: cdn
 DOMAIN,mirrors.ae-online.de
-# 目标: cdn
-DOMAIN,mirrors.aliyun.com
 # 目标: cdn
 DOMAIN,mirrors.arpnetworks.com
 # 目标: cdn
@@ -10670,6 +10672,8 @@ DOMAIN-SUFFIX,edgesuite.net
 DOMAIN-SUFFIX,eggjs.org
 # 目标: cdn
 DOMAIN-SUFFIX,ehgt.org
+# 目标: cdn
+DOMAIN-SUFFIX,elfsightcdn.com
 # 目标: cdn
 DOMAIN-SUFFIX,els-cdn.com
 # 目标: cdn

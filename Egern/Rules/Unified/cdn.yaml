@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cdn
 # 合并来源: QuixoticHeart/rule-set cdn
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6838
+# 规则数: 6840
 # 目标: cdn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/cdn.list
 domain_set:
@@ -221,6 +221,7 @@ domain_set:
 - assets.cmcmarkets.com
 - assets.codeguru.com
 - assets.codepen.io
+- assets.coderabbit.ai
 - assets.coinbase.com
 - assets.coingecko.com
 - assets.context.ly
@@ -2791,6 +2792,7 @@ domain_set:
 - media.inhumanity.com
 - media.invisioncic.com
 - media.istockphoto.com
+- media.jewelfeed.com
 - media.karousell.com
 - media.kit.com
 - media.lantern.io
@@ -3254,7 +3256,6 @@ domain_set:
 - mirrors.accretive-networks.net
 - mirrors.advancedhosters.com
 - mirrors.ae-online.de
-- mirrors.aliyun.com
 - mirrors.arpnetworks.com
 - mirrors.asnet.am
 - mirrors.atlas.net.co
@@ -5340,6 +5341,7 @@ domain_suffix_set:
 - edgesuite.net
 - eggjs.org
 - ehgt.org
+- elfsightcdn.com
 - els-cdn.com
 - embedgram.com
 - emotivecdn.io

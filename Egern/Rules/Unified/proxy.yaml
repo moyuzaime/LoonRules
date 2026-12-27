@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29809
+# 规则数: 29845
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -1872,6 +1872,7 @@ domain_suffix_set:
 - annas-archive.org
 - annas-archive.pk
 - annas-archive.se
+- anntw.com
 - annualpelvicexam.com
 - annualreviews.org
 - anobii.com
@@ -2446,6 +2447,7 @@ domain_suffix_set:
 - asianxxxvideos.cc
 - asiaone.com
 - asiasociety.org
+- asiatimes.com
 - asjmapihost.cc
 - ask.com
 - askfacebook.net
@@ -4776,6 +4778,7 @@ domain_suffix_set:
 - bunny.net
 - bunnycdn.com
 - bunnylust.com
+- bunshun.jp
 - burningcamel.com
 - burstly.net
 - burstlyrewards.com
@@ -5272,6 +5275,7 @@ domain_suffix_set:
 - cdnmhws.cc
 - cdnmhwscc.vip
 - cdnpure.com
+- cdns.com.tw
 - cdnst.net
 - cdnuc.vip
 - cdnvideo.ru
@@ -5469,9 +5473,11 @@ domain_suffix_set:
 - chess.com
 - chesscomfiles.com
 - chhongbi.org
+- chiangraitimes.com
 - chianxv.buzz
 - chibabank.co.jp
 - chibakogyo-bank.co.jp
+- chibanippo.co.jp
 - chicagolandbmw.com
 - chicksonblackdicks.com
 - chickstagram.com
@@ -5566,6 +5572,7 @@ domain_suffix_set:
 - chtf.org.tw
 - chuangb15.xyz
 - chubbypornonly.com
+- chugoku-np.co.jp
 - chugokubank.co.jp
 - chuneo.xyz
 - chunja19.net
@@ -5835,6 +5842,7 @@ domain_suffix_set:
 - cnet.com
 - cnet.de
 - cnetfrance.fr
+- cnews.com.tw
 - cnivogue.com.au
 - cnix-gov-cn.com
 - cnn.com
@@ -6852,6 +6860,7 @@ domain_suffix_set:
 - dialga.com
 - dialogflow.com
 - diamantewebcam.com
+- diamond.jp
 - diamondgirls.co.uk
 - diamondgirlstudio.com
 - dianapost.com
@@ -10240,6 +10249,7 @@ domain_suffix_set:
 - global-sci.org
 - globaledu.org
 - globaljihad.net
+- globalnewstv.com.tw
 - globalping.io
 - globalrescue.net
 - globalriskregulator.com
@@ -10838,6 +10848,7 @@ domain_suffix_set:
 - gumroad.com
 - gumtree.sg
 - gunmabank.co.jp
+- gunosy.com
 - gunsamerica.com
 - guo.media
 - guochantube.com
@@ -11457,6 +11468,7 @@ domain_suffix_set:
 - hoes.com
 - hoge.7jp.info
 - hojemacau.com.mo
+- hokkaido-np.co.jp
 - hokkoku.co.jp
 - hokuetsubank.co.jp
 - hokutobank.co.jp
@@ -11991,6 +12003,7 @@ domain_suffix_set:
 - i-book.net
 - i-cable.com
 - i-cablecomm.com
+- i-meihua.com
 - i-o-u.info
 - i-scmp.com
 - i.111666.best
@@ -13177,6 +13190,7 @@ domain_suffix_set:
 - iza.ne.jp
 - izbank.ir
 - izmirautodeskegitimleri.com
+- j-cast.com
 - j.mp
 - j2objc.org
 - jabcomix.com
@@ -13376,6 +13390,7 @@ domain_suffix_set:
 - jayspov.net
 - jb.gg
 - jbe-platform.com
+- jbpress.ismedia.jp
 - jburl.top
 - jc11.tw
 - jcpenney.com
@@ -13687,6 +13702,7 @@ domain_suffix_set:
 - kamkombank.ru
 - kampalaexclusiveescorts.com
 - kanald.com.tr
+- kanaloco.jp
 - kanav.info
 - kannewyork.com
 - kanporno.com
@@ -13925,6 +13941,7 @@ domain_suffix_set:
 - ko-fi.com
 - koalaporn.com
 - kobbeatssbydredk.com
+- kobe-np.co.jp
 - kobe-pastel.com
 - kobo.com
 - kobobooks.com
@@ -14030,6 +14047,7 @@ domain_suffix_set:
 - kyodoimages.jp
 - kyodonews.jp
 - kyodonews.net
+- kyoto-np.co.jp
 - kyotobank.co.jp
 - kyurem.com
 - kzaobao.com
@@ -16705,8 +16723,10 @@ domain_suffix_set:
 - newrepublic.com
 - news.co.uk
 - news.com.au
+- news.livedoor.com
 - news.mt.co.kr
 - news.net.au
+- news.ntv.co.jp
 - news.seehua.com
 - news1.kr
 - news18.com
@@ -16722,6 +16742,7 @@ domain_suffix_set:
 - newsconcierge.com.au
 - newscorp.com
 - newscorpaustralia.com
+- newsdig.tbs.co.jp
 - newsensations.com
 - newsextv.com
 - newsexwap.com
@@ -16735,6 +16756,7 @@ domain_suffix_set:
 - newsmax.in
 - newsmaxtv.com
 - newsnowfox.com
+- newspicks.com
 - newsprestigenetwork.com.au
 - newsprinters.co.uk
 - newssyndication.com
@@ -16855,6 +16877,7 @@ domain_suffix_set:
 - niconico.com
 - nicoseiga.jp
 - nicovideo.jp
+- nifty.com
 - night.livedoor.biz
 - nightclub.eu
 - nights.fun
@@ -17067,6 +17090,7 @@ domain_suffix_set:
 - niosii.net
 - nipbank.ru
 - nirsoft.net
+- nishinippon.co.jp
 - nishinipponbank.co.jp
 - nist.gov
 - nitter.cc
@@ -17531,6 +17555,7 @@ domain_suffix_set:
 - okex.com
 - okex.org
 - okinawabank.co.jp
+- okinawatimes.co.jp
 - okiwine.jp
 - okk.tw
 - okkisokuho.com
@@ -18478,6 +18503,7 @@ domain_suffix_set:
 - pinterest.vn
 - pinterestmail.com
 - pintool.com
+- pinview.com.tw
 - pionex.com
 - piratecams.com
 - pirates-forum.org
@@ -19108,6 +19134,7 @@ domain_suffix_set:
 - presentation.new
 - presentationzen.com
 - president.ir
+- president.jp
 - presidentlee.tw
 - press.vin
 - pressria.ru
@@ -21147,6 +21174,7 @@ domain_suffix_set:
 - slinginternational.com
 - slobodnaevropa.mk
 - slotbitches.com
+- slownews.com
 - slutload.com
 - slutmoonbeam.com
 - sluts.xyz
@@ -21171,6 +21199,7 @@ domain_suffix_set:
 - smartline.com.au
 - smartmailcloud.com
 - smartnastran.com
+- smartnews.com
 - smartone.com
 - smartoneholdings.com
 - smartonerobotics.com
@@ -22152,6 +22181,7 @@ domain_suffix_set:
 - taiwanncf.org.tw
 - taiwannews.com.tw
 - taiwansex.tw
+- taiwantimes.com.tw
 - taiwantoday.tw
 - taiwantt.org.tw
 - tajimabank.co.jp
@@ -22197,6 +22227,7 @@ domain_suffix_set:
 - target.com
 - targetimg1.com
 - tarkov.com
+- taronews.tw
 - tarr.uspto.gov
 - tasexy.com
 - tasexy.top
@@ -22396,9 +22427,12 @@ domain_suffix_set:
 - thai69.com
 - thaichix.com
 - thaicuties.com
+- thaiexaminer.com
 - thaigirls.net
 - thaigirls100.net
 - thaiheadlines.com
+- thaipbsworld.com
+- thaipublica.org
 - thanksloyalty.com
 - thawte.com
 - thawte.de
@@ -22866,6 +22900,7 @@ domain_suffix_set:
 - tokenview.com
 - tokto-motion.net
 - tokyo-hot.com
+- tokyo-np.co.jp
 - tokyo-porn-tube.com
 - tokyo-sports.co.jp
 - tokyo-tosho.net
@@ -23373,6 +23408,7 @@ domain_suffix_set:
 - twvid.com
 - tx.me
 - tx5254.com
+- txbiz.tv-tokyo.co.jp
 - txcloud.net
 - txdirectv.com
 - txqzz34r.com

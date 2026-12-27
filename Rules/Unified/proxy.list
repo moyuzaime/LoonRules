@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29809
+# 规则数: 29845
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -3717,6 +3717,8 @@ DOMAIN-SUFFIX,annas-archive.pk
 # 目标: proxy
 DOMAIN-SUFFIX,annas-archive.se
 # 目标: proxy
+DOMAIN-SUFFIX,anntw.com
+# 目标: proxy
 DOMAIN-SUFFIX,annualpelvicexam.com
 # 目标: proxy
 DOMAIN-SUFFIX,annualreviews.org
@@ -4864,6 +4866,8 @@ DOMAIN-SUFFIX,asianxxxvideos.cc
 DOMAIN-SUFFIX,asiaone.com
 # 目标: proxy
 DOMAIN-SUFFIX,asiasociety.org
+# 目标: proxy
+DOMAIN-SUFFIX,asiatimes.com
 # 目标: proxy
 DOMAIN-SUFFIX,asjmapihost.cc
 # 目标: proxy
@@ -9525,6 +9529,8 @@ DOMAIN-SUFFIX,bunnycdn.com
 # 目标: proxy
 DOMAIN-SUFFIX,bunnylust.com
 # 目标: proxy
+DOMAIN-SUFFIX,bunshun.jp
+# 目标: proxy
 DOMAIN-SUFFIX,burningcamel.com
 # 目标: proxy
 DOMAIN-SUFFIX,burstly.net
@@ -10517,6 +10523,8 @@ DOMAIN-SUFFIX,cdnmhwscc.vip
 # 目标: proxy
 DOMAIN-SUFFIX,cdnpure.com
 # 目标: proxy
+DOMAIN-SUFFIX,cdns.com.tw
+# 目标: proxy
 DOMAIN-SUFFIX,cdnst.net
 # 目标: proxy
 DOMAIN-SUFFIX,cdnuc.vip
@@ -10911,11 +10919,15 @@ DOMAIN-SUFFIX,chesscomfiles.com
 # 目标: proxy
 DOMAIN-SUFFIX,chhongbi.org
 # 目标: proxy
+DOMAIN-SUFFIX,chiangraitimes.com
+# 目标: proxy
 DOMAIN-SUFFIX,chianxv.buzz
 # 目标: proxy
 DOMAIN-SUFFIX,chibabank.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,chibakogyo-bank.co.jp
+# 目标: proxy
+DOMAIN-SUFFIX,chibanippo.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,chicagolandbmw.com
 # 目标: proxy
@@ -11104,6 +11116,8 @@ DOMAIN-SUFFIX,chtf.org.tw
 DOMAIN-SUFFIX,chuangb15.xyz
 # 目标: proxy
 DOMAIN-SUFFIX,chubbypornonly.com
+# 目标: proxy
+DOMAIN-SUFFIX,chugoku-np.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,chugokubank.co.jp
 # 目标: proxy
@@ -11642,6 +11656,8 @@ DOMAIN-SUFFIX,cnet.com
 DOMAIN-SUFFIX,cnet.de
 # 目标: proxy
 DOMAIN-SUFFIX,cnetfrance.fr
+# 目标: proxy
+DOMAIN-SUFFIX,cnews.com.tw
 # 目标: proxy
 DOMAIN-SUFFIX,cnivogue.com.au
 # 目标: proxy
@@ -13676,6 +13692,8 @@ DOMAIN-SUFFIX,dialga.com
 DOMAIN-SUFFIX,dialogflow.com
 # 目标: proxy
 DOMAIN-SUFFIX,diamantewebcam.com
+# 目标: proxy
+DOMAIN-SUFFIX,diamond.jp
 # 目标: proxy
 DOMAIN-SUFFIX,diamondgirls.co.uk
 # 目标: proxy
@@ -20453,6 +20471,8 @@ DOMAIN-SUFFIX,globaledu.org
 # 目标: proxy
 DOMAIN-SUFFIX,globaljihad.net
 # 目标: proxy
+DOMAIN-SUFFIX,globalnewstv.com.tw
+# 目标: proxy
 DOMAIN-SUFFIX,globalping.io
 # 目标: proxy
 DOMAIN-SUFFIX,globalrescue.net
@@ -21648,6 +21668,8 @@ DOMAIN-SUFFIX,gumroad.com
 DOMAIN-SUFFIX,gumtree.sg
 # 目标: proxy
 DOMAIN-SUFFIX,gunmabank.co.jp
+# 目标: proxy
+DOMAIN-SUFFIX,gunosy.com
 # 目标: proxy
 DOMAIN-SUFFIX,gunsamerica.com
 # 目标: proxy
@@ -22887,6 +22909,8 @@ DOMAIN-SUFFIX,hoge.7jp.info
 # 目标: proxy
 DOMAIN-SUFFIX,hojemacau.com.mo
 # 目标: proxy
+DOMAIN-SUFFIX,hokkaido-np.co.jp
+# 目标: proxy
 DOMAIN-SUFFIX,hokkoku.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,hokuetsubank.co.jp
@@ -23954,6 +23978,8 @@ DOMAIN-SUFFIX,i-book.net
 DOMAIN-SUFFIX,i-cable.com
 # 目标: proxy
 DOMAIN-SUFFIX,i-cablecomm.com
+# 目标: proxy
+DOMAIN-SUFFIX,i-meihua.com
 # 目标: proxy
 DOMAIN-SUFFIX,i-o-u.info
 # 目标: proxy
@@ -26327,6 +26353,8 @@ DOMAIN-SUFFIX,izbank.ir
 # 目标: proxy
 DOMAIN-SUFFIX,izmirautodeskegitimleri.com
 # 目标: proxy
+DOMAIN-SUFFIX,j-cast.com
+# 目标: proxy
 DOMAIN-SUFFIX,j.mp
 # 目标: proxy
 DOMAIN-SUFFIX,j2objc.org
@@ -26724,6 +26752,8 @@ DOMAIN-SUFFIX,jayspov.net
 DOMAIN-SUFFIX,jb.gg
 # 目标: proxy
 DOMAIN-SUFFIX,jbe-platform.com
+# 目标: proxy
+DOMAIN-SUFFIX,jbpress.ismedia.jp
 # 目标: proxy
 DOMAIN-SUFFIX,jburl.top
 # 目标: proxy
@@ -27347,6 +27377,8 @@ DOMAIN-SUFFIX,kampalaexclusiveescorts.com
 # 目标: proxy
 DOMAIN-SUFFIX,kanald.com.tr
 # 目标: proxy
+DOMAIN-SUFFIX,kanaloco.jp
+# 目标: proxy
 DOMAIN-SUFFIX,kanav.info
 # 目标: proxy
 DOMAIN-SUFFIX,kannewyork.com
@@ -27823,6 +27855,8 @@ DOMAIN-SUFFIX,koalaporn.com
 # 目标: proxy
 DOMAIN-SUFFIX,kobbeatssbydredk.com
 # 目标: proxy
+DOMAIN-SUFFIX,kobe-np.co.jp
+# 目标: proxy
 DOMAIN-SUFFIX,kobe-pastel.com
 # 目标: proxy
 DOMAIN-SUFFIX,kobo.com
@@ -28032,6 +28066,8 @@ DOMAIN-SUFFIX,kyodoimages.jp
 DOMAIN-SUFFIX,kyodonews.jp
 # 目标: proxy
 DOMAIN-SUFFIX,kyodonews.net
+# 目标: proxy
+DOMAIN-SUFFIX,kyoto-np.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,kyotobank.co.jp
 # 目标: proxy
@@ -33383,9 +33419,13 @@ DOMAIN-SUFFIX,news.co.uk
 # 目标: proxy
 DOMAIN-SUFFIX,news.com.au
 # 目标: proxy
+DOMAIN-SUFFIX,news.livedoor.com
+# 目标: proxy
 DOMAIN-SUFFIX,news.mt.co.kr
 # 目标: proxy
 DOMAIN-SUFFIX,news.net.au
+# 目标: proxy
+DOMAIN-SUFFIX,news.ntv.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,news.seehua.com
 # 目标: proxy
@@ -33417,6 +33457,8 @@ DOMAIN-SUFFIX,newscorp.com
 # 目标: proxy
 DOMAIN-SUFFIX,newscorpaustralia.com
 # 目标: proxy
+DOMAIN-SUFFIX,newsdig.tbs.co.jp
+# 目标: proxy
 DOMAIN-SUFFIX,newsensations.com
 # 目标: proxy
 DOMAIN-SUFFIX,newsextv.com
@@ -33442,6 +33484,8 @@ DOMAIN-SUFFIX,newsmax.in
 DOMAIN-SUFFIX,newsmaxtv.com
 # 目标: proxy
 DOMAIN-SUFFIX,newsnowfox.com
+# 目标: proxy
+DOMAIN-SUFFIX,newspicks.com
 # 目标: proxy
 DOMAIN-SUFFIX,newsprestigenetwork.com.au
 # 目标: proxy
@@ -33682,6 +33726,8 @@ DOMAIN-SUFFIX,niconico.com
 DOMAIN-SUFFIX,nicoseiga.jp
 # 目标: proxy
 DOMAIN-SUFFIX,nicovideo.jp
+# 目标: proxy
+DOMAIN-SUFFIX,nifty.com
 # 目标: proxy
 DOMAIN-SUFFIX,night.livedoor.biz
 # 目标: proxy
@@ -34106,6 +34152,8 @@ DOMAIN-SUFFIX,niosii.net
 DOMAIN-SUFFIX,nipbank.ru
 # 目标: proxy
 DOMAIN-SUFFIX,nirsoft.net
+# 目标: proxy
+DOMAIN-SUFFIX,nishinippon.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,nishinipponbank.co.jp
 # 目标: proxy
@@ -35034,6 +35082,8 @@ DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,okex.org
 # 目标: proxy
 DOMAIN-SUFFIX,okinawabank.co.jp
+# 目标: proxy
+DOMAIN-SUFFIX,okinawatimes.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,okiwine.jp
 # 目标: proxy
@@ -36929,6 +36979,8 @@ DOMAIN-SUFFIX,pinterestmail.com
 # 目标: proxy
 DOMAIN-SUFFIX,pintool.com
 # 目标: proxy
+DOMAIN-SUFFIX,pinview.com.tw
+# 目标: proxy
 DOMAIN-SUFFIX,pionex.com
 # 目标: proxy
 DOMAIN-SUFFIX,piratecams.com
@@ -38188,6 +38240,8 @@ DOMAIN-SUFFIX,presentation.new
 DOMAIN-SUFFIX,presentationzen.com
 # 目标: proxy
 DOMAIN-SUFFIX,president.ir
+# 目标: proxy
+DOMAIN-SUFFIX,president.jp
 # 目标: proxy
 DOMAIN-SUFFIX,presidentlee.tw
 # 目标: proxy
@@ -42267,6 +42321,8 @@ DOMAIN-SUFFIX,slobodnaevropa.mk
 # 目标: proxy
 DOMAIN-SUFFIX,slotbitches.com
 # 目标: proxy
+DOMAIN-SUFFIX,slownews.com
+# 目标: proxy
 DOMAIN-SUFFIX,slutload.com
 # 目标: proxy
 DOMAIN-SUFFIX,slutmoonbeam.com
@@ -42314,6 +42370,8 @@ DOMAIN-SUFFIX,smartline.com.au
 DOMAIN-SUFFIX,smartmailcloud.com
 # 目标: proxy
 DOMAIN-SUFFIX,smartnastran.com
+# 目标: proxy
+DOMAIN-SUFFIX,smartnews.com
 # 目标: proxy
 DOMAIN-SUFFIX,smartone.com
 # 目标: proxy
@@ -44277,6 +44335,8 @@ DOMAIN-SUFFIX,taiwannews.com.tw
 # 目标: proxy
 DOMAIN-SUFFIX,taiwansex.tw
 # 目标: proxy
+DOMAIN-SUFFIX,taiwantimes.com.tw
+# 目标: proxy
 DOMAIN-SUFFIX,taiwantoday.tw
 # 目标: proxy
 DOMAIN-SUFFIX,taiwantt.org.tw
@@ -44366,6 +44426,8 @@ DOMAIN-SUFFIX,target.com
 DOMAIN-SUFFIX,targetimg1.com
 # 目标: proxy
 DOMAIN-SUFFIX,tarkov.com
+# 目标: proxy
+DOMAIN-SUFFIX,taronews.tw
 # 目标: proxy
 DOMAIN-SUFFIX,tarr.uspto.gov
 # 目标: proxy
@@ -44765,11 +44827,17 @@ DOMAIN-SUFFIX,thaichix.com
 # 目标: proxy
 DOMAIN-SUFFIX,thaicuties.com
 # 目标: proxy
+DOMAIN-SUFFIX,thaiexaminer.com
+# 目标: proxy
 DOMAIN-SUFFIX,thaigirls.net
 # 目标: proxy
 DOMAIN-SUFFIX,thaigirls100.net
 # 目标: proxy
 DOMAIN-SUFFIX,thaiheadlines.com
+# 目标: proxy
+DOMAIN-SUFFIX,thaipbsworld.com
+# 目标: proxy
+DOMAIN-SUFFIX,thaipublica.org
 # 目标: proxy
 DOMAIN-SUFFIX,thanksloyalty.com
 # 目标: proxy
@@ -45704,6 +45772,8 @@ DOMAIN-SUFFIX,tokenview.com
 DOMAIN-SUFFIX,tokto-motion.net
 # 目标: proxy
 DOMAIN-SUFFIX,tokyo-hot.com
+# 目标: proxy
+DOMAIN-SUFFIX,tokyo-np.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,tokyo-porn-tube.com
 # 目标: proxy
@@ -46718,6 +46788,8 @@ DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,tx.me
 # 目标: proxy
 DOMAIN-SUFFIX,tx5254.com
+# 目标: proxy
+DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp
 # 目标: proxy
 DOMAIN-SUFFIX,txcloud.net
 # 目标: proxy
