@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/dmca.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list
 # 说明: DMCA 敏感域名
-# 规则数: 1368
+# 规则数: 1369
 # 目标: dmca
 DOMAIN,alltorrents.net
 # 目标: dmca
@@ -67,11 +67,11 @@ DOMAIN,torrent.mp3quran.net
 # 目标: dmca
 DOMAIN,torrent.opiums.eu
 # 目标: dmca
+DOMAIN,torrent.tracker.durukanbal.com
+# 目标: dmca
 DOMAIN,torrentclub.space
 # 目标: dmca
 DOMAIN,torrents.artixlinux.org
-# 目标: dmca
-DOMAIN,tr.abir.ga
 # 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
@@ -84,6 +84,8 @@ DOMAIN,tracker.anibt.net
 DOMAIN,tracker.auctor.tv
 # 目标: dmca
 DOMAIN,tracker.chaoz.li
+# 目标: dmca
+DOMAIN,tracker.dhitechnical.com
 # 目标: dmca
 DOMAIN,tracker.dix.tf
 # 目标: dmca
@@ -1351,8 +1353,6 @@ DOMAIN-SUFFIX,torrent.rus.ec
 # 目标: dmca
 DOMAIN-SUFFIX,torrent.tdjs.tech
 # 目标: dmca
-DOMAIN-SUFFIX,torrent.tracker.durukanbal.com
-# 目标: dmca
 DOMAIN-SUFFIX,torrent.ubuntu.com
 # 目标: dmca
 DOMAIN-SUFFIX,torrentclub.tech
@@ -1382,6 +1382,8 @@ DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
+# 目标: dmca
+DOMAIN-SUFFIX,tr.abir.ga
 # 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
@@ -1532,8 +1534,6 @@ DOMAIN-SUFFIX,tracker.cypherpunks.ru
 DOMAIN-SUFFIX,tracker.desu.sh
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.devil-torrents.pl
-# 目标: dmca
-DOMAIN-SUFFIX,tracker.dhitechnical.com
 # 目标: dmca
 DOMAIN-SUFFIX,tracker.doko.moe
 # 目标: dmca
@@ -1992,6 +1992,8 @@ DOMAIN-SUFFIX,ultrahd.net
 DOMAIN-SUFFIX,unhide-torrents.org
 # 目标: dmca
 DOMAIN-SUFFIX,unlimitz.com
+# 目标: dmca
+DOMAIN-SUFFIX,v2.iperson.xyz
 # 目标: dmca
 DOMAIN-SUFFIX,valakas.rollo.dnsabr.com
 # 目标: dmca

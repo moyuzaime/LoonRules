@@ -662,7 +662,7 @@
 | 646 | `ZhuanZhuan` | 4 | blackmatrix7/ios_rule_script ZhuanZhuan | [ZhuanZhuan.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/ZhuanZhuan.yaml) |
 | 647 | `Zoho` | 13 | blackmatrix7/ios_rule_script Zoho | [Zoho.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/Zoho.yaml) |
 | 648 | `abema` | 21 | QuixoticHeart/rule-set abema; blackmatrix7/ios_rule_script Abema | [abema.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/abema.yaml) |
-| 649 | `adrules` | 231313 | QuixoticHeart/rule-set adrules | [adrules.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/adrules.yaml) |
+| 649 | `adrules` | 231725 | QuixoticHeart/rule-set adrules | [adrules.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/adrules.yaml) |
 | 650 | `ai` | 293 | QuixoticHeart/rule-set ai | [ai.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/ai.yaml) |
 | 651 | `aiXcoder` | 2 | blackmatrix7/ios_rule_script aiXcoder | [aiXcoder.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/aiXcoder.yaml) |
 | 652 | `apns` | 13 | QuixoticHeart/rule-set apns | [apns.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/apns.yaml) |
@@ -672,7 +672,7 @@
 | 656 | `apple` | 1605 | QuixoticHeart/rule-set apple; blackmatrix7/ios_rule_script Apple | [apple.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/apple.yaml) |
 | 657 | `bahamut` | 10 | QuixoticHeart/rule-set bahamut; blackmatrix7/ios_rule_script Bahamut | [bahamut.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/bahamut.yaml) |
 | 658 | `bilibili` | 129 | QuixoticHeart/rule-set bilibili; blackmatrix7/ios_rule_script BiliBili | [bilibili.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/bilibili.yaml) |
-| 659 | `cdn` | 6840 | QuixoticHeart/rule-set cdn | [cdn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cdn.yaml) |
+| 659 | `cdn` | 6844 | QuixoticHeart/rule-set cdn | [cdn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cdn.yaml) |
 | 660 | `cloudflare` | 990 | QuixoticHeart/rule-set cloudflare; blackmatrix7/ios_rule_script Cloudflare | [cloudflare.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cloudflare.yaml) |
 | 661 | `cn` | 105982 | QuixoticHeart/rule-set cn | [cn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cn.yaml) |
 | 662 | `cncidr-resolve` | 18918 | QuixoticHeart/rule-set cncidr-resolve | [cncidr-resolve.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/cncidr-resolve.yaml) |
@@ -680,7 +680,7 @@
 | 664 | `crypto` | 421 | QuixoticHeart/rule-set crypto; blackmatrix7/ios_rule_script Crypto | [crypto.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/crypto.yaml) |
 | 665 | `dazn` | 21 | QuixoticHeart/rule-set dazn; blackmatrix7/ios_rule_script DAZN | [dazn.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/dazn.yaml) |
 | 666 | `disney` | 238 | QuixoticHeart/rule-set disney; blackmatrix7/ios_rule_script Disney | [disney.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/disney.yaml) |
-| 667 | `dmca` | 1267 | QuixoticHeart/rule-set dmca | [dmca.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/dmca.yaml) |
+| 667 | `dmca` | 1268 | QuixoticHeart/rule-set dmca | [dmca.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/dmca.yaml) |
 | 668 | `dmm` | 32 | QuixoticHeart/rule-set dmm; blackmatrix7/ios_rule_script DMM | [dmm.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/dmm.yaml) |
 | 669 | `douyin` | 53 | QuixoticHeart/rule-set douyin; blackmatrix7/ios_rule_script DouYin | [douyin.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/douyin.yaml) |
 | 670 | `eBay` | 44 | blackmatrix7/ios_rule_script eBay | [eBay.yaml](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/eBay.yaml) |

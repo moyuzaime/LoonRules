@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cdn
 # 合并来源: QuixoticHeart/rule-set cdn
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6840
+# 规则数: 6844
 # 目标: cdn
 DOMAIN,0x0.st
 # 目标: cdn
@@ -1712,6 +1712,8 @@ DOMAIN,cdn.jetboost.io
 DOMAIN,cdn.jetphotos.com
 # 目标: cdn
 DOMAIN,cdn.jitbit.com
+# 目标: cdn
+DOMAIN,cdn.jjdsn.site
 # 目标: cdn
 DOMAIN,cdn.joincommunity.xyz
 # 目标: cdn
@@ -4884,6 +4886,8 @@ DOMAIN,img.freepik.com
 DOMAIN,img.fzf404.art
 # 目标: cdn
 DOMAIN,img.gs
+# 目标: cdn
+DOMAIN,img.gurenla.com
 # 目标: cdn
 DOMAIN,img.hellofresh.com
 # 目标: cdn
@@ -9591,6 +9595,8 @@ DOMAIN,www.tbstat.com
 # 目标: cdn
 DOMAIN,www.typescriptlang.org
 # 目标: cdn
+DOMAIN,wwwfile.realtek.com
+# 目标: cdn
 DOMAIN,wwwimages2.adobe.com
 # 目标: cdn
 DOMAIN,xenia.sote.hu
@@ -9986,6 +9992,8 @@ DOMAIN-SUFFIX,betterstackcdn.com
 DOMAIN-SUFFIX,bftuvip.com
 # 目标: cdn
 DOMAIN-SUFFIX,bfzypic.com
+# 目标: cdn
+DOMAIN-SUFFIX,bgbstatic.com
 # 目标: cdn
 DOMAIN-SUFFIX,bgstatic.com
 # 目标: cdn
