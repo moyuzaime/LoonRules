@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: gits
 # 合并来源: QuixoticHeart/rule-set gits
 # 说明: Git仓库规则集合
-# 规则数: 71
+# 规则数: 51
 # 目标: gits
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/gits.list
 domain_set:
@@ -15,26 +15,6 @@ domain_set:
 - github-production-user-asset-6210df.s3.amazonaws.com
 - gitlab-assets.oss-cn-hongkong.aliyuncs.com
 - production-copilot-host-westus.webpubsub.azure.com
-- productionresultssa0.blob.core.windows.net
-- productionresultssa1.blob.core.windows.net
-- productionresultssa10.blob.core.windows.net
-- productionresultssa11.blob.core.windows.net
-- productionresultssa12.blob.core.windows.net
-- productionresultssa13.blob.core.windows.net
-- productionresultssa14.blob.core.windows.net
-- productionresultssa15.blob.core.windows.net
-- productionresultssa16.blob.core.windows.net
-- productionresultssa17.blob.core.windows.net
-- productionresultssa18.blob.core.windows.net
-- productionresultssa19.blob.core.windows.net
-- productionresultssa2.blob.core.windows.net
-- productionresultssa3.blob.core.windows.net
-- productionresultssa4.blob.core.windows.net
-- productionresultssa5.blob.core.windows.net
-- productionresultssa6.blob.core.windows.net
-- productionresultssa7.blob.core.windows.net
-- productionresultssa8.blob.core.windows.net
-- productionresultssa9.blob.core.windows.net
 domain_suffix_set:
 - atom.io
 - dependabot.com

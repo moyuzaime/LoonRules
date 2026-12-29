@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/google.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/google.list
 # 说明: Google 谷歌服务
-# 规则数: 7550
+# 规则数: 7564
 # 目标: google
 DOMAIN,apps5.oingo.com
 # 目标: google
@@ -1423,6 +1423,8 @@ DOMAIN-SUFFIX,youtube.co.il
 # 目标: google
 DOMAIN-SUFFIX,youtube.co.in
 # 目标: google
+DOMAIN-SUFFIX,youtube.co.it
+# 目标: google
 DOMAIN-SUFFIX,youtube.co.jp
 # 目标: google
 DOMAIN-SUFFIX,youtube.co.ke
@@ -1431,7 +1433,15 @@ DOMAIN-SUFFIX,youtube.co.kr
 # 目标: google
 DOMAIN-SUFFIX,youtube.co.ma
 # 目标: google
+DOMAIN-SUFFIX,youtube.co.me
+# 目标: google
+DOMAIN-SUFFIX,youtube.co.ni
+# 目标: google
+DOMAIN-SUFFIX,youtube.co.nl
+# 目标: google
 DOMAIN-SUFFIX,youtube.co.nz
+# 目标: google
+DOMAIN-SUFFIX,youtube.co.rs
 # 目标: google
 DOMAIN-SUFFIX,youtube.co.th
 # 目标: google
@@ -1467,6 +1477,8 @@ DOMAIN-SUFFIX,youtube.com.by
 # 目标: google
 DOMAIN-SUFFIX,youtube.com.co
 # 目标: google
+DOMAIN-SUFFIX,youtube.com.cy
+# 目标: google
 DOMAIN-SUFFIX,youtube.com.do
 # 目标: google
 DOMAIN-SUFFIX,youtube.com.ec
@@ -1492,6 +1504,8 @@ DOMAIN-SUFFIX,youtube.com.hr
 DOMAIN-SUFFIX,youtube.com.jm
 # 目标: google
 DOMAIN-SUFFIX,youtube.com.jo
+# 目标: google
+DOMAIN-SUFFIX,youtube.com.kh
 # 目标: google
 DOMAIN-SUFFIX,youtube.com.kw
 # 目标: google
@@ -1557,6 +1571,8 @@ DOMAIN-SUFFIX,youtube.de
 # 目标: google
 DOMAIN-SUFFIX,youtube.dk
 # 目标: google
+DOMAIN-SUFFIX,youtube.ec
+# 目标: google
 DOMAIN-SUFFIX,youtube.ee
 # 目标: google
 DOMAIN-SUFFIX,youtube.es
@@ -1573,9 +1589,13 @@ DOMAIN-SUFFIX,youtube.gt
 # 目标: google
 DOMAIN-SUFFIX,youtube.hk
 # 目标: google
+DOMAIN-SUFFIX,youtube.hn
+# 目标: google
 DOMAIN-SUFFIX,youtube.hr
 # 目标: google
 DOMAIN-SUFFIX,youtube.hu
+# 目标: google
+DOMAIN-SUFFIX,youtube.id
 # 目标: google
 DOMAIN-SUFFIX,youtube.ie
 # 目标: google
@@ -1596,6 +1616,8 @@ DOMAIN-SUFFIX,youtube.kr
 DOMAIN-SUFFIX,youtube.kz
 # 目标: google
 DOMAIN-SUFFIX,youtube.la
+# 目标: google
+DOMAIN-SUFFIX,youtube.li
 # 目标: google
 DOMAIN-SUFFIX,youtube.lk
 # 目标: google
@@ -1679,6 +1701,8 @@ DOMAIN-SUFFIX,youtube.uy
 # 目标: google
 DOMAIN-SUFFIX,youtube.vn
 # 目标: google
+DOMAIN-SUFFIX,youtubebrandcast.com
+# 目标: google
 DOMAIN-SUFFIX,youtubeeducation.com
 # 目标: google
 DOMAIN-SUFFIX,youtubefanfest.com
@@ -1700,6 +1724,10 @@ DOMAIN-SUFFIX,youtubego.in
 DOMAIN-SUFFIX,youtubekids.com
 # 目标: google
 DOMAIN-SUFFIX,youtubemobilesupport.com
+# 目标: google
+DOMAIN-SUFFIX,youtubemusic.com
+# 目标: google
+DOMAIN-SUFFIX,youtubetv.com
 # 目标: google
 DOMAIN-SUFFIX,yt.be
 # 目标: google

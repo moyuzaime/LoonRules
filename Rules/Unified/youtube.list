@@ -1,7 +1,19 @@
 # 统一规则库 | 分类: youtube
 # 合并来源: QuixoticHeart/rule-set youtube; blackmatrix7/ios_rule_script YouTube
 # 说明: YouTube 视频网站
-# 规则数: 195
+# 规则数: 215
+# 目标: youtube
+DOMAIN,jnn-pa.googleapis.com
+# 目标: youtube
+DOMAIN,wide-youtube.l.google.com
+# 目标: youtube
+DOMAIN,youtube-ui.l.google.com
+# 目标: youtube
+DOMAIN,youtube.googleapis.com
+# 目标: youtube
+DOMAIN,youtubeembeddedplayer.googleapis.com
+# 目标: youtube
+DOMAIN,youtubei.googleapis.com
 # 目标: youtube
 DOMAIN,yt3.googleusercontent.com
 # 目标: youtube
@@ -10,8 +22,6 @@ DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 # 目标: youtube
 DOMAIN-SUFFIX,googlevideo.com
-# 目标: youtube
-DOMAIN-SUFFIX,wide-youtube.l.google.com
 # 目标: youtube
 DOMAIN-SUFFIX,withyoutube.com
 # 目标: youtube
@@ -22,8 +32,6 @@ DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,youtube-3rd-party.com
 # 目标: youtube
 DOMAIN-SUFFIX,youtube-nocookie.com
-# 目标: youtube
-DOMAIN-SUFFIX,youtube-ui.l.google.com
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.ae
 # 目标: youtube
@@ -71,6 +79,8 @@ DOMAIN-SUFFIX,youtube.co.il
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.co.in
 # 目标: youtube
+DOMAIN-SUFFIX,youtube.co.it
+# 目标: youtube
 DOMAIN-SUFFIX,youtube.co.jp
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.co.ke
@@ -79,7 +89,15 @@ DOMAIN-SUFFIX,youtube.co.kr
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.co.ma
 # 目标: youtube
+DOMAIN-SUFFIX,youtube.co.me
+# 目标: youtube
+DOMAIN-SUFFIX,youtube.co.ni
+# 目标: youtube
+DOMAIN-SUFFIX,youtube.co.nl
+# 目标: youtube
 DOMAIN-SUFFIX,youtube.co.nz
+# 目标: youtube
+DOMAIN-SUFFIX,youtube.co.rs
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.co.th
 # 目标: youtube
@@ -115,6 +133,8 @@ DOMAIN-SUFFIX,youtube.com.by
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.com.co
 # 目标: youtube
+DOMAIN-SUFFIX,youtube.com.cy
+# 目标: youtube
 DOMAIN-SUFFIX,youtube.com.do
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.com.ec
@@ -140,6 +160,8 @@ DOMAIN-SUFFIX,youtube.com.hr
 DOMAIN-SUFFIX,youtube.com.jm
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.com.jo
+# 目标: youtube
+DOMAIN-SUFFIX,youtube.com.kh
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.com.kw
 # 目标: youtube
@@ -205,6 +227,8 @@ DOMAIN-SUFFIX,youtube.de
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.dk
 # 目标: youtube
+DOMAIN-SUFFIX,youtube.ec
+# 目标: youtube
 DOMAIN-SUFFIX,youtube.ee
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.es
@@ -215,17 +239,19 @@ DOMAIN-SUFFIX,youtube.fr
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.ge
 # 目标: youtube
-DOMAIN-SUFFIX,youtube.googleapis.com
-# 目标: youtube
 DOMAIN-SUFFIX,youtube.gr
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.gt
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.hk
 # 目标: youtube
+DOMAIN-SUFFIX,youtube.hn
+# 目标: youtube
 DOMAIN-SUFFIX,youtube.hr
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.hu
+# 目标: youtube
+DOMAIN-SUFFIX,youtube.id
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.ie
 # 目标: youtube
@@ -246,6 +272,8 @@ DOMAIN-SUFFIX,youtube.kr
 DOMAIN-SUFFIX,youtube.kz
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.la
+# 目标: youtube
+DOMAIN-SUFFIX,youtube.li
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.lk
 # 目标: youtube
@@ -329,9 +357,9 @@ DOMAIN-SUFFIX,youtube.uy
 # 目标: youtube
 DOMAIN-SUFFIX,youtube.vn
 # 目标: youtube
-DOMAIN-SUFFIX,youtubeeducation.com
+DOMAIN-SUFFIX,youtubebrandcast.com
 # 目标: youtube
-DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
+DOMAIN-SUFFIX,youtubeeducation.com
 # 目标: youtube
 DOMAIN-SUFFIX,youtubefanfest.com
 # 目标: youtube
@@ -349,11 +377,13 @@ DOMAIN-SUFFIX,youtubego.id
 # 目标: youtube
 DOMAIN-SUFFIX,youtubego.in
 # 目标: youtube
-DOMAIN-SUFFIX,youtubei.googleapis.com
-# 目标: youtube
 DOMAIN-SUFFIX,youtubekids.com
 # 目标: youtube
 DOMAIN-SUFFIX,youtubemobilesupport.com
+# 目标: youtube
+DOMAIN-SUFFIX,youtubemusic.com
+# 目标: youtube
+DOMAIN-SUFFIX,youtubetv.com
 # 目标: youtube
 DOMAIN-SUFFIX,yt.be
 # 目标: youtube
@@ -364,6 +394,16 @@ DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
 # 目标: youtube
 DOMAIN-SUFFIX,video.google.com
+# 目标: youtube
+DOMAIN-SUFFIX,wide-youtube.l.google.com
+# 目标: youtube
+DOMAIN-SUFFIX,youtube-ui.l.google.com
+# 目标: youtube
+DOMAIN-SUFFIX,youtube.googleapis.com
+# 目标: youtube
+DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
+# 目标: youtube
+DOMAIN-SUFFIX,youtubei.googleapis.com
 # 目标: youtube
 DOMAIN-KEYWORD,youtube
 # 目标: youtube

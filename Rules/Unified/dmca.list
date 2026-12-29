@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: dmca
 # 合并来源: QuixoticHeart/rule-set dmca
 # 说明: DMCA 敏感域名
-# 规则数: 1369
+# 规则数: 1368
 # 目标: dmca
 DOMAIN,alltorrents.net
 # 目标: dmca
@@ -72,6 +72,8 @@ DOMAIN,torrent.tracker.durukanbal.com
 DOMAIN,torrentclub.space
 # 目标: dmca
 DOMAIN,torrents.artixlinux.org
+# 目标: dmca
+DOMAIN,tr.abir.ga
 # 目标: dmca
 DOMAIN,tr.doogh.club
 # 目标: dmca
@@ -1383,8 +1385,6 @@ DOMAIN-SUFFIX,tp.m-team.cc.php
 # 目标: dmca
 DOMAIN-SUFFIX,tr.abiir.top
 # 目标: dmca
-DOMAIN-SUFFIX,tr.abir.ga
-# 目标: dmca
 DOMAIN-SUFFIX,tr.back.re
 # 目标: dmca
 DOMAIN-SUFFIX,tr.bangumi.moe
@@ -1992,8 +1992,6 @@ DOMAIN-SUFFIX,ultrahd.net
 DOMAIN-SUFFIX,unhide-torrents.org
 # 目标: dmca
 DOMAIN-SUFFIX,unlimitz.com
-# 目标: dmca
-DOMAIN-SUFFIX,v2.iperson.xyz
 # 目标: dmca
 DOMAIN-SUFFIX,valakas.rollo.dnsabr.com
 # 目标: dmca

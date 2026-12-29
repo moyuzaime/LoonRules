@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: gits
 # 合并来源: QuixoticHeart/rule-set gits
 # 说明: Git仓库规则集合
-# 规则数: 71
+# 规则数: 51
 # 目标: gits
 DOMAIN,copilotprodattachments.blob.core.windows.net
 # 目标: gits
@@ -22,46 +22,6 @@ DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 # 目标: gits
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
-# 目标: gits
-DOMAIN,productionresultssa0.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa1.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa10.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa11.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa12.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa13.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa14.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa15.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa16.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa17.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa18.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa19.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa2.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa3.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa4.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa5.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa6.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa7.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa8.blob.core.windows.net
-# 目标: gits
-DOMAIN,productionresultssa9.blob.core.windows.net
 # 目标: gits
 DOMAIN-SUFFIX,atom.io
 # 目标: gits

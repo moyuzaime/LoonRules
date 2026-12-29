@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/forum.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/forum.list
 # 说明: 国外常见论坛平台
-# 规则数: 113
+# 规则数: 114
 # 目标: forum
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/forum.list
 domain_set:
@@ -114,6 +114,7 @@ domain_suffix_set:
 - spacebattles.com
 - v2ex.co
 - v2ex.com
+- v2ex.pro
 - xda-cdn.com
 - xda-developers.com
 - xdaforums.com

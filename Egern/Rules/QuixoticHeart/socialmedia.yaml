@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/socialmedia.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/socialmedia.list
 # 说明: 国外社交媒体规则集合
-# 规则数: 863
+# 规则数: 864
 # 目标: socialmedia
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/socialmedia.list
 no_resolve: true
@@ -15,6 +15,7 @@ domain_set:
 - hammerandchisel.ssl.zendesk.com
 - licdn.cn.cdn20.com
 - linkedin.sc.omtrdc.net
+- o30969.ingest.us.sentry.io
 domain_suffix_set:
 - 9ineverse.com
 - aboutfacebook.com

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: forum
 # 合并来源: QuixoticHeart/rule-set forum
 # 说明: 国外常见论坛平台
-# 规则数: 113
+# 规则数: 114
 # 目标: forum
 DOMAIN,bbs.boingboing.net
 # 目标: forum
@@ -218,6 +218,8 @@ DOMAIN-SUFFIX,spacebattles.com
 DOMAIN-SUFFIX,v2ex.co
 # 目标: forum
 DOMAIN-SUFFIX,v2ex.com
+# 目标: forum
+DOMAIN-SUFFIX,v2ex.pro
 # 目标: forum
 DOMAIN-SUFFIX,xda-cdn.com
 # 目标: forum

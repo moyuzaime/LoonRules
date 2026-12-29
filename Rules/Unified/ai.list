@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ai
 # 合并来源: QuixoticHeart/rule-set ai
 # 说明: AI 规则集合
-# 规则数: 293
+# 规则数: 295
 # 目标: ai
 DOMAIN,aicode.clients.google.com
 # 目标: ai
@@ -126,6 +126,8 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,robinfrontend-pa.googleapis.com
 # 目标: ai
 DOMAIN,servd-anthropic-website.b-cdn.net
+# 目标: ai
+DOMAIN,stitch.googleapis.com
 # 目标: ai
 DOMAIN,sydney.bing.com
 # 目标: ai
@@ -522,6 +524,8 @@ DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,sora.com
 # 目标: ai
 DOMAIN-SUFFIX,spicywriter.com
+# 目标: ai
+DOMAIN-SUFFIX,stitch.google.com
 # 目标: ai
 DOMAIN-SUFFIX,stitch.withgoogle.com
 # 目标: ai

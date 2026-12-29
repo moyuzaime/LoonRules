@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 293
+# 规则数: 295
 # 目标: ai
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/ai.list
 domain_set:
@@ -67,6 +67,7 @@ domain_set:
 - production-openaicom-storage.azureedge.net
 - robinfrontend-pa.googleapis.com
 - servd-anthropic-website.b-cdn.net
+- stitch.googleapis.com
 - sydney.bing.com
 - webchannel-alkalimakersuite-pa.clients.google.com
 - webchannel-alkalimakersuite-pa.clients6.google.com
@@ -266,6 +267,7 @@ domain_suffix_set:
 - smoot.apple.com
 - sora.com
 - spicywriter.com
+- stitch.google.com
 - stitch.withgoogle.com
 - suno.ai
 - suno.com

@@ -10,8 +10,8 @@
 | 来源二文件内去重 | 0 |
 | 来源一无法解析的行 | 0 |
 | 来源二无法解析的行 | 0 |
-| 统一库跨来源重复（保留来源一） | 7858 |
-| 统一库跨来源类型冲突 | 45 |
+| 统一库跨来源重复（保留来源一） | 7853 |
+| 统一库跨来源类型冲突 | 50 |
 | 来源一下载失败文件 | 0 |
 | 来源二缺失分类 | 0 |
 
@@ -65,4 +65,9 @@
 | spotify | `spotify.com.edgesuite.net` | DOMAIN / DOMAIN-SUFFIX | DOMAIN-SUFFIX(quixoticheart); DOMAIN(blackmatrix7) |
 | tiktok | `musical.ly` | DOMAIN-KEYWORD / DOMAIN-SUFFIX | DOMAIN-SUFFIX(quixoticheart); DOMAIN-KEYWORD(blackmatrix7) |
 | tiktok | `p16-tiktokcdn-com.akamaized.net` | DOMAIN / DOMAIN-SUFFIX | DOMAIN-SUFFIX(quixoticheart); DOMAIN(blackmatrix7) |
+| youtube | `wide-youtube.l.google.com` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
+| youtube | `youtube-ui.l.google.com` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
+| youtube | `youtube.googleapis.com` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
+| youtube | `youtubeembeddedplayer.googleapis.com` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
+| youtube | `youtubei.googleapis.com` | DOMAIN / DOMAIN-SUFFIX | DOMAIN(quixoticheart); DOMAIN-SUFFIX(blackmatrix7) |
 | youtube | `youtube` | DOMAIN-KEYWORD / DOMAIN-SUFFIX | DOMAIN-SUFFIX(quixoticheart); DOMAIN-KEYWORD(blackmatrix7) |

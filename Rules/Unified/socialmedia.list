@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: socialmedia
 # 合并来源: QuixoticHeart/rule-set socialmedia
 # 说明: 国外社交媒体规则集合
-# 规则数: 863
+# 规则数: 864
 # 目标: socialmedia
 DOMAIN,api.imem.app
 # 目标: socialmedia
@@ -20,6 +20,8 @@ DOMAIN,hammerandchisel.ssl.zendesk.com
 DOMAIN,licdn.cn.cdn20.com
 # 目标: socialmedia
 DOMAIN,linkedin.sc.omtrdc.net
+# 目标: socialmedia
+DOMAIN,o30969.ingest.us.sentry.io
 # 目标: socialmedia
 DOMAIN-SUFFIX,9ineverse.com
 # 目标: socialmedia
