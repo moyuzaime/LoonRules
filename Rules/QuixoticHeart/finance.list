@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/finance.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/finance.list
 # 说明: 金融服务
-# 规则数: 1272
+# 规则数: 1273
 # 目标: finance
 DOMAIN,standchartbank.sc.omtrdc.net
 # 目标: finance
@@ -2446,6 +2446,8 @@ DOMAIN-SUFFIX,visb.org
 DOMAIN-SUFFIX,vlb100.ru
 # 目标: finance
 DOMAIN-SUFFIX,vlbb.ru
+# 目标: finance
+DOMAIN-SUFFIX,vneshtbank.ru
 # 目标: finance
 DOMAIN-SUFFIX,vtb-direct.com
 # 目标: finance

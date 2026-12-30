@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/crypto.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/crypto.list
 # 说明: 加密货币相关规则
-# 规则数: 423
+# 规则数: 424
 # 目标: crypto
 DOMAIN,bybit-exchange.github.io
 # 目标: crypto
@@ -606,6 +606,8 @@ DOMAIN-SUFFIX,mocortech.com
 DOMAIN-SUFFIX,myetherwallet.com
 # 目标: crypto
 DOMAIN-SUFFIX,mytokenapi.com
+# 目标: crypto
+DOMAIN-SUFFIX,nano.org
 # 目标: crypto
 DOMAIN-SUFFIX,nansen.ai
 # 目标: crypto

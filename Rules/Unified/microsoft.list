@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: microsoft
 # 合并来源: QuixoticHeart/rule-set microsoft; blackmatrix7/ios_rule_script Microsoft
 # 说明: Microsoft 微软服务
-# 规则数: 779
+# 规则数: 781
 # 目标: microsoft
 DOMAIN,aurora-customization-usw2.lithium.com
 # 目标: microsoft
@@ -214,6 +214,8 @@ DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 # 目标: microsoft
 DOMAIN-SUFFIX,azurecr.cn
+# 目标: microsoft
+DOMAIN-SUFFIX,azurecr.io
 # 目标: microsoft
 DOMAIN-SUFFIX,azuredatabricks.net
 # 目标: microsoft
@@ -512,6 +514,8 @@ DOMAIN-SUFFIX,imaginecup.pl
 DOMAIN-SUFFIX,ingads.com
 # 目标: microsoft
 DOMAIN-SUFFIX,insiderdevtour.com
+# 目标: microsoft
+DOMAIN-SUFFIX,int-azure-api.net
 # 目标: microsoft
 DOMAIN-SUFFIX,internetexplorer.co
 # 目标: microsoft
@@ -1211,6 +1215,8 @@ DOMAIN-SUFFIX,windows
 # 目标: microsoft
 DOMAIN-SUFFIX,windows-int.net
 # 目标: microsoft
+DOMAIN-SUFFIX,windows-ppe.net
+# 目标: microsoft
 DOMAIN-SUFFIX,windows.com
 # 目标: microsoft
 DOMAIN-SUFFIX,windows.net
@@ -1530,8 +1536,6 @@ DOMAIN-SUFFIX,unity3dcloud.cn
 DOMAIN-SUFFIX,uservoice.com
 # 目标: microsoft
 DOMAIN-SUFFIX,vip5.afdorigin-prod-am02.afdogw.com
-# 目标: microsoft
-DOMAIN-SUFFIX,windows-ppe.net
 # 目标: microsoft
 DOMAIN-SUFFIX,windowslive.cn
 # 目标: microsoft

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/google.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/google.list
 # 说明: Google 谷歌服务
-# 规则数: 7564
+# 规则数: 7565
 # 目标: google
 DOMAIN,apps5.oingo.com
 # 目标: google
@@ -534,6 +534,8 @@ DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 # 目标: google
 DOMAIN-SUFFIX,google.ae
+# 目标: google
+DOMAIN-SUFFIX,google.ai
 # 目标: google
 DOMAIN-SUFFIX,google.al
 # 目标: google

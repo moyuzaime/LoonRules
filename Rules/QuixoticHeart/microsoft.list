@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/microsoft.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/microsoft.list
 # 说明: Microsoft 微软服务
-# 规则数: 642
+# 规则数: 645
 # 目标: microsoft
 DOMAIN,aurora-customization-usw2.lithium.com
 # 目标: microsoft
@@ -214,6 +214,8 @@ DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 # 目标: microsoft
 DOMAIN-SUFFIX,azurecr.cn
+# 目标: microsoft
+DOMAIN-SUFFIX,azurecr.io
 # 目标: microsoft
 DOMAIN-SUFFIX,azuredatabricks.net
 # 目标: microsoft
@@ -512,6 +514,8 @@ DOMAIN-SUFFIX,imaginecup.pl
 DOMAIN-SUFFIX,ingads.com
 # 目标: microsoft
 DOMAIN-SUFFIX,insiderdevtour.com
+# 目标: microsoft
+DOMAIN-SUFFIX,int-azure-api.net
 # 目标: microsoft
 DOMAIN-SUFFIX,internetexplorer.co
 # 目标: microsoft
@@ -1210,6 +1214,8 @@ DOMAIN-SUFFIX,what-fan.net
 DOMAIN-SUFFIX,windows
 # 目标: microsoft
 DOMAIN-SUFFIX,windows-int.net
+# 目标: microsoft
+DOMAIN-SUFFIX,windows-ppe.net
 # 目标: microsoft
 DOMAIN-SUFFIX,windows.com
 # 目标: microsoft

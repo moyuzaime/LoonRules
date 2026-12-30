@@ -1,9 +1,11 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/hbo.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/hbo.list
 # 说明: HBO 视频流媒体平台
-# 规则数: 65
+# 规则数: 66
 # 目标: hbo
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/hbo.list
+domain_set:
+- d1mgq2hv32qvw2.cloudfront.net
 domain_suffix_set:
 - beforeigners.com
 - brightline.tv

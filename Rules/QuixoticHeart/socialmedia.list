@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/socialmedia.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/socialmedia.list
 # 说明: 国外社交媒体规则集合
-# 规则数: 864
+# 规则数: 866
 # 目标: socialmedia
 DOMAIN,api.imem.app
 # 目标: socialmedia
@@ -48,6 +48,8 @@ DOMAIN-SUFFIX,advancediddetection.com
 DOMAIN-SUFFIX,airhorn.solutions
 # 目标: socialmedia
 DOMAIN-SUFFIX,airhornbot.com
+# 目标: socialmedia
+DOMAIN-SUFFIX,alive.bar
 # 目标: socialmedia
 DOMAIN-SUFFIX,apiok.ru
 # 目标: socialmedia
@@ -1290,6 +1292,8 @@ DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
 # 目标: socialmedia
 DOMAIN-SUFFIX,usercontent.dev
+# 目标: socialmedia
+DOMAIN-SUFFIX,utopia.cool
 # 目标: socialmedia
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 # 目标: socialmedia

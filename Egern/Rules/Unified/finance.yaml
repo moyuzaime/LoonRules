@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: finance
 # 合并来源: QuixoticHeart/rule-set finance
 # 说明: 金融服务
-# 规则数: 1272
+# 规则数: 1273
 # 目标: finance
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/finance.list
 domain_set:
@@ -1228,6 +1228,7 @@ domain_suffix_set:
 - visb.org
 - vlb100.ru
 - vlbb.ru
+- vneshtbank.ru
 - vtb-direct.com
 - vtb-grants.fut.ru
 - vtb.com

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: cn
 # 合并来源: QuixoticHeart/rule-set cn
 # 说明: 中国大陆域名
-# 规则数: 105982
+# 规则数: 105983
 # 目标: cn
 DOMAIN-SUFFIX,0.xn--czrs0t
 # 目标: cn
@@ -70485,7 +70485,11 @@ DOMAIN-SUFFIX,ginwa.com
 # 目标: cn
 DOMAIN-SUFFIX,ginza7.win
 # 目标: cn
+DOMAIN-SUFFIX,gio.ren
+# 目标: cn
 DOMAIN-SUFFIX,gioccc.com
+# 目标: cn
+DOMAIN-SUFFIX,giocdn.com
 # 目标: cn
 DOMAIN-SUFFIX,gionee.com
 # 目标: cn
@@ -159692,8 +159696,6 @@ DOMAIN-SUFFIX,starpainters.net
 DOMAIN-SUFFIX,starpiao.com
 # 目标: cn
 DOMAIN-SUFFIX,starplaylet.com
-# 目标: cn
-DOMAIN-SUFFIX,starrails.com
 # 目标: cn
 DOMAIN-SUFFIX,starrevs.com
 # 目标: cn

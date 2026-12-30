@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/google.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/google.list
 # 说明: Google 谷歌服务
-# 规则数: 7564
+# 规则数: 7565
 # 目标: google
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/google.list
 no_resolve: true
@@ -273,6 +273,7 @@ domain_suffix_set:
 - google-syndication.com
 - google.ad
 - google.ae
+- google.ai
 - google.al
 - google.am
 - google.as

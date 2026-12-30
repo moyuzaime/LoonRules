@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 27037
+# 规则数: 27049
 # 目标: proxy
 DOMAIN,1l-hit.mail.ru:@ads
 # 目标: proxy
@@ -28,6 +28,8 @@ DOMAIN,adeventtracker.spotify.com:@ads
 DOMAIN,adfstat.yandex.ru:@ads
 # 目标: proxy
 DOMAIN,adobeereg.com
+# 目标: proxy
+DOMAIN,ads-api.twitter.com:@ads
 # 目标: proxy
 DOMAIN,ads-gate.wildberries.ru:@ads
 # 目标: proxy
@@ -211,8 +213,6 @@ DOMAIN,databank.worldbank.org
 # 目标: proxy
 DOMAIN,datarouter.apps.netherrealm.com
 # 目标: proxy
-DOMAIN,dc.applicationinsights.azure.com:@telemetry
-# 目标: proxy
 DOMAIN,dc.services.visualstudio.com:@telemetry
 # 目标: proxy
 DOMAIN,deribit.cdn.prismic.io
@@ -270,8 +270,6 @@ DOMAIN,licdn.cn.cdn20.com
 DOMAIN,link.theplatform.com
 # 目标: proxy
 DOMAIN,live-patreon-marketing.pantheonsite.io
-# 目标: proxy
-DOMAIN,live.applicationinsights.azure.com:@telemetry
 # 目标: proxy
 DOMAIN,log.strm.yandex.ru:@ads
 # 目标: proxy
@@ -460,6 +458,10 @@ DOMAIN,stats.rustore.ru:@ads
 DOMAIN,stats.telega.info:@ads
 # 目标: proxy
 DOMAIN,stats.vk-portal.net:@ads
+# 目标: proxy
+DOMAIN,stats.wordpress.com:@telemetry
+# 目标: proxy
+DOMAIN,stats.wp.com:@telemetry
 # 目标: proxy
 DOMAIN,store.ui.com.cn
 # 目标: proxy
@@ -20435,6 +20437,8 @@ DOMAIN-SUFFIX,getsafety.com
 # 目标: proxy
 DOMAIN-SUFFIX,getscorecash.com
 # 目标: proxy
+DOMAIN-SUFFIX,getsentry.com
+# 目标: proxy
 DOMAIN-SUFFIX,getsession.org
 # 目标: proxy
 DOMAIN-SUFFIX,getsexgames.com
@@ -25562,6 +25566,8 @@ DOMAIN-SUFFIX,institut-tibetain.org
 DOMAIN-SUFFIX,instituteofwar.org
 # 目标: proxy
 DOMAIN-SUFFIX,insuyo.xyz
+# 目标: proxy
+DOMAIN-SUFFIX,int-azure-api.net
 # 目标: proxy
 DOMAIN-SUFFIX,intagram.com
 # 目标: proxy
@@ -33289,6 +33295,8 @@ DOMAIN-SUFFIX,namu.wiki
 # 目标: proxy
 DOMAIN-SUFFIX,nan-net.com
 # 目标: proxy
+DOMAIN-SUFFIX,nano.org
+# 目标: proxy
 DOMAIN-SUFFIX,nanopool.org
 # 目标: proxy
 DOMAIN-SUFFIX,nansen.ai
@@ -39971,6 +39979,8 @@ DOMAIN-SUFFIX,registerhulu.com
 # 目标: proxy
 DOMAIN-SUFFIX,registeridm.com
 # 目标: proxy
+DOMAIN-SUFFIX,regprivate.ru
+# 目标: proxy
 DOMAIN-SUFFIX,reimu.net
 # 目标: proxy
 DOMAIN-SUFFIX,reiporno.com
@@ -41416,6 +41426,12 @@ DOMAIN-SUFFIX,sensualgirls.org
 DOMAIN-SUFFIX,sensualmothers.com
 # 目标: proxy
 DOMAIN-SUFFIX,sensueel.net
+# 目标: proxy
+DOMAIN-SUFFIX,sentry-cdn.com
+# 目标: proxy
+DOMAIN-SUFFIX,sentry.dev
+# 目标: proxy
+DOMAIN-SUFFIX,sentry.io
 # 目标: proxy
 DOMAIN-SUFFIX,senzuritv.net
 # 目标: proxy
@@ -43760,6 +43776,8 @@ DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starp2p.com
 # 目标: proxy
 DOMAIN-SUFFIX,starplus.com
+# 目标: proxy
+DOMAIN-SUFFIX,starrails.com
 # 目标: proxy
 DOMAIN-SUFFIX,starship-ent.com
 # 目标: proxy
@@ -47649,6 +47667,8 @@ DOMAIN-SUFFIX,usvimosquitoproject.com
 # 目标: proxy
 DOMAIN-SUFFIX,utdstc.com
 # 目标: proxy
+DOMAIN-SUFFIX,utopia.cool
+# 目标: proxy
 DOMAIN-SUFFIX,utopianpal.com
 # 目标: proxy
 DOMAIN-SUFFIX,uug22.com
@@ -49078,6 +49098,8 @@ DOMAIN-SUFFIX,vmwservices.com
 DOMAIN-SUFFIX,vmwxw.com
 # 目标: proxy
 DOMAIN-SUFFIX,vnanchoi.ca
+# 目标: proxy
+DOMAIN-SUFFIX,vneshtbank.ru
 # 目标: proxy
 DOMAIN-SUFFIX,vnet.link
 # 目标: proxy
@@ -50612,6 +50634,8 @@ DOMAIN-SUFFIX,wilsoncenter.org
 DOMAIN-SUFFIX,wimpmusic.com
 # 目标: proxy
 DOMAIN-SUFFIX,windows-int.net
+# 目标: proxy
+DOMAIN-SUFFIX,windows-ppe.net
 # 目标: proxy
 DOMAIN-SUFFIX,windows.com
 # 目标: proxy

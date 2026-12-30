@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/socialmedia.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/socialmedia.list
 # 说明: 国外社交媒体规则集合
-# 规则数: 864
+# 规则数: 866
 # 目标: socialmedia
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/socialmedia.list
 no_resolve: true
@@ -30,6 +30,7 @@ domain_suffix_set:
 - advancediddetection.com
 - airhorn.solutions
 - airhornbot.com
+- alive.bar
 - apiok.ru
 - askfacebook.net
 - askfacebook.org
@@ -651,6 +652,7 @@ domain_suffix_set:
 - userapi.com
 - userapi.ru
 - usercontent.dev
+- utopia.cool
 - viewpointsfromfacebook.com
 - vine.co
 - vk-analytics.ru

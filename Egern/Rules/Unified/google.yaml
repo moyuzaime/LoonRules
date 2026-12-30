@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: google
 # 合并来源: QuixoticHeart/rule-set google; blackmatrix7/ios_rule_script Google
 # 说明: Google 谷歌服务
-# 规则数: 7650
+# 规则数: 7651
 # 目标: google
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/google.list
 domain_set:
@@ -273,6 +273,7 @@ domain_suffix_set:
 - google-syndication.com
 - google.ad
 - google.ae
+- google.ai
 - google.al
 - google.am
 - google.as

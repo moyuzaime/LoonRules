@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 30019
+# 规则数: 30031
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/proxy.list
 domain_set:
@@ -18,6 +18,7 @@ domain_set:
 - 'adeventtracker.spotify.com:@ads'
 - 'adfstat.yandex.ru:@ads'
 - adobeereg.com
+- 'ads-api.twitter.com:@ads'
 - 'ads-gate.wildberries.ru:@ads'
 - 'ads-img.mozilla.org:@ads'
 - 'ads-integration.rustore.ru:@ads'
@@ -109,7 +110,6 @@ domain_set:
 - crl.versign.net
 - databank.worldbank.org
 - datarouter.apps.netherrealm.com
-- 'dc.applicationinsights.azure.com:@telemetry'
 - 'dc.services.visualstudio.com:@telemetry'
 - deribit.cdn.prismic.io
 - deutschewelle.h-cdn.com
@@ -139,7 +139,6 @@ domain_set:
 - licdn.cn.cdn20.com
 - link.theplatform.com
 - live-patreon-marketing.pantheonsite.io
-- 'live.applicationinsights.azure.com:@telemetry'
 - 'log.strm.yandex.ru:@ads'
 - 'loyalnost-adv.ozon.ru:@ads'
 - 'marketing-info.wildberries.ru:@ads'
@@ -234,6 +233,8 @@ domain_set:
 - 'stats.rustore.ru:@ads'
 - 'stats.telega.info:@ads'
 - 'stats.vk-portal.net:@ads'
+- 'stats.wordpress.com:@telemetry'
+- 'stats.wp.com:@telemetry'
 - store.ui.com.cn
 - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 - supercell.helpshift.com
@@ -10231,6 +10232,7 @@ domain_suffix_set:
 - getprintersupports.com
 - getsafety.com
 - getscorecash.com
+- getsentry.com
 - getsession.org
 - getsexgames.com
 - getsync.com
@@ -12795,6 +12797,7 @@ domain_suffix_set:
 - institut-tibetain.org
 - instituteofwar.org
 - insuyo.xyz
+- int-azure-api.net
 - intagram.com
 - intagrm.com
 - intc.com
@@ -16658,6 +16661,7 @@ domain_suffix_set:
 - namethatpornad.com
 - namu.wiki
 - nan-net.com
+- nano.org
 - nanopool.org
 - nansen.ai
 - nantobank.co.jp
@@ -19999,6 +20003,7 @@ domain_suffix_set:
 - regiongold.com
 - registerhulu.com
 - registeridm.com
+- regprivate.ru
 - reimu.net
 - reiporno.com
 - relateiq.com
@@ -20722,6 +20727,9 @@ domain_suffix_set:
 - sensualgirls.org
 - sensualmothers.com
 - sensueel.net
+- sentry-cdn.com
+- sentry.dev
+- sentry.io
 - senzuritv.net
 - seo-dash.net
 - seodirector.ai
@@ -21894,6 +21902,7 @@ domain_suffix_set:
 - starott.com
 - starp2p.com
 - starplus.com
+- starrails.com
 - starship-ent.com
 - starsze.icu
 - start.com
@@ -23838,6 +23847,7 @@ domain_suffix_set:
 - usvimosquito.com
 - usvimosquitoproject.com
 - utdstc.com
+- utopia.cool
 - utopianpal.com
 - uug22.com
 - uug23.com
@@ -24553,6 +24563,7 @@ domain_suffix_set:
 - vmwservices.com
 - vmwxw.com
 - vnanchoi.ca
+- vneshtbank.ru
 - vnet.link
 - vnware.net
 - voa.gov
@@ -25320,6 +25331,7 @@ domain_suffix_set:
 - wilsoncenter.org
 - wimpmusic.com
 - windows-int.net
+- windows-ppe.net
 - windows.com
 - windows.net
 - windows.nl

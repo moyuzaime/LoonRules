@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: ai
 # 合并来源: QuixoticHeart/rule-set ai
 # 说明: AI 规则集合
-# 规则数: 295
+# 规则数: 296
 # 目标: ai
 DOMAIN,aicode.clients.google.com
 # 目标: ai
@@ -348,6 +348,8 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 # 目标: ai
 DOMAIN-SUFFIX,githubcopilot.com
+# 目标: ai
+DOMAIN-SUFFIX,google.ai
 # 目标: ai
 DOMAIN-SUFFIX,grazie.ai
 # 目标: ai

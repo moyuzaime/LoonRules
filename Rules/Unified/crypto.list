@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: crypto
 # 合并来源: QuixoticHeart/rule-set crypto; blackmatrix7/ios_rule_script Crypto
 # 说明: 加密货币相关规则
-# 规则数: 424
+# 规则数: 425
 # 目标: crypto
 DOMAIN,bybit-exchange.github.io
 # 目标: crypto
@@ -606,6 +606,8 @@ DOMAIN-SUFFIX,mocortech.com
 DOMAIN-SUFFIX,myetherwallet.com
 # 目标: crypto
 DOMAIN-SUFFIX,mytokenapi.com
+# 目标: crypto
+DOMAIN-SUFFIX,nano.org
 # 目标: crypto
 DOMAIN-SUFFIX,nansen.ai
 # 目标: crypto

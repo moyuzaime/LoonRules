@@ -1,9 +1,11 @@
 # 统一规则库 | 分类: hbo
 # 合并来源: QuixoticHeart/rule-set hbo; blackmatrix7/ios_rule_script HBO
 # 说明: HBO 视频流媒体平台
-# 规则数: 92
+# 规则数: 93
 # 目标: hbo
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/hbo.list
+domain_set:
+- d1mgq2hv32qvw2.cloudfront.net
 domain_suffix_set:
 - beforeigners.com
 - brightline.tv
