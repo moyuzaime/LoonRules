@@ -1,181 +1,29 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 27049
-# 目标: proxy
-DOMAIN,1l-hit.mail.ru:@ads
-# 目标: proxy
-DOMAIN,1l-hit.vkplay.ru:@ads
+# 规则数: 26889
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 # 目标: proxy
-DOMAIN,ad-channel.diwodiwo.xyz:@ads
-# 目标: proxy
-DOMAIN,ad-display.diwodiwo.xyz:@ads
-# 目标: proxy
-DOMAIN,ad.ozone.ru:@ads
-# 目标: proxy
-DOMAIN,ad4.mail.ru:@ads
-# 目标: proxy
-DOMAIN,adblogger.vk.com:@ads
-# 目标: proxy
-DOMAIN,adblogger.vk.ru:@ads
-# 目标: proxy
-DOMAIN,adeventtracker.spotify.com:@ads
-# 目标: proxy
-DOMAIN,adfstat.yandex.ru:@ads
-# 目标: proxy
 DOMAIN,adobeereg.com
-# 目标: proxy
-DOMAIN,ads-api.twitter.com:@ads
-# 目标: proxy
-DOMAIN,ads-gate.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,ads-img.mozilla.org:@ads
-# 目标: proxy
-DOMAIN,ads-integration.rustore.ru:@ads
-# 目标: proxy
-DOMAIN,ads-media.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,ads.dahlmessenger.com:@ads
-# 目标: proxy
-DOMAIN,ads.icq.com:@ads
-# 目标: proxy
-DOMAIN,ads.mozilla.org:@ads
-# 目标: proxy
-DOMAIN,ads.rustore.ru:@ads
-# 目标: proxy
-DOMAIN,ads.vk.com:@ads
-# 目标: proxy
-DOMAIN,ads.vk.ru:@ads
-# 目标: proxy
-DOMAIN,ads.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,ads.yandex.com:@ads
-# 目标: proxy
-DOMAIN,ads.yango.com:@ads
-# 目标: proxy
-DOMAIN,adsapp.dahlmessenger.com:@ads
-# 目标: proxy
-DOMAIN,adsapp.stage.telega.info:@ads
-# 目标: proxy
-DOMAIN,adsapp.telega.info:@ads
-# 目标: proxy
-DOMAIN,adsdk.yandex.ru:@ads
-# 目标: proxy
-DOMAIN,adstudio-assets.scdn.co:@ads
-# 目标: proxy
-DOMAIN,adv.ozon.ru:@ads
-# 目标: proxy
-DOMAIN,adv.rustore.ru:@ads
-# 目标: proxy
-DOMAIN,adv.vk.ru:@ads
-# 目标: proxy
-DOMAIN,advert-api-sandbox.wb.ru:@ads
-# 目标: proxy
-DOMAIN,advert-api-sandbox.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,advert-api.wb.ru:@ads
-# 目标: proxy
-DOMAIN,advert-api.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,advert-media-api.wb.ru:@ads
-# 目标: proxy
-DOMAIN,advert-media-api.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,advk.vk.ru:@ads
 # 目标: proxy
 DOMAIN,agb9r0ad.qllfkl.com
 # 目标: proxy
-DOMAIN,agency-adv.ozon.ru:@ads
-# 目标: proxy
-DOMAIN,alt-r.my.com:@ads
-# 目标: proxy
-DOMAIN,alt1-mtalk.google.com:@!cn
-# 目标: proxy
-DOMAIN,alt2-mtalk.google.com:@!cn
-# 目标: proxy
-DOMAIN,alt3-mtalk.google.com:@!cn
-# 目标: proxy
-DOMAIN,alt4-mtalk.google.com:@!cn
-# 目标: proxy
-DOMAIN,alt5-mtalk.google.com:@!cn
-# 目标: proxy
-DOMAIN,alt6-mtalk.google.com:@!cn
-# 目标: proxy
-DOMAIN,amc.yandex.ru:@ads
-# 目标: proxy
-DOMAIN,an.mail.ru:@ads
-# 目标: proxy
-DOMAIN,analytics-adv.ozon.ru:@ads
-# 目标: proxy
-DOMAIN,analytics-stage.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,analytics.google.com:@ads
-# 目标: proxy
-DOMAIN,analytics.mobile.yandex.net:@ads
-# 目标: proxy
-DOMAIN,analytics.vk.ru:@ads
-# 目标: proxy
-DOMAIN,analytics.wildberries.ru:@ads
-# 目标: proxy
 DOMAIN,angle.com.tw
-# 目标: proxy
-DOMAIN,api-eu.carrotquest.app:@ads
-# 目标: proxy
-DOMAIN,api-eu.carrotquest.io:@ads
-# 目标: proxy
-DOMAIN,api-js.mindbox.ru:@ads
 # 目标: proxy
 DOMAIN,api-p.videomarket.jp
 # 目标: proxy
-DOMAIN,api-ru.carrotquest.app:@ads
-# 目标: proxy
-DOMAIN,api-ru.carrotquest.io:@ads
-# 目标: proxy
-DOMAIN,api-ru.mindbox.cloud:@ads
-# 目标: proxy
-DOMAIN,api-secure.carrotquest.app:@ads
-# 目标: proxy
-DOMAIN,api-secure.carrottrack.app:@ads
-# 目标: proxy
-DOMAIN,api-staging.mindbox.ru:@ads
-# 目标: proxy
-DOMAIN,api.carrotquest.app:@ads
-# 目标: proxy
-DOMAIN,api.carrotquest.io:@ads
-# 目标: proxy
-DOMAIN,api.carrottrack.app:@ads
-# 目标: proxy
-DOMAIN,api.dashly.app:@ads
-# 目标: proxy
-DOMAIN,api.dashlytrack.app:@ads
-# 目标: proxy
-DOMAIN,api.mindbox.cloud:@ads
-# 目标: proxy
-DOMAIN,api.mindbox.ru:@ads
-# 目标: proxy
 DOMAIN,aurora-customization-usw2.lithium.com
-# 目标: proxy
-DOMAIN,b2.mail.ru:@ads
 # 目标: proxy
 DOMAIN,bbs.boingboing.net
 # 目标: proxy
 DOMAIN,beck-online.beck.de
 # 目标: proxy
-DOMAIN,beginners-adv.ozon.ru:@ads
-# 目标: proxy
 DOMAIN,blizzard.nefficient.co.kr
 # 目标: proxy
-DOMAIN,bloodhound.spotify.com:@ads
-# 目标: proxy
 DOMAIN,board.zash.run.place
-# 目标: proxy
-DOMAIN,browser-intake-datadoghq.com:@ads
-# 目标: proxy
-DOMAIN,bs.mail.ru:@ads
 # 目标: proxy
 DOMAIN,bybit.ada.support
 # 目标: proxy
@@ -191,19 +39,7 @@ DOMAIN,cdn.js7k.com
 # 目标: proxy
 DOMAIN,cisco.evergage.com
 # 目标: proxy
-DOMAIN,clck.yandex.com:@ads
-# 目标: proxy
-DOMAIN,clck.yandex.net:@ads
-# 目标: proxy
-DOMAIN,clck.yango.com:@ads
-# 目标: proxy
-DOMAIN,click.rustore.ru:@ads
-# 目标: proxy
 DOMAIN,community.oneplus.com
-# 目标: proxy
-DOMAIN,copilot-telemetry-service.githubusercontent.com:@telemetry
-# 目标: proxy
-DOMAIN,copilot-telemetry.githubusercontent.com:@telemetry
 # 目标: proxy
 DOMAIN,courses.myecnu.org
 # 目标: proxy
@@ -213,13 +49,9 @@ DOMAIN,databank.worldbank.org
 # 目标: proxy
 DOMAIN,datarouter.apps.netherrealm.com
 # 目标: proxy
-DOMAIN,dc.services.visualstudio.com:@telemetry
-# 目标: proxy
 DOMAIN,deribit.cdn.prismic.io
 # 目标: proxy
 DOMAIN,deutschewelle.h-cdn.com
-# 目标: proxy
-DOMAIN,disney.my.sentry.io:@ads
 # 目标: proxy
 DOMAIN,dl.begellhouse.com
 # 目标: proxy
@@ -229,10 +61,6 @@ DOMAIN,f3b7q2p3.ssl.hwcdn.net
 # 目标: proxy
 DOMAIN,faronics.kayako.com
 # 目标: proxy
-DOMAIN,firebaselogging-pa.googleapis.com:@telemetry
-# 目标: proxy
-DOMAIN,firebaselogging.googleapis.com:@telemetry
-# 目标: proxy
 DOMAIN,firstsearch.oclc.org
 # 目标: proxy
 DOMAIN,github-api.arkoselabs.com
@@ -240,8 +68,6 @@ DOMAIN,github-api.arkoselabs.com
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 # 目标: proxy
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
-# 目标: proxy
-DOMAIN,google-analytics-suite.ozon.ru:@ads
 # 目标: proxy
 DOMAIN,hb4bbbbb.pmhcjk.com
 # 目标: proxy
@@ -251,7 +77,7 @@ DOMAIN,holoxx.f5.si
 # 目标: proxy
 DOMAIN,hpstore.corpmerchandise.com
 # 目标: proxy
-DOMAIN,http-intake.logs.us5.datadoghq.com:@telemetry
+DOMAIN,http-intake.logs.us5.datadoghq.com
 # 目标: proxy
 DOMAIN,hub.slarker.me
 # 目标: proxy
@@ -259,41 +85,17 @@ DOMAIN,i.jeded.com
 # 目标: proxy
 DOMAIN,imperial.insendi.com
 # 目标: proxy
-DOMAIN,incoming-telemetry.thunderbird.net:@telemetry
-# 目标: proxy
-DOMAIN,incoming.telemetry.mozilla.org:@telemetry
-# 目标: proxy
-DOMAIN,informer.yandex.ru:@ads
-# 目标: proxy
 DOMAIN,licdn.cn.cdn20.com
 # 目标: proxy
 DOMAIN,link.theplatform.com
 # 目标: proxy
 DOMAIN,live-patreon-marketing.pantheonsite.io
 # 目标: proxy
-DOMAIN,log.strm.yandex.ru:@ads
-# 目标: proxy
-DOMAIN,loyalnost-adv.ozon.ru:@ads
-# 目标: proxy
-DOMAIN,marketing-info.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,marketplace-sentry.wb.ru:@ads
-# 目标: proxy
-DOMAIN,mc.yandex.com:@ads
-# 目标: proxy
-DOMAIN,mc.yandex.net:@ads
-# 目标: proxy
-DOMAIN,mc.yango.com:@ads
-# 目标: proxy
 DOMAIN,medone-education.thieme.com
-# 目标: proxy
-DOMAIN,mtalk.google.com:@!cn
 # 目标: proxy
 DOMAIN,muse.jhu.edu
 # 目标: proxy
 DOMAIN,nbbb1bb7.pmhcjk.com
-# 目标: proxy
-DOMAIN,new-adv.ozon.ru:@ads
 # 目标: proxy
 DOMAIN,ntp.time.nl
 # 目标: proxy
@@ -323,71 +125,23 @@ DOMAIN,ntppool1.time.nl
 # 目标: proxy
 DOMAIN,ntppool2.time.nl
 # 目标: proxy
-DOMAIN,o1158394.ingest.us.sentry.io:@telemetry
-# 目标: proxy
-DOMAIN,o207216.ingest.sentry.io:@ads
-# 目标: proxy
-DOMAIN,o207216.ingest.us.sentry.io:@ads
-# 目标: proxy
-DOMAIN,o30969.ingest.us.sentry.io:@ads
-# 目标: proxy
-DOMAIN,o33249.ingest.sentry.io:@ads
-# 目标: proxy
-DOMAIN,o33249.ingest.us.sentry.io:@ads
-# 目标: proxy
-DOMAIN,o4504926511693824.ingest.sentry.io:@ads
-# 目标: proxy
 DOMAIN,ood.opsource.net
 # 目标: proxy
-DOMAIN,openai.qualtrics.com:@ads
-# 目标: proxy
 DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
-# 目标: proxy
-DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com:@!cn
-# 目标: proxy
-DOMAIN,p16-tiktokcdn-com.akamaized.net:@!cn
-# 目标: proxy
-DOMAIN,pixel.rustore.ru:@ads
-# 目标: proxy
-DOMAIN,pixel.yandex.com:@ads
-# 目标: proxy
-DOMAIN,prodvizhenie-adv.ozon.ru:@ads
 # 目标: proxy
 DOMAIN,public-us-pingsx.api.clonoth.com
 # 目标: proxy
 DOMAIN,q676790b.pmhcjk.com
 # 目标: proxy
-DOMAIN,questions-adv.ozon.ru:@ads
-# 目标: proxy
-DOMAIN,r0.mail.ru:@ads
-# 目标: proxy
-DOMAIN,r0.mradx.net:@ads
-# 目标: proxy
-DOMAIN,r1.mail.ru:@ads
-# 目标: proxy
-DOMAIN,reklama.mail.ru:@ads
-# 目标: proxy
-DOMAIN,report.ap.yandex-net.ru:@ads
-# 目标: proxy
 DOMAIN,rink.hockeyapp.net
 # 目标: proxy
 DOMAIN,roovza-launches.appsflyersdk.com
 # 目标: proxy
-DOMAIN,roovza-launches.appsflyersdk.com:@!cn
-# 目标: proxy
 DOMAIN,roovza.inapps.appsflyersdk.com
-# 目标: proxy
-DOMAIN,roovza.inapps.appsflyersdk.com:@!cn
 # 目标: proxy
 DOMAIN,roovza.launches.appsflyersdk.com
 # 目标: proxy
-DOMAIN,roovza.launches.appsflyersdk.com:@!cn
-# 目标: proxy
 DOMAIN,roovza.skadsdk.appsflyersdk.com
-# 目标: proxy
-DOMAIN,roovza.skadsdk.appsflyersdk.com:@!cn
-# 目标: proxy
-DOMAIN,rs.mail.ru:@ads
 # 目标: proxy
 DOMAIN,rss.4040940.xyz
 # 目标: proxy
@@ -417,61 +171,11 @@ DOMAIN,rsshub.umzzz.com
 # 目标: proxy
 DOMAIN,rsshub2.asailor.org
 # 目标: proxy
-DOMAIN,rt.services.visualstudio.com:@telemetry
-# 目标: proxy
-DOMAIN,sentry-ng.g.smailru.net:@ads
-# 目标: proxy
-DOMAIN,sentry.dev-my.com:@ads
-# 目标: proxy
-DOMAIN,sentry.dev-my.games:@ads
-# 目标: proxy
-DOMAIN,sentry.hetzner.company:@ads
-# 目标: proxy
-DOMAIN,sentry.iptv.rt.ru:@ads
-# 目标: proxy
-DOMAIN,sentry.mindbox.ru:@ads
-# 目标: proxy
-DOMAIN,sentry.ozon.ru:@ads
-# 目标: proxy
-DOMAIN,sentry.popmechanic.ru:@ads
-# 目标: proxy
-DOMAIN,sentry.ppy.sh:@telemetry
-# 目标: proxy
-DOMAIN,sentry.rustore.ru:@ads
-# 目标: proxy
-DOMAIN,sentry.viqeo.tv:@ads
-# 目标: proxy
-DOMAIN,sentry.wb.ru:@ads
-# 目标: proxy
-DOMAIN,srch-telemeter10.g.smailru.net:@ads
-# 目标: proxy
-DOMAIN,stacks.vk-portal.net:@ads
-# 目标: proxy
-DOMAIN,stats.avito.ru:@ads
-# 目标: proxy
-DOMAIN,stats.dahlmessenger.com:@ads
-# 目标: proxy
-DOMAIN,stats.dev.telega.info:@ads
-# 目标: proxy
-DOMAIN,stats.rustore.ru:@ads
-# 目标: proxy
-DOMAIN,stats.telega.info:@ads
-# 目标: proxy
-DOMAIN,stats.vk-portal.net:@ads
-# 目标: proxy
-DOMAIN,stats.wordpress.com:@telemetry
-# 目标: proxy
-DOMAIN,stats.wp.com:@telemetry
-# 目标: proxy
 DOMAIN,store.ui.com.cn
 # 目标: proxy
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 # 目标: proxy
 DOMAIN,supercell.helpshift.com
-# 目标: proxy
-DOMAIN,t.mail.ru:@ads
-# 目标: proxy
-DOMAIN,target.vk.com:@ads
 # 目标: proxy
 DOMAIN,time.chu.nrc.ca
 # 目标: proxy
@@ -481,39 +185,15 @@ DOMAIN,time.smg.gov.mo
 # 目标: proxy
 DOMAIN,time.ufe.cz
 # 目标: proxy
-DOMAIN,top-staging.mail.ru:@ads
-# 目标: proxy
 DOMAIN,ubisoft.siteintercept.qualtrics.com
 # 目标: proxy
-DOMAIN,visor.sberbank.ru:@ads
-# 目标: proxy
 DOMAIN,vsmarketplacebadge.apphb.com
-# 目标: proxy
-DOMAIN,web-analytics.wildberries.ru:@ads
-# 目标: proxy
-DOMAIN,whiteline.mail.ru:@ads
 # 目标: proxy
 DOMAIN,widgets.stripst.com
 # 目标: proxy
 DOMAIN,wrds-www.wharton.upenn.edu
 # 目标: proxy
 DOMAIN,ws.audioscrobbler.com
-# 目标: proxy
-DOMAIN,xapi.ozon.by:@ads
-# 目标: proxy
-DOMAIN,xapi.ozon.com.by:@ads
-# 目标: proxy
-DOMAIN,xapi.ozon.com.kz:@ads
-# 目标: proxy
-DOMAIN,xapi.ozon.com:@ads
-# 目标: proxy
-DOMAIN,xapi.ozon.kz:@ads
-# 目标: proxy
-DOMAIN,xapi.ozon.ru:@ads
-# 目标: proxy
-DOMAIN,xapi.ozonru.me:@ads
-# 目标: proxy
-DOMAIN,xray.mail.ru:@ads
 # 目标: proxy
 DOMAIN,yacd.haishan.me
 # 目标: proxy

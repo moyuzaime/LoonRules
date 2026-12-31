@@ -6,9 +6,9 @@
 
 | 目录 | 规则集 | 规则条数 |
 | --- | ---: | ---: |
-| `Rules/QuixoticHeart` | 55 | 447469 |
+| `Rules/QuixoticHeart` | 55 | 447370 |
 | `Rules/blackmatrix7` | 689 个分类 / 815 个文件 | 282715 条 + 1330757 域名 |
-| `Rules/Unified` | 713 | 2044184 |
+| `Rules/Unified` | 713 | 2044085 |
 
 ## 统一规则库
 
@@ -55,7 +55,7 @@
 | 37 | [Adidas](Unified/Adidas.list) | 19 | blackmatrix7/ios_rule_script Adidas | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FAdidas.list) |
 | 38 | [Adobe](Unified/Adobe.list) | 137 | blackmatrix7/ios_rule_script Adobe | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FAdobe.list) |
 | 39 | [AdobeActivation](Unified/AdobeActivation.list) | 148 | blackmatrix7/ios_rule_script AdobeActivation | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FAdobeActivation.list) |
-| 40 | [adrules](Unified/adrules.list) | 234042 | QuixoticHeart/rule-set adrules | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2Fadrules.list) |
+| 40 | [adrules](Unified/adrules.list) | 234103 | QuixoticHeart/rule-set adrules | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2Fadrules.list) |
 | 41 | [Advertising](Unified/Advertising.list) | 291662 | blackmatrix7/ios_rule_script Advertising | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FAdvertising.list) |
 | 42 | [AdvertisingLite](Unified/AdvertisingLite.list) | 38255 | blackmatrix7/ios_rule_script AdvertisingLite | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FAdvertisingLite.list) |
 | 43 | [AdvertisingMiTV](Unified/AdvertisingMiTV.list) | 165 | blackmatrix7/ios_rule_script AdvertisingMiTV | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FAdvertisingMiTV.list) |
@@ -531,7 +531,7 @@
 | 513 | [private](Unified/private.list) | 160 | QuixoticHeart/rule-set private | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2Fprivate.list) |
 | 514 | [PrivateTracker](Unified/PrivateTracker.list) | 251 | blackmatrix7/ios_rule_script PrivateTracker | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FPrivateTracker.list) |
 | 515 | [Protonmail](Unified/Protonmail.list) | 5 | blackmatrix7/ios_rule_script Protonmail | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FProtonmail.list) |
-| 516 | [proxy](Unified/proxy.list) | 30031 | QuixoticHeart/rule-set proxy、blackmatrix7/ios_rule_script Proxy | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2Fproxy.list) |
+| 516 | [proxy](Unified/proxy.list) | 29871 | QuixoticHeart/rule-set proxy、blackmatrix7/ios_rule_script Proxy | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2Fproxy.list) |
 | 517 | [ProxyLite](Unified/ProxyLite.list) | 1097 | blackmatrix7/ios_rule_script ProxyLite | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FProxyLite.list) |
 | 518 | [PSBC](Unified/PSBC.list) | 3 | blackmatrix7/ios_rule_script PSBC | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FPSBC.list) |
 | 519 | [Pubmatic](Unified/Pubmatic.list) | 1 | blackmatrix7/ios_rule_script Pubmatic | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FUnified%2FPubmatic.list) |
@@ -735,7 +735,7 @@
 | # | 文件 | 规则数 | 一键导入 |
 | ---: | --- | ---: | --- |
 | 1 | [`abema.list`](QuixoticHeart/abema.list) | 21 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fabema.list) |
-| 2 | [`adrules.list`](QuixoticHeart/adrules.list) | 234042 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fadrules.list) |
+| 2 | [`adrules.list`](QuixoticHeart/adrules.list) | 234103 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fadrules.list) |
 | 3 | [`ai.list`](QuixoticHeart/ai.list) | 296 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fai.list) |
 | 4 | [`apns.list`](QuixoticHeart/apns.list) | 13 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fapns.list) |
 | 5 | [`apple-cn.list`](QuixoticHeart/apple-cn.list) | 169 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fapple-cn.list) |
@@ -778,7 +778,7 @@
 | 42 | [`paypal.list`](QuixoticHeart/paypal.list) | 245 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fpaypal.list) |
 | 43 | [`primevideo.list`](QuixoticHeart/primevideo.list) | 24 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fprimevideo.list) |
 | 44 | [`private.list`](QuixoticHeart/private.list) | 160 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fprivate.list) |
-| 45 | [`proxy.list`](QuixoticHeart/proxy.list) | 27049 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fproxy.list) |
+| 45 | [`proxy.list`](QuixoticHeart/proxy.list) | 26889 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fproxy.list) |
 | 46 | [`socialmedia-cn.list`](QuixoticHeart/socialmedia-cn.list) | 53 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fsocialmedia-cn.list) |
 | 47 | [`socialmedia.list`](QuixoticHeart/socialmedia.list) | 866 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fsocialmedia.list) |
 | 48 | [`speedtest.list`](QuixoticHeart/speedtest.list) | 9749 | [导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FRules%2FQuixoticHeart%2Fspeedtest.list) |

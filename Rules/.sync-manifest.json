@@ -12,13 +12,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/abema.list"
     },
     {
-      "bytes": 12407318,
+      "bytes": 12410427,
       "filename": "",
       "kind": "rules",
       "name": "adrules",
       "path": "Rules/QuixoticHeart/adrules.list",
-      "rules": 234042,
-      "sha256": "e9a0c2775e55554b68cbe2c106792149d00fc3f7f18ac08c3959c0d936c767a6",
+      "rules": 234103,
+      "sha256": "e03d26a7b0a22490487c4e5222913f584c4bf87d34e7e07f159d953f5e76351b",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/adrules.list"
     },
@@ -485,13 +485,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/private.list"
     },
     {
-      "bytes": 1204794,
+      "bytes": 1196912,
       "filename": "",
       "kind": "rules",
       "name": "proxy",
       "path": "Rules/QuixoticHeart/proxy.list",
-      "rules": 27049,
-      "sha256": "89a46182453d9d69e00002cbd904855f065e3089a422db976f9427c302f273cd",
+      "rules": 26889,
+      "sha256": "5d93582bff22332b31d700180a64a8868c3db4052a35f581d19dd60527225666",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list"
     },
@@ -15429,8 +15429,8 @@
         "QuixoticHeart/rule-set adrules"
       ],
       "path": "Rules/Unified/adrules.list",
-      "rules": 234042,
-      "sha256": "f5d4c06e5fc74f93c8d6fa0a20cf69786d866b0305d05b374767d49a5ac2a640"
+      "rules": 234103,
+      "sha256": "2a17792623e2ce353b88cf261ffdaa1bf0309f2e979a159c727b22058b6756a7"
     },
     {
       "name": "ai",
@@ -15929,8 +15929,8 @@
         "blackmatrix7/ios_rule_script Proxy"
       ],
       "path": "Rules/Unified/proxy.list",
-      "rules": 30031,
-      "sha256": "244962a78ed15a0f86e728ef23290f0bcea7ff6e172a30aa881304390c9353e8"
+      "rules": 29871,
+      "sha256": "30e9cb277790dd4276b771509a9569aac7b2e1af52264b13632a44b64a1e13bf"
     },
     {
       "name": "socialmedia-cn",
