@@ -2,7 +2,7 @@
 
 > 输出确定性：内容只随 Loon 规则变化而变化，不写生成时间/耗时，避免定时任务空提交。
 
-- 转换文件数：1596
+- 转换文件数：1597
 - 仅注释模板（无生效规则，仍输出）：4
 - 跳过（完全空文件）：0
 
@@ -10,12 +10,12 @@
 
 | Loon 类型 | 条数 | egern 集合键 |
 |---|---|---|
-| DOMAIN | 150940 | `domain_set` |
-| DOMAIN-SUFFIX | 3358051 | `domain_suffix_set` |
+| DOMAIN | 150957 | `domain_set` |
+| DOMAIN-SUFFIX | 3358060 | `domain_suffix_set` |
 | DOMAIN-KEYWORD | 3330 | `domain_keyword_set` |
 | DOMAIN-WILDCARD | 900 | `domain_wildcard_set` |
 | DOMAIN-REGEX | 0 | `domain_regex_set` |
-| IP-CIDR / IP-CIDR6 | 587268 | `ip_cidr_set` |
+| IP-CIDR / IP-CIDR6 | 588127 | `ip_cidr_set` |
 | IP-ASN | 4088 | 不支持，保留为注释 |
 | PROCESS-NAME | 218 | 不支持，保留为注释 |
 | URL-REGEX | 119 | 不支持，保留为注释 |
@@ -24,7 +24,7 @@
 ## 说明
 
 - 同一集合内按值去重，共去除 123713 条重复。IP 解析行为见下方说明。
-- IP 规则全部带 `no-resolve` 的文件输出 `no_resolve: true`（共 130 个）；
+- IP 规则全部带 `no-resolve` 的文件输出 `no_resolve: true`（共 131 个）；
 - `no-resolve` 与非 `no-resolve` IP 规则混用的文件（107 个）省略该开关，即 egern 中这些规则会执行 DNS 解析后匹配（匹配面比 Loon 略宽）：
 
   - Rules/Unified/360Cloud.list

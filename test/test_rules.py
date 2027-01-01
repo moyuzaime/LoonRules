@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.parse import unquote
 
-from scripts import gen_comparison, loon2egern, sync
+from scripts import gen_comparison, loon2egern, sync, update_chatgpt_voice as voice
 from scripts.rule_files import GROUPS, lists
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,6 +55,20 @@ class PipelineTests(unittest.TestCase):
         table = (self.root / "RULES_COMPARISON.md").read_text(encoding="utf-8")
         self.assertNotIn("empty.list", table)
         self.assertLess(table.index("[a.list]"), table.index("[b.list]"))
+
+    def test_voice_refresh_preserves_rules_and_rejects_invalid_feeds(self):
+        head = "DOMAIN-SUFFIX,chatgpt.com\n" + voice.BEGIN
+        tail = voice.END + "DOMAIN-SUFFIX,openai.com\n"
+        path = self.put("Custom/ChatGPT.list", head + tail)
+        v4 = {"ipv4Prefix": "1.1.1.1/32"}
+        v6 = {"ipv6Prefix": "2606:4700:4700::1111/128"}
+        voice.update(path, {"prefixes": [v6, v4, v4]})
+        expected = (head + "IP-CIDR,1.1.1.1/32,no-resolve\n"
+                    "IP-CIDR6,2606:4700:4700::1111/128,no-resolve\n" + tail)
+        for bad in [[], [{"ipv4Prefix": "0.0.0.0/0"}], [v4, {"ipv4Prefix": "127.0.0.1/32"}]]:
+            with self.assertRaises(ValueError):
+                voice.update(path, {"prefixes": bad})
+        self.assertEqual(path.read_text(encoding="utf-8"), expected)
 
     def test_remove_only_generated_orphans(self):
         src = self.put("Rules/Unified/Old.list", "DOMAIN,old.example")
@@ -116,6 +130,29 @@ class PipelineTests(unittest.TestCase):
 
 
 class RepositoryTests(unittest.TestCase):
+    def test_chatgpt_and_codex_scope(self):
+        path = ROOT / "Custom/ChatGPT.list"
+        lines = path.read_text(encoding="utf-8").splitlines()
+        rules = [line.split(",") for line in lines if line and not line.startswith("#")]
+        exact = {r[1] for r in rules if r[0] == "DOMAIN"}
+        suffixes = {r[1] for r in rules if r[0] == "DOMAIN-SUFFIX"}
+        ips = [r for r in rules if r[0] in ("IP-CIDR", "IP-CIDR6")]
+        self.assertEqual(len(rules), len(exact) + len(suffixes) + len(ips))
+        self.assertTrue(ips)
+        for kind, value, flag in ips:
+            self.assertTrue(value.endswith("/32" if kind == "IP-CIDR" else "/128"))
+            self.assertEqual(flag, "no-resolve")
+
+        def matches(host):
+            return host in exact or any(host == s or host.endswith("." + s) for s in suffixes)
+
+        for host in ("chatgpt.com", "ws.chatgpt.com", "auth.openai.com", "api.openai.com",
+                     "files.oaiusercontent.com", "cdn.oaistatic.com", "challenges.cloudflare.com"):
+            self.assertTrue(matches(host), host)
+        for host in ("github.com", "registry.npmjs.org", "pypi.org", "openai.example.com",
+                     "unrelatedchatgpt.com", "api.stripe.com", "www.cloudflare.com", "other.livekit.cloud"):
+            self.assertFalse(matches(host), host)
+
     def test_manifest(self):
         data = json.loads((ROOT / "Rules/.sync-manifest.json").read_text(encoding="utf-8"))
         entries = data["files"] + data["unified"]

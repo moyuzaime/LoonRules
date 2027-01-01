@@ -19,6 +19,12 @@
 2. 在 App 中为规则选择直连、代理或拦截等策略。统一库已经合并同名分类，通常只需订阅一份。
 3. 如需手动添加，可以复制索引中的 Raw 地址。例如 Apple 分类的 [Loon 订阅](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Rules/Unified/apple.list) 和 [Egern 订阅](https://raw.githubusercontent.com/moyuzaime/LoonRules/main/Egern/Rules/Unified/apple.yaml)。
 
+### ChatGPT 和 Codex
+
+[导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FChatGPT.list) · [导入 Egern](https://egernapp.com/rules/new/?match=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FEgern%2FCustom%2FChatGPT.yaml&type=rule_set)
+
+选对应客户端导入一次，指定 `AI` 或常用代理策略，放在通用 AI、OpenAI 和 IP 规则前。包含 ChatGPT 网页和 App、登录、文件、语音、Codex 及 OpenAI API。部分共享服务也会命中，详见[匹配范围](RULES_SUMMARY.md#chatgpt-和-codex)。
+
 ## Egern 模块
 
 | 模块 | 说明 | 一键安装 | Raw YAML |
@@ -36,6 +42,7 @@
 
 | 文件 | 用途 | Loon 一键导入 |
 | --- | --- | --- |
+| [Custom/ChatGPT.list](Custom/ChatGPT.list) | ChatGPT 和 Codex（网页、App、登录、文件、实时语音和 OpenAI API） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FChatGPT.list) |
 | [Custom/EHentai.list](Custom/EHentai.list) | E-Hentai / ExHentai（图片、H@H、Wiki、Tracker 和 HentaiVerse） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FEHentai.list) |
 | [Custom/18comic.list](Custom/18comic.list) | 禁漫天堂（网页、API、图片和线路更新） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2F18comic.list) |
 | [Custom/Picacomic.list](Custom/Picacomic.list) | 哔咔（网页、API、图片和下载） | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FPicacomic.list) |

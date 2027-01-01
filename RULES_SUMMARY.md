@@ -5,7 +5,7 @@
 > [docs/EGERN_MODULES.md](docs/EGERN_MODULES.md)，双平台对照见 [RULES_COMPARISON.md](RULES_COMPARISON.md)）。
 > 2026-12-01 起已并入原 moyuzaime/egern 的 Egern 模块（`ChinaUnicom/`、`ChinaBroadnet/`、`test/`），
 > 双仓库完整提交历史保留。
-> 核心定位：`Custom/` 只维护自定义域名规则；第三方 Loon 规则以独立目录 `Rules/` 自动镜像，
+> `Custom/` 存放自用域名规则及 ChatGPT 语音地址。第三方 Loon 规则以独立目录 `Rules/` 自动镜像，
 > 不混入 `Custom/`，也不包含任何订阅 Token / 私有配置 / 证书 / 密码。
 
 ## 1. 目录结构
@@ -18,6 +18,7 @@ ProxyRules/
 ├── ChinaBroadnet/                 # Egern 中国广电小组件模块（YAML + 脚本）
 ├── test/                          # 规则、订阅链接及 Egern 模块测试
 ├── Custom/                        # 远程规则集（.list）
+│   ├── ChatGPT.list               # ChatGPT、Codex 和 OpenAI API（代理）
 │   ├── 18comic.list               # 禁漫天堂（已启用）
 │   ├── Picacomic.list             # 哔咔（已启用）
 │   ├── Baozimh.list               # 包子漫画（已启用）
@@ -32,9 +33,9 @@ ProxyRules/
 │   ├── Reject.list                # 拦截模板（注释状态）
 │   └── ExactDomain.list           # 精确匹配模板（注释状态）
 ├── Rules/                         # 第三方 Loon 规则（每日自动同步）
-│   ├── QuixoticHeart/             # 来源一镜像（约 52 个）
+│   ├── QuixoticHeart/             # 来源一镜像（55 个）
 │   ├── blackmatrix7/              # 来源二镜像（689 分类 / 815 个 .list）
-│   ├── Unified/                   # 统一库（712 类）
+│   ├── Unified/                   # 统一库（713 类）
 │   └── INDEX.md                   # 索引 + 一键导入
 ├── Egern/                         # Egern 规则集（loon2egern.py 从 Loon 转换）
 │   ├── Custom/  Rules/            # 与 Loon 侧一一对应（同名 .list → .yaml）
@@ -44,10 +45,11 @@ ProxyRules/
 └── scripts/                       # 规则同步、转换、对照表生成与文件写入工具
 ```
 
-## 2. 已启用的规则（共 9 个文件、163 条规则）
+## 2. 已启用的规则（共 10 个文件、1,048 条规则）
 
 | 文件 | 用途 | 实际生效规则 | Loon 一键导入 |
 | --- | --- | --- | --- |
+| `Custom/ChatGPT.list` | ChatGPT、Codex 和 OpenAI API | 17 条精确域名、9 条域名后缀和 859 个语音 IP | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FChatGPT.list) |
 | `Custom/18comic.list` | 禁漫天堂（网页、API、图片和线路更新） | 共 60 条，含 1 条关键字、56 条域名后缀和 3 条精确域名 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2F18comic.list) |
 | `Custom/Picacomic.list` | 哔咔（网页、API、图片和下载） | 共 15 条，含 2 条关键字和 13 条域名后缀 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FPicacomic.list) |
 | `Custom/Baozimh.list` | 包子漫画（简繁体站点、App 接口、下载和图片） | 共 10 条域名后缀 | [一键导入](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fmoyuzaime%2FLoonRules%2Fmain%2FCustom%2FBaozimh.list) |
@@ -61,7 +63,17 @@ ProxyRules/
 > Egern 版本：上表每个文件的同名 `.yaml` 在 `Egern/Custom/`（由 `scripts/loon2egern.py` 转换），
 > 点击直达 Egern 添加规则集的链接见 [RULES_COMPARISON.md](RULES_COMPARISON.md)。
 
-要点：
+### ChatGPT 和 Codex
+
+选用 [Loon 版](Custom/ChatGPT.list) 或 [Egern 版](Egern/Custom/ChatGPT.yaml)，指定同一个 `AI` 或代理策略，放在通用 AI、OpenAI 和 IP 规则之前。无需再叠加统一库的 OpenAI 规则。
+
+- 按 [OpenAI 网络建议](https://help.openai.com/en/articles/9247338) 整理网页、App、登录、文件、WebSocket、支付和客服域名。补充 `chat.com`、`searchgpt.com` 跳转入口和[统一库 OpenAI 分类](Rules/Unified/OpenAI.list)中的专用验证、CDN 和语音域名。
+- [Codex 两种登录方式](https://openai.com/index/unrolling-the-codex-agent-loop/)均已覆盖。使用 ChatGPT 登录时匹配 `chatgpt.com`，使用 OpenAI API 密钥时匹配 `api.openai.com`。GitHub、包管理器和自定义模型服务沿用原有分流。
+- 共享域名可能被其他应用使用。包括 `intercom.io`、`intercomcdn.com`、`ct.sendgrid.net` 及子域，以及 `challenges.cloudflare.com`、`js.stripe.com` 等指定主机。
+- 语音地址取自 [OpenAI 官方清单](https://openai.com/chatgpt-voice.json)。使用语音时建议选支持 UDP 3478 的节点，流式响应需支持 TCP 443 上的 WebSocket。地址变更时，在仓库根目录运行 `python scripts/update_chatgpt_voice.py`，再按 [README](README.md#维护约定) 重新生成双平台文件。
+
+### 其他自用规则
+
 - 哔咔保留 `picacomic` 和 `picaapi` 关键字，参考 [V2Fly Picacg](https://github.com/v2fly/domain-list-community/blob/master/data/picacg) 补充图片域名 `diwodiwo.xyz` 及备用入口。若同时启用去广告规则，建议将广告拦截放在哔咔分流之前。
 - 禁漫天堂保留 `18comic` 关键字，结合 [V2Fly 18comic](https://github.com/v2fly/domain-list-community/blob/master/data/18comic)、[JMComic 客户端配置](https://github.com/hect0x7/JMComic-Crawler-Python/blob/master/src/jmcomic/jm_config.py) 和 [Venera 漫画源](https://github.com/venera-app/venera-configs/blob/main/jm.js) 补充网页、接口和图片域名。线路更新只匹配 3 个指定的云存储主机，避免影响其他用户的存储桶。
 - 包子漫画按[包子漫画扩展](https://github.com/LittleSurvival/copymanga-copy20/blob/main/src/zh/baozimanhuaplus/src/eu/kanade/tachiyomi/extension/zh/baozimanhuaplus/Constants.kt)和 [Venera 配置](https://github.com/venera-app/venera-configs/blob/main/baozi.js)整理。用 `baozimh.com` 覆盖接口、封面和下载子域，用 `baozicdn.com`、`bzcdn.net` 覆盖各地区图片节点。
@@ -87,7 +99,7 @@ ProxyRules/
 - `DOMAIN-SUFFIX` — 匹配域名本身及所有子域。
 - `DOMAIN-KEYWORD` — 匹配域名中包含该关键字的请求，范围最广。
 - 每行一条规则，字段用**英文逗号**分隔；`#` 开头的行不执行。
-- 规则文件里**不写 DNS 服务器、不加 `no-resolve`**，DNS 走 Loon 默认行为。
+- 域名规则不设置 DNS 服务器，使用客户端默认解析。ChatGPT 语音 IP 单独标记 `no-resolve`，避免为匹配 IP 额外解析域名。
 
 ## 5. 去广告插件（`Plugins/AdBlock/`）
 
@@ -145,7 +157,7 @@ MITM 需要的域名：`huangguo.video`、`huangguoai.com`、`2048ai.vip`。
 
 | 目录 | 来源 | 说明 |
 | --- | --- | --- |
-| `Rules/QuixoticHeart/` | QuixoticHeart/rule-set（`ruleset` 分支 `loon/`） | 约 52 个规则集镜像 |
+| `Rules/QuixoticHeart/` | QuixoticHeart/rule-set（`ruleset` 分支 `loon/`） | 55 个规则集镜像 |
 | `Rules/blackmatrix7/` | blackmatrix7/ios_rule_script（`master` 分支 `rule/Loon/`） | 689 个分类 / 815 个文件，保留上游目录与文件名（`.list` / `_Domain.list` / `_Resolve.list`） |
 | `Rules/Unified/` | 上述两个来源 | 同类型重复项优先采用来源一，类型不同则保留两种；详见 `Rules/CONFLICTS.md` |
 | `Rules/INDEX.md` | — | 自动生成的索引与一键导入链接 |
