@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: games
 # 合并来源: QuixoticHeart/rule-set games
 # 说明: 游戏平台、游戏下载规则列表
-# 规则数: 1320
+# 规则数: 1323
 # 目标: games
 DOMAIN,a.ppy.sh
 # 目标: games
@@ -460,6 +460,8 @@ DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
 DOMAIN-SUFFIX,blznav.akamaized.net
 # 目标: games
 DOMAIN-SUFFIX,blzstatic.cn
+# 目标: games
+DOMAIN-SUFFIX,blzstatic.com
 # 目标: games
 DOMAIN-SUFFIX,bnet.163.com
 # 目标: games
@@ -1035,6 +1037,8 @@ DOMAIN-SUFFIX,hycdn.com
 # 目标: games
 DOMAIN-SUFFIX,hygxbgd.com
 # 目标: games
+DOMAIN-SUFFIX,hyhudong.com
+# 目标: games
 DOMAIN-SUFFIX,hypergryph.cn
 # 目标: games
 DOMAIN-SUFFIX,hypergryph.com
@@ -1272,6 +1276,8 @@ DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
 # 目标: games
 DOMAIN-SUFFIX,makearmanotwar.com
+# 目标: games
+DOMAIN-SUFFIX,manjuu.com
 # 目标: games
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 # 目标: games

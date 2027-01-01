@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: games-cn
 # 合并来源: QuixoticHeart/rule-set games-cn
 # 说明: 游戏平台、游戏下载在中国大陆可直连的规则列表
-# 规则数: 406
+# 规则数: 408
 # 目标: games-cn
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/games-cn.list
 domain_set:
@@ -178,6 +178,7 @@ domain_suffix_set:
 - huanle.com
 - hycdn.cn
 - hycdn.com
+- hyhudong.com
 - hypergryph.cn
 - hypergryph.com
 - hypergryph.com.cn
@@ -230,6 +231,7 @@ domain_suffix_set:
 - mail4399.com
 - maimai.wahlap.com
 - maindown4399.com
+- manjuu.com
 - mariokart.cn
 - mariokart.com.cn
 - me4399.com

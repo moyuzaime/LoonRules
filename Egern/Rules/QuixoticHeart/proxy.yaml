@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/proxy.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/proxy.list
 # 说明: 国外需要代理的域名
-# 规则数: 26889
+# 规则数: 26895
 # 目标: proxy
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/QuixoticHeart/proxy.list
 domain_set:
@@ -4028,6 +4028,7 @@ domain_suffix_set:
 - blurams.com
 - blylq.buzz
 - blz-contentstack.com
+- blzstatic.com
 - bm-bank.ru
 - bmdru.com
 - bmi.ir
@@ -17297,6 +17298,7 @@ domain_suffix_set:
 - nudelive.com
 - nudematurewomenpics.com
 - nudemilfporn.com
+- nudeov.com
 - nudes7.com
 - nudespree.com
 - nudeteen.org
@@ -19242,6 +19244,7 @@ domain_suffix_set:
 - prostores.com
 - prostudiobeatscybersale.com
 - prothots.com
+- protobuf.dev
 - proton.me
 - protondb.com
 - protonmail.ch
@@ -20462,6 +20465,7 @@ domain_suffix_set:
 - screenwisetrendspanel.com
 - screw-my-wife.com
 - scribd.com
+- scriptcat.org
 - scripts-for-ucoz.ru
 - scriptspot.com
 - scrolller.com
@@ -23175,6 +23179,7 @@ domain_suffix_set:
 - tsundora.com
 - tsuradou.noonvob.com
 - tsyum.com
+- tt.ru
 - tt1069.com
 - ttapis.com
 - ttcdn-us.com
@@ -25279,6 +25284,7 @@ domain_suffix_set:
 - wordtune.com
 - work2icu.org
 - workatruna.com
+- workbuddy.ai
 - workday.com
 - workerempowerment.org
 - workers.dev

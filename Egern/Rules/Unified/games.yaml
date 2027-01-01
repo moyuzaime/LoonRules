@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: games
 # 合并来源: QuixoticHeart/rule-set games
 # 说明: 游戏平台、游戏下载规则列表
-# 规则数: 1320
+# 规则数: 1323
 # 目标: games
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/games.list
 domain_set:
@@ -235,6 +235,7 @@ domain_suffix_set:
 - blzmedia-a.akamaihd.net
 - blznav.akamaized.net
 - blzstatic.cn
+- blzstatic.com
 - bnet.163.com
 - bnetcmsus-a.akamaihd.net
 - bnetproduct-a.akamaihd.net
@@ -522,6 +523,7 @@ domain_suffix_set:
 - hycdn.cn
 - hycdn.com
 - hygxbgd.com
+- hyhudong.com
 - hypergryph.cn
 - hypergryph.com
 - hypergryph.com.cn
@@ -641,6 +643,7 @@ domain_suffix_set:
 - maimai.wahlap.com
 - maindown4399.com
 - makearmanotwar.com
+- manjuu.com
 - marioandluigidreamteam.com
 - mariobroswii.com
 - mariokart.cn

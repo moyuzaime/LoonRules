@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: proxy
 # 合并来源: QuixoticHeart/rule-set proxy; blackmatrix7/ios_rule_script Proxy
 # 说明: 国外需要代理的域名
-# 规则数: 29871
+# 规则数: 29877
 # 目标: proxy
 DOMAIN,1password.drift.click
 # 目标: proxy
@@ -8046,6 +8046,8 @@ DOMAIN-SUFFIX,blurams.com
 DOMAIN-SUFFIX,blylq.buzz
 # 目标: proxy
 DOMAIN-SUFFIX,blz-contentstack.com
+# 目标: proxy
+DOMAIN-SUFFIX,blzstatic.com
 # 目标: proxy
 DOMAIN-SUFFIX,bm-bank.ru
 # 目标: proxy
@@ -34585,6 +34587,8 @@ DOMAIN-SUFFIX,nudematurewomenpics.com
 # 目标: proxy
 DOMAIN-SUFFIX,nudemilfporn.com
 # 目标: proxy
+DOMAIN-SUFFIX,nudeov.com
+# 目标: proxy
 DOMAIN-SUFFIX,nudes7.com
 # 目标: proxy
 DOMAIN-SUFFIX,nudespree.com
@@ -38475,6 +38479,8 @@ DOMAIN-SUFFIX,prostudiobeatscybersale.com
 # 目标: proxy
 DOMAIN-SUFFIX,prothots.com
 # 目标: proxy
+DOMAIN-SUFFIX,protobuf.dev
+# 目标: proxy
 DOMAIN-SUFFIX,proton.me
 # 目标: proxy
 DOMAIN-SUFFIX,protondb.com
@@ -40914,6 +40920,8 @@ DOMAIN-SUFFIX,screenwisetrendspanel.com
 DOMAIN-SUFFIX,screw-my-wife.com
 # 目标: proxy
 DOMAIN-SUFFIX,scribd.com
+# 目标: proxy
+DOMAIN-SUFFIX,scriptcat.org
 # 目标: proxy
 DOMAIN-SUFFIX,scripts-for-ucoz.ru
 # 目标: proxy
@@ -46341,6 +46349,8 @@ DOMAIN-SUFFIX,tsuradou.noonvob.com
 # 目标: proxy
 DOMAIN-SUFFIX,tsyum.com
 # 目标: proxy
+DOMAIN-SUFFIX,tt.ru
+# 目标: proxy
 DOMAIN-SUFFIX,tt1069.com
 # 目标: proxy
 DOMAIN-SUFFIX,ttapis.com
@@ -50548,6 +50558,8 @@ DOMAIN-SUFFIX,wordtune.com
 DOMAIN-SUFFIX,work2icu.org
 # 目标: proxy
 DOMAIN-SUFFIX,workatruna.com
+# 目标: proxy
+DOMAIN-SUFFIX,workbuddy.ai
 # 目标: proxy
 DOMAIN-SUFFIX,workday.com
 # 目标: proxy

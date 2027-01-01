@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: socialmedia
 # 合并来源: QuixoticHeart/rule-set socialmedia
 # 说明: 国外社交媒体规则集合
-# 规则数: 866
+# 规则数: 865
 # 目标: socialmedia
 DOMAIN,api.imem.app
 # 目标: socialmedia
@@ -1649,9 +1649,7 @@ IP-CIDR6,2a03:2880::/32,no-resolve
 # 目标: socialmedia
 IP-CIDR6,2a03:2887:ff00::/48,no-resolve
 # 目标: socialmedia
-IP-CIDR6,2a03:2887:ff05::/48,no-resolve
-# 目标: socialmedia
-IP-CIDR6,2a03:2887:ff06::/47,no-resolve
+IP-CIDR6,2a03:2887:ff04::/46,no-resolve
 # 目标: socialmedia
 IP-CIDR6,2a03:2887:ff09::/48,no-resolve
 # 目标: socialmedia

@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: games-cn
 # 合并来源: QuixoticHeart/rule-set games-cn
 # 说明: 游戏平台、游戏下载在中国大陆可直连的规则列表
-# 规则数: 406
+# 规则数: 408
 # 目标: games-cn
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 # 目标: games-cn
@@ -347,6 +347,8 @@ DOMAIN-SUFFIX,hycdn.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,hycdn.com
 # 目标: games-cn
+DOMAIN-SUFFIX,hyhudong.com
+# 目标: games-cn
 DOMAIN-SUFFIX,hypergryph.cn
 # 目标: games-cn
 DOMAIN-SUFFIX,hypergryph.com
@@ -450,6 +452,8 @@ DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 # 目标: games-cn
 DOMAIN-SUFFIX,maindown4399.com
+# 目标: games-cn
+DOMAIN-SUFFIX,manjuu.com
 # 目标: games-cn
 DOMAIN-SUFFIX,mariokart.cn
 # 目标: games-cn

@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/cdn.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/cdn.list
 # 说明: 常见静态资源 CDN 及软件更新、操作系统等大文件下载规则
-# 规则数: 6844
+# 规则数: 6845
 # 目标: cdn
 DOMAIN,0x0.st
 # 目标: cdn
@@ -3800,8 +3800,6 @@ DOMAIN,ftp-nyc.osuosl.org
 DOMAIN,ftp-osl.osuosl.org
 # 目标: cdn
 DOMAIN,ftp-stud.hs-esslingen.de
-# 目标: cdn
-DOMAIN,ftp.acc.umu.se
 # 目标: cdn
 DOMAIN,ftp.agdsn.de
 # 目标: cdn
@@ -9415,6 +9413,8 @@ DOMAIN,wall-ui-cdn.p.aws.economist.com
 # 目标: cdn
 DOMAIN,wandi-6402.kxcdn.com
 # 目标: cdn
+DOMAIN,watch.tableplus.com
+# 目标: cdn
 DOMAIN,wcpstatic.microsoft.com
 # 目标: cdn
 DOMAIN,wctour-images.worldchess.com
@@ -10884,6 +10884,8 @@ DOMAIN-SUFFIX,fsvod1.com
 DOMAIN-SUFFIX,ftcdn.net
 # 目标: cdn
 DOMAIN-SUFFIX,ftp-master.debian.org
+# 目标: cdn
+DOMAIN-SUFFIX,ftp.acc.umu.se
 # 目标: cdn
 DOMAIN-SUFFIX,ftp.debian.org
 # 目标: cdn

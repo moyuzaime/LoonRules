@@ -1,7 +1,7 @@
 # 统一规则库 | 分类: finance
 # 合并来源: QuixoticHeart/rule-set finance
 # 说明: 金融服务
-# 规则数: 1273
+# 规则数: 1276
 # 目标: finance
 # 由 ProxyRules scripts/loon2egern.py 转换自 Rules/Unified/finance.list
 domain_set:
@@ -39,6 +39,7 @@ domain_suffix_set:
 - akita-bank.co.jp
 - albank.ru
 - alefbank.com
+- alfa.fp.f6.security
 - alfa.me
 - alfabank.ru
 - alfabank.sale
@@ -1062,6 +1063,7 @@ domain_suffix_set:
 - travelexmoneycard.com
 - tsbnk.ru
 - tsukubabank.co.jp
+- tt.ru
 - tuncommercialbank.com
 - uab.com.mm
 - ubrr.ru
@@ -1232,6 +1234,7 @@ domain_suffix_set:
 - vtb-direct.com
 - vtb-grants.fut.ru
 - vtb.com
+- vtb.fp.f6.security
 - vtb.ru
 - vtbbo.ru
 - vtbglobalperspectives.com

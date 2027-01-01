@@ -1,7 +1,7 @@
 # 来源: QuixoticHeart/rule-set@ruleset/loon/ai.list
 # 上游: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/ai.list
 # 说明: AI 规则集合
-# 规则数: 296
+# 规则数: 297
 # 目标: ai
 DOMAIN,aicode.clients.google.com
 # 目标: ai
@@ -562,6 +562,8 @@ DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 # 目标: ai
 DOMAIN-SUFFIX,windsurf.com
+# 目标: ai
+DOMAIN-SUFFIX,workbuddy.ai
 # 目标: ai
 DOMAIN-SUFFIX,x.ai
 # 目标: ai
