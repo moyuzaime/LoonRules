@@ -12,13 +12,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/abema.list"
     },
     {
-      "bytes": 12447473,
+      "bytes": 12467119,
       "filename": "",
       "kind": "rules",
       "name": "adrules",
       "path": "Rules/QuixoticHeart/adrules.list",
-      "rules": 234826,
-      "sha256": "82659430c0d3daa36d0a311d2c6283f286cbbab18817a199939845f9176c8344",
+      "rules": 235210,
+      "sha256": "91a36dcc5bf8dda2c7517bae3643b5ea978902336228dddb92e40a325fae7ba4",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/adrules.list"
     },
@@ -199,13 +199,13 @@
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/disney.list"
     },
     {
-      "bytes": 63413,
+      "bytes": 63521,
       "filename": "",
       "kind": "rules",
       "name": "dmca",
       "path": "Rules/QuixoticHeart/dmca.list",
-      "rules": 1369,
-      "sha256": "9bfa6ea3249fee54a1fb3f7c4da0cf594a74d6b8f1c223306f8db079224414de",
+      "rules": 1371,
+      "sha256": "d306c456e5fe29b51d2355c94d0aa34ee921e5afc769c5f4eb99729364ff940f",
       "source": "quixoticheart",
       "upstream": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/loon/dmca.list"
     },
@@ -15429,8 +15429,8 @@
         "QuixoticHeart/rule-set adrules"
       ],
       "path": "Rules/Unified/adrules.list",
-      "rules": 234826,
-      "sha256": "da46c926b785bb642342f6e992e4733669be4b67ae1ec33426615fa79365bd7f"
+      "rules": 235210,
+      "sha256": "66ff416650fd9a36ed31036385676b5226533b70f33e912f6c3fc0e00cd5823a"
     },
     {
       "name": "ai",
@@ -15600,8 +15600,8 @@
         "QuixoticHeart/rule-set dmca"
       ],
       "path": "Rules/Unified/dmca.list",
-      "rules": 1369,
-      "sha256": "741de06fd0313f5ac7ac2025d356d5e7c4b69c050424ee6e59fcafe511a712ae"
+      "rules": 1371,
+      "sha256": "a345b3b1d4cf6336b14c868fd63f7d8320447a6d852e91dada306645bf2e14e2"
     },
     {
       "name": "dmm",
